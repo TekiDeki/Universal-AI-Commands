@@ -52,6 +52,12 @@ node tests/core-test.cjs
 - **Domain 20 (Legal / Compliance)**: Informative and structural prompts only. Outputs do not replace qualified legal advice.
 - **Domain 22 (Health / Wellness)**: Informational wellness prompts only. Not intended for medical diagnosis or treatment.
 
+## Support
+
+This tool is free, open source and runs completely offline with zero tracking. If it saves you time, you can support the work via PayPal:
+
+- **PayPal**: https://paypal.me/TekiDeki
+
 ## License
 
 Copyright 2026 Kristian Mario Mišković. Licensed under the [Apache License, Version 2.0](LICENSE).

@@ -31,6 +31,7 @@ def main() -> None:
     check('rel="canonical"' in html, "Missing canonical link")
     check('application/ld+json' in html, "Missing JSON-LD structured data")
     check('freehtml.dev' in html, "Missing freeHTML.dev home link")
+    check('https://paypal.me/TekiDeki' in html, "Missing PayPal support link in index.html")
     check('navigator.serviceWorker.register("./sw.js")' in html, "Missing service worker registration")
 
     # Zero external script/stylesheet/font dependencies
@@ -41,6 +42,7 @@ def main() -> None:
     for req in [
         "LICENSE",
         "README.md",
+        ".github/FUNDING.yml",
         "manifest.json",
         "sw.js",
         "robots.txt",

@@ -509,11 +509,27 @@ code.inline {{
 }}
 .toast.show {{ opacity: 1; transform: translateY(0); }}
 
+/* Footer & Support */
+.site-footer {{
+  max-width: 1440px; margin: 28px auto 20px; padding: 16px 20px;
+  border-top: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; flex-wrap: wrap; font-size: 13px; color: var(--text-muted);
+}}
+.support-btn {{
+  display: inline-flex; align-items: center; gap: 6px;
+  margin-left: 8px; padding: 6px 12px; border-radius: 999px;
+  border: 1px solid var(--border); background: var(--surface);
+  color: var(--text); text-decoration: none; font-weight: 600; font-size: 12.5px;
+  transition: all 0.15s;
+}}
+.support-btn:hover {{ border-color: var(--primary); color: var(--primary); }}
+
 .hidden {{ display: none !important; }}
 
 /* Print / PDF Export Stylesheet */
 @media print {{
-  .topbar, .navtabs, .sidebar, .toolbar, .floating-bar, .card-actions, .pagination, .toast, .modal-backdrop {{ display: none !important; }}
+  .topbar, .navtabs, .sidebar, .toolbar, .floating-bar, .card-actions, .pagination, .toast, .modal-backdrop, .site-footer {{ display: none !important; }}
   .layout {{ display: block; padding: 0; }}
   .cards-grid {{ display: block; }}
   .card {{ break-inside: avoid; margin-bottom: 10px; box-shadow: none; border: 1px solid #bbb; }}
@@ -847,6 +863,16 @@ code.inline {{
   </div>
 </div>
 
+<footer class="site-footer">
+  <div>
+    <span id="ui-support">The tool is free.</span>
+    <a class="support-btn" id="ui-support-btn" href="https://paypal.me/TekiDeki" target="_blank" rel="noopener noreferrer">❤️ Support the work</a>
+  </div>
+  <div>
+    Apache-2.0 · 1,012 Commands · 30 Domains · <span id="ui-footer-local">No uploads · Offline PWA</span>
+  </div>
+</footer>
+
 <div class="toast" id="toast"></div>
 
 <script id="catalog-data" type="application/json">{json_blob}</script>
@@ -913,6 +939,7 @@ code.inline {{
       copied: "Copiat în clipboard!", addedToBuilder: "Adăugat în Prompt Builder!",
       compareCount: n => `${{n}} comenzi selectate pentru comparație`,
       compareBtn: "Compară acum", compareTitle: "Comparație laterală comenzi",
+      support: "Instrumentul este gratuit.", supportBtn: "❤️ Susține munca", footerLocal: "Fără încărcare · PWA offline",
       pbTitle: "Generator Prompt Combinat (Prompt Builder)",
       pbDesc: "Combină comenzi descriptive, controale universale (D28), parametri (D29) și sintaxă reală de platformă (D30). Obții atât forma compactă cu /, cât și versiunea extinsă universală în limbaj natural.",
       pbAdd: "Adaugă", pbClear: "Golește", pbSubject: "Subiectul / Tema promptului tău",
@@ -978,6 +1005,7 @@ code.inline {{
       copied: "Kopirano u privremenu memoriju!", addedToBuilder: "Dodato u Prompt Builder!",
       compareCount: n => `Izabrano ${{n}} komandi za poređenje`,
       compareBtn: "Uporedi sada", compareTitle: "Uporedni prikaz komandi",
+      support: "Alat je besplatan.", supportBtn: "❤️ Podrži rad", footerLocal: "Bez slanja · Oflajn PWA",
       pbTitle: "Generator kombinovanog prompta (Prompt Builder)",
       pbDesc: "Spoji opisne komande, univerzalne kontrole (D28), parametre (D29) i stvarnu sintaksu platformi (D30). Dobijaš i sažet oblik sa / i prošireni univerzalni prompt na prirodnom jeziku.",
       pbAdd: "Dodaj", pbClear: "Očisti", pbSubject: "Tema / Predmet tvog prompta",
@@ -1043,6 +1071,7 @@ code.inline {{
       copied: "Копирано у привремену меморију!", addedToBuilder: "Додато у Prompt Builder!",
       compareCount: n => `Изабрано ${{n}} команди за поређење`,
       compareBtn: "Упореди сада", compareTitle: "Упоредни приказ команди",
+      support: "Алат је бесплатан.", supportBtn: "❤️ Подржи рад", footerLocal: "Без слања · Офлајн PWA",
       pbTitle: "Генератор комбинованог промпта (Prompt Builder)",
       pbDesc: "Споји описне команде, универзалне контроле (D28), параметре (D29) и стварну синтаксу платформи (D30). Добијаш и сажет облик са / и проширени универзални промпт на природном језику.",
       pbAdd: "Додај", pbClear: "Очисти", pbSubject: "Тема / Предмет твог промпта",
@@ -1108,6 +1137,7 @@ code.inline {{
       copied: "Copied to clipboard!", addedToBuilder: "Added to Prompt Builder!",
       compareCount: n => `${{n}} commands selected for comparison`,
       compareBtn: "Compare Now", compareTitle: "Side-by-Side Command Comparison",
+      support: "The tool is free.", supportBtn: "❤️ Support the work", footerLocal: "No uploads · Offline PWA",
       pbTitle: "Combined Prompt Generator (Prompt Builder)",
       pbDesc: "Combine descriptive commands, universal controls (D28), modifiers (D29), and real platform syntax (D30). Produces both compact slash syntax and expanded natural-language prompts.",
       pbAdd: "Add", pbClear: "Clear", pbSubject: "Your Prompt Subject / Topic",
@@ -1264,6 +1294,9 @@ code.inline {{
     $("standard-content").innerHTML = t.stdHtml;
     $("btn-open-compare").textContent = t.compareBtn;
     $("cm-title").textContent = t.compareTitle;
+    $("ui-support").textContent = t.support;
+    $("ui-support-btn").textContent = t.supportBtn;
+    $("ui-footer-local").textContent = t.footerLocal;
   }}
 
   function getFiltered() {{
