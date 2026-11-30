@@ -525,6 +525,69 @@ code.inline {{
 }}
 .support-btn:hover {{ border-color: var(--primary); color: var(--primary); }}
 
+/* v1.2 Workbench: Compiler, Conflicts, Synergies, Palette, AI Config */
+.compiler-box {{
+  margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);
+}}
+.compiler-tabs {{
+  display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px;
+}}
+.compiler-tab {{
+  padding: 6px 12px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--surface-2); color: var(--text-muted); font-size: 12.5px;
+  font-weight: 600; cursor: pointer; transition: all 0.15s;
+}}
+.compiler-tab:hover {{ border-color: var(--accent); color: var(--text); }}
+.compiler-tab.active {{
+  background: var(--accent); border-color: var(--accent); color: #fff;
+}}
+.conflict-box {{
+  margin-bottom: 12px; padding: 10px 14px; border-radius: 10px;
+  background: var(--rose-soft); border: 1px solid var(--rose); color: var(--rose-text);
+  font-size: 12.5px; display: flex; flex-direction: column; gap: 8px;
+}}
+.conflict-row {{
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+}}
+.synergy-box {{
+  margin-bottom: 12px; padding: 10px 14px; border-radius: 10px;
+  background: var(--surface-2); border: 1px solid var(--border);
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 12.5px;
+}}
+.synergy-chip {{
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 4px 10px; border-radius: 999px; border: 1px solid var(--border-strong);
+  background: var(--surface); color: var(--text); font-family: var(--font-mono);
+  font-size: 12px; cursor: pointer; transition: all 0.15s;
+}}
+.synergy-chip:hover {{ border-color: var(--accent); color: var(--accent); }}
+.palette-modal {{ max-width: 660px; }}
+.palette-input {{
+  width: 100%; padding: 14px 16px; border: none; border-bottom: 1px solid var(--border);
+  background: var(--surface); color: var(--text); font-size: 15px; outline: none;
+}}
+.palette-list {{ max-height: 380px; overflow-y: auto; padding: 6px; }}
+.palette-item {{
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 9px 12px; border-radius: 8px; cursor: pointer; font-size: 13px;
+}}
+.palette-item:hover, .palette-item.active {{ background: var(--accent-soft); }}
+.palette-item code {{ font-family: var(--font-mono); font-weight: 700; color: var(--accent); }}
+.palette-meta {{ font-size: 11.5px; color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }}
+.palette-foot {{
+  padding: 8px 14px; border-top: 1px solid var(--border); background: var(--surface-2);
+  font-size: 11.5px; color: var(--text-muted); display: flex; gap: 14px; flex-wrap: wrap;
+}}
+.kbd {{
+  display: inline-block; padding: 1px 6px; border-radius: 5px; border: 1px solid var(--border-strong);
+  background: var(--surface); font-family: var(--font-mono); font-size: 11px; color: var(--text);
+}}
+.char-meter {{
+  font-family: var(--font-mono); font-size: 12px; font-weight: 600;
+  padding: 3px 9px; border-radius: 999px; background: var(--emerald-soft); color: var(--emerald-text);
+}}
+.char-meter.over {{ background: var(--rose-soft); color: var(--rose-text); }}
+
 .hidden {{ display: none !important; }}
 
 /* Print / PDF Export Stylesheet */
@@ -560,6 +623,8 @@ code.inline {{
         <button class="lang-btn" data-lang="sr-Latn">SR</button>
         <button class="lang-btn" data-lang="sr-Cyrl">ЋИР</button>
       </div>
+      <button class="btn" id="btn-palette" title="Command Palette (Ctrl+K)"><span class="kbd">Ctrl+K</span></button>
+      <button class="btn" id="btn-aiconfig"><span id="ui-aiconfig">AI Config</span></button>
       <button class="btn" id="btn-add-cmd">+ <span id="ui-add-cmd">Add Command</span></button>
       <button class="btn" id="btn-audit"><span id="ui-audit">Validator</span></button>
       <button class="btn" id="btn-export-menu"><span id="ui-export">Export</span></button>
@@ -643,11 +708,15 @@ code.inline {{
 
     <div style="margin-bottom:10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
       <select id="pb-quick-add" class="filter-select" style="max-width:340px;"></select>
-      <button class="btn btn-primary btn-sm" id="pb-add-selected">+ <span id="pb-add-lbl">Adaugă</span></button>
-      <button class="btn btn-sm" id="pb-clear-all"><span id="pb-clear-lbl">Golește</span></button>
+      <button class="btn btn-primary btn-sm" id="pb-add-selected">+ <span id="pb-add-lbl">Add</span></button>
+      <button class="btn btn-sm" id="pb-clear-all"><span id="pb-clear-lbl">Clear</span></button>
+      <button class="btn btn-sm" id="pb-share">🔗 <span id="pb-share-lbl">Share Link</span></button>
+      <button class="btn btn-sm" id="pb-open-aiconfig">⚙ <span id="pb-aiconfig-lbl">Export AI Config</span></button>
     </div>
 
     <div class="token-tray" id="pb-tray"></div>
+    <div id="pb-conflicts" class="hidden"></div>
+    <div id="pb-synergies" class="hidden"></div>
 
     <div class="form-field full" style="margin-bottom:14px;">
       <label for="pb-subject" id="pb-subject-lbl">Subiectul / Tema promptului tău</label>
@@ -657,18 +726,34 @@ code.inline {{
     <div class="builder-grid">
       <div>
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
-          <strong id="pb-compact-lbl" style="font-size:13px;">1. Sintaxă Catalog (/commands)</strong>
-          <button class="btn btn-sm btn-primary" id="pb-copy-compact">Copiază</button>
+          <strong id="pb-compact-lbl" style="font-size:13px;">1. Catalog Syntax (/commands)</strong>
+          <button class="btn btn-sm btn-primary" id="pb-copy-compact">Copy</button>
         </div>
         <textarea id="pb-out-compact" class="prompt-output" readonly></textarea>
       </div>
       <div>
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
-          <strong id="pb-expanded-lbl" style="font-size:13px;">2. Prompt Universal Extins (Limbaj Natural + Parametri Nativi)</strong>
-          <button class="btn btn-sm btn-primary" id="pb-copy-expanded">Copiază</button>
+          <strong id="pb-expanded-lbl" style="font-size:13px;">2. Universal Natural-Language Prompt</strong>
+          <button class="btn btn-sm btn-primary" id="pb-copy-expanded">Copy</button>
         </div>
         <textarea id="pb-out-expanded" class="prompt-output" readonly></textarea>
       </div>
+    </div>
+
+    <div class="compiler-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
+        <strong id="pb-compiler-title" style="font-size:14px;">3. Multi-Platform Native Compiler</strong>
+        <button class="btn btn-sm btn-primary" id="pb-copy-compiled">Copy Compiled</button>
+      </div>
+      <div class="compiler-tabs" id="pb-compiler-tabs" role="tablist">
+        <button class="compiler-tab active" data-target="midjourney">Midjourney</button>
+        <button class="compiler-tab" data-target="sd">Stable Diffusion / ComfyUI</button>
+        <button class="compiler-tab" data-target="llm">ChatGPT / Claude / Gemini</button>
+        <button class="compiler-tab" data-target="suno">Suno / Udio</button>
+        <button class="compiler-tab" data-target="video">Runway / Kling / Sora</button>
+      </div>
+      <div id="pb-compiled-note" style="font-size:12px;color:var(--text-muted);margin-bottom:6px;"></div>
+      <textarea id="pb-out-compiled" class="prompt-output" style="min-height:150px;" readonly></textarea>
     </div>
   </div>
 </div>
@@ -863,6 +948,60 @@ code.inline {{
   </div>
 </div>
 
+<!-- EXECUTABLE AI CONFIG EXPORTER MODAL -->
+<div class="modal-backdrop" id="aiconfig-modal">
+  <div class="modal" style="max-width:760px;">
+    <div class="modal-header">
+      <strong id="ac-title">Executable AI Config Exporter</strong>
+      <button class="btn btn-sm btn-ghost" data-close="aiconfig-modal">✕</button>
+    </div>
+    <div class="modal-body">
+      <p id="ac-desc" style="color:var(--text-muted);font-size:13px;margin-top:0;">Turn catalog commands into real executable slash aliases inside Claude Code, Cursor, ChatGPT Custom Instructions, or API system prompts.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px;">
+        <label style="font-size:12.5px;font-weight:600;">
+          <span id="ac-src-lbl">Source:</span>
+          <select id="ac-source" class="filter-select" style="width:auto;display:inline-block;margin-left:6px;">
+            <option value="builder">Prompt Builder</option>
+            <option value="favorites">Favorites</option>
+            <option value="filtered">Filtered Catalog (top 25)</option>
+            <option value="starter">Starter Dev &amp; Writing Pack (12)</option>
+          </select>
+        </label>
+        <label style="font-size:12.5px;font-weight:600;">
+          <span id="ac-fmt-lbl">Target:</span>
+          <select id="ac-format" class="filter-select" style="width:auto;display:inline-block;margin-left:6px;">
+            <option value="claude">CLAUDE.md (Claude Code)</option>
+            <option value="cursor">.cursorrules (Cursor IDE)</option>
+            <option value="chatgpt">ChatGPT Custom Instructions (1,500 char limit)</option>
+            <option value="api">API System Prompt JSON</option>
+          </select>
+        </label>
+        <span id="ac-meter" class="char-meter">0 chars</span>
+      </div>
+      <textarea id="ac-preview" class="prompt-output" style="min-height:280px;"></textarea>
+    </div>
+    <div class="modal-footer">
+      <button class="btn" id="ac-copy">Copy</button>
+      <button class="btn btn-primary" id="ac-download">Download File</button>
+      <button class="btn" data-close="aiconfig-modal">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- COMMAND PALETTE MODAL (Ctrl+K) -->
+<div class="modal-backdrop" id="palette-modal">
+  <div class="modal palette-modal">
+    <input type="text" id="palette-input" class="palette-input" autocomplete="off" placeholder="Search 1,012 commands... (e.g. /35mmfilm, --ar, /unittest)">
+    <div id="palette-list" class="palette-list"></div>
+    <div class="palette-foot">
+      <span><span class="kbd">↑</span> <span class="kbd">↓</span> <span id="pal-nav">Navigate</span></span>
+      <span><span class="kbd">Enter</span> <span id="pal-copy">Copy command</span></span>
+      <span><span class="kbd">Shift+Enter</span> <span id="pal-add">Add to Builder</span></span>
+      <span><span class="kbd">Esc</span> <span id="pal-close">Close</span></span>
+    </div>
+  </div>
+</div>
+
 <footer class="site-footer">
   <div>
     <span id="ui-support">The tool is free.</span>
@@ -940,6 +1079,15 @@ code.inline {{
       compareCount: n => `${{n}} comenzi selectate pentru comparație`,
       compareBtn: "Compară acum", compareTitle: "Comparație laterală comenzi",
       support: "Instrumentul este gratuit.", supportBtn: "❤️ Susține munca", footerLocal: "Fără încărcare · PWA offline",
+      aiConfigBtn: "AI Config", pbShare: "Link partajabil", pbAiConfig: "Export AI Config",
+      compilerTitle: "3. Compilator Nativ Multi-Platformă", copyCompiled: "Copiază compilat",
+      conflictHead: "Conflicte detectate între comenzile selectate:", keepBtn: "Păstrează",
+      synergyHead: "Sinergii recomandate:", shareCopied: "Link partajabil copiat în clipboard!",
+      acTitle: "Export Config AI Executabil", acDesc: "Transformă comenzile selectate în aliasuri /command reale pentru Claude Code, Cursor, ChatGPT Custom Instructions sau API JSON.",
+      acSrc: "Sursă:", acFmt: "Format:", acDownload: "Descarcă fișier",
+      palPlaceholder: "Caută rapid printre 1.012 comenzi... (ex: /35mmfilm, --ar, /unittest)",
+      palNav: "Navigare", palCopy: "Copiază comanda", palAdd: "Adaugă în Builder", palClose: "Închide",
+      shareLinkBtn: "Link",
       pbTitle: "Generator Prompt Combinat (Prompt Builder)",
       pbDesc: "Combină comenzi descriptive, controale universale (D28), parametri (D29) și sintaxă reală de platformă (D30). Obții atât forma compactă cu /, cât și versiunea extinsă universală în limbaj natural.",
       pbAdd: "Adaugă", pbClear: "Golește", pbSubject: "Subiectul / Tema promptului tău",
@@ -1006,6 +1154,15 @@ code.inline {{
       compareCount: n => `Izabrano ${{n}} komandi za poređenje`,
       compareBtn: "Uporedi sada", compareTitle: "Uporedni prikaz komandi",
       support: "Alat je besplatan.", supportBtn: "❤️ Podrži rad", footerLocal: "Bez slanja · Oflajn PWA",
+      aiConfigBtn: "AI Config", pbShare: "Deljivi link", pbAiConfig: "Izvoz AI Config",
+      compilerTitle: "3. Višeplatformski izvorni kompajler", copyCompiled: "Kopiraj kompajlirano",
+      conflictHead: "Otkriveni sukobi između izabranih komandi:", keepBtn: "Zadrži",
+      synergyHead: "Preporučene sinergije:", shareCopied: "Deljivi link je kopiran!",
+      acTitle: "Izvoz izvršne AI konfiguracije", acDesc: "Pretvorite komande iz kataloga u stvarne /command aliase za Claude Code, Cursor, ChatGPT Custom Instructions ili API JSON.",
+      acSrc: "Izvor:", acFmt: "Format:", acDownload: "Preuzmi fajl",
+      palPlaceholder: "Brza pretraga 1.012 komandi... (npr. /35mmfilm, --ar, /unittest)",
+      palNav: "Navigacija", palCopy: "Kopiraj komandu", palAdd: "Dodaj u Builder", palClose: "Zatvori",
+      shareLinkBtn: "Link",
       pbTitle: "Generator kombinovanog prompta (Prompt Builder)",
       pbDesc: "Spoji opisne komande, univerzalne kontrole (D28), parametre (D29) i stvarnu sintaksu platformi (D30). Dobijaš i sažet oblik sa / i prošireni univerzalni prompt na prirodnom jeziku.",
       pbAdd: "Dodaj", pbClear: "Očisti", pbSubject: "Tema / Predmet tvog prompta",
@@ -1072,6 +1229,15 @@ code.inline {{
       compareCount: n => `Изабрано ${{n}} команди за поређење`,
       compareBtn: "Упореди сада", compareTitle: "Упоредни приказ команди",
       support: "Алат је бесплатан.", supportBtn: "❤️ Подржи рад", footerLocal: "Без слања · Офлајн PWA",
+      aiConfigBtn: "AI Config", pbShare: "Дељиви линк", pbAiConfig: "Извоз AI Config",
+      compilerTitle: "3. Вишеплатформски изворни компајлер", copyCompiled: "Копирај компајлирано",
+      conflictHead: "Откривени сукоби између изабраних команди:", keepBtn: "Задржи",
+      synergyHead: "Препоручене синергије:", shareCopied: "Дељиви линк је копиран!",
+      acTitle: "Извоз извршне AI конфигурације", acDesc: "Претворите команде из каталога у стварне /command алиасе за Claude Code, Cursor, ChatGPT Custom Instructions или API JSON.",
+      acSrc: "Извор:", acFmt: "Формат:", acDownload: "Преузми фајл",
+      palPlaceholder: "Брза претрага 1.012 команди... (нпр. /35mmfilm, --ar, /unittest)",
+      palNav: "Навигација", palCopy: "Копирај команду", palAdd: "Додај у Builder", palClose: "Затвори",
+      shareLinkBtn: "Линк",
       pbTitle: "Генератор комбинованог промпта (Prompt Builder)",
       pbDesc: "Споји описне команде, универзалне контроле (D28), параметре (D29) и стварну синтаксу платформи (D30). Добијаш и сажет облик са / и проширени универзални промпт на природном језику.",
       pbAdd: "Додај", pbClear: "Очисти", pbSubject: "Тема / Предмет твог промпта",
@@ -1138,6 +1304,15 @@ code.inline {{
       compareCount: n => `${{n}} commands selected for comparison`,
       compareBtn: "Compare Now", compareTitle: "Side-by-Side Command Comparison",
       support: "The tool is free.", supportBtn: "❤️ Support the work", footerLocal: "No uploads · Offline PWA",
+      aiConfigBtn: "AI Config", pbShare: "Share Link", pbAiConfig: "Export AI Config",
+      compilerTitle: "3. Multi-Platform Native Compiler", copyCompiled: "Copy Compiled",
+      conflictHead: "Conflicts detected between selected commands:", keepBtn: "Keep",
+      synergyHead: "Recommended synergies:", shareCopied: "Shareable link copied to clipboard!",
+      acTitle: "Executable AI Config Exporter", acDesc: "Turn catalog commands into real executable /command aliases for Claude Code, Cursor, ChatGPT Custom Instructions, or API system prompts.",
+      acSrc: "Source:", acFmt: "Target:", acDownload: "Download File",
+      palPlaceholder: "Search 1,012 commands... (e.g. /35mmfilm, --ar, /unittest)",
+      palNav: "Navigate", palCopy: "Copy command", palAdd: "Add to Builder", palClose: "Close",
+      shareLinkBtn: "Share",
       pbTitle: "Combined Prompt Generator (Prompt Builder)",
       pbDesc: "Combine descriptive commands, universal controls (D28), modifiers (D29), and real platform syntax (D30). Produces both compact slash syntax and expanded natural-language prompts.",
       pbAdd: "Add", pbClear: "Clear", pbSubject: "Your Prompt Subject / Topic",
@@ -1206,6 +1381,9 @@ code.inline {{
     userHistory: store.get("uac_history", []),
     compareIds: [],
     builderIds: store.get("uac_builder", []),
+    compilerTarget: store.get("uac_target", "midjourney"),
+    paletteIndex: 0,
+    paletteResults: [],
   }};
 
   const $ = id => document.getElementById(id);
@@ -1297,6 +1475,22 @@ code.inline {{
     $("ui-support").textContent = t.support;
     $("ui-support-btn").textContent = t.supportBtn;
     $("ui-footer-local").textContent = t.footerLocal;
+    $("ui-aiconfig").textContent = t.aiConfigBtn;
+    $("pb-share-lbl").textContent = t.pbShare;
+    $("pb-aiconfig-lbl").textContent = t.pbAiConfig;
+    $("pb-compiler-title").textContent = t.compilerTitle;
+    $("pb-copy-compiled").textContent = t.copyCompiled;
+    $("ac-title").textContent = t.acTitle;
+    $("ac-desc").textContent = t.acDesc;
+    $("ac-src-lbl").textContent = t.acSrc;
+    $("ac-fmt-lbl").textContent = t.acFmt;
+    $("ac-download").textContent = t.acDownload;
+    $("ac-copy").textContent = t.copyCmd;
+    $("palette-input").placeholder = t.palPlaceholder;
+    $("pal-nav").textContent = t.palNav;
+    $("pal-copy").textContent = t.palCopy;
+    $("pal-add").textContent = t.palAdd;
+    $("pal-close").textContent = t.palClose;
   }}
 
   function getFiltered() {{
@@ -1564,11 +1758,19 @@ code.inline {{
       <button class="btn" id="dm-copy-cmd">${{esc(t.copyCmd)}} ${{esc(c.command)}}</button>
       <button class="btn" id="dm-copy-ex">${{esc(t.copyEx)}}</button>
       <button class="btn" id="dm-add-pb">${{esc(t.addPrompt)}}</button>
+      <button class="btn" id="dm-share">🔗 ${{esc(t.shareLinkBtn)}}</button>
       <button class="btn btn-primary" data-close="detail-modal">OK</button>
     `;
     $("dm-copy-cmd").onclick = () => copyText(c.command);
     $("dm-copy-ex").onclick = () => copyText(c.example);
     $("dm-add-pb").onclick = () => {{ addToBuilder(c.id); closeModal("detail-modal"); }};
+    $("dm-share").onclick = () => {{
+      const base = location.href.split("#")[0];
+      const url = base + "#cmd=" + encodeURIComponent(c.id);
+      try {{ history.replaceState(null, "", "#cmd=" + encodeURIComponent(c.id)); }} catch(e) {{}}
+      copyText(url);
+      showToast(T().shareCopied);
+    }};
     openModal("detail-modal");
   }}
 
@@ -1622,6 +1824,220 @@ code.inline {{
     showToast(T().addedToBuilder);
   }}
 
+  // === v1.2 WORKBENCH ENGINE (Pure functions, tested in tests/core-test.cjs) ===
+  const CONFLICT_PAIRS = [
+    {{ axis: "Length", a: ["/brief", "/short", "/executivesummary"], b: ["/detailed", "/comprehensive", "/deepdive", "/long"] }},
+    {{ axis: "Tone", a: ["/formal", "/academic", "/professional"], b: ["/casual", "/humorous"] }},
+    {{ axis: "Visual Style", a: ["/photorealistic", "/realisticphoto", "/professionalphotography", "/editorialphotography"], b: ["/pixelart", "/anime", "/watercolor", "/oilpainting", "/minimalistart"] }},
+    {{ axis: "Visual Density", a: ["/minimalistart", "/minimalui", "/minimalistinterior"], b: ["/highdetail", "/ultradetailed"] }},
+    {{ axis: "Color Mode", a: ["/monochrome", "/blackandwhite"], b: ["/neonlighting"] }},
+    {{ axis: "Focus", a: ["/sharpfocus"], b: ["/softfocus"] }},
+    {{ axis: "Background", a: ["/transparentbackground"], b: ["/whitebackground"] }},
+    {{ axis: "Motion", a: ["/smoothmotion"], b: ["/dynamicmotion"] }}
+  ];
+  const MUTEX_GROUPS = [
+    {{ axis: "Aspect Ratio", cmds: ["/16:9", "/9:16", "/1:1", "/4:5", "/3:2"] }},
+    {{ axis: "Video Orientation", cmds: ["/verticalvideo", "/horizontalvideo", "/squarevideo"] }},
+    {{ axis: "Video Duration", cmds: ["/5seconds", "/10seconds", "/30seconds"] }},
+    {{ axis: "Frame Rate", cmds: ["/24fps", "/30fps", "/60fps"] }},
+    {{ axis: "Audience Level", cmds: ["/beginner", "/intermediate", "/expert"] }},
+    {{ axis: "Output Language", cmds: ["/english", "/serbian", "/romanian"] }},
+    {{ axis: "Output Format", cmds: ["/jsonoutput", "/markdownoutput", "/htmloutput"] }}
+  ];
+  const DOMAIN_SYNERGIES = {{
+    "01": ["/35mmfilm", "/goldenhour", "/bokeh", "/filmgrain", "/16:9", "/highdetail", "--ar", "--raw"],
+    "02": ["/24fps", "/smoothmotion", "/16:9", "/consistentcharacter", "/5seconds", "camera_control"],
+    "03": ["/structuredreport", "/noinventedfacts", "/citesources", "/stepbystep", "/professional"],
+    "04": ["[Verse]", "[Chorus]", "[Bridge]", "[Outro]", "[Instrumental]"],
+    "05": ["/cleanarchitecture", "/unittest", "/securityreview", "/stepbystep", "/noassumptions", "/tested"],
+    "06": ["/minimalui", "/consistentstyle", "/transparentbackground", "/highresolution"],
+    "07": ["/mobilefirst", "/minimalui", "/crossbrowser", "/checklist"],
+    "10": ["/table", "/verify", "/noassumptions", "/structuredreport", "/jsonoutput"],
+    "11": ["/citesources", "/factcheck", "/noinventedfacts", "focus:academic", "/structuredreport"],
+    "12": ["/executivesummary", "/bulletpoints", "/table", "/prioritize", "/professional"],
+    "13": ["/persuasive", "/comparison", "/checklist", "/bulletpoints"],
+    "16": ["/securityaudit", "/checklist", "/noassumptions", "/structuredreport"],
+    "20": ["/noassumptions", "/citesources", "/verify", "/structuredreport"],
+    "28": ["/noassumptions", "/noinventedfacts", "/stepbystep", "/structuredreport"],
+    "29": ["/consistentstyle", "/highdetail", "/16:9", "/cleanarchitecture"]
+  }};
+
+  function detectConflicts(selected) {{
+    const conflicts = [];
+    const byCmd = new Map(selected.map(c => [c.command.toLowerCase(), c]));
+    CONFLICT_PAIRS.forEach(rule => {{
+      const hitsA = rule.a.map(k => byCmd.get(k)).filter(Boolean);
+      const hitsB = rule.b.map(k => byCmd.get(k)).filter(Boolean);
+      if (hitsA.length && hitsB.length) {{
+        conflicts.push({{ axis: rule.axis, a: hitsA[0], b: hitsB[0] }});
+      }}
+    }});
+    MUTEX_GROUPS.forEach(grp => {{
+      const hits = grp.cmds.map(k => byCmd.get(k)).filter(Boolean);
+      if (hits.length >= 2) {{
+        conflicts.push({{ axis: grp.axis, a: hits[0], b: hits[1] }});
+      }}
+    }});
+    // Modality mismatch check (visual/audio generation vs software/legal)
+    const mediaCmd = selected.find(c => ["01", "02", "04"].includes(c.domain_id));
+    const codeCmd = selected.find(c => ["05", "16", "20"].includes(c.domain_id));
+    if (mediaCmd && codeCmd) {{
+      conflicts.push({{ axis: "Modality Mix", a: mediaCmd, b: codeCmd }});
+    }}
+    return conflicts;
+  }}
+
+  function suggestSynergies(selected, allCmds) {{
+    if (!selected.length) return [];
+    const chosenIds = new Set(selected.map(c => c.id));
+    const byCmd = new Map(allCmds.map(c => [c.command.toLowerCase(), c]));
+    const candidates = [];
+    const seen = new Set();
+    const pushToken = tok => {{
+      const hit = byCmd.get(String(tok || "").toLowerCase());
+      if (hit && !chosenIds.has(hit.id) && !seen.has(hit.id)) {{
+        // Never suggest a command that would introduce a new conflict
+        if (detectConflicts(selected.concat(hit)).length <= detectConflicts(selected).length) {{
+          seen.add(hit.id);
+          candidates.push(hit);
+        }}
+      }}
+    }};
+    selected.forEach(c => (c.parameters || []).forEach(pushToken));
+    selected.forEach(c => (DOMAIN_SYNERGIES[c.domain_id] || []).forEach(pushToken));
+    return candidates.slice(0, 5);
+  }}
+
+  function compilePrompt(target, subj, selected) {{
+    const cleanSubj = (subj || "").trim() || "modern sustainable architecture concept";
+    const descCmds = selected.filter(c => c.domain_id !== "30");
+    const platCmds = selected.filter(c => c.domain_id === "30");
+    const cmdSet = new Set(selected.map(c => c.command.toLowerCase()));
+
+    const arMap = {{ "/16:9": "16:9", "/9:16": "9:16", "/1:1": "1:1", "/4:5": "4:5", "/3:2": "3:2" }};
+    const foundAr = Object.keys(arMap).find(k => cmdSet.has(k));
+
+    if (target === "midjourney") {{
+      const styleTerms = descCmds
+        .filter(c => !arMap[c.command.toLowerCase()] && !["/whitebackground", "/transparentbackground", "/4k", "/8k"].includes(c.command.toLowerCase()))
+        .map(c => c.name.en.toLowerCase());
+      const flags = [];
+      if (foundAr) flags.push("--ar " + arMap[foundAr]);
+      if (cmdSet.has("/photorealistic") || cmdSet.has("/realisticphoto") || cmdSet.has("/35mmfilm") || cmdSet.has("/editorialphotography")) flags.push("--style raw");
+      if (cmdSet.has("/ultradetailed") || cmdSet.has("/highdetail")) flags.push("--stylize 250");
+      else if (cmdSet.has("/minimalistart") || cmdSet.has("/minimalui")) flags.push("--stylize 50");
+      if (cmdSet.has("/whitebackground")) flags.push("--no clutter, harsh shadows, text");
+      else if (cmdSet.has("/transparentbackground")) flags.push("--no background, clutter, watermark");
+      platCmds.forEach(c => {{
+        if (c.command.startsWith("--") && !flags.some(f => f.startsWith(c.command))) flags.push(c.command);
+      }});
+      const body = [cleanSubj, ...styleTerms].join(", ");
+      const out = `/imagine prompt: ${{body}}${{flags.length ? " " + flags.join(" ") : ""}}`;
+      return {{ note: "Midjourney v6+ native syntax (auto-mapped aspect ratio, --style raw, --stylize, --no flags)", text: out }};
+    }}
+
+    if (target === "sd") {{
+      const resMap = {{ "/16:9": "1344x768", "/9:16": "768x1344", "/1:1": "1024x1024", "/4:5": "896x1152", "/3:2": "1216x832" }};
+      const boosted = descCmds.filter(c => !arMap[c.command.toLowerCase()]).map((c, i) => i < 3 ? `(${{c.name.en.toLowerCase()}}:1.2)` : c.name.en.toLowerCase());
+      const pos = [cleanSubj, ...boosted, cmdSet.has("/4k") || cmdSet.has("/8k") ? "masterpiece, best quality, sharp focus" : ""].filter(Boolean).join(", ");
+      const negList = ["lowres", "blurry", "watermark", "text", "bad anatomy", "deformed"];
+      if (cmdSet.has("/photorealistic") || cmdSet.has("/realisticphoto")) negList.push("cartoon", "anime", "3d render", "plastic skin");
+      if (cmdSet.has("/minimalistart")) negList.push("cluttered", "busy background", "ornate");
+      const steps = cmdSet.has("/ultradetailed") ? 35 : 28;
+      const cfg = cmdSet.has("/photorealistic") ? 5.5 : 7.0;
+      const res = foundAr ? resMap[foundAr] : "1024x1024";
+      const out = `Positive Prompt:\\n${{pos}}\\n\\nNegative Prompt:\\n${{negList.join(", ")}}\\n\\nRecommended Settings:\\nSampler: DPM++ 2M Karras | Steps: ${{steps}} | CFG Scale: ${{cfg}} | Resolution: ${{res}}`;
+      return {{ note: "Stable Diffusion / FLUX / ComfyUI split Positive + Negative prompt with weighted keywords", text: out }};
+    }}
+
+    if (target === "llm") {{
+      const constraintTokens = new Set(["/noassumptions", "/noinventedfacts", "/citesources", "/avoidduplicates", "/followinstructions", "/askforclarification", "/preserveformat"]);
+      const formatTokens = new Set(["/bulletpoints", "/numberedlist", "/table", "/checklist", "/jsonoutput", "/markdownoutput", "/htmloutput", "/structuredreport", "/brief", "/short", "/detailed", "/comprehensive", "/stepbystep", "/english", "/romanian", "/serbian"]);
+      const constraints = descCmds.filter(c => constraintTokens.has(c.command.toLowerCase()));
+      const formats = descCmds.filter(c => formatTokens.has(c.command.toLowerCase()));
+      const directives = descCmds.filter(c => !constraintTokens.has(c.command.toLowerCase()) && !formatTokens.has(c.command.toLowerCase()));
+      const lines = [
+        `<task>\\n${{cleanSubj}}\\n</task>`
+      ];
+      if (directives.length) lines.push(`<directives>\\n${{directives.map(c => "- " + c.name.en + ": " + c.description.en).join("\\n")}}\\n</directives>`);
+      if (constraints.length) lines.push(`<constraints>\\n${{constraints.map(c => "- " + c.description.en).join("\\n")}}\\n</constraints>`);
+      if (formats.length) lines.push(`<output_format>\\n${{formats.map(c => "- " + c.name.en + " (" + c.command + ")").join("\\n")}}\\n</output_format>`);
+      if (platCmds.length) lines.push(`<native_controls>\\n${{platCmds.map(c => "- " + c.command + ": " + c.description.en).join("\\n")}}\\n</native_controls>`);
+      return {{ note: "Structured XML-tagged prompt optimized for Claude, ChatGPT, and Gemini reasoning accuracy", text: lines.join("\\n\\n") }};
+    }}
+
+    if (target === "suno") {{
+      const tags = descCmds.map(c => c.name.en.toLowerCase());
+      const isInst = cmdSet.has("[instrumental]");
+      const styleLine = tags.length ? tags.join(", ") : "cinematic atmospheric, warm analog production";
+      const structure = isInst
+        ? `[Intro]\\n(Atmospheric build matching: ${{cleanSubj}})\\n\\n[Instrumental]\\n(Main melodic motif and dynamic lift)\\n\\n[Bridge]\\n(Textural shift)\\n\\n[Outro]\\n(Clean fade out)`
+        : `[Intro]\\n(Mood setting: ${{cleanSubj}})\\n\\n[Verse 1]\\n(Opening story line about ${{cleanSubj}})\\n\\n[Chorus]\\n(Memorable hook)\\n\\n[Bridge]\\n(Dynamic lift)\\n\\n[Outro]\\n(Gentle resolution)`;
+      return {{ note: "Suno / Udio Style of Music tags + verified structural metatags", text: `Style of Music:\\n${{styleLine}}\\n\\nLyrics / Structure:\\n${{structure}}` }};
+    }}
+
+    // video: Runway / Kling / Sora
+    const fps = ["/24fps", "/30fps", "/60fps"].find(k => cmdSet.has(k));
+    const dur = ["/5seconds", "/10seconds", "/30seconds"].find(k => cmdSet.has(k));
+    const orient = ["/verticalvideo", "/horizontalvideo", "/squarevideo"].find(k => cmdSet.has(k));
+    const camBits = [orient ? orient.slice(1) : (foundAr ? "aspect " + arMap[foundAr] : "16:9 widescreen"), fps ? fps.slice(1) : "24fps", dur ? dur.slice(1) : "5s"];
+    const moodBits = descCmds.filter(c => ![fps, dur, orient, foundAr].includes(c.command.toLowerCase())).map(c => c.name.en.toLowerCase());
+    const out = `[Scene & Subject]\\n${{cleanSubj}}\\n\\n[Camera & Specs]\\n${{camBits.join(", ")}}\\n\\n[Lighting, Style & Motion]\\n${{moodBits.length ? moodBits.join(", ") : "steady cinematic tracking shot, natural lighting"}}${{platCmds.length ? "\\n\\n[Studio Controls]\\n" + platCmds.map(c => c.command).join(", ") : ""}}`;
+    return {{ note: "Structured scene-camera-motion prompt for Runway Gen-3/4, Kling, and Sora", text: out }};
+  }}
+
+  function buildAiConfig(format, cmds) {{
+    const list = cmds.length ? cmds : allCommands().filter(c => [
+      "/stepbystep", "/noassumptions", "/noinventedfacts", "/citesources", "/cleanarchitecture",
+      "/unittest", "/securityreview", "/refactor", "/executivesummary", "/table", "/checklist", "/verify"
+    ].includes(c.command.toLowerCase()));
+
+    if (format === "claude") {{
+      const rows = list.map(c => "| `" + c.command + "` | " + c.name.en + " | " + c.description.en + " |").join("\\n");
+      const content = `# CLAUDE.md - Universal AI Commands Aliases\\n\\nWhen the user includes any of the slash commands below in a prompt, apply the corresponding directive strictly.\\n\\n| Command | Name | Directive |\\n|---|---|---|\\n${{rows}}\\n\\n## Rules\\n- Combine multiple slash commands in a single message when requested.\\n- Preserve native platform parameters (Domain 30) verbatim without rewriting.\\n- Source: https://tekideki.github.io/Universal-AI-Commands/\\n`;
+      return {{ filename: "CLAUDE.md", mime: "text/markdown", content }};
+    }}
+    if (format === "cursor") {{
+      const lines = list.map(c => `- ${{c.command}}: ${{c.description.en}}`).join("\\n");
+      const content = `# .cursorrules - Universal AI Commands\\n# Generated from https://tekideki.github.io/Universal-AI-Commands/\\n\\nWhen the user writes any of these slash commands in chat or Composer, immediately apply its directive:\\n\\n${{lines}}\\n\\nGeneral standards:\\n- Do not invent facts or unobserved file paths.\\n- Keep diffs minimal, tested, and readable.\\n`;
+      return {{ filename: ".cursorrules", mime: "text/plain", content }};
+    }}
+    if (format === "chatgpt") {{
+      const lines = list.map(c => `${{c.command}} = ${{c.description.en}}`).join("\\n");
+      const content = `Interpret these slash commands whenever I include them in my prompt:\\n\\n${{lines}}\\n\\nCombine directives when multiple commands appear together.`;
+      return {{ filename: "chatgpt-custom-instructions.txt", mime: "text/plain", content, limit: 1500 }};
+    }}
+    const sysText = "You support the following user slash commands. Apply each directive whenever present:\\n" + list.map(c => `${{c.command}}: ${{c.description.en}}`).join("\\n");
+    const content = JSON.stringify({{
+      role: "system",
+      content: sysText,
+      metadata: {{ generator: "Universal AI Commands", version: DATA.meta.version, count: list.length }}
+    }}, null, 2);
+    return {{ filename: "system-prompt-commands.json", mime: "application/json", content }};
+  }}
+
+  function encodeBuildHash(ids, subject, target) {{
+    const payload = JSON.stringify({{ i: ids, s: subject || "", t: target || "midjourney" }});
+    const bytes = new TextEncoder().encode(payload);
+    let bin = "";
+    bytes.forEach(b => bin += String.fromCharCode(b));
+    return "#build=" + btoa(bin).replace(/\\+/g, "-").replace(/\\//g, "_").replace(/=+$/, "");
+  }}
+
+  function decodeBuildHash(hash) {{
+    if (!hash || !hash.startsWith("#build=")) return null;
+    try {{
+      let b64 = hash.slice(7).replace(/-/g, "+").replace(/_/g, "/");
+      while (b64.length % 4) b64 += "=";
+      const bin = atob(b64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      const parsed = JSON.parse(new TextDecoder().decode(bytes));
+      if (parsed && Array.isArray(parsed.i)) return parsed;
+    }} catch (e) {{}}
+    return null;
+  }}
+
   function renderBuilder() {{
     const cmds = allCommands();
     const t = T();
@@ -1639,6 +2055,37 @@ code.inline {{
           ${{esc(c.command)}}
           <button data-pb-rm="${{esc(c.id)}}" title="Remove">×</button>
         </span>`).join("");
+    }}
+
+    // Conflict Detector
+    const conflicts = detectConflicts(selected);
+    const cBox = $("pb-conflicts");
+    if (conflicts.length) {{
+      cBox.className = "conflict-box";
+      cBox.innerHTML = `<strong>⚠ ${{esc(t.conflictHead)}}</strong>` + conflicts.map(cf => `
+        <div class="conflict-row">
+          <span><strong>${{esc(cf.axis)}}:</strong> <code class="inline">${{esc(cf.a.command)}}</code> vs <code class="inline">${{esc(cf.b.command)}}</code></span>
+          <span style="display:flex;gap:6px;">
+            <button class="btn btn-sm" data-pb-keep="${{esc(cf.a.id)}}" data-pb-drop="${{esc(cf.b.id)}}">${{esc(t.keepBtn)}} ${{esc(cf.a.command)}}</button>
+            <button class="btn btn-sm" data-pb-keep="${{esc(cf.b.id)}}" data-pb-drop="${{esc(cf.a.id)}}">${{esc(t.keepBtn)}} ${{esc(cf.b.command)}}</button>
+          </span>
+        </div>`).join("");
+    }} else {{
+      cBox.className = "hidden";
+      cBox.innerHTML = "";
+    }}
+
+    // Synergy Engine
+    const synergies = suggestSynergies(selected, cmds);
+    const sBox = $("pb-synergies");
+    if (synergies.length) {{
+      sBox.className = "synergy-box";
+      sBox.innerHTML = `<strong style="color:var(--text-muted);">✨ ${{esc(t.synergyHead)}}</strong>` + synergies.map(s =>
+        `<button class="synergy-chip" data-pb-syn="${{esc(s.id)}}" title="${{esc(L(s.description))}}">+ ${{esc(s.command)}}</button>`
+      ).join("");
+    }} else {{
+      sBox.className = "hidden";
+      sBox.innerHTML = "";
     }}
 
     const subj = $("pb-subject").value.trim() || "modern sustainable architecture concept";
@@ -1659,6 +2106,104 @@ code.inline {{
       expanded = subj + nativeSuffix;
     }}
     $("pb-out-expanded").value = expanded;
+
+    // 3. Multi-Platform Native Compiler
+    document.querySelectorAll("#pb-compiler-tabs .compiler-tab").forEach(b => {{
+      b.classList.toggle("active", b.dataset.target === state.compilerTarget);
+    }});
+    const compiled = compilePrompt(state.compilerTarget, subj, selected);
+    $("pb-compiled-note").textContent = compiled.note;
+    $("pb-out-compiled").value = compiled.text;
+  }}
+
+  function renderAiConfig() {{
+    const src = $("ac-source").value;
+    const fmt = $("ac-format").value;
+    const all = allCommands();
+    let list = [];
+    if (src === "builder") list = state.builderIds.map(id => all.find(c => c.id === id)).filter(Boolean);
+    else if (src === "favorites") list = all.filter(c => state.favorites.has(c.id));
+    else if (src === "filtered") list = getFiltered().slice(0, 25);
+    const res = buildAiConfig(fmt, list);
+    $("ac-preview").value = res.content;
+    const len = res.content.length;
+    const meter = $("ac-meter");
+    if (res.limit) {{
+      meter.textContent = `${{len}} / ${{res.limit}} chars`;
+      meter.className = len > res.limit ? "char-meter over" : "char-meter";
+    }} else {{
+      meter.textContent = `${{len}} chars · ${{res.filename}}`;
+      meter.className = "char-meter";
+    }}
+  }}
+
+  function openAiConfig(defaultSource) {{
+    if (defaultSource) $("ac-source").value = defaultSource;
+    else if (state.builderIds.length) $("ac-source").value = "builder";
+    else if (state.favorites.size) $("ac-source").value = "favorites";
+    else $("ac-source").value = "starter";
+    renderAiConfig();
+    openModal("aiconfig-modal");
+  }}
+
+  function renderPalette() {{
+    const q = $("palette-input").value.trim().toLowerCase();
+    const all = allCommands();
+    const matches = !q ? all.slice(0, 12) : all.filter(c => {{
+      const hay = (c.command + " " + L(c.name) + " " + L(c.description) + " " + (c.platforms || []).join(" ")).toLowerCase();
+      return hay.includes(q);
+    }}).slice(0, 20);
+    state.paletteResults = matches;
+    if (state.paletteIndex >= matches.length) state.paletteIndex = 0;
+    const listEl = $("palette-list");
+    if (!matches.length) {{
+      listEl.innerHTML = `<div style="padding:18px;text-align:center;color:var(--text-soft);font-size:13px;">No matching commands</div>`;
+      return;
+    }}
+    listEl.innerHTML = matches.map((c, idx) => `
+      <div class="palette-item ${{idx === state.paletteIndex ? 'active' : ''}}" data-pal-idx="${{idx}}">
+        <div style="min-width:0;">
+          <code>${{esc(c.command)}}</code>
+          <span style="margin-left:8px;font-weight:600;">${{esc(L(c.name))}}</span>
+          <div class="palette-meta">${{esc(c.domain_id)}} · ${{esc(L(c.description))}}</div>
+        </div>
+        <div style="display:flex;gap:4px;flex-shrink:0;">
+          <button class="btn btn-sm" data-pal-copy="${{esc(c.id)}}">Copy</button>
+          <button class="btn btn-sm" data-pal-add="${{esc(c.id)}}">+ PB</button>
+        </div>
+      </div>`).join("");
+  }}
+
+  function openPalette() {{
+    state.paletteIndex = 0;
+    $("palette-input").value = "";
+    renderPalette();
+    openModal("palette-modal");
+    setTimeout(() => $("palette-input").focus(), 20);
+  }}
+
+  function handleHashRoute() {{
+    const h = location.hash || "";
+    if (h.startsWith("#cmd=")) {{
+      const id = decodeURIComponent(h.slice(5));
+      const found = allCommands().find(c => c.id === id || c.command.toLowerCase() === id.toLowerCase());
+      if (found) {{
+        switchView("catalog");
+        openDetail(found.id);
+      }}
+    }} else if (h.startsWith("#build=")) {{
+      const data = decodeBuildHash(h);
+      if (data) {{
+        const validIds = new Set(allCommands().map(c => c.id));
+        state.builderIds = data.i.filter(id => validIds.has(id));
+        if (data.s) $("pb-subject").value = data.s;
+        if (data.t && ["midjourney", "sd", "llm", "suno", "video"].includes(data.t)) state.compilerTarget = data.t;
+        store.set("uac_builder", state.builderIds);
+        store.set("uac_target", state.compilerTarget);
+        renderStats();
+        switchView("builder");
+      }}
+    }}
   }}
 
   function renderPlatforms() {{
@@ -1999,9 +2544,89 @@ code.inline {{
     store.set("uac_builder", state.builderIds);
     renderStats(); renderBuilder();
   }});
+  $("pb-conflicts").addEventListener("click", e => {{
+    const btn = e.target.closest("[data-pb-drop]");
+    if (!btn) return;
+    const dropId = btn.dataset.pbDrop;
+    state.builderIds = state.builderIds.filter(x => x !== dropId);
+    store.set("uac_builder", state.builderIds);
+    renderStats(); renderBuilder();
+  }});
+  $("pb-synergies").addEventListener("click", e => {{
+    const chip = e.target.closest("[data-pb-syn]");
+    if (!chip) return;
+    addToBuilder(chip.dataset.pbSyn);
+  }});
+  $("pb-compiler-tabs").addEventListener("click", e => {{
+    const tab = e.target.closest("[data-target]");
+    if (!tab) return;
+    state.compilerTarget = tab.dataset.target;
+    store.set("uac_target", state.compilerTarget);
+    renderBuilder();
+  }});
+  $("pb-share").addEventListener("click", () => {{
+    const hash = encodeBuildHash(state.builderIds, $("pb-subject").value.trim(), state.compilerTarget);
+    const url = location.href.split("#")[0] + hash;
+    try {{ history.replaceState(null, "", hash); }} catch(e) {{}}
+    copyText(url);
+    showToast(T().shareCopied);
+  }});
+  $("pb-open-aiconfig").addEventListener("click", () => openAiConfig("builder"));
   $("pb-subject").addEventListener("input", renderBuilder);
   $("pb-copy-compact").addEventListener("click", () => copyText($("pb-out-compact").value));
   $("pb-copy-expanded").addEventListener("click", () => copyText($("pb-out-expanded").value));
+  $("pb-copy-compiled").addEventListener("click", () => copyText($("pb-out-compiled").value));
+
+  // Executable AI Config Exporter
+  $("btn-aiconfig").addEventListener("click", () => openAiConfig());
+  $("ac-source").addEventListener("change", renderAiConfig);
+  $("ac-format").addEventListener("change", renderAiConfig);
+  $("ac-copy").addEventListener("click", () => copyText($("ac-preview").value));
+  $("ac-download").addEventListener("click", () => {{
+    const fmt = $("ac-format").value;
+    const names = {{ claude: "CLAUDE.md", cursor: ".cursorrules", chatgpt: "chatgpt-custom-instructions.txt", api: "system-prompt-commands.json" }};
+    const mimes = {{ claude: "text/markdown", cursor: "text/plain", chatgpt: "text/plain", api: "application/json" }};
+    downloadFile(names[fmt] || "ai-config.txt", $("ac-preview").value, mimes[fmt] || "text/plain");
+  }});
+
+  // Command Palette (Ctrl+K / Cmd+K)
+  $("btn-palette").addEventListener("click", openPalette);
+  $("palette-input").addEventListener("input", () => {{ state.paletteIndex = 0; renderPalette(); }});
+  $("palette-input").addEventListener("keydown", e => {{
+    if (e.key === "ArrowDown") {{
+      e.preventDefault();
+      if (state.paletteResults.length) {{ state.paletteIndex = (state.paletteIndex + 1) % state.paletteResults.length; renderPalette(); }}
+    }} else if (e.key === "ArrowUp") {{
+      e.preventDefault();
+      if (state.paletteResults.length) {{ state.paletteIndex = (state.paletteIndex - 1 + state.paletteResults.length) % state.paletteResults.length; renderPalette(); }}
+    }} else if (e.key === "Enter") {{
+      e.preventDefault();
+      const item = state.paletteResults[state.paletteIndex];
+      if (!item) return;
+      if (e.shiftKey) {{ addToBuilder(item.id); closeModal("palette-modal"); }}
+      else {{ copyText(item.command); closeModal("palette-modal"); }}
+    }}
+  }});
+  $("palette-list").addEventListener("click", e => {{
+    const cp = e.target.closest("[data-pal-copy]");
+    if (cp) {{
+      const hit = allCommands().find(x => x.id === cp.dataset.palCopy);
+      if (hit) copyText(hit.command);
+      closeModal("palette-modal");
+      return;
+    }}
+    const ad = e.target.closest("[data-pal-add]");
+    if (ad) {{
+      addToBuilder(ad.dataset.palAdd);
+      closeModal("palette-modal");
+      return;
+    }}
+    const row = e.target.closest("[data-pal-idx]");
+    if (row) {{
+      const item = state.paletteResults[Number(row.dataset.palIdx)];
+      if (item) {{ closeModal("palette-modal"); openDetail(item.id); }}
+    }}
+  }});
 
   // Compare bar
   $("btn-open-compare").addEventListener("click", openCompare);
@@ -2054,8 +2679,13 @@ code.inline {{
     if (e.target.classList.contains("modal-backdrop")) e.target.classList.remove("open");
   }});
 
-  // Keyboard shortcuts: / focuses search, Esc closes modals
+  // Keyboard shortcuts: Ctrl+K / Cmd+K opens palette, / focuses search, Esc closes modals
   document.addEventListener("keydown", e => {{
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {{
+      e.preventDefault();
+      openPalette();
+      return;
+    }}
     if (e.key === "Escape") document.querySelectorAll(".modal-backdrop.open").forEach(m => m.classList.remove("open"));
     if (e.key === "/" && !["INPUT","TEXTAREA","SELECT"].includes(document.activeElement.tagName)) {{
       e.preventDefault();
@@ -2064,9 +2694,12 @@ code.inline {{
     }}
   }});
 
+  window.addEventListener("hashchange", handleHashRoute);
+
   // Init
   applyTheme();
   refreshAll();
+  handleHashRoute();
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {{
     navigator.serviceWorker.register("./sw.js").catch(() => {{}});
   }}

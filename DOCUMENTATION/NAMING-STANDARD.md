@@ -1,4 +1,4 @@
-# Standardul de Denumire - UNIVERSAL AI COMMANDS v1.1.0
+# Standardul de Denumire - UNIVERSAL AI COMMANDS v1.2.0
 
 ## Cele 10 Reguli Obligatorii (Partea VI)
 

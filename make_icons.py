@@ -102,7 +102,7 @@ def make_og() -> Image.Image:
     f_foot = load_font(21, bold=False, mono=True)
 
     draw.text((256, 110), "Universal AI Commands", fill=(255, 255, 255, 255), font=f_title)
-    draw.text((256, 184), "Master Catalog v1.1.0 - AI Prompt & Command Encyclopedia", fill=(203, 213, 225, 255), font=f_sub)
+    draw.text((256, 184), "Master Catalog v1.2.0 - AI Prompt & Command Workbench", fill=(203, 213, 225, 255), font=f_sub)
 
     pills = ["1,012 Commands", "30 Domains", "16 Platforms", "EN / RO / SR / CYR", "Zero Dependencies"]
     px = 100

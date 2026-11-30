@@ -73,6 +73,94 @@ for (const c of DATA.commands) {
   assert.ok(typeof c.example === "string" && c.example.length > 0, `Missing example on ${c.id}`);
 }
 
+// 6. Unit-test v1.2 Workbench Engine (Conflicts, Synergies, Multi-Platform Compiler, AI Config, Share Hash)
+const wbStart = js.indexOf("// === v1.2 WORKBENCH ENGINE");
+const wbEnd = js.indexOf("function renderBuilder()");
+assert.ok(wbStart !== -1 && wbEnd > wbStart, "Could not locate v1.2 Workbench Engine block");
+const wbCode = js.slice(wbStart, wbEnd);
+const wbSandbox = {
+  DATA,
+  allCommands: () => DATA.commands,
+  TextEncoder,
+  TextDecoder,
+  btoa: (s) => Buffer.from(s, "binary").toString("base64"),
+  atob: (s) => Buffer.from(s, "base64").toString("binary"),
+};
+vm.runInNewContext(
+  `${wbCode}\nthis.WB = { detectConflicts, suggestSynergies, compilePrompt, buildAiConfig, encodeBuildHash, decodeBuildHash };`,
+  wbSandbox
+);
+const WB = wbSandbox.WB;
+const byCmd = (tok) => DATA.commands.find((c) => c.command.toLowerCase() === tok.toLowerCase());
+
+// Conflict detector checks
+const cfLen = WB.detectConflicts([byCmd("/brief"), byCmd("/detailed")]);
+assert.equal(cfLen.length, 1, "Expected Length conflict for /brief + /detailed");
+assert.equal(cfLen[0].axis, "Length");
+
+const cfAr = WB.detectConflicts([byCmd("/16:9"), byCmd("/9:16")]);
+assert.equal(cfAr.length, 1, "Expected Aspect Ratio conflict for /16:9 + /9:16");
+
+const cfMix = WB.detectConflicts([byCmd("/photorealistic"), byCmd("/unittest")]);
+assert.ok(cfMix.some((x) => x.axis === "Modality Mix"), "Expected Modality Mix conflict");
+
+// Synergy engine checks (never suggests conflicting commands)
+const photoSel = [byCmd("/photorealistic"), byCmd("/16:9")];
+const syns = WB.suggestSynergies(photoSel, DATA.commands);
+assert.ok(syns.length >= 3, "Expected >=3 synergy suggestions for /photorealistic + /16:9");
+for (const s of syns) {
+  assert.equal(WB.detectConflicts(photoSel.concat(s)).length, 0, `Synergy ${s.command} must not introduce a conflict`);
+}
+
+// Multi-platform compiler checks (all 5 targets)
+const mj = WB.compilePrompt("midjourney", "rainy Tokyo alley", [byCmd("/photorealistic"), byCmd("/16:9"), byCmd("/highdetail")]);
+assert.match(mj.text, /^\/imagine prompt:/);
+assert.match(mj.text, /--ar 16:9/);
+assert.match(mj.text, /--style raw/);
+assert.match(mj.text, /--stylize 250/);
+
+const sd = WB.compilePrompt("sd", "rainy Tokyo alley", [byCmd("/photorealistic"), byCmd("/16:9")]);
+assert.match(sd.text, /Positive Prompt:/);
+assert.match(sd.text, /Negative Prompt:/);
+assert.match(sd.text, /1344x768/);
+
+const llm = WB.compilePrompt("llm", "Audit auth middleware", [byCmd("/securityreview"), byCmd("/noassumptions"), byCmd("/checklist")]);
+assert.match(llm.text, /<task>/);
+assert.match(llm.text, /<constraints>/);
+assert.match(llm.text, /<output_format>/);
+
+const suno = WB.compilePrompt("suno", "midnight train", [byCmd("[Instrumental]")]);
+assert.match(suno.text, /Style of Music:/);
+assert.match(suno.text, /\[Instrumental\]/);
+
+const vid = WB.compilePrompt("video", "drone over coastline", [byCmd("/24fps"), byCmd("/10seconds")]);
+assert.match(vid.text, /\[Camera & Specs\]/);
+assert.match(vid.text, /24fps/);
+assert.match(vid.text, /10seconds/);
+
+// Executable AI Config exporter checks (all 4 formats)
+const cfgClaude = WB.buildAiConfig("claude", [byCmd("/unittest"), byCmd("/noassumptions")]);
+assert.equal(cfgClaude.filename, "CLAUDE.md");
+assert.match(cfgClaude.content, /`\/unittest`/);
+
+const cfgCursor = WB.buildAiConfig("cursor", [byCmd("/cleanarchitecture")]);
+assert.equal(cfgCursor.filename, ".cursorrules");
+assert.match(cfgCursor.content, /\/cleanarchitecture/);
+
+const cfgGpt = WB.buildAiConfig("chatgpt", [byCmd("/brief")]);
+assert.equal(cfgGpt.limit, 1500);
+
+const cfgApi = WB.buildAiConfig("api", [byCmd("/verify")]);
+assert.equal(JSON.parse(cfgApi.content).role, "system");
+
+// Shareable build hash roundtrip check
+const hash = WB.encodeBuildHash([byCmd("/photorealistic").id, byCmd("/16:9").id], "neon coffee shop", "midjourney");
+const decoded = WB.decodeBuildHash(hash);
+assert.equal(
+  JSON.stringify(decoded),
+  JSON.stringify({ i: [byCmd("/photorealistic").id, byCmd("/16:9").id], s: "neon coffee shop", t: "midjourney" })
+);
+
 console.log(
-  `CORE TEST PASSED: ${DATA.commands.length} hydrated commands, ${DATA.domains.length} domains, ${categories.size} categories, ${jsIds.length} DOM IDs verified.`
+  `CORE TEST PASSED: ${DATA.commands.length} hydrated commands, ${DATA.domains.length} domains, ${categories.size} categories, ${jsIds.length} DOM IDs + v1.2 Workbench Engine verified.`
 );
