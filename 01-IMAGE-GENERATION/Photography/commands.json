@@ -1,0 +1,1811 @@
+{
+  "category_id": "01.1",
+  "count": 22,
+  "commands": [
+    {
+      "id": "IMG-PHO-001",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Fotografie realistă",
+        "sr-Latn": "Realistična fotografija",
+        "sr-Cyrl": "Реалистична фотографија",
+        "en": "Realistic Photography"
+      },
+      "specialization": {
+        "ro": "Fotorealist",
+        "sr-Latn": "Fotorealistična fotografija",
+        "sr-Cyrl": "Фотореалистична фотографија",
+        "en": "Photorealistic"
+      },
+      "command": "/photorealistic",
+      "name": {
+        "ro": "Fotorealist",
+        "sr-Latn": "Fotorealistična fotografija",
+        "sr-Cyrl": "Фотореалистична фотографија",
+        "en": "Photorealistic"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de fotorealist, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Fotorealistična fotografija», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Фотореалистична фотографија», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic photorealistic aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria fotografie realistă.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Realistična fotografija».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Реалистична фотографија».",
+        "en": "Ideal for visual projects requiring photographic realism within realistic photography."
+      },
+      "example": "/photorealistic rainy Tokyo street at twilight, wet asphalt reflections, 50mm lens",
+      "parameters": [
+        "/8k",
+        "/highdetail",
+        "/sharpfocus"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/realisticphoto"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-002",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Fotografie realistă",
+        "sr-Latn": "Realistična fotografija",
+        "sr-Cyrl": "Реалистична фотографија",
+        "en": "Realistic Photography"
+      },
+      "specialization": {
+        "ro": "Hiperrealist",
+        "sr-Latn": "Hiperrealistična fotografija",
+        "sr-Cyrl": "Хиперреалистична фотографија",
+        "en": "Hyperrealistic"
+      },
+      "command": "/hyperrealistic",
+      "name": {
+        "ro": "Hiperrealist",
+        "sr-Latn": "Hiperrealistična fotografija",
+        "sr-Cyrl": "Хиперреалистична фотографија",
+        "en": "Hyperrealistic"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de hiperrealist, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Hiperrealistična fotografija», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Хиперреалистична фотографија», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic hyperrealistic aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria fotografie realistă.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Realistična fotografija».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Реалистична фотографија».",
+        "en": "Ideal for visual projects requiring photographic realism within realistic photography."
+      },
+      "example": "/hyperrealistic dew drops on an emerald leaf, crisp micro-textures, natural sunlight",
+      "parameters": [
+        "/8k",
+        "/ultradetailed",
+        "/sharpfocus"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/photorealistic"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-003",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Fotografie realistă",
+        "sr-Latn": "Realistična fotografija",
+        "sr-Cyrl": "Реалистична фотографија",
+        "en": "Realistic Photography"
+      },
+      "specialization": {
+        "ro": "Fotografie realistă",
+        "sr-Latn": "Realistična slika",
+        "sr-Cyrl": "Реалистична слика",
+        "en": "Realistic Photo"
+      },
+      "command": "/realisticphoto",
+      "name": {
+        "ro": "Fotografie realistă",
+        "sr-Latn": "Realistična slika",
+        "sr-Cyrl": "Реалистична слика",
+        "en": "Realistic Photo"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de fotografie realistă, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Realistična slika», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Реалистична слика», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic realistic photo aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria fotografie realistă.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Realistična fotografija».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Реалистична фотографија».",
+        "en": "Ideal for visual projects requiring photographic realism within realistic photography."
+      },
+      "example": "/realisticphoto cozy Bucharest coffee shop interior, morning sunlight through tall windows",
+      "parameters": [
+        "/4k",
+        "/3:2",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/photorealistic"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-004",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Fotografie profesională",
+        "sr-Latn": "Profesionalna fotografija",
+        "sr-Cyrl": "Професионална фотографија",
+        "en": "Professional Photography"
+      },
+      "specialization": {
+        "ro": "Fotografie profesională",
+        "sr-Latn": "Profesionalna fotografija",
+        "sr-Cyrl": "Професионална фотографија",
+        "en": "Professional Photography"
+      },
+      "command": "/professionalphotography",
+      "name": {
+        "ro": "Fotografie profesională",
+        "sr-Latn": "Profesionalna fotografija",
+        "sr-Cyrl": "Професионална фотографија",
+        "en": "Professional Photography"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de fotografie profesională, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Profesionalna fotografija», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Професионална фотографија», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic professional photography aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria fotografie profesională.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Profesionalna fotografija».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Професионална фотографија».",
+        "en": "Ideal for visual projects requiring photographic realism within professional photography."
+      },
+      "example": "/professionalphotography executive portrait in modern glass office, balanced key light",
+      "parameters": [
+        "/4k",
+        "/studiolighting",
+        "/sharpfocus"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/editorialphotography"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-005",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Fotografie profesională",
+        "sr-Latn": "Profesionalna fotografija",
+        "sr-Cyrl": "Професионална фотографија",
+        "en": "Professional Photography"
+      },
+      "specialization": {
+        "ro": "Fotografie editorială",
+        "sr-Latn": "Uređivačka fotografija",
+        "sr-Cyrl": "Уређивачка фотографија",
+        "en": "Editorial Photography"
+      },
+      "command": "/editorialphotography",
+      "name": {
+        "ro": "Fotografie editorială",
+        "sr-Latn": "Uređivačka fotografija",
+        "sr-Cyrl": "Уређивачка фотографија",
+        "en": "Editorial Photography"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de fotografie editorială, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Uređivačka fotografija», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Уређивачка фотографија», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic editorial photography aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria fotografie profesională.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Profesionalna fotografija».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Професионална фотографија».",
+        "en": "Ideal for visual projects requiring photographic realism within professional photography."
+      },
+      "example": "/editorialphotography autumn fashion story in historic Belgrade courtyard, magazine color grade",
+      "parameters": [
+        "/4:5",
+        "/filmgrain",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/professionalphotography"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-006",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Portrete",
+        "sr-Latn": "Portreti",
+        "sr-Cyrl": "Портрети",
+        "en": "Portraits"
+      },
+      "specialization": {
+        "ro": "Portret",
+        "sr-Latn": "Portret",
+        "sr-Cyrl": "Портрет",
+        "en": "Portrait"
+      },
+      "command": "/portrait",
+      "name": {
+        "ro": "Portret",
+        "sr-Latn": "Portret",
+        "sr-Cyrl": "Портрет",
+        "en": "Portrait"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de portret, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Portret», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Портрет», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic portrait aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria portrete.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Portreti».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Портрети».",
+        "en": "Ideal for visual projects requiring photographic realism within portraits."
+      },
+      "example": "/portrait elderly craftsman in sunlit workshop, expressive eyes, 85mm f/1.4",
+      "parameters": [
+        "/4:5",
+        "/bokeh",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/headshot"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-007",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Portrete",
+        "sr-Latn": "Portreti",
+        "sr-Cyrl": "Портрети",
+        "en": "Portraits"
+      },
+      "specialization": {
+        "ro": "Portret corporate (Headshot)",
+        "sr-Latn": "Poslovni portret (Headshot)",
+        "sr-Cyrl": "Пословни портрет (Headshot)",
+        "en": "Headshot"
+      },
+      "command": "/headshot",
+      "name": {
+        "ro": "Portret corporate (Headshot)",
+        "sr-Latn": "Poslovni portret (Headshot)",
+        "sr-Cyrl": "Пословни портрет (Headshot)",
+        "en": "Headshot"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de portret corporate (Headshot), evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Poslovni portret (Headshot)», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Пословни портрет (Headshot)», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic headshot aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria portrete.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Portreti».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Портрети».",
+        "en": "Ideal for visual projects requiring photographic realism within portraits."
+      },
+      "example": "/headshot friendly software architect, neutral studio backdrop, crisp catchlights",
+      "parameters": [
+        "/1:1",
+        "/studiolighting",
+        "/sharpfocus"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/portrait"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-008",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Portrete",
+        "sr-Latn": "Portreti",
+        "sr-Cyrl": "Портрети",
+        "en": "Portraits"
+      },
+      "specialization": {
+        "ro": "Portret beauty",
+        "sr-Latn": "Beauty portret",
+        "sr-Cyrl": "Beauty портрет",
+        "en": "Beauty Portrait"
+      },
+      "command": "/beautyportrait",
+      "name": {
+        "ro": "Portret beauty",
+        "sr-Latn": "Beauty portret",
+        "sr-Cyrl": "Beauty портрет",
+        "en": "Beauty Portrait"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de portret beauty, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Beauty portret», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Beauty портрет», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic beauty portrait aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria portrete.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Portreti».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Портрети».",
+        "en": "Ideal for visual projects requiring photographic realism within portraits."
+      },
+      "example": "/beautyportrait close-up skincare campaign, luminous natural skin texture, softbox lighting",
+      "parameters": [
+        "/4:5",
+        "/studiolighting",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/portrait"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-009",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Macro",
+        "sr-Latn": "Makro",
+        "sr-Cyrl": "Макро",
+        "en": "Macro"
+      },
+      "specialization": {
+        "ro": "Fotografie macro",
+        "sr-Latn": "Makro fotografija",
+        "sr-Cyrl": "Макро фотографија",
+        "en": "Macro Photography"
+      },
+      "command": "/macro",
+      "name": {
+        "ro": "Fotografie macro",
+        "sr-Latn": "Makro fotografija",
+        "sr-Cyrl": "Макро фотографија",
+        "en": "Macro Photography"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de fotografie macro, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Makro fotografija», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Макро фотографија», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic macro photography aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria macro.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Makro».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Макро».",
+        "en": "Ideal for visual projects requiring photographic realism within macro."
+      },
+      "example": "/macro mechanical wristwatch gears in brushed brass and sapphire, shallow depth of field",
+      "parameters": [
+        "/8k",
+        "/depthoffield",
+        "/sharpfocus"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/macrocloseup",
+        "/closeup"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-010",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Macro",
+        "sr-Latn": "Makro",
+        "sr-Cyrl": "Макро",
+        "en": "Macro"
+      },
+      "specialization": {
+        "ro": "Microscopie",
+        "sr-Latn": "Mikroskopija",
+        "sr-Cyrl": "Микроскопија",
+        "en": "Microscopy"
+      },
+      "command": "/microscopy",
+      "name": {
+        "ro": "Microscopie",
+        "sr-Latn": "Mikroskopija",
+        "sr-Cyrl": "Микроскопија",
+        "en": "Microscopy"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de microscopie, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Mikroskopija», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Микроскопија», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic microscopy aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria macro.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Makro».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Макро».",
+        "en": "Ideal for visual projects requiring photographic realism within macro."
+      },
+      "example": "/microscopy crystalline snowflake geometry under polarized light, scientific detail",
+      "parameters": [
+        "/8k",
+        "/ultradetailed"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/macro"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-011",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Macro",
+        "sr-Latn": "Makro",
+        "sr-Cyrl": "Макро",
+        "en": "Macro"
+      },
+      "specialization": {
+        "ro": "Prim-plan macro",
+        "sr-Latn": "Makro krupni plan",
+        "sr-Cyrl": "Макро крупни план",
+        "en": "Macro Close-Up"
+      },
+      "command": "/macrocloseup",
+      "name": {
+        "ro": "Prim-plan macro",
+        "sr-Latn": "Makro krupni plan",
+        "sr-Cyrl": "Макро крупни план",
+        "en": "Macro Close-Up"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de prim-plan macro, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Makro krupni plan», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Макро крупни план», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic macro Close-Up aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria macro.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Makro».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Макро».",
+        "en": "Ideal for visual projects requiring photographic realism within macro."
+      },
+      "example": "/macrocloseup honeybee collecting pollen on wild lavender blossom, crisp wing veins",
+      "parameters": [
+        "/4k",
+        "/bokeh",
+        "/sharpfocus"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/closeup",
+        "/macro"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-012",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Fotografie de produs",
+        "sr-Latn": "Fotografija proizvoda",
+        "sr-Cyrl": "Фотографија производа",
+        "en": "Product Photography"
+      },
+      "specialization": {
+        "ro": "Fotografie de produs",
+        "sr-Latn": "Fotografija proizvoda",
+        "sr-Cyrl": "Фотографија производа",
+        "en": "Product Photography"
+      },
+      "command": "/productphotography",
+      "name": {
+        "ro": "Fotografie de produs",
+        "sr-Latn": "Fotografija proizvoda",
+        "sr-Cyrl": "Фотографија производа",
+        "en": "Product Photography"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de fotografie de produs, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Fotografija proizvoda», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Фотографија производа», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic product photography aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria fotografie de produs.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Fotografija proizvoda».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Фотографија производа».",
+        "en": "Ideal for visual projects requiring photographic realism within product photography."
+      },
+      "example": "/productphotography minimalist glass perfume bottle on travertine stone, soft shadows",
+      "parameters": [
+        "/4:5",
+        "/studiolighting",
+        "/whitebackground"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/commercialphoto"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-013",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Fotografie de produs",
+        "sr-Latn": "Fotografija proizvoda",
+        "sr-Cyrl": "Фотографија производа",
+        "en": "Product Photography"
+      },
+      "specialization": {
+        "ro": "Fotografie comercială",
+        "sr-Latn": "Komercijalna fotografija",
+        "sr-Cyrl": "Комерцијална фотографија",
+        "en": "Commercial Photo"
+      },
+      "command": "/commercialphoto",
+      "name": {
+        "ro": "Fotografie comercială",
+        "sr-Latn": "Komercijalna fotografija",
+        "sr-Cyrl": "Комерцијална фотографија",
+        "en": "Commercial Photo"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de fotografie comercială, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Komercijalna fotografija», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Комерцијална фотографија», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic commercial photo aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria fotografie de produs.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Fotografija proizvoda».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Фотографија производа».",
+        "en": "Ideal for visual projects requiring photographic realism within product photography."
+      },
+      "example": "/commercialphoto artisan espresso poured into ceramic cup, crisp advertising lighting",
+      "parameters": [
+        "/16:9",
+        "/studiolighting",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/productphotography"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-014",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Fotografie de natură",
+        "sr-Latn": "Fotografija prirode",
+        "sr-Cyrl": "Фотографија природе",
+        "en": "Nature Photography"
+      },
+      "specialization": {
+        "ro": "Fotografie de natură",
+        "sr-Latn": "Fotografija prirode",
+        "sr-Cyrl": "Фотографија природе",
+        "en": "Nature Photography"
+      },
+      "command": "/naturephotography",
+      "name": {
+        "ro": "Fotografie de natură",
+        "sr-Latn": "Fotografija prirode",
+        "sr-Cyrl": "Фотографија природе",
+        "en": "Nature Photography"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de fotografie de natură, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Fotografija prirode», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Фотографија природе», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic nature photography aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria fotografie de natură.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Fotografija prirode».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Фотографија природе».",
+        "en": "Ideal for visual projects requiring photographic realism within nature photography."
+      },
+      "example": "/naturephotography misty Carpathian pine valley at sunrise, golden sunbeams",
+      "parameters": [
+        "/16:9",
+        "/goldenhour",
+        "/highresolution"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/wildlifephotography"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-015",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Fotografie de natură",
+        "sr-Latn": "Fotografija prirode",
+        "sr-Cyrl": "Фотографија природе",
+        "en": "Nature Photography"
+      },
+      "specialization": {
+        "ro": "Fotografie wildlife",
+        "sr-Latn": "Fotografija divljih životinja",
+        "sr-Cyrl": "Фотографија дивљих животиња",
+        "en": "Wildlife Photography"
+      },
+      "command": "/wildlifephotography",
+      "name": {
+        "ro": "Fotografie wildlife",
+        "sr-Latn": "Fotografija divljih životinja",
+        "sr-Cyrl": "Фотографија дивљих животиња",
+        "en": "Wildlife Photography"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de fotografie wildlife, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Fotografija divljih životinja», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Фотографија дивљих животиња», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic wildlife photography aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria fotografie de natură.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Fotografija prirode».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Фотографија природе».",
+        "en": "Ideal for visual projects requiring photographic realism within nature photography."
+      },
+      "example": "/wildlifephotography snow leopard on rocky ridge, 400mm telephoto lens, crisp snow",
+      "parameters": [
+        "/3:2",
+        "/sharpfocus",
+        "/bokeh"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/naturephotography"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-016",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Fotografie de arhitectură",
+        "sr-Latn": "Arhitektonska fotografija",
+        "sr-Cyrl": "Архитектонска фотографија",
+        "en": "Architectural Photography"
+      },
+      "specialization": {
+        "ro": "Fotografie de arhitectură",
+        "sr-Latn": "Arhitektonska fotografija",
+        "sr-Cyrl": "Архитектонска фотографија",
+        "en": "Architectural Photography"
+      },
+      "command": "/architecturalphotography",
+      "name": {
+        "ro": "Fotografie de arhitectură",
+        "sr-Latn": "Arhitektonska fotografija",
+        "sr-Cyrl": "Архитектонска фотографија",
+        "en": "Architectural Photography"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de fotografie de arhitectură, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Arhitektonska fotografija», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Архитектонска фотографија», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic architectural photography aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria fotografie de arhitectură.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Arhitektonska fotografija».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Архитектонска фотографија».",
+        "en": "Ideal for visual projects requiring photographic realism within architectural photography."
+      },
+      "example": "/architecturalphotography modern concrete museum facade, clean vertical lines, tilt-shift lens",
+      "parameters": [
+        "/16:9",
+        "/bluehour",
+        "/sharpfocus"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/architecturalrender"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-017",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Fotografie aeriană",
+        "sr-Latn": "Fotografija iz vazduha",
+        "sr-Cyrl": "Фотографија из ваздуха",
+        "en": "Aerial Photography"
+      },
+      "specialization": {
+        "ro": "Fotografie aeriană",
+        "sr-Latn": "Fotografija iz vazduha",
+        "sr-Cyrl": "Фотографија из ваздуха",
+        "en": "Aerial Photography"
+      },
+      "command": "/aerialphotography",
+      "name": {
+        "ro": "Fotografie aeriană",
+        "sr-Latn": "Fotografija iz vazduha",
+        "sr-Cyrl": "Фотографија из ваздуха",
+        "en": "Aerial Photography"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de fotografie aeriană, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Fotografija iz vazduha», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Фотографија из ваздуха», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic aerial photography aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria fotografie aeriană.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Fotografija iz vazduha».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Фотографија из ваздуха».",
+        "en": "Ideal for visual projects requiring photographic realism within aerial photography."
+      },
+      "example": "/aerialphotography winding Danube river delta channels at golden sunset",
+      "parameters": [
+        "/16:9",
+        "/goldenhour",
+        "/highresolution"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/dronephotography",
+        "/birdseyeview"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-018",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Fotografie aeriană",
+        "sr-Latn": "Fotografija iz vazduha",
+        "sr-Cyrl": "Фотографија из ваздуха",
+        "en": "Aerial Photography"
+      },
+      "specialization": {
+        "ro": "Fotografie cu drona",
+        "sr-Latn": "Fotografija dronom",
+        "sr-Cyrl": "Фотографија дроном",
+        "en": "Drone Photography"
+      },
+      "command": "/dronephotography",
+      "name": {
+        "ro": "Fotografie cu drona",
+        "sr-Latn": "Fotografija dronom",
+        "sr-Cyrl": "Фотографија дроном",
+        "en": "Drone Photography"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de fotografie cu drona, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Fotografija dronom», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Фотографија дроном», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic drone photography aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria fotografie aeriană.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Fotografija iz vazduha».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Фотографија из ваздуха».",
+        "en": "Ideal for visual projects requiring photographic realism within aerial photography."
+      },
+      "example": "/dronephotography top-down coastal cliff road beside turquoise Adriatic water",
+      "parameters": [
+        "/16:9",
+        "/4k",
+        "/sharpfocus"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/aerialphotography"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-019",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Fotografie analogică",
+        "sr-Latn": "Analogna fotografija",
+        "sr-Cyrl": "Аналогна фотографија",
+        "en": "Analog Photography"
+      },
+      "specialization": {
+        "ro": "Fotografie analogică pe film",
+        "sr-Latn": "Analogna fotografija na filmu",
+        "sr-Cyrl": "Аналогна фотографија на филму",
+        "en": "Film Photography"
+      },
+      "command": "/filmphotography",
+      "name": {
+        "ro": "Fotografie analogică pe film",
+        "sr-Latn": "Analogna fotografija na filmu",
+        "sr-Cyrl": "Аналогна фотографија на филму",
+        "en": "Film Photography"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de fotografie analogică pe film, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Analogna fotografija na filmu», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Аналогна фотографија на филму», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic film photography aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria fotografie analogică.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Analogna fotografija».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Аналогна фотографија».",
+        "en": "Ideal for visual projects requiring photographic realism within analog photography."
+      },
+      "example": "/filmphotography candid summer evening at outdoor cinema, Kodak Portra 400 tones",
+      "parameters": [
+        "/3:2",
+        "/filmgrain",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/35mmfilm"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-020",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Fotografie analogică",
+        "sr-Latn": "Analogna fotografija",
+        "sr-Cyrl": "Аналогна фотографија",
+        "en": "Analog Photography"
+      },
+      "specialization": {
+        "ro": "Film 35mm",
+        "sr-Latn": "35mm film",
+        "sr-Cyrl": "35mm филм",
+        "en": "35mm Film"
+      },
+      "command": "/35mmfilm",
+      "name": {
+        "ro": "Film 35mm",
+        "sr-Latn": "35mm film",
+        "sr-Cyrl": "35mm филм",
+        "en": "35mm Film"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de film 35mm, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «35mm film», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «35mm филм», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic 35mm film aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria fotografie analogică.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Analogna fotografija».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Аналогна фотографија».",
+        "en": "Ideal for visual projects requiring photographic realism within analog photography."
+      },
+      "example": "/35mmfilm street musician under warm streetlamp, subtle halation and natural grain",
+      "parameters": [
+        "/3:2",
+        "/filmgrain",
+        "/goldenhour"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/filmphotography"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-021",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Fotografie alb-negru",
+        "sr-Latn": "Crno-bela fotografija",
+        "sr-Cyrl": "Црно-бела фотографија",
+        "en": "Black & White Photography"
+      },
+      "specialization": {
+        "ro": "Fotografie alb-negru",
+        "sr-Latn": "Crno-bela fotografija",
+        "sr-Cyrl": "Црно-бела фотографија",
+        "en": "Black and White"
+      },
+      "command": "/blackandwhite",
+      "name": {
+        "ro": "Fotografie alb-negru",
+        "sr-Latn": "Crno-bela fotografija",
+        "sr-Cyrl": "Црно-бела фотографија",
+        "en": "Black and White"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de fotografie alb-negru, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Crno-bela fotografija», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Црно-бела фотографија», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic black and white aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria fotografie alb-negru.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Crno-bela fotografija».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Црно-бела фотографија».",
+        "en": "Ideal for visual projects requiring photographic realism within black & white photography."
+      },
+      "example": "/blackandwhite dramatic portrait of jazz saxophonist, rich silver-gelatin contrast",
+      "parameters": [
+        "/4:5",
+        "/dramaticlighting",
+        "/filmgrain"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/monochrome"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-PHO-022",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.1",
+      "category": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategory": {
+        "ro": "Fotografie alb-negru",
+        "sr-Latn": "Crno-bela fotografija",
+        "sr-Cyrl": "Црно-бела фотографија",
+        "en": "Black & White Photography"
+      },
+      "specialization": {
+        "ro": "Fotografie monocromă",
+        "sr-Latn": "Monohromatska fotografija",
+        "sr-Cyrl": "Монохроматска фотографија",
+        "en": "Monochrome"
+      },
+      "command": "/monochrome",
+      "name": {
+        "ro": "Fotografie monocromă",
+        "sr-Latn": "Monohromatska fotografija",
+        "sr-Cyrl": "Монохроматска фотографија",
+        "en": "Monochrome"
+      },
+      "description": {
+        "ro": "Generează o imagine cu estetică de fotografie monocromă, evidențiind detalii optice autentice, lumină naturală și compoziție fotografică.",
+        "sr-Latn": "Generiše sliku sa estetikom za «Monohromatska fotografija», ističući autentične optičke detalje, prirodno svetlo i fotografsku kompoziciju.",
+        "sr-Cyrl": "Генерише слику са естетиком за «Монохроматска фотографија», истичући аутентичне оптичке детаље, природно светло и фотографску композицију.",
+        "en": "Generates an image with authentic monochrome aesthetics, natural optical depth, realistic lighting, and photographic composition."
+      },
+      "purpose": {
+        "ro": "Ideal pentru proiecte vizuale care necesită credibilitate fotografică în subcategoria fotografie alb-negru.",
+        "sr-Latn": "Idealno za vizuelne projekte koji zahtevaju fotografsku uverljivost u potkategoriji «Crno-bela fotografija».",
+        "sr-Cyrl": "Идеално за визуелне пројекте који захтевају фотографску уверљивост у поткатегорији «Црно-бела фотографија».",
+        "en": "Ideal for visual projects requiring photographic realism within black & white photography."
+      },
+      "example": "/monochrome minimalist foggy pier stretching into calm lake, high-contrast tones",
+      "parameters": [
+        "/16:9",
+        "/sharpfocus"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/blackandwhite"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

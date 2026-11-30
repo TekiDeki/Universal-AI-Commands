@@ -1,0 +1,6976 @@
+{
+  "version": "1.1.0",
+  "total_entries": 982,
+  "synonyms": {
+    "/photorealistic": {
+      "id": "IMG-PHO-001",
+      "domain_id": "01",
+      "synonyms": [
+        "/realisticphoto"
+      ]
+    },
+    "/hyperrealistic": {
+      "id": "IMG-PHO-002",
+      "domain_id": "01",
+      "synonyms": [
+        "/photorealistic"
+      ]
+    },
+    "/realisticphoto": {
+      "id": "IMG-PHO-003",
+      "domain_id": "01",
+      "synonyms": [
+        "/photorealistic"
+      ]
+    },
+    "/professionalphotography": {
+      "id": "IMG-PHO-004",
+      "domain_id": "01",
+      "synonyms": [
+        "/editorialphotography"
+      ]
+    },
+    "/editorialphotography": {
+      "id": "IMG-PHO-005",
+      "domain_id": "01",
+      "synonyms": [
+        "/professionalphotography"
+      ]
+    },
+    "/portrait": {
+      "id": "IMG-PHO-006",
+      "domain_id": "01",
+      "synonyms": [
+        "/headshot"
+      ]
+    },
+    "/headshot": {
+      "id": "IMG-PHO-007",
+      "domain_id": "01",
+      "synonyms": [
+        "/portrait"
+      ]
+    },
+    "/beautyportrait": {
+      "id": "IMG-PHO-008",
+      "domain_id": "01",
+      "synonyms": [
+        "/portrait"
+      ]
+    },
+    "/macro": {
+      "id": "IMG-PHO-009",
+      "domain_id": "01",
+      "synonyms": [
+        "/macrocloseup",
+        "/closeup"
+      ]
+    },
+    "/microscopy": {
+      "id": "IMG-PHO-010",
+      "domain_id": "01",
+      "synonyms": [
+        "/macro"
+      ]
+    },
+    "/macrocloseup": {
+      "id": "IMG-PHO-011",
+      "domain_id": "01",
+      "synonyms": [
+        "/closeup",
+        "/macro"
+      ]
+    },
+    "/productphotography": {
+      "id": "IMG-PHO-012",
+      "domain_id": "01",
+      "synonyms": [
+        "/commercialphoto"
+      ]
+    },
+    "/commercialphoto": {
+      "id": "IMG-PHO-013",
+      "domain_id": "01",
+      "synonyms": [
+        "/productphotography"
+      ]
+    },
+    "/naturephotography": {
+      "id": "IMG-PHO-014",
+      "domain_id": "01",
+      "synonyms": [
+        "/wildlifephotography"
+      ]
+    },
+    "/wildlifephotography": {
+      "id": "IMG-PHO-015",
+      "domain_id": "01",
+      "synonyms": [
+        "/naturephotography"
+      ]
+    },
+    "/architecturalphotography": {
+      "id": "IMG-PHO-016",
+      "domain_id": "01",
+      "synonyms": [
+        "/architecturalrender"
+      ]
+    },
+    "/aerialphotography": {
+      "id": "IMG-PHO-017",
+      "domain_id": "01",
+      "synonyms": [
+        "/dronephotography",
+        "/birdseyeview"
+      ]
+    },
+    "/dronephotography": {
+      "id": "IMG-PHO-018",
+      "domain_id": "01",
+      "synonyms": [
+        "/aerialphotography"
+      ]
+    },
+    "/filmphotography": {
+      "id": "IMG-PHO-019",
+      "domain_id": "01",
+      "synonyms": [
+        "/35mmfilm"
+      ]
+    },
+    "/35mmfilm": {
+      "id": "IMG-PHO-020",
+      "domain_id": "01",
+      "synonyms": [
+        "/filmphotography"
+      ]
+    },
+    "/blackandwhite": {
+      "id": "IMG-PHO-021",
+      "domain_id": "01",
+      "synonyms": [
+        "/monochrome"
+      ]
+    },
+    "/monochrome": {
+      "id": "IMG-PHO-022",
+      "domain_id": "01",
+      "synonyms": [
+        "/blackandwhite"
+      ]
+    },
+    "/oilpainting": {
+      "id": "IMG-ART-001",
+      "domain_id": "01",
+      "synonyms": [
+        "/acrylicpainting"
+      ]
+    },
+    "/watercolor": {
+      "id": "IMG-ART-002",
+      "domain_id": "01",
+      "synonyms": [
+        "/gouache"
+      ]
+    },
+    "/acrylicpainting": {
+      "id": "IMG-ART-003",
+      "domain_id": "01",
+      "synonyms": [
+        "/oilpainting"
+      ]
+    },
+    "/gouache": {
+      "id": "IMG-ART-004",
+      "domain_id": "01",
+      "synonyms": [
+        "/watercolor"
+      ]
+    },
+    "/tempera": {
+      "id": "IMG-ART-005",
+      "domain_id": "01",
+      "synonyms": [
+        "/renaissance"
+      ]
+    },
+    "/impressionism": {
+      "id": "IMG-ART-006",
+      "domain_id": "01",
+      "synonyms": [
+        "/oilpainting"
+      ]
+    },
+    "/expressionism": {
+      "id": "IMG-ART-007",
+      "domain_id": "01",
+      "synonyms": [
+        "/abstractart"
+      ]
+    },
+    "/surrealism": {
+      "id": "IMG-ART-008",
+      "domain_id": "01",
+      "synonyms": [
+        "/fantasyart"
+      ]
+    },
+    "/cubism": {
+      "id": "IMG-ART-009",
+      "domain_id": "01",
+      "synonyms": [
+        "/abstractart"
+      ]
+    },
+    "/abstractart": {
+      "id": "IMG-ART-010",
+      "domain_id": "01",
+      "synonyms": [
+        "/minimalistart"
+      ]
+    },
+    "/popart": {
+      "id": "IMG-ART-011",
+      "domain_id": "01",
+      "synonyms": [
+        "/comicart"
+      ]
+    },
+    "/artnouveau": {
+      "id": "IMG-ART-012",
+      "domain_id": "01",
+      "synonyms": [
+        "/artdeco"
+      ]
+    },
+    "/artdeco": {
+      "id": "IMG-ART-013",
+      "domain_id": "01",
+      "synonyms": [
+        "/artnouveau"
+      ]
+    },
+    "/baroque": {
+      "id": "IMG-ART-014",
+      "domain_id": "01",
+      "synonyms": [
+        "/renaissance"
+      ]
+    },
+    "/renaissance": {
+      "id": "IMG-ART-015",
+      "domain_id": "01",
+      "synonyms": [
+        "/baroque"
+      ]
+    },
+    "/minimalistart": {
+      "id": "IMG-ART-016",
+      "domain_id": "01",
+      "synonyms": [
+        "/abstractart"
+      ]
+    },
+    "/pencilsketch": {
+      "id": "IMG-ILL-001",
+      "domain_id": "01",
+      "synonyms": [
+        "/charcoal"
+      ]
+    },
+    "/charcoal": {
+      "id": "IMG-ILL-002",
+      "domain_id": "01",
+      "synonyms": [
+        "/pencilsketch"
+      ]
+    },
+    "/inkdrawing": {
+      "id": "IMG-ILL-003",
+      "domain_id": "01",
+      "synonyms": [
+        "/lineart",
+        "/engraving"
+      ]
+    },
+    "/technicaldrawing": {
+      "id": "IMG-ILL-004",
+      "domain_id": "01",
+      "synonyms": [
+        "/vintageblueprint"
+      ]
+    },
+    "/editorialillustration": {
+      "id": "IMG-ILL-005",
+      "domain_id": "01",
+      "synonyms": [
+        "/storybookillustration"
+      ]
+    },
+    "/vectorart": {
+      "id": "IMG-ILL-006",
+      "domain_id": "01",
+      "synonyms": [
+        "/lineart"
+      ]
+    },
+    "/lineart": {
+      "id": "IMG-ILL-007",
+      "domain_id": "01",
+      "synonyms": [
+        "/inkdrawing",
+        "/vectorart"
+      ]
+    },
+    "/engraving": {
+      "id": "IMG-ILL-008",
+      "domain_id": "01",
+      "synonyms": [
+        "/woodcut",
+        "/linocut"
+      ]
+    },
+    "/woodcut": {
+      "id": "IMG-ILL-009",
+      "domain_id": "01",
+      "synonyms": [
+        "/linocut",
+        "/engraving"
+      ]
+    },
+    "/linocut": {
+      "id": "IMG-ILL-010",
+      "domain_id": "01",
+      "synonyms": [
+        "/woodcut"
+      ]
+    },
+    "/manga": {
+      "id": "IMG-ILL-011",
+      "domain_id": "01",
+      "synonyms": [
+        "/anime",
+        "/comicart"
+      ]
+    },
+    "/anime": {
+      "id": "IMG-ILL-012",
+      "domain_id": "01",
+      "synonyms": [
+        "/manga"
+      ]
+    },
+    "/comicart": {
+      "id": "IMG-ILL-013",
+      "domain_id": "01",
+      "synonyms": [
+        "/popart",
+        "/manga"
+      ]
+    },
+    "/storybookillustration": {
+      "id": "IMG-ILL-014",
+      "domain_id": "01",
+      "synonyms": [
+        "/editorialillustration"
+      ]
+    },
+    "/digitalpainting": {
+      "id": "IMG-DIG-001",
+      "domain_id": "01",
+      "synonyms": [
+        "/conceptart"
+      ]
+    },
+    "/conceptart": {
+      "id": "IMG-DIG-002",
+      "domain_id": "01",
+      "synonyms": [
+        "/environmentart",
+        "/mattepainting"
+      ]
+    },
+    "/mattepainting": {
+      "id": "IMG-DIG-003",
+      "domain_id": "01",
+      "synonyms": [
+        "/environmentart"
+      ]
+    },
+    "/fantasyart": {
+      "id": "IMG-DIG-004",
+      "domain_id": "01",
+      "synonyms": [
+        "/scifiart"
+      ]
+    },
+    "/scifiart": {
+      "id": "IMG-DIG-005",
+      "domain_id": "01",
+      "synonyms": [
+        "/spaceopera",
+        "/cyberpunk"
+      ]
+    },
+    "/characterart": {
+      "id": "IMG-DIG-006",
+      "domain_id": "01",
+      "synonyms": [
+        "/gamecharacter"
+      ]
+    },
+    "/environmentart": {
+      "id": "IMG-DIG-007",
+      "domain_id": "01",
+      "synonyms": [
+        "/conceptart",
+        "/mattepainting"
+      ]
+    },
+    "/gameart": {
+      "id": "IMG-DIG-008",
+      "domain_id": "01",
+      "synonyms": [
+        "/gameasset",
+        "/isometricart"
+      ]
+    },
+    "/pixelart": {
+      "id": "IMG-DIG-009",
+      "domain_id": "01",
+      "synonyms": [
+        "/voxelart"
+      ]
+    },
+    "/voxelart": {
+      "id": "IMG-DIG-010",
+      "domain_id": "01",
+      "synonyms": [
+        "/pixelart",
+        "/lowpoly"
+      ]
+    },
+    "/lowpoly": {
+      "id": "IMG-DIG-011",
+      "domain_id": "01",
+      "synonyms": [
+        "/voxelart"
+      ]
+    },
+    "/isometricart": {
+      "id": "IMG-DIG-012",
+      "domain_id": "01",
+      "synonyms": [
+        "/isometric"
+      ]
+    },
+    "/vintage": {
+      "id": "IMG-HIS-001",
+      "domain_id": "01",
+      "synonyms": [
+        "/retro"
+      ]
+    },
+    "/retro": {
+      "id": "IMG-HIS-002",
+      "domain_id": "01",
+      "synonyms": [
+        "/vintage"
+      ]
+    },
+    "/vintageblueprint": {
+      "id": "IMG-HIS-003",
+      "domain_id": "01",
+      "synonyms": [
+        "/technicaldrawing"
+      ]
+    },
+    "/victorian": {
+      "id": "IMG-HIS-004",
+      "domain_id": "01",
+      "synonyms": [
+        "/edwardian",
+        "/steampunk"
+      ]
+    },
+    "/edwardian": {
+      "id": "IMG-HIS-005",
+      "domain_id": "01",
+      "synonyms": [
+        "/victorian"
+      ]
+    },
+    "/midcenturymodern": {
+      "id": "IMG-HIS-006",
+      "domain_id": "01",
+      "synonyms": [
+        "/bauhaus"
+      ]
+    },
+    "/bauhaus": {
+      "id": "IMG-HIS-007",
+      "domain_id": "01",
+      "synonyms": [
+        "/midcenturymodern"
+      ]
+    },
+    "/sovietposter": {
+      "id": "IMG-HIS-008",
+      "domain_id": "01",
+      "synonyms": [
+        "/vintageadvertising"
+      ]
+    },
+    "/vintageadvertising": {
+      "id": "IMG-HIS-009",
+      "domain_id": "01",
+      "synonyms": [
+        "/vintage",
+        "/posterdesign"
+      ]
+    },
+    "/retrofuturistic": {
+      "id": "IMG-HIS-010",
+      "domain_id": "01",
+      "synonyms": [
+        "/atompunk",
+        "/scifiart"
+      ]
+    },
+    "/cyberpunk": {
+      "id": "IMG-FUT-001",
+      "domain_id": "01",
+      "synonyms": [
+        "/scifiart"
+      ]
+    },
+    "/steampunk": {
+      "id": "IMG-FUT-002",
+      "domain_id": "01",
+      "synonyms": [
+        "/victorian",
+        "/dieselpunk"
+      ]
+    },
+    "/dieselpunk": {
+      "id": "IMG-FUT-003",
+      "domain_id": "01",
+      "synonyms": [
+        "/steampunk",
+        "/artdeco"
+      ]
+    },
+    "/solarpunk": {
+      "id": "IMG-FUT-004",
+      "domain_id": "01",
+      "synonyms": [
+        "/sustainablearchitecture"
+      ]
+    },
+    "/biopunk": {
+      "id": "IMG-FUT-005",
+      "domain_id": "01",
+      "synonyms": [
+        "/cyberpunk"
+      ]
+    },
+    "/atompunk": {
+      "id": "IMG-FUT-006",
+      "domain_id": "01",
+      "synonyms": [
+        "/retrofuturistic"
+      ]
+    },
+    "/spaceopera": {
+      "id": "IMG-FUT-007",
+      "domain_id": "01",
+      "synonyms": [
+        "/scifiart"
+      ]
+    },
+    "/scifiarchitecture": {
+      "id": "IMG-FUT-008",
+      "domain_id": "01",
+      "synonyms": [
+        "/futuristicarchitecture"
+      ]
+    },
+    "/alienworlds": {
+      "id": "IMG-FUT-009",
+      "domain_id": "01",
+      "synonyms": [
+        "/scifienvironment"
+      ]
+    },
+    "/scifienvironment": {
+      "id": "IMG-FUT-010",
+      "domain_id": "01",
+      "synonyms": [
+        "/environmentart",
+        "/alienworlds"
+      ]
+    },
+    "/metaltexture": {
+      "id": "IMG-MAT-001",
+      "domain_id": "01",
+      "synonyms": [
+        "/pbr"
+      ]
+    },
+    "/woodtexture": {
+      "id": "IMG-MAT-002",
+      "domain_id": "01",
+      "synonyms": [
+        "/pbr"
+      ]
+    },
+    "/marbletexture": {
+      "id": "IMG-MAT-003",
+      "domain_id": "01",
+      "synonyms": [
+        "/ceramictexture"
+      ]
+    },
+    "/glassmaterial": {
+      "id": "IMG-MAT-004",
+      "domain_id": "01",
+      "synonyms": [
+        "/pbr"
+      ]
+    },
+    "/concretetexture": {
+      "id": "IMG-MAT-005",
+      "domain_id": "01",
+      "synonyms": [
+        "/brutalistarchitecture"
+      ]
+    },
+    "/leathertexture": {
+      "id": "IMG-MAT-006",
+      "domain_id": "01",
+      "synonyms": [
+        "/fabrictexture"
+      ]
+    },
+    "/papertexture": {
+      "id": "IMG-MAT-007",
+      "domain_id": "01",
+      "synonyms": [
+        "/watercolor"
+      ]
+    },
+    "/fabrictexture": {
+      "id": "IMG-MAT-008",
+      "domain_id": "01",
+      "synonyms": [
+        "/leathertexture"
+      ]
+    },
+    "/ceramictexture": {
+      "id": "IMG-MAT-009",
+      "domain_id": "01",
+      "synonyms": [
+        "/marbletexture"
+      ]
+    },
+    "/rusttexture": {
+      "id": "IMG-MAT-010",
+      "domain_id": "01",
+      "synonyms": [
+        "/metaltexture"
+      ]
+    },
+    "/symmetrical": {
+      "id": "IMG-CMP-001",
+      "domain_id": "01",
+      "synonyms": [
+        "/ruleofthirds"
+      ]
+    },
+    "/ruleofthirds": {
+      "id": "IMG-CMP-002",
+      "domain_id": "01",
+      "synonyms": [
+        "/symmetrical"
+      ]
+    },
+    "/perspective": {
+      "id": "IMG-CMP-003",
+      "domain_id": "01",
+      "synonyms": [
+        "/wideangle"
+      ]
+    },
+    "/birdseyeview": {
+      "id": "IMG-CMP-004",
+      "domain_id": "01",
+      "synonyms": [
+        "/birds-eye-view",
+        "/aerialphotography"
+      ]
+    },
+    "/wormseyeview": {
+      "id": "IMG-CMP-005",
+      "domain_id": "01",
+      "synonyms": [
+        "/worms-eye-view"
+      ]
+    },
+    "/wideangle": {
+      "id": "IMG-CMP-006",
+      "domain_id": "01",
+      "synonyms": [
+        "/perspective"
+      ]
+    },
+    "/closeup": {
+      "id": "IMG-CMP-007",
+      "domain_id": "01",
+      "synonyms": [
+        "/macrocloseup",
+        "/extremecloseup"
+      ]
+    },
+    "/extremecloseup": {
+      "id": "IMG-CMP-008",
+      "domain_id": "01",
+      "synonyms": [
+        "/closeup",
+        "/macro"
+      ]
+    },
+    "/dutchangle": {
+      "id": "IMG-CMP-009",
+      "domain_id": "01",
+      "synonyms": [
+        "/perspective"
+      ]
+    },
+    "/isometric": {
+      "id": "IMG-CMP-010",
+      "domain_id": "01",
+      "synonyms": [
+        "/isometricart"
+      ]
+    },
+    "/goldenhour": {
+      "id": "IMG-LGT-001",
+      "domain_id": "01",
+      "synonyms": [
+        "/bluehour"
+      ]
+    },
+    "/bluehour": {
+      "id": "IMG-LGT-002",
+      "domain_id": "01",
+      "synonyms": [
+        "/goldenhour"
+      ]
+    },
+    "/neonlighting": {
+      "id": "IMG-LGT-003",
+      "domain_id": "01",
+      "synonyms": [
+        "/cyberpunk"
+      ]
+    },
+    "/volumetriclighting": {
+      "id": "IMG-LGT-004",
+      "domain_id": "01",
+      "synonyms": [
+        "/dramaticlighting"
+      ]
+    },
+    "/rimlighting": {
+      "id": "IMG-LGT-005",
+      "domain_id": "01",
+      "synonyms": [
+        "/backlighting"
+      ]
+    },
+    "/studiolighting": {
+      "id": "IMG-LGT-006",
+      "domain_id": "01",
+      "synonyms": [
+        "/softlighting"
+      ]
+    },
+    "/softlighting": {
+      "id": "IMG-LGT-007",
+      "domain_id": "01",
+      "synonyms": [
+        "/studiolighting"
+      ]
+    },
+    "/hardlighting": {
+      "id": "IMG-LGT-008",
+      "domain_id": "01",
+      "synonyms": [
+        "/dramaticlighting"
+      ]
+    },
+    "/backlighting": {
+      "id": "IMG-LGT-009",
+      "domain_id": "01",
+      "synonyms": [
+        "/rimlighting"
+      ]
+    },
+    "/dramaticlighting": {
+      "id": "IMG-LGT-010",
+      "domain_id": "01",
+      "synonyms": [
+        "/hardlighting"
+      ]
+    },
+    "/bokeh": {
+      "id": "IMG-VFX-001",
+      "domain_id": "01",
+      "synonyms": [
+        "/depthoffield"
+      ]
+    },
+    "/motionblur": {
+      "id": "IMG-VFX-002",
+      "domain_id": "01",
+      "synonyms": [
+        "/longexposure"
+      ]
+    },
+    "/glitch": {
+      "id": "IMG-VFX-003",
+      "domain_id": "01",
+      "synonyms": [
+        "/chromaticaberration"
+      ]
+    },
+    "/chromaticaberration": {
+      "id": "IMG-VFX-004",
+      "domain_id": "01",
+      "synonyms": [
+        "/glitch"
+      ]
+    },
+    "/filmgrain": {
+      "id": "IMG-VFX-005",
+      "domain_id": "01",
+      "synonyms": [
+        "/videofilmgrain"
+      ]
+    },
+    "/lensflare": {
+      "id": "IMG-VFX-006",
+      "domain_id": "01",
+      "synonyms": [
+        "/bloom"
+      ]
+    },
+    "/doubleexposure": {
+      "id": "IMG-VFX-007",
+      "domain_id": "01",
+      "synonyms": [
+        "/surrealism"
+      ]
+    },
+    "/bloom": {
+      "id": "IMG-VFX-008",
+      "domain_id": "01",
+      "synonyms": [
+        "/lensflare"
+      ]
+    },
+    "/depthoffield": {
+      "id": "IMG-VFX-009",
+      "domain_id": "01",
+      "synonyms": [
+        "/bokeh"
+      ]
+    },
+    "/longexposure": {
+      "id": "IMG-VFX-010",
+      "domain_id": "01",
+      "synonyms": [
+        "/motionblur"
+      ]
+    },
+    "/cinematicvideo": {
+      "id": "VID-VST-001",
+      "domain_id": "02",
+      "synonyms": [
+        "/dollyin"
+      ]
+    },
+    "/documentary": {
+      "id": "VID-VST-002",
+      "domain_id": "02",
+      "synonyms": [
+        "/cinematicvideo"
+      ]
+    },
+    "/commercialvideo": {
+      "id": "VID-VST-003",
+      "domain_id": "02",
+      "synonyms": [
+        "/productphotography"
+      ]
+    },
+    "/musicvideo": {
+      "id": "VID-VST-004",
+      "domain_id": "02",
+      "synonyms": [
+        "/neonlighting"
+      ]
+    },
+    "/animation": {
+      "id": "VID-VST-005",
+      "domain_id": "02",
+      "synonyms": [
+        "/2danimation",
+        "/3danimation"
+      ]
+    },
+    "/hyperrealisticvideo": {
+      "id": "VID-VST-006",
+      "domain_id": "02",
+      "synonyms": [
+        "/hyperrealistic"
+      ]
+    },
+    "/vintagefilm": {
+      "id": "VID-VST-007",
+      "domain_id": "02",
+      "synonyms": [
+        "/35mmfilm"
+      ]
+    },
+    "/camerapan": {
+      "id": "VID-CAM-001",
+      "domain_id": "02",
+      "synonyms": [
+        "/cameratilt"
+      ]
+    },
+    "/cameratilt": {
+      "id": "VID-CAM-002",
+      "domain_id": "02",
+      "synonyms": [
+        "/camerapan"
+      ]
+    },
+    "/dollyin": {
+      "id": "VID-CAM-003",
+      "domain_id": "02",
+      "synonyms": [
+        "/zoomin"
+      ]
+    },
+    "/dollyout": {
+      "id": "VID-CAM-004",
+      "domain_id": "02",
+      "synonyms": [
+        "/zoomout"
+      ]
+    },
+    "/trackingshot": {
+      "id": "VID-CAM-005",
+      "domain_id": "02",
+      "synonyms": [
+        "/steadicam"
+      ]
+    },
+    "/craneshot": {
+      "id": "VID-CAM-006",
+      "domain_id": "02",
+      "synonyms": [
+        "/droneshot"
+      ]
+    },
+    "/orbitshot": {
+      "id": "VID-CAM-007",
+      "domain_id": "02",
+      "synonyms": [
+        "/trackingshot"
+      ]
+    },
+    "/handheld": {
+      "id": "VID-CAM-008",
+      "domain_id": "02",
+      "synonyms": [
+        "/steadicam"
+      ]
+    },
+    "/steadicam": {
+      "id": "VID-CAM-009",
+      "domain_id": "02",
+      "synonyms": [
+        "/trackingshot"
+      ]
+    },
+    "/droneshot": {
+      "id": "VID-CAM-010",
+      "domain_id": "02",
+      "synonyms": [
+        "/dronephotography",
+        "/craneshot"
+      ]
+    },
+    "/zoomin": {
+      "id": "VID-CAM-011",
+      "domain_id": "02",
+      "synonyms": [
+        "/dollyin"
+      ]
+    },
+    "/zoomout": {
+      "id": "VID-CAM-012",
+      "domain_id": "02",
+      "synonyms": [
+        "/dollyout"
+      ]
+    },
+    "/dollyzoom": {
+      "id": "VID-CAM-013",
+      "domain_id": "02",
+      "synonyms": [
+        "/dollyin",
+        "/zoomout"
+      ]
+    },
+    "/slowmotion": {
+      "id": "VID-TMP-001",
+      "domain_id": "02",
+      "synonyms": [
+        "/superslowmotion"
+      ]
+    },
+    "/superslowmotion": {
+      "id": "VID-TMP-002",
+      "domain_id": "02",
+      "synonyms": [
+        "/slowmotion"
+      ]
+    },
+    "/fastmotion": {
+      "id": "VID-TMP-003",
+      "domain_id": "02",
+      "synonyms": [
+        "/timelapse"
+      ]
+    },
+    "/timelapse": {
+      "id": "VID-TMP-004",
+      "domain_id": "02",
+      "synonyms": [
+        "/hyperlapse"
+      ]
+    },
+    "/hyperlapse": {
+      "id": "VID-TMP-005",
+      "domain_id": "02",
+      "synonyms": [
+        "/timelapse"
+      ]
+    },
+    "/stopmotion": {
+      "id": "VID-TMP-006",
+      "domain_id": "02",
+      "synonyms": [
+        "/animation"
+      ]
+    },
+    "/seamlessloop": {
+      "id": "VID-TMP-007",
+      "domain_id": "02",
+      "synonyms": [
+        "/motiongraphics"
+      ]
+    },
+    "/reversemotion": {
+      "id": "VID-TMP-008",
+      "domain_id": "02",
+      "synonyms": [
+        "/slowmotion"
+      ]
+    },
+    "/2danimation": {
+      "id": "VID-ANM-001",
+      "domain_id": "02",
+      "synonyms": [
+        "/animation"
+      ]
+    },
+    "/3danimation": {
+      "id": "VID-ANM-002",
+      "domain_id": "02",
+      "synonyms": [
+        "/3drender"
+      ]
+    },
+    "/characteranimation": {
+      "id": "VID-ANM-003",
+      "domain_id": "02",
+      "synonyms": [
+        "/characterart"
+      ]
+    },
+    "/motiongraphics": {
+      "id": "VID-ANM-004",
+      "domain_id": "02",
+      "synonyms": [
+        "/kinetictypography"
+      ]
+    },
+    "/kinetictypography": {
+      "id": "VID-ANM-005",
+      "domain_id": "02",
+      "synonyms": [
+        "/kinetictype"
+      ]
+    },
+    "/morphing": {
+      "id": "VID-ANM-006",
+      "domain_id": "02",
+      "synonyms": [
+        "/scenetransition"
+      ]
+    },
+    "/particleanimation": {
+      "id": "VID-ANM-007",
+      "domain_id": "02",
+      "synonyms": [
+        "/motiongraphics"
+      ]
+    },
+    "/explaineranimation": {
+      "id": "VID-ANM-008",
+      "domain_id": "02",
+      "synonyms": [
+        "/motiongraphics"
+      ]
+    },
+    "/colorgrading": {
+      "id": "VID-PST-001",
+      "domain_id": "02",
+      "synonyms": [
+        "/colorcorrection"
+      ]
+    },
+    "/colorcorrection": {
+      "id": "VID-PST-002",
+      "domain_id": "02",
+      "synonyms": [
+        "/colorgrading"
+      ]
+    },
+    "/scenetransition": {
+      "id": "VID-PST-003",
+      "domain_id": "02",
+      "synonyms": [
+        "/matchcut",
+        "/crossfade"
+      ]
+    },
+    "/matchcut": {
+      "id": "VID-PST-004",
+      "domain_id": "02",
+      "synonyms": [
+        "/scenetransition"
+      ]
+    },
+    "/jumpcut": {
+      "id": "VID-PST-005",
+      "domain_id": "02",
+      "synonyms": [
+        "/scenetransition"
+      ]
+    },
+    "/crossfade": {
+      "id": "VID-PST-006",
+      "domain_id": "02",
+      "synonyms": [
+        "/scenetransition"
+      ]
+    },
+    "/videofilmgrain": {
+      "id": "VID-PST-007",
+      "domain_id": "02",
+      "synonyms": [
+        "/filmgrain"
+      ]
+    },
+    "/videostabilization": {
+      "id": "VID-PST-008",
+      "domain_id": "02",
+      "synonyms": [
+        "/steadicam"
+      ]
+    },
+    "/videoupscaling": {
+      "id": "VID-PST-009",
+      "domain_id": "02",
+      "synonyms": [
+        "/highresolution"
+      ]
+    },
+    "/professionalwriting": {
+      "id": "TXT-WRT-001",
+      "domain_id": "03",
+      "synonyms": [
+        "/businesswriting"
+      ]
+    },
+    "/creativewriting": {
+      "id": "TXT-WRT-002",
+      "domain_id": "03",
+      "synonyms": [
+        "/storytelling"
+      ]
+    },
+    "/technicalwriting": {
+      "id": "TXT-WRT-003",
+      "domain_id": "03",
+      "synonyms": [
+        "/technicaldocumentation"
+      ]
+    },
+    "/academicwriting": {
+      "id": "TXT-WRT-004",
+      "domain_id": "03",
+      "synonyms": [
+        "/literaturereview"
+      ]
+    },
+    "/businesswriting": {
+      "id": "TXT-WRT-005",
+      "domain_id": "03",
+      "synonyms": [
+        "/professionalwriting"
+      ]
+    },
+    "/persuasivewriting": {
+      "id": "TXT-WRT-006",
+      "domain_id": "03",
+      "synonyms": [
+        "/copywriting"
+      ]
+    },
+    "/informativewriting": {
+      "id": "TXT-WRT-007",
+      "domain_id": "03",
+      "synonyms": [
+        "/explain"
+      ]
+    },
+    "/simplifytext": {
+      "id": "TXT-WRT-008",
+      "domain_id": "03",
+      "synonyms": [
+        "/simplify"
+      ]
+    },
+    "/expandtext": {
+      "id": "TXT-WRT-009",
+      "domain_id": "03",
+      "synonyms": [
+        "/detailed"
+      ]
+    },
+    "/rewrite": {
+      "id": "TXT-WRT-010",
+      "domain_id": "03",
+      "synonyms": [
+        "/paraphrase"
+      ]
+    },
+    "/storytelling": {
+      "id": "TXT-LIT-001",
+      "domain_id": "03",
+      "synonyms": [
+        "/creativewriting"
+      ]
+    },
+    "/shortstory": {
+      "id": "TXT-LIT-002",
+      "domain_id": "03",
+      "synonyms": [
+        "/fiction"
+      ]
+    },
+    "/novelwriting": {
+      "id": "TXT-LIT-003",
+      "domain_id": "03",
+      "synonyms": [
+        "/outline"
+      ]
+    },
+    "/poetry": {
+      "id": "TXT-LIT-004",
+      "domain_id": "03",
+      "synonyms": [
+        "/lyricswriting"
+      ]
+    },
+    "/fiction": {
+      "id": "TXT-LIT-005",
+      "domain_id": "03",
+      "synonyms": [
+        "/shortstory"
+      ]
+    },
+    "/nonfiction": {
+      "id": "TXT-LIT-006",
+      "domain_id": "03",
+      "synonyms": [
+        "/historicalresearch"
+      ]
+    },
+    "/fantasystory": {
+      "id": "TXT-LIT-007",
+      "domain_id": "03",
+      "synonyms": [
+        "/worldbuilding"
+      ]
+    },
+    "/scifistory": {
+      "id": "TXT-LIT-008",
+      "domain_id": "03",
+      "synonyms": [
+        "/worldbuilding"
+      ]
+    },
+    "/mysterywriting": {
+      "id": "TXT-LIT-009",
+      "domain_id": "03",
+      "synonyms": [
+        "/storytelling"
+      ]
+    },
+    "/historicalfiction": {
+      "id": "TXT-LIT-010",
+      "domain_id": "03",
+      "synonyms": [
+        "/historicalresearch"
+      ]
+    },
+    "/dialoguewriting": {
+      "id": "TXT-LIT-011",
+      "domain_id": "03",
+      "synonyms": [
+        "/npcdialogue"
+      ]
+    },
+    "/worldbuilding": {
+      "id": "TXT-LIT-012",
+      "domain_id": "03",
+      "synonyms": [
+        "/gameworldbuilding"
+      ]
+    },
+    "/emailwriting": {
+      "id": "TXT-COM-001",
+      "domain_id": "03",
+      "synonyms": [
+        "/emailreply"
+      ]
+    },
+    "/businessletter": {
+      "id": "TXT-COM-002",
+      "domain_id": "03",
+      "synonyms": [
+        "/emailwriting"
+      ]
+    },
+    "/proposalwriting": {
+      "id": "TXT-COM-003",
+      "domain_id": "03",
+      "synonyms": [
+        "/businessplan"
+      ]
+    },
+    "/reportwriting": {
+      "id": "TXT-COM-004",
+      "domain_id": "03",
+      "synonyms": [
+        "/professionalreport"
+      ]
+    },
+    "/meetingminutes": {
+      "id": "TXT-COM-005",
+      "domain_id": "03",
+      "synonyms": [
+        "/conversationsummary"
+      ]
+    },
+    "/executivebrief": {
+      "id": "TXT-COM-006",
+      "domain_id": "03",
+      "synonyms": [
+        "/executivesummary"
+      ]
+    },
+    "/professionalbio": {
+      "id": "TXT-COM-007",
+      "domain_id": "03",
+      "synonyms": [
+        "/resume"
+      ]
+    },
+    "/coverletter": {
+      "id": "TXT-COM-008",
+      "domain_id": "03",
+      "synonyms": [
+        "/resume"
+      ]
+    },
+    "/resume": {
+      "id": "TXT-COM-009",
+      "domain_id": "03",
+      "synonyms": [
+        "/coverletter"
+      ]
+    },
+    "/copywriting": {
+      "id": "TXT-CPY-001",
+      "domain_id": "03",
+      "synonyms": [
+        "/salescopy"
+      ]
+    },
+    "/salescopy": {
+      "id": "TXT-CPY-002",
+      "domain_id": "03",
+      "synonyms": [
+        "/copywriting"
+      ]
+    },
+    "/adcopy": {
+      "id": "TXT-CPY-003",
+      "domain_id": "03",
+      "synonyms": [
+        "/paidadvertising"
+      ]
+    },
+    "/landingpage": {
+      "id": "TXT-CPY-004",
+      "domain_id": "03",
+      "synonyms": [
+        "/salescopy"
+      ]
+    },
+    "/productcopy": {
+      "id": "TXT-CPY-005",
+      "domain_id": "03",
+      "synonyms": [
+        "/productdescription"
+      ]
+    },
+    "/headline": {
+      "id": "TXT-CPY-006",
+      "domain_id": "03",
+      "synonyms": [
+        "/calltoaction"
+      ]
+    },
+    "/calltoaction": {
+      "id": "TXT-CPY-007",
+      "domain_id": "03",
+      "synonyms": [
+        "/headline"
+      ]
+    },
+    "/marketingemailcopy": {
+      "id": "TXT-CPY-008",
+      "domain_id": "03",
+      "synonyms": [
+        "/emailmarketing"
+      ]
+    },
+    "/brandvoice": {
+      "id": "TXT-CPY-009",
+      "domain_id": "03",
+      "synonyms": [
+        "/brandguidelines"
+      ]
+    },
+    "/storyselling": {
+      "id": "TXT-CPY-010",
+      "domain_id": "03",
+      "synonyms": [
+        "/storytelling"
+      ]
+    },
+    "/summarize": {
+      "id": "TXT-SUM-001",
+      "domain_id": "03",
+      "synonyms": [
+        "/detailedsummary"
+      ]
+    },
+    "/detailedsummary": {
+      "id": "TXT-SUM-002",
+      "domain_id": "03",
+      "synonyms": [
+        "/summarize"
+      ]
+    },
+    "/structuredbullets": {
+      "id": "TXT-SUM-003",
+      "domain_id": "03",
+      "synonyms": [
+        "/bulletpoints",
+        "/extractkeypoints"
+      ]
+    },
+    "/extractkeypoints": {
+      "id": "TXT-SUM-004",
+      "domain_id": "03",
+      "synonyms": [
+        "/summarize"
+      ]
+    },
+    "/outline": {
+      "id": "TXT-SUM-005",
+      "domain_id": "03",
+      "synonyms": [
+        "/structurednotes"
+      ]
+    },
+    "/paraphrase": {
+      "id": "TXT-SUM-006",
+      "domain_id": "03",
+      "synonyms": [
+        "/rewrite"
+      ]
+    },
+    "/proofread": {
+      "id": "TXT-SUM-007",
+      "domain_id": "03",
+      "synonyms": [
+        "/proofreading",
+        "/grammarcheck"
+      ]
+    },
+    "/grammarcheck": {
+      "id": "TXT-SUM-008",
+      "domain_id": "03",
+      "synonyms": [
+        "/grammar",
+        "/proofread"
+      ]
+    },
+    "/textverification": {
+      "id": "TXT-SUM-009",
+      "domain_id": "03",
+      "synonyms": [
+        "/factcheck"
+      ]
+    },
+    "/translate": {
+      "id": "TXT-TXL-001",
+      "domain_id": "03",
+      "synonyms": [
+        "/translation"
+      ]
+    },
+    "/localize": {
+      "id": "TXT-TXL-002",
+      "domain_id": "03",
+      "synonyms": [
+        "/localization"
+      ]
+    },
+    "/transliterate": {
+      "id": "TXT-TXL-003",
+      "domain_id": "03",
+      "synonyms": [
+        "/localize"
+      ]
+    },
+    "/adaptculture": {
+      "id": "TXT-TXL-004",
+      "domain_id": "03",
+      "synonyms": [
+        "/culturaladaptation"
+      ]
+    },
+    "/multilingual": {
+      "id": "TXT-TXL-005",
+      "domain_id": "03",
+      "synonyms": [
+        "/translate"
+      ]
+    },
+    "/captionlocalization": {
+      "id": "TXT-TXL-006",
+      "domain_id": "03",
+      "synonyms": [
+        "/subtitletranslation"
+      ]
+    },
+    "/musicgeneration": {
+      "id": "AUD-MUS-001",
+      "domain_id": "04",
+      "synonyms": [
+        "/soundtrack"
+      ]
+    },
+    "/cinematicmusic": {
+      "id": "AUD-MUS-002",
+      "domain_id": "04",
+      "synonyms": [
+        "/orchestral",
+        "/soundtrack"
+      ]
+    },
+    "/ambientmusic": {
+      "id": "AUD-MUS-003",
+      "domain_id": "04",
+      "synonyms": [
+        "/lofi",
+        "/soundscape"
+      ]
+    },
+    "/classicalmusic": {
+      "id": "AUD-MUS-004",
+      "domain_id": "04",
+      "synonyms": [
+        "/orchestral"
+      ]
+    },
+    "/electronicmusic": {
+      "id": "AUD-MUS-005",
+      "domain_id": "04",
+      "synonyms": [
+        "/technomusic",
+        "/housemusic"
+      ]
+    },
+    "/orchestral": {
+      "id": "AUD-MUS-006",
+      "domain_id": "04",
+      "synonyms": [
+        "/cinematicmusic"
+      ]
+    },
+    "/jazz": {
+      "id": "AUD-MUS-007",
+      "domain_id": "04",
+      "synonyms": [
+        "/blues"
+      ]
+    },
+    "/blues": {
+      "id": "AUD-MUS-008",
+      "domain_id": "04",
+      "synonyms": [
+        "/jazz"
+      ]
+    },
+    "/rock": {
+      "id": "AUD-MUS-009",
+      "domain_id": "04",
+      "synonyms": [
+        "/metal"
+      ]
+    },
+    "/metal": {
+      "id": "AUD-MUS-010",
+      "domain_id": "04",
+      "synonyms": [
+        "/rock"
+      ]
+    },
+    "/pop": {
+      "id": "AUD-MUS-011",
+      "domain_id": "04",
+      "synonyms": [
+        "/electronicmusic"
+      ]
+    },
+    "/hiphop": {
+      "id": "AUD-MUS-012",
+      "domain_id": "04",
+      "synonyms": [
+        "/lofi"
+      ]
+    },
+    "/lofi": {
+      "id": "AUD-MUS-013",
+      "domain_id": "04",
+      "synonyms": [
+        "/ambientmusic",
+        "/hiphop"
+      ]
+    },
+    "/technomusic": {
+      "id": "AUD-MUS-014",
+      "domain_id": "04",
+      "synonyms": [
+        "/housemusic",
+        "/electronicmusic"
+      ]
+    },
+    "/housemusic": {
+      "id": "AUD-MUS-015",
+      "domain_id": "04",
+      "synonyms": [
+        "/technomusic",
+        "/electronicmusic"
+      ]
+    },
+    "/soundtrack": {
+      "id": "AUD-MUS-016",
+      "domain_id": "04",
+      "synonyms": [
+        "/cinematicmusic"
+      ]
+    },
+    "/melody": {
+      "id": "AUD-CMP-001",
+      "domain_id": "04",
+      "synonyms": [
+        "/harmony"
+      ]
+    },
+    "/harmony": {
+      "id": "AUD-CMP-002",
+      "domain_id": "04",
+      "synonyms": [
+        "/chordprogression"
+      ]
+    },
+    "/chordprogression": {
+      "id": "AUD-CMP-003",
+      "domain_id": "04",
+      "synonyms": [
+        "/harmony"
+      ]
+    },
+    "/musicarrangement": {
+      "id": "AUD-CMP-004",
+      "domain_id": "04",
+      "synonyms": [
+        "/musicorchestration"
+      ]
+    },
+    "/musicorchestration": {
+      "id": "AUD-CMP-005",
+      "domain_id": "04",
+      "synonyms": [
+        "/orchestration",
+        "/orchestral"
+      ]
+    },
+    "/songwriting": {
+      "id": "AUD-CMP-006",
+      "domain_id": "04",
+      "synonyms": [
+        "/lyricswriting"
+      ]
+    },
+    "/lyricswriting": {
+      "id": "AUD-CMP-007",
+      "domain_id": "04",
+      "synonyms": [
+        "/songwriting",
+        "/poetry"
+      ]
+    },
+    "/musicnotation": {
+      "id": "AUD-CMP-008",
+      "domain_id": "04",
+      "synonyms": [
+        "/musictranscription"
+      ]
+    },
+    "/musictranscription": {
+      "id": "AUD-CMP-009",
+      "domain_id": "04",
+      "synonyms": [
+        "/musicnotation"
+      ]
+    },
+    "/voiceover": {
+      "id": "AUD-VOC-001",
+      "domain_id": "04",
+      "synonyms": [
+        "/narration"
+      ]
+    },
+    "/narration": {
+      "id": "AUD-VOC-002",
+      "domain_id": "04",
+      "synonyms": [
+        "/voiceover",
+        "/audiobook"
+      ]
+    },
+    "/speechsynthesis": {
+      "id": "AUD-VOC-003",
+      "domain_id": "04",
+      "synonyms": [
+        "/voiceover"
+      ]
+    },
+    "/audiobook": {
+      "id": "AUD-VOC-004",
+      "domain_id": "04",
+      "synonyms": [
+        "/narration"
+      ]
+    },
+    "/podcastvoice": {
+      "id": "AUD-VOC-005",
+      "domain_id": "04",
+      "synonyms": [
+        "/narration"
+      ]
+    },
+    "/charactervoice": {
+      "id": "AUD-VOC-006",
+      "domain_id": "04",
+      "synonyms": [
+        "/npcdialogue"
+      ]
+    },
+    "/speechrecognition": {
+      "id": "AUD-VOC-007",
+      "domain_id": "04",
+      "synonyms": [
+        "/transcription"
+      ]
+    },
+    "/transcription": {
+      "id": "AUD-VOC-008",
+      "domain_id": "04",
+      "synonyms": [
+        "/speechrecognition",
+        "/meetingminutes"
+      ]
+    },
+    "/noisereduction": {
+      "id": "AUD-PRO-001",
+      "domain_id": "04",
+      "synonyms": [
+        "noise reduction",
+        "/audiorestoration"
+      ]
+    },
+    "/audioenhancement": {
+      "id": "AUD-PRO-002",
+      "domain_id": "04",
+      "synonyms": [
+        "/noisereduction"
+      ]
+    },
+    "/equalization": {
+      "id": "AUD-PRO-003",
+      "domain_id": "04",
+      "synonyms": [
+        "/compression"
+      ]
+    },
+    "/compression": {
+      "id": "AUD-PRO-004",
+      "domain_id": "04",
+      "synonyms": [
+        "/normalization"
+      ]
+    },
+    "/reverb": {
+      "id": "AUD-PRO-005",
+      "domain_id": "04",
+      "synonyms": [
+        "/soundscape"
+      ]
+    },
+    "/normalization": {
+      "id": "AUD-PRO-006",
+      "domain_id": "04",
+      "synonyms": [
+        "/mastering"
+      ]
+    },
+    "/vocalisolation": {
+      "id": "AUD-PRO-007",
+      "domain_id": "04",
+      "synonyms": [
+        "/noisereduction"
+      ]
+    },
+    "/audiorestoration": {
+      "id": "AUD-PRO-008",
+      "domain_id": "04",
+      "synonyms": [
+        "/noisereduction"
+      ]
+    },
+    "/mastering": {
+      "id": "AUD-PRO-009",
+      "domain_id": "04",
+      "synonyms": [
+        "/normalization"
+      ]
+    },
+    "/soundeffects": {
+      "id": "AUD-SFX-001",
+      "domain_id": "04",
+      "synonyms": [
+        "/foley"
+      ]
+    },
+    "/foley": {
+      "id": "AUD-SFX-002",
+      "domain_id": "04",
+      "synonyms": [
+        "/soundeffects"
+      ]
+    },
+    "/ambience": {
+      "id": "AUD-SFX-003",
+      "domain_id": "04",
+      "synonyms": [
+        "/soundscape"
+      ]
+    },
+    "/naturesounds": {
+      "id": "AUD-SFX-004",
+      "domain_id": "04",
+      "synonyms": [
+        "nature sounds",
+        "/ambience"
+      ]
+    },
+    "/scifisounds": {
+      "id": "AUD-SFX-005",
+      "domain_id": "04",
+      "synonyms": [
+        "/soundeffects"
+      ]
+    },
+    "/cinematicimpacts": {
+      "id": "AUD-SFX-006",
+      "domain_id": "04",
+      "synonyms": [
+        "/cinematicmusic"
+      ]
+    },
+    "/soundscape": {
+      "id": "AUD-SFX-007",
+      "domain_id": "04",
+      "synonyms": [
+        "/ambience",
+        "/ambientmusic"
+      ]
+    },
+    "/html5": {
+      "id": "DEV-LNG-001",
+      "domain_id": "05",
+      "synonyms": [
+        "/webaccessibility"
+      ]
+    },
+    "/css3": {
+      "id": "DEV-LNG-002",
+      "domain_id": "05",
+      "synonyms": [
+        "/responsive"
+      ]
+    },
+    "/javascript": {
+      "id": "DEV-LNG-003",
+      "domain_id": "05",
+      "synonyms": [
+        "/typescript"
+      ]
+    },
+    "/typescript": {
+      "id": "DEV-LNG-004",
+      "domain_id": "05",
+      "synonyms": [
+        "/javascript"
+      ]
+    },
+    "/python": {
+      "id": "DEV-LNG-005",
+      "domain_id": "05",
+      "synonyms": [
+        "/dataanalysis"
+      ]
+    },
+    "/php": {
+      "id": "DEV-LNG-006",
+      "domain_id": "05",
+      "synonyms": [
+        "/backend"
+      ]
+    },
+    "/java": {
+      "id": "DEV-LNG-007",
+      "domain_id": "05",
+      "synonyms": [
+        "/csharp"
+      ]
+    },
+    "/cplusplus": {
+      "id": "DEV-LNG-008",
+      "domain_id": "05",
+      "synonyms": [
+        "/rust"
+      ]
+    },
+    "/csharp": {
+      "id": "DEV-LNG-009",
+      "domain_id": "05",
+      "synonyms": [
+        "/java"
+      ]
+    },
+    "/rust": {
+      "id": "DEV-LNG-010",
+      "domain_id": "05",
+      "synonyms": [
+        "/cplusplus",
+        "/go"
+      ]
+    },
+    "/go": {
+      "id": "DEV-LNG-011",
+      "domain_id": "05",
+      "synonyms": [
+        "/rust"
+      ]
+    },
+    "/sql": {
+      "id": "DEV-LNG-012",
+      "domain_id": "05",
+      "synonyms": [
+        "/dataanalysis"
+      ]
+    },
+    "/bash": {
+      "id": "DEV-LNG-013",
+      "domain_id": "05",
+      "synonyms": [
+        "/powershell"
+      ]
+    },
+    "/powershell": {
+      "id": "DEV-LNG-014",
+      "domain_id": "05",
+      "synonyms": [
+        "/bash"
+      ]
+    },
+    "/webdevelopment": {
+      "id": "DEV-WEB-001",
+      "domain_id": "05",
+      "synonyms": [
+        "/fullstack"
+      ]
+    },
+    "/frontend": {
+      "id": "DEV-WEB-002",
+      "domain_id": "05",
+      "synonyms": [
+        "/uidesign"
+      ]
+    },
+    "/backend": {
+      "id": "DEV-WEB-003",
+      "domain_id": "05",
+      "synonyms": [
+        "/apiintegration"
+      ]
+    },
+    "/fullstack": {
+      "id": "DEV-WEB-004",
+      "domain_id": "05",
+      "synonyms": [
+        "/webdevelopment"
+      ]
+    },
+    "/responsive": {
+      "id": "DEV-WEB-005",
+      "domain_id": "05",
+      "synonyms": [
+        "/responsivegrid"
+      ]
+    },
+    "/progressivewebapp": {
+      "id": "DEV-WEB-006",
+      "domain_id": "05",
+      "synonyms": [
+        "/pwa"
+      ]
+    },
+    "/webaccessibility": {
+      "id": "DEV-WEB-007",
+      "domain_id": "05",
+      "synonyms": [
+        "/accessibilityaudit"
+      ]
+    },
+    "/seooptimization": {
+      "id": "DEV-WEB-008",
+      "domain_id": "05",
+      "synonyms": [
+        "/technicalseo"
+      ]
+    },
+    "/performanceoptimization": {
+      "id": "DEV-WEB-009",
+      "domain_id": "05",
+      "synonyms": [
+        "/optimizecode"
+      ]
+    },
+    "/webapp": {
+      "id": "DEV-APP-001",
+      "domain_id": "05",
+      "synonyms": [
+        "/singlefilehtml"
+      ]
+    },
+    "/desktopapp": {
+      "id": "DEV-APP-002",
+      "domain_id": "05",
+      "synonyms": [
+        "/offlineapp"
+      ]
+    },
+    "/mobileapp": {
+      "id": "DEV-APP-003",
+      "domain_id": "05",
+      "synonyms": [
+        "/pwa"
+      ]
+    },
+    "/singlefilehtml": {
+      "id": "DEV-APP-004",
+      "domain_id": "05",
+      "synonyms": [
+        "/offlineapp"
+      ]
+    },
+    "/offlineapp": {
+      "id": "DEV-APP-005",
+      "domain_id": "05",
+      "synonyms": [
+        "/singlefilehtml"
+      ]
+    },
+    "/localstorage": {
+      "id": "DEV-APP-006",
+      "domain_id": "05",
+      "synonyms": [
+        "/indexeddb"
+      ]
+    },
+    "/indexeddb": {
+      "id": "DEV-APP-007",
+      "domain_id": "05",
+      "synonyms": [
+        "/localstorage"
+      ]
+    },
+    "/apiintegration": {
+      "id": "DEV-APP-008",
+      "domain_id": "05",
+      "synonyms": [
+        "/apiworkflow"
+      ]
+    },
+    "/pwa": {
+      "id": "DEV-APP-009",
+      "domain_id": "05",
+      "synonyms": [
+        "/progressivewebapp"
+      ]
+    },
+    "/debug": {
+      "id": "DEV-DBG-001",
+      "domain_id": "05",
+      "synonyms": [
+        "/codeaudit"
+      ]
+    },
+    "/codeaudit": {
+      "id": "DEV-DBG-002",
+      "domain_id": "05",
+      "synonyms": [
+        "/securityreview"
+      ]
+    },
+    "/refactor": {
+      "id": "DEV-DBG-003",
+      "domain_id": "05",
+      "synonyms": [
+        "/codecleanup"
+      ]
+    },
+    "/optimizecode": {
+      "id": "DEV-DBG-004",
+      "domain_id": "05",
+      "synonyms": [
+        "/performanceoptimization"
+      ]
+    },
+    "/codecleanup": {
+      "id": "DEV-DBG-005",
+      "domain_id": "05",
+      "synonyms": [
+        "/refactor"
+      ]
+    },
+    "/codeexplanation": {
+      "id": "DEV-DBG-006",
+      "domain_id": "05",
+      "synonyms": [
+        "/explain"
+      ]
+    },
+    "/codeconversion": {
+      "id": "DEV-DBG-007",
+      "domain_id": "05",
+      "synonyms": [
+        "/refactor"
+      ]
+    },
+    "/unittest": {
+      "id": "DEV-DBG-008",
+      "domain_id": "05",
+      "synonyms": [
+        "/unitest",
+        "/integrationtest"
+      ]
+    },
+    "/integrationtest": {
+      "id": "DEV-DBG-009",
+      "domain_id": "05",
+      "synonyms": [
+        "/unittest"
+      ]
+    },
+    "/securityreview": {
+      "id": "DEV-DBG-010",
+      "domain_id": "05",
+      "synonyms": [
+        "/securityaudit",
+        "/securecoding"
+      ]
+    },
+    "/softwarearchitecture": {
+      "id": "DEV-ARC-001",
+      "domain_id": "05",
+      "synonyms": [
+        "/systemdesign"
+      ]
+    },
+    "/modulardesign": {
+      "id": "DEV-ARC-002",
+      "domain_id": "05",
+      "synonyms": [
+        "/cleanarchitecture"
+      ]
+    },
+    "/microservices": {
+      "id": "DEV-ARC-003",
+      "domain_id": "05",
+      "synonyms": [
+        "/monolithicarchitecture"
+      ]
+    },
+    "/monolithicarchitecture": {
+      "id": "DEV-ARC-004",
+      "domain_id": "05",
+      "synonyms": [
+        "/microservices"
+      ]
+    },
+    "/designpatterns": {
+      "id": "DEV-ARC-005",
+      "domain_id": "05",
+      "synonyms": [
+        "/refactor"
+      ]
+    },
+    "/scalability": {
+      "id": "DEV-ARC-006",
+      "domain_id": "05",
+      "synonyms": [
+        "/systemdesign"
+      ]
+    },
+    "/systemdesign": {
+      "id": "DEV-ARC-007",
+      "domain_id": "05",
+      "synonyms": [
+        "/softwarearchitecture"
+      ]
+    },
+    "/documentation": {
+      "id": "DEV-ARC-008",
+      "domain_id": "05",
+      "synonyms": [
+        "/technicaldocumentation"
+      ]
+    },
+    "/docker": {
+      "id": "DEV-OPS-001",
+      "domain_id": "05",
+      "synonyms": [
+        "/kubernetes"
+      ]
+    },
+    "/kubernetes": {
+      "id": "DEV-OPS-002",
+      "domain_id": "05",
+      "synonyms": [
+        "/docker"
+      ]
+    },
+    "/cicd": {
+      "id": "DEV-OPS-003",
+      "domain_id": "05",
+      "synonyms": [
+        "/deployment"
+      ]
+    },
+    "/deployment": {
+      "id": "DEV-OPS-004",
+      "domain_id": "05",
+      "synonyms": [
+        "/cicd"
+      ]
+    },
+    "/monitoring": {
+      "id": "DEV-OPS-005",
+      "domain_id": "05",
+      "synonyms": [
+        "/logging"
+      ]
+    },
+    "/logging": {
+      "id": "DEV-OPS-006",
+      "domain_id": "05",
+      "synonyms": [
+        "/monitoring"
+      ]
+    },
+    "/devopsautomation": {
+      "id": "DEV-OPS-007",
+      "domain_id": "05",
+      "synonyms": [
+        "/automation",
+        "/cicd"
+      ]
+    },
+    "/cloudarchitecture": {
+      "id": "DEV-OPS-008",
+      "domain_id": "05",
+      "synonyms": [
+        "/infrastructureascode"
+      ]
+    },
+    "/infrastructureascode": {
+      "id": "DEV-OPS-009",
+      "domain_id": "05",
+      "synonyms": [
+        "/cloudarchitecture"
+      ]
+    },
+    "/brandidentity": {
+      "id": "GRF-BRD-001",
+      "domain_id": "06",
+      "synonyms": [
+        "/visualidentity"
+      ]
+    },
+    "/logodesign": {
+      "id": "GRF-BRD-002",
+      "domain_id": "06",
+      "synonyms": [
+        "/vectorart"
+      ]
+    },
+    "/brandguidelines": {
+      "id": "GRF-BRD-003",
+      "domain_id": "06",
+      "synonyms": [
+        "/brandvoice"
+      ]
+    },
+    "/brandstrategy": {
+      "id": "GRF-BRD-004",
+      "domain_id": "06",
+      "synonyms": [
+        "/businessstrategy"
+      ]
+    },
+    "/visualidentity": {
+      "id": "GRF-BRD-005",
+      "domain_id": "06",
+      "synonyms": [
+        "/brandidentity"
+      ]
+    },
+    "/brandpalette": {
+      "id": "GRF-BRD-006",
+      "domain_id": "06",
+      "synonyms": [
+        "/brandtypography"
+      ]
+    },
+    "/brandtypography": {
+      "id": "GRF-BRD-007",
+      "domain_id": "06",
+      "synonyms": [
+        "/fontpairing"
+      ]
+    },
+    "/posterdesign": {
+      "id": "GRF-ADV-001",
+      "domain_id": "06",
+      "synonyms": [
+        "/typographicposter"
+      ]
+    },
+    "/flyerdesign": {
+      "id": "GRF-ADV-002",
+      "domain_id": "06",
+      "synonyms": [
+        "/brochuredesign"
+      ]
+    },
+    "/brochuredesign": {
+      "id": "GRF-ADV-003",
+      "domain_id": "06",
+      "synonyms": [
+        "/flyerdesign"
+      ]
+    },
+    "/bannerdesign": {
+      "id": "GRF-ADV-004",
+      "domain_id": "06",
+      "synonyms": [
+        "/socialmediadesign"
+      ]
+    },
+    "/billboarddesign": {
+      "id": "GRF-ADV-005",
+      "domain_id": "06",
+      "synonyms": [
+        "/advertisingdesign"
+      ]
+    },
+    "/socialmediadesign": {
+      "id": "GRF-ADV-006",
+      "domain_id": "06",
+      "synonyms": [
+        "/instagramcontent"
+      ]
+    },
+    "/advertisingdesign": {
+      "id": "GRF-ADV-007",
+      "domain_id": "06",
+      "synonyms": [
+        "/commercialphoto"
+      ]
+    },
+    "/typography": {
+      "id": "GRF-TYP-001",
+      "domain_id": "06",
+      "synonyms": [
+        "/fontpairing"
+      ]
+    },
+    "/lettering": {
+      "id": "GRF-TYP-002",
+      "domain_id": "06",
+      "synonyms": [
+        "/calligraphy"
+      ]
+    },
+    "/calligraphy": {
+      "id": "GRF-TYP-003",
+      "domain_id": "06",
+      "synonyms": [
+        "/lettering"
+      ]
+    },
+    "/fontpairing": {
+      "id": "GRF-TYP-004",
+      "domain_id": "06",
+      "synonyms": [
+        "/brandtypography"
+      ]
+    },
+    "/displayfont": {
+      "id": "GRF-TYP-005",
+      "domain_id": "06",
+      "synonyms": [
+        "/typographicposter"
+      ]
+    },
+    "/kinetictype": {
+      "id": "GRF-TYP-006",
+      "domain_id": "06",
+      "synonyms": [
+        "/kinetictypography"
+      ]
+    },
+    "/typographicposter": {
+      "id": "GRF-TYP-007",
+      "domain_id": "06",
+      "synonyms": [
+        "/posterdesign",
+        "/bauhaus"
+      ]
+    },
+    "/editorialdesign": {
+      "id": "GRF-EDT-001",
+      "domain_id": "06",
+      "synonyms": [
+        "/magazinelayout"
+      ]
+    },
+    "/magazinelayout": {
+      "id": "GRF-EDT-002",
+      "domain_id": "06",
+      "synonyms": [
+        "/editorialdesign"
+      ]
+    },
+    "/bookcover": {
+      "id": "GRF-EDT-003",
+      "domain_id": "06",
+      "synonyms": [
+        "/booklayout"
+      ]
+    },
+    "/booklayout": {
+      "id": "GRF-EDT-004",
+      "domain_id": "06",
+      "synonyms": [
+        "/bookcover"
+      ]
+    },
+    "/infographic": {
+      "id": "GRF-EDT-005",
+      "domain_id": "06",
+      "synonyms": [
+        "/editorialdataviz"
+      ]
+    },
+    "/editorialdataviz": {
+      "id": "GRF-EDT-006",
+      "domain_id": "06",
+      "synonyms": [
+        "/datavisualization",
+        "/infographic"
+      ]
+    },
+    "/packagingdesign": {
+      "id": "GRF-PKG-001",
+      "domain_id": "06",
+      "synonyms": [
+        "/boxdesign"
+      ]
+    },
+    "/labeldesign": {
+      "id": "GRF-PKG-002",
+      "domain_id": "06",
+      "synonyms": [
+        "/bottlelabel"
+      ]
+    },
+    "/productmockup": {
+      "id": "GRF-PKG-003",
+      "domain_id": "06",
+      "synonyms": [
+        "/productphotography"
+      ]
+    },
+    "/bottlelabel": {
+      "id": "GRF-PKG-004",
+      "domain_id": "06",
+      "synonyms": [
+        "/labeldesign"
+      ]
+    },
+    "/boxdesign": {
+      "id": "GRF-PKG-005",
+      "domain_id": "06",
+      "synonyms": [
+        "/packagingdesign"
+      ]
+    },
+    "/3dpackaging": {
+      "id": "GRF-PKG-006",
+      "domain_id": "06",
+      "synonyms": [
+        "/productmockup"
+      ]
+    },
+    "/uidesign": {
+      "id": "UIX-INT-001",
+      "domain_id": "07",
+      "synonyms": [
+        "/uxdesign"
+      ]
+    },
+    "/uxdesign": {
+      "id": "UIX-INT-002",
+      "domain_id": "07",
+      "synonyms": [
+        "/uidesign",
+        "/userflow"
+      ]
+    },
+    "/dashboarddesign": {
+      "id": "UIX-INT-003",
+      "domain_id": "07",
+      "synonyms": [
+        "/dashboard"
+      ]
+    },
+    "/websitedesign": {
+      "id": "UIX-INT-004",
+      "domain_id": "07",
+      "synonyms": [
+        "/landingpage"
+      ]
+    },
+    "/mobileinterface": {
+      "id": "UIX-INT-005",
+      "domain_id": "07",
+      "synonyms": [
+        "/appinterface"
+      ]
+    },
+    "/appinterface": {
+      "id": "UIX-INT-006",
+      "domain_id": "07",
+      "synonyms": [
+        "/uidesign"
+      ]
+    },
+    "/adminpanel": {
+      "id": "UIX-INT-007",
+      "domain_id": "07",
+      "synonyms": [
+        "/dashboarddesign"
+      ]
+    },
+    "/designsystem": {
+      "id": "UIX-INT-008",
+      "domain_id": "07",
+      "synonyms": [
+        "/brandguidelines"
+      ]
+    },
+    "/userresearch": {
+      "id": "UIX-UXR-001",
+      "domain_id": "07",
+      "synonyms": [
+        "/customerpersona"
+      ]
+    },
+    "/userjourney": {
+      "id": "UIX-UXR-002",
+      "domain_id": "07",
+      "synonyms": [
+        "/userflow"
+      ]
+    },
+    "/userflow": {
+      "id": "UIX-UXR-003",
+      "domain_id": "07",
+      "synonyms": [
+        "/userjourney"
+      ]
+    },
+    "/wireframe": {
+      "id": "UIX-UXR-004",
+      "domain_id": "07",
+      "synonyms": [
+        "/prototyping"
+      ]
+    },
+    "/prototyping": {
+      "id": "UIX-UXR-005",
+      "domain_id": "07",
+      "synonyms": [
+        "/wireframe"
+      ]
+    },
+    "/usabilitytesting": {
+      "id": "UIX-UXR-006",
+      "domain_id": "07",
+      "synonyms": [
+        "/userresearch"
+      ]
+    },
+    "/accessibilityaudit": {
+      "id": "UIX-UXR-007",
+      "domain_id": "07",
+      "synonyms": [
+        "/webaccessibility"
+      ]
+    },
+    "/glassmorphism": {
+      "id": "UIX-UIS-001",
+      "domain_id": "07",
+      "synonyms": [
+        "/neumorphism"
+      ]
+    },
+    "/neumorphism": {
+      "id": "UIX-UIS-002",
+      "domain_id": "07",
+      "synonyms": [
+        "/skeuomorphism"
+      ]
+    },
+    "/skeuomorphism": {
+      "id": "UIX-UIS-003",
+      "domain_id": "07",
+      "synonyms": [
+        "/neumorphism"
+      ]
+    },
+    "/flatdesign": {
+      "id": "UIX-UIS-004",
+      "domain_id": "07",
+      "synonyms": [
+        "/minimalui"
+      ]
+    },
+    "/materialdesign": {
+      "id": "UIX-UIS-005",
+      "domain_id": "07",
+      "synonyms": [
+        "/designsystem"
+      ]
+    },
+    "/minimalui": {
+      "id": "UIX-UIS-006",
+      "domain_id": "07",
+      "synonyms": [
+        "/flatdesign"
+      ]
+    },
+    "/brutalistui": {
+      "id": "UIX-UIS-007",
+      "domain_id": "07",
+      "synonyms": [
+        "/minimalui"
+      ]
+    },
+    "/darkmode": {
+      "id": "UIX-UIS-008",
+      "domain_id": "07",
+      "synonyms": [
+        "/lightmode"
+      ]
+    },
+    "/lightmode": {
+      "id": "UIX-UIS-009",
+      "domain_id": "07",
+      "synonyms": [
+        "/darkmode"
+      ]
+    },
+    "/navigation": {
+      "id": "UIX-UIC-001",
+      "domain_id": "07",
+      "synonyms": [
+        "/sidebar"
+      ]
+    },
+    "/sidebar": {
+      "id": "UIX-UIC-002",
+      "domain_id": "07",
+      "synonyms": [
+        "/navigation"
+      ]
+    },
+    "/modal": {
+      "id": "UIX-UIC-003",
+      "domain_id": "07",
+      "synonyms": [
+        "/cards"
+      ]
+    },
+    "/cards": {
+      "id": "UIX-UIC-004",
+      "domain_id": "07",
+      "synonyms": [
+        "/responsivegrid"
+      ]
+    },
+    "/forms": {
+      "id": "UIX-UIC-005",
+      "domain_id": "07",
+      "synonyms": [
+        "/inputvalidation"
+      ]
+    },
+    "/datatables": {
+      "id": "UIX-UIC-006",
+      "domain_id": "07",
+      "synonyms": [
+        "/adminpanel"
+      ]
+    },
+    "/charts": {
+      "id": "UIX-UIC-007",
+      "domain_id": "07",
+      "synonyms": [
+        "/datavisualization"
+      ]
+    },
+    "/responsivegrid": {
+      "id": "UIX-UIC-008",
+      "domain_id": "07",
+      "synonyms": [
+        "/responsive"
+      ]
+    },
+    "/3dmodeling": {
+      "id": "3DS-MOD-001",
+      "domain_id": "08",
+      "synonyms": [
+        "/3drender"
+      ]
+    },
+    "/hardsurface": {
+      "id": "3DS-MOD-002",
+      "domain_id": "08",
+      "synonyms": [
+        "hardSurface",
+        "/cadmodeling"
+      ]
+    },
+    "/organicmodeling": {
+      "id": "3DS-MOD-003",
+      "domain_id": "08",
+      "synonyms": [
+        "/charactermodeling"
+      ]
+    },
+    "/charactermodeling": {
+      "id": "3DS-MOD-004",
+      "domain_id": "08",
+      "synonyms": [
+        "/characterart"
+      ]
+    },
+    "/environmentmodeling": {
+      "id": "3DS-MOD-005",
+      "domain_id": "08",
+      "synonyms": [
+        "/environmentart"
+      ]
+    },
+    "/proceduralmodeling": {
+      "id": "3DS-MOD-006",
+      "domain_id": "08",
+      "synonyms": [
+        "/parametricarchitecture"
+      ]
+    },
+    "/3drender": {
+      "id": "3DS-RND-001",
+      "domain_id": "08",
+      "synonyms": [
+        "/photorealisticrender"
+      ]
+    },
+    "/raytracing": {
+      "id": "3DS-RND-002",
+      "domain_id": "08",
+      "synonyms": [
+        "/pathtracing"
+      ]
+    },
+    "/pathtracing": {
+      "id": "3DS-RND-003",
+      "domain_id": "08",
+      "synonyms": [
+        "/raytracing"
+      ]
+    },
+    "/globalillumination": {
+      "id": "3DS-RND-004",
+      "domain_id": "08",
+      "synonyms": [
+        "/pathtracing"
+      ]
+    },
+    "/photorealisticrender": {
+      "id": "3DS-RND-005",
+      "domain_id": "08",
+      "synonyms": [
+        "/3drender",
+        "/photorealistic"
+      ]
+    },
+    "/clayrender": {
+      "id": "3DS-RND-006",
+      "domain_id": "08",
+      "synonyms": [
+        "/3dmodeling"
+      ]
+    },
+    "/pbr": {
+      "id": "3DS-TEX-001",
+      "domain_id": "08",
+      "synonyms": [
+        "/roughnessmap",
+        "/normalmap"
+      ]
+    },
+    "/uvmapping": {
+      "id": "3DS-TEX-002",
+      "domain_id": "08",
+      "synonyms": [
+        "/pbr"
+      ]
+    },
+    "/normalmap": {
+      "id": "3DS-TEX-003",
+      "domain_id": "08",
+      "synonyms": [
+        "/displacementmap"
+      ]
+    },
+    "/displacementmap": {
+      "id": "3DS-TEX-004",
+      "domain_id": "08",
+      "synonyms": [
+        "/normalmap"
+      ]
+    },
+    "/roughnessmap": {
+      "id": "3DS-TEX-005",
+      "domain_id": "08",
+      "synonyms": [
+        "/pbr"
+      ]
+    },
+    "/ambientocclusion": {
+      "id": "3DS-TEX-006",
+      "domain_id": "08",
+      "synonyms": [
+        "/clayrender"
+      ]
+    },
+    "/vrdesign": {
+      "id": "3DS-SPA-001",
+      "domain_id": "08",
+      "synonyms": [
+        "/xrdesign"
+      ]
+    },
+    "/arcontent": {
+      "id": "3DS-SPA-002",
+      "domain_id": "08",
+      "synonyms": [
+        "/xrdesign"
+      ]
+    },
+    "/xrdesign": {
+      "id": "3DS-SPA-003",
+      "domain_id": "08",
+      "synonyms": [
+        "/vrdesign",
+        "/spatialcomputing"
+      ]
+    },
+    "/spatialcomputing": {
+      "id": "3DS-SPA-004",
+      "domain_id": "08",
+      "synonyms": [
+        "/xrdesign"
+      ]
+    },
+    "/digitaltwin": {
+      "id": "3DS-SPA-005",
+      "domain_id": "08",
+      "synonyms": [
+        "/pointcloud"
+      ]
+    },
+    "/pointcloud": {
+      "id": "3DS-SPA-006",
+      "domain_id": "08",
+      "synonyms": [
+        "/digitaltwin"
+      ]
+    },
+    "/architecture": {
+      "id": "ARC-ARC-001",
+      "domain_id": "09",
+      "synonyms": [
+        "/architecturalrender"
+      ]
+    },
+    "/modernarchitecture": {
+      "id": "ARC-ARC-002",
+      "domain_id": "09",
+      "synonyms": [
+        "/minimalistinterior"
+      ]
+    },
+    "/classicalarchitecture": {
+      "id": "ARC-ARC-003",
+      "domain_id": "09",
+      "synonyms": [
+        "/architecture"
+      ]
+    },
+    "/brutalistarchitecture": {
+      "id": "ARC-ARC-004",
+      "domain_id": "09",
+      "synonyms": [
+        "/architecture"
+      ]
+    },
+    "/parametricarchitecture": {
+      "id": "ARC-ARC-005",
+      "domain_id": "09",
+      "synonyms": [
+        "/futuristicarchitecture"
+      ]
+    },
+    "/sustainablearchitecture": {
+      "id": "ARC-ARC-006",
+      "domain_id": "09",
+      "synonyms": [
+        "/solarpunk"
+      ]
+    },
+    "/futuristicarchitecture": {
+      "id": "ARC-ARC-007",
+      "domain_id": "09",
+      "synonyms": [
+        "/scifiarchitecture",
+        "/parametricarchitecture"
+      ]
+    },
+    "/interiordesign": {
+      "id": "ARC-INT-001",
+      "domain_id": "09",
+      "synonyms": [
+        "/interiorrender"
+      ]
+    },
+    "/minimalistinterior": {
+      "id": "ARC-INT-002",
+      "domain_id": "09",
+      "synonyms": [
+        "/japandi"
+      ]
+    },
+    "/scandinavianinterior": {
+      "id": "ARC-INT-003",
+      "domain_id": "09",
+      "synonyms": [
+        "/japandi"
+      ]
+    },
+    "/industrialinterior": {
+      "id": "ARC-INT-004",
+      "domain_id": "09",
+      "synonyms": [
+        "/concretetexture"
+      ]
+    },
+    "/luxuryinterior": {
+      "id": "ARC-INT-005",
+      "domain_id": "09",
+      "synonyms": [
+        "/interiordesign"
+      ]
+    },
+    "/bohointerior": {
+      "id": "ARC-INT-006",
+      "domain_id": "09",
+      "synonyms": [
+        "/interiordesign"
+      ]
+    },
+    "/japandi": {
+      "id": "ARC-INT-007",
+      "domain_id": "09",
+      "synonyms": [
+        "/scandinavianinterior",
+        "/minimalistinterior"
+      ]
+    },
+    "/floorplan": {
+      "id": "ARC-PLN-001",
+      "domain_id": "09",
+      "synonyms": [
+        "/spaceplanning"
+      ]
+    },
+    "/siteplan": {
+      "id": "ARC-PLN-002",
+      "domain_id": "09",
+      "synonyms": [
+        "/landscapeplanning"
+      ]
+    },
+    "/elevationdrawing": {
+      "id": "ARC-PLN-003",
+      "domain_id": "09",
+      "synonyms": [
+        "/sectiondrawing"
+      ]
+    },
+    "/sectiondrawing": {
+      "id": "ARC-PLN-004",
+      "domain_id": "09",
+      "synonyms": [
+        "/elevationdrawing"
+      ]
+    },
+    "/spaceplanning": {
+      "id": "ARC-PLN-005",
+      "domain_id": "09",
+      "synonyms": [
+        "/floorplan"
+      ]
+    },
+    "/landscapeplanning": {
+      "id": "ARC-PLN-006",
+      "domain_id": "09",
+      "synonyms": [
+        "/siteplan"
+      ]
+    },
+    "/architecturalrender": {
+      "id": "ARC-VIS-001",
+      "domain_id": "09",
+      "synonyms": [
+        "/exteriorrender"
+      ]
+    },
+    "/interiorrender": {
+      "id": "ARC-VIS-002",
+      "domain_id": "09",
+      "synonyms": [
+        "/interiordesign"
+      ]
+    },
+    "/exteriorrender": {
+      "id": "ARC-VIS-003",
+      "domain_id": "09",
+      "synonyms": [
+        "/architecturalrender"
+      ]
+    },
+    "/virtualstaging": {
+      "id": "ARC-VIS-004",
+      "domain_id": "09",
+      "synonyms": [
+        "/interiordesign"
+      ]
+    },
+    "/materialboard": {
+      "id": "ARC-VIS-005",
+      "domain_id": "09",
+      "synonyms": [
+        "/brandpalette"
+      ]
+    },
+    "/dataanalysis": {
+      "id": "DAT-ANA-001",
+      "domain_id": "10",
+      "synonyms": [
+        "/exploratoryanalysis"
+      ]
+    },
+    "/exploratoryanalysis": {
+      "id": "DAT-ANA-002",
+      "domain_id": "10",
+      "synonyms": [
+        "/dataanalysis"
+      ]
+    },
+    "/datacleaning": {
+      "id": "DAT-ANA-003",
+      "domain_id": "10",
+      "synonyms": [
+        "/datavalidation"
+      ]
+    },
+    "/datatransformation": {
+      "id": "DAT-ANA-004",
+      "domain_id": "10",
+      "synonyms": [
+        "/datacleaning"
+      ]
+    },
+    "/datavalidation": {
+      "id": "DAT-ANA-005",
+      "domain_id": "10",
+      "synonyms": [
+        "/datacleaning"
+      ]
+    },
+    "/statisticalanalysis": {
+      "id": "DAT-ANA-006",
+      "domain_id": "10",
+      "synonyms": [
+        "/abtesting"
+      ]
+    },
+    "/datavisualization": {
+      "id": "DAT-VIZ-001",
+      "domain_id": "10",
+      "synonyms": [
+        "/editorialdataviz"
+      ]
+    },
+    "/barchart": {
+      "id": "DAT-VIZ-002",
+      "domain_id": "10",
+      "synonyms": [
+        "/linechart"
+      ]
+    },
+    "/linechart": {
+      "id": "DAT-VIZ-003",
+      "domain_id": "10",
+      "synonyms": [
+        "/timeseries"
+      ]
+    },
+    "/piechart": {
+      "id": "DAT-VIZ-004",
+      "domain_id": "10",
+      "synonyms": [
+        "/barchart"
+      ]
+    },
+    "/scatterplot": {
+      "id": "DAT-VIZ-005",
+      "domain_id": "10",
+      "synonyms": [
+        "/statisticalanalysis"
+      ]
+    },
+    "/heatmap": {
+      "id": "DAT-VIZ-006",
+      "domain_id": "10",
+      "synonyms": [
+        "/datavisualization"
+      ]
+    },
+    "/dashboard": {
+      "id": "DAT-VIZ-007",
+      "domain_id": "10",
+      "synonyms": [
+        "/dashboarddesign"
+      ]
+    },
+    "/machinelearning": {
+      "id": "DAT-MLN-001",
+      "domain_id": "10",
+      "synonyms": [
+        "/modeltraining"
+      ]
+    },
+    "/classification": {
+      "id": "DAT-MLN-002",
+      "domain_id": "10",
+      "synonyms": [
+        "/knowledgeclassification"
+      ]
+    },
+    "/regression": {
+      "id": "DAT-MLN-003",
+      "domain_id": "10",
+      "synonyms": [
+        "/forecasting"
+      ]
+    },
+    "/clustering": {
+      "id": "DAT-MLN-004",
+      "domain_id": "10",
+      "synonyms": [
+        "/customersegmentation"
+      ]
+    },
+    "/featureengineering": {
+      "id": "DAT-MLN-005",
+      "domain_id": "10",
+      "synonyms": [
+        "/datatransformation"
+      ]
+    },
+    "/modeltraining": {
+      "id": "DAT-MLN-006",
+      "domain_id": "10",
+      "synonyms": [
+        "/modelvalidation"
+      ]
+    },
+    "/modelvalidation": {
+      "id": "DAT-MLN-007",
+      "domain_id": "10",
+      "synonyms": [
+        "/modeltraining"
+      ]
+    },
+    "/deeplearning": {
+      "id": "DAT-DPL-001",
+      "domain_id": "10",
+      "synonyms": [
+        "/neuralnetwork"
+      ]
+    },
+    "/neuralnetwork": {
+      "id": "DAT-DPL-002",
+      "domain_id": "10",
+      "synonyms": [
+        "/deeplearning"
+      ]
+    },
+    "/cnn": {
+      "id": "DAT-DPL-003",
+      "domain_id": "10",
+      "synonyms": [
+        "/deeplearning"
+      ]
+    },
+    "/transformer": {
+      "id": "DAT-DPL-004",
+      "domain_id": "10",
+      "synonyms": [
+        "/embeddings"
+      ]
+    },
+    "/embeddings": {
+      "id": "DAT-DPL-005",
+      "domain_id": "10",
+      "synonyms": [
+        "/knowledgebase"
+      ]
+    },
+    "/finetuning": {
+      "id": "DAT-DPL-006",
+      "domain_id": "10",
+      "synonyms": [
+        "/modeltraining"
+      ]
+    },
+    "/inference": {
+      "id": "DAT-DPL-007",
+      "domain_id": "10",
+      "synonyms": [
+        "/performanceoptimization"
+      ]
+    },
+    "/forecasting": {
+      "id": "DAT-PRD-001",
+      "domain_id": "10",
+      "synonyms": [
+        "/timeseries",
+        "/demandforecast"
+      ]
+    },
+    "/timeseries": {
+      "id": "DAT-PRD-002",
+      "domain_id": "10",
+      "synonyms": [
+        "/forecasting"
+      ]
+    },
+    "/anomalydetection": {
+      "id": "DAT-PRD-003",
+      "domain_id": "10",
+      "synonyms": [
+        "/monitoring"
+      ]
+    },
+    "/optimization": {
+      "id": "DAT-PRD-004",
+      "domain_id": "10",
+      "synonyms": [
+        "/logisticsoptimization"
+      ]
+    },
+    "/riskmodeling": {
+      "id": "DAT-PRD-005",
+      "domain_id": "10",
+      "synonyms": [
+        "/simulation"
+      ]
+    },
+    "/simulation": {
+      "id": "DAT-PRD-006",
+      "domain_id": "10",
+      "synonyms": [
+        "/riskmodeling"
+      ]
+    },
+    "/research": {
+      "id": "RES-RSH-001",
+      "domain_id": "11",
+      "synonyms": [
+        "/comparativeresearch"
+      ]
+    },
+    "/literaturereview": {
+      "id": "RES-RSH-002",
+      "domain_id": "11",
+      "synonyms": [
+        "/systematicreview"
+      ]
+    },
+    "/comparativeresearch": {
+      "id": "RES-RSH-003",
+      "domain_id": "11",
+      "synonyms": [
+        "/compare"
+      ]
+    },
+    "/systematicreview": {
+      "id": "RES-RSH-004",
+      "domain_id": "11",
+      "synonyms": [
+        "/literaturereview"
+      ]
+    },
+    "/sourceanalysis": {
+      "id": "RES-RSH-005",
+      "domain_id": "11",
+      "synonyms": [
+        "/sourceverification"
+      ]
+    },
+    "/evidencebased": {
+      "id": "RES-RSH-006",
+      "domain_id": "11",
+      "synonyms": [
+        "/factcheck"
+      ]
+    },
+    "/sourceverification": {
+      "id": "RES-RSH-007",
+      "domain_id": "11",
+      "synonyms": [
+        "/factcheck",
+        "/textverification"
+      ]
+    },
+    "/teach": {
+      "id": "RES-TCH-001",
+      "domain_id": "11",
+      "synonyms": [
+        "/explain"
+      ]
+    },
+    "/explain": {
+      "id": "RES-TCH-002",
+      "domain_id": "11",
+      "synonyms": [
+        "/teach"
+      ]
+    },
+    "/tutorial": {
+      "id": "RES-TCH-003",
+      "domain_id": "11",
+      "synonyms": [
+        "/lessonplan"
+      ]
+    },
+    "/lessonplan": {
+      "id": "RES-TCH-004",
+      "domain_id": "11",
+      "synonyms": [
+        "/lessonstructure"
+      ]
+    },
+    "/studyguide": {
+      "id": "RES-TCH-005",
+      "domain_id": "11",
+      "synonyms": [
+        "/flashcards"
+      ]
+    },
+    "/flashcards": {
+      "id": "RES-TCH-006",
+      "domain_id": "11",
+      "synonyms": [
+        "/spacedrepetition"
+      ]
+    },
+    "/quizgeneration": {
+      "id": "RES-TCH-007",
+      "domain_id": "11",
+      "synonyms": [
+        "/quiz",
+        "/knowledgecheck"
+      ]
+    },
+    "/knowledgecheck": {
+      "id": "RES-TCH-008",
+      "domain_id": "11",
+      "synonyms": [
+        "/quizgeneration"
+      ]
+    },
+    "/scientificexplanation": {
+      "id": "RES-SCN-001",
+      "domain_id": "11",
+      "synonyms": [
+        "/explain"
+      ]
+    },
+    "/physicsanalysis": {
+      "id": "RES-SCN-002",
+      "domain_id": "11",
+      "synonyms": [
+        "/physics"
+      ]
+    },
+    "/chemistryanalysis": {
+      "id": "RES-SCN-003",
+      "domain_id": "11",
+      "synonyms": [
+        "/chemicalsimulation"
+      ]
+    },
+    "/biologyanalysis": {
+      "id": "RES-SCN-004",
+      "domain_id": "11",
+      "synonyms": [
+        "/biologicalanalysis"
+      ]
+    },
+    "/astronomy": {
+      "id": "RES-SCN-005",
+      "domain_id": "11",
+      "synonyms": [
+        "/physicsanalysis"
+      ]
+    },
+    "/mathematicalproof": {
+      "id": "RES-SCN-006",
+      "domain_id": "11",
+      "synonyms": [
+        "/mathematicalmodeling"
+      ]
+    },
+    "/scientificmodeling": {
+      "id": "RES-SCN-007",
+      "domain_id": "11",
+      "synonyms": [
+        "/simulation"
+      ]
+    },
+    "/knowledgebase": {
+      "id": "RES-KNO-001",
+      "domain_id": "11",
+      "synonyms": [
+        "/taxonomy"
+      ]
+    },
+    "/knowledgegraph": {
+      "id": "RES-KNO-002",
+      "domain_id": "11",
+      "synonyms": [
+        "/conceptmap"
+      ]
+    },
+    "/mindmap": {
+      "id": "RES-KNO-003",
+      "domain_id": "11",
+      "synonyms": [
+        "/conceptmap"
+      ]
+    },
+    "/conceptmap": {
+      "id": "RES-KNO-004",
+      "domain_id": "11",
+      "synonyms": [
+        "/mindmap"
+      ]
+    },
+    "/taxonomy": {
+      "id": "RES-KNO-005",
+      "domain_id": "11",
+      "synonyms": [
+        "/knowledgeclassification"
+      ]
+    },
+    "/knowledgeclassification": {
+      "id": "RES-KNO-006",
+      "domain_id": "11",
+      "synonyms": [
+        "/classification",
+        "/taxonomy"
+      ]
+    },
+    "/structurednotes": {
+      "id": "RES-KNO-007",
+      "domain_id": "11",
+      "synonyms": [
+        "/outline"
+      ]
+    },
+    "/businessstrategy": {
+      "id": "BIZ-STR-001",
+      "domain_id": "12",
+      "synonyms": [
+        "/growthstrategy"
+      ]
+    },
+    "/businessplan": {
+      "id": "BIZ-STR-002",
+      "domain_id": "12",
+      "synonyms": [
+        "/proposalwriting"
+      ]
+    },
+    "/swotanalysis": {
+      "id": "BIZ-STR-003",
+      "domain_id": "12",
+      "synonyms": [
+        "/competitoranalysis"
+      ]
+    },
+    "/marketanalysis": {
+      "id": "BIZ-STR-004",
+      "domain_id": "12",
+      "synonyms": [
+        "/competitoranalysis"
+      ]
+    },
+    "/competitoranalysis": {
+      "id": "BIZ-STR-005",
+      "domain_id": "12",
+      "synonyms": [
+        "/swotanalysis"
+      ]
+    },
+    "/growthstrategy": {
+      "id": "BIZ-STR-006",
+      "domain_id": "12",
+      "synonyms": [
+        "/businessstrategy"
+      ]
+    },
+    "/businessmodel": {
+      "id": "BIZ-STR-007",
+      "domain_id": "12",
+      "synonyms": [
+        "/businessplan"
+      ]
+    },
+    "/projectmanagement": {
+      "id": "BIZ-MGT-001",
+      "domain_id": "12",
+      "synonyms": [
+        "/taskplanning"
+      ]
+    },
+    "/taskplanning": {
+      "id": "BIZ-MGT-002",
+      "domain_id": "12",
+      "synonyms": [
+        "/projectmanagement"
+      ]
+    },
+    "/workflow": {
+      "id": "BIZ-MGT-003",
+      "domain_id": "12",
+      "synonyms": [
+        "/processoptimization"
+      ]
+    },
+    "/processoptimization": {
+      "id": "BIZ-MGT-004",
+      "domain_id": "12",
+      "synonyms": [
+        "/workflow"
+      ]
+    },
+    "/risktreatment": {
+      "id": "BIZ-MGT-005",
+      "domain_id": "12",
+      "synonyms": [
+        "/riskmodeling"
+      ]
+    },
+    "/decisionmatrix": {
+      "id": "BIZ-MGT-006",
+      "domain_id": "12",
+      "synonyms": [
+        "/decisionassistant"
+      ]
+    },
+    "/okr": {
+      "id": "BIZ-MGT-007",
+      "domain_id": "12",
+      "synonyms": [
+        "/goalsetting"
+      ]
+    },
+    "/financialanalysis": {
+      "id": "BIZ-FIN-001",
+      "domain_id": "12",
+      "synonyms": [
+        "/profitability"
+      ]
+    },
+    "/budgetplanning": {
+      "id": "BIZ-FIN-002",
+      "domain_id": "12",
+      "synonyms": [
+        "/costanalysis"
+      ]
+    },
+    "/cashflow": {
+      "id": "BIZ-FIN-003",
+      "domain_id": "12",
+      "synonyms": [
+        "/financialforecast"
+      ]
+    },
+    "/costanalysis": {
+      "id": "BIZ-FIN-004",
+      "domain_id": "12",
+      "synonyms": [
+        "/budgetplanning"
+      ]
+    },
+    "/financialforecast": {
+      "id": "BIZ-FIN-005",
+      "domain_id": "12",
+      "synonyms": [
+        "/cashflow"
+      ]
+    },
+    "/profitability": {
+      "id": "BIZ-FIN-006",
+      "domain_id": "12",
+      "synonyms": [
+        "/financialanalysis"
+      ]
+    },
+    "/roi": {
+      "id": "BIZ-FIN-007",
+      "domain_id": "12",
+      "synonyms": [
+        "/costanalysis"
+      ]
+    },
+    "/recruitment": {
+      "id": "BIZ-HRM-001",
+      "domain_id": "12",
+      "synonyms": [
+        "/jobdescription"
+      ]
+    },
+    "/jobdescription": {
+      "id": "BIZ-HRM-002",
+      "domain_id": "12",
+      "synonyms": [
+        "/recruitment"
+      ]
+    },
+    "/candidateevaluation": {
+      "id": "BIZ-HRM-003",
+      "domain_id": "12",
+      "synonyms": [
+        "/interviewquestions"
+      ]
+    },
+    "/interviewquestions": {
+      "id": "BIZ-HRM-004",
+      "domain_id": "12",
+      "synonyms": [
+        "/candidateevaluation"
+      ]
+    },
+    "/onboarding": {
+      "id": "BIZ-HRM-005",
+      "domain_id": "12",
+      "synonyms": [
+        "/traininganalysis"
+      ]
+    },
+    "/performanceevaluation": {
+      "id": "BIZ-HRM-006",
+      "domain_id": "12",
+      "synonyms": [
+        "/okr"
+      ]
+    },
+    "/salesstrategy": {
+      "id": "BIZ-SLS-001",
+      "domain_id": "12",
+      "synonyms": [
+        "/salesfunnel"
+      ]
+    },
+    "/leadgeneration": {
+      "id": "BIZ-SLS-002",
+      "domain_id": "12",
+      "synonyms": [
+        "/customersegmentation"
+      ]
+    },
+    "/salesfunnel": {
+      "id": "BIZ-SLS-003",
+      "domain_id": "12",
+      "synonyms": [
+        "/conversionanalysis"
+      ]
+    },
+    "/customersegmentation": {
+      "id": "BIZ-SLS-004",
+      "domain_id": "12",
+      "synonyms": [
+        "/clustering"
+      ]
+    },
+    "/crmstrategy": {
+      "id": "BIZ-SLS-005",
+      "domain_id": "12",
+      "synonyms": [
+        "/workflow"
+      ]
+    },
+    "/salesforecast": {
+      "id": "BIZ-SLS-006",
+      "domain_id": "12",
+      "synonyms": [
+        "/forecasting"
+      ]
+    },
+    "/seo": {
+      "id": "MKT-SEO-001",
+      "domain_id": "13",
+      "synonyms": [
+        "/onpageseo"
+      ]
+    },
+    "/keywordresearch": {
+      "id": "MKT-SEO-002",
+      "domain_id": "13",
+      "synonyms": [
+        "/searchintent"
+      ]
+    },
+    "/searchintent": {
+      "id": "MKT-SEO-003",
+      "domain_id": "13",
+      "synonyms": [
+        "/keywordresearch"
+      ]
+    },
+    "/onpageseo": {
+      "id": "MKT-SEO-004",
+      "domain_id": "13",
+      "synonyms": [
+        "/metadescription"
+      ]
+    },
+    "/technicalseo": {
+      "id": "MKT-SEO-005",
+      "domain_id": "13",
+      "synonyms": [
+        "/seooptimization"
+      ]
+    },
+    "/internallinking": {
+      "id": "MKT-SEO-006",
+      "domain_id": "13",
+      "synonyms": [
+        "/onpageseo"
+      ]
+    },
+    "/metadescription": {
+      "id": "MKT-SEO-007",
+      "domain_id": "13",
+      "synonyms": [
+        "/headline"
+      ]
+    },
+    "/schemaorg": {
+      "id": "MKT-SEO-008",
+      "domain_id": "13",
+      "synonyms": [
+        "/technicalseo"
+      ]
+    },
+    "/contentaudit": {
+      "id": "MKT-SEO-009",
+      "domain_id": "13",
+      "synonyms": [
+        "/contentmarketing"
+      ]
+    },
+    "/digitalmarketing": {
+      "id": "MKT-DMK-001",
+      "domain_id": "13",
+      "synonyms": [
+        "/contentmarketing"
+      ]
+    },
+    "/contentmarketing": {
+      "id": "MKT-DMK-002",
+      "domain_id": "13",
+      "synonyms": [
+        "/contentcalendar"
+      ]
+    },
+    "/emailmarketing": {
+      "id": "MKT-DMK-003",
+      "domain_id": "13",
+      "synonyms": [
+        "/marketingemailcopy"
+      ]
+    },
+    "/socialmediamarketing": {
+      "id": "MKT-DMK-004",
+      "domain_id": "13",
+      "synonyms": [
+        "/socialmediapost"
+      ]
+    },
+    "/influencermarketing": {
+      "id": "MKT-DMK-005",
+      "domain_id": "13",
+      "synonyms": [
+        "/brandstrategy"
+      ]
+    },
+    "/affiliatemarketing": {
+      "id": "MKT-DMK-006",
+      "domain_id": "13",
+      "synonyms": [
+        "affiliate marketing",
+        "/growthstrategy"
+      ]
+    },
+    "/paidadvertising": {
+      "id": "MKT-DMK-007",
+      "domain_id": "13",
+      "synonyms": [
+        "/adcopy",
+        "/abtesting"
+      ]
+    },
+    "/socialmediapost": {
+      "id": "MKT-SOC-001",
+      "domain_id": "13",
+      "synonyms": [
+        "/socialmediadesign"
+      ]
+    },
+    "/instagramcontent": {
+      "id": "MKT-SOC-002",
+      "domain_id": "13",
+      "synonyms": [
+        "/socialmediadesign"
+      ]
+    },
+    "/facebookcontent": {
+      "id": "MKT-SOC-003",
+      "domain_id": "13",
+      "synonyms": [
+        "/socialmediapost"
+      ]
+    },
+    "/youtubecontent": {
+      "id": "MKT-SOC-004",
+      "domain_id": "13",
+      "synonyms": [
+        "/explaineranimation"
+      ]
+    },
+    "/tiktokcontent": {
+      "id": "MKT-SOC-005",
+      "domain_id": "13",
+      "synonyms": [
+        "/socialmediapost"
+      ]
+    },
+    "/linkedincontent": {
+      "id": "MKT-SOC-006",
+      "domain_id": "13",
+      "synonyms": [
+        "/storytelling"
+      ]
+    },
+    "/contentcalendar": {
+      "id": "MKT-SOC-007",
+      "domain_id": "13",
+      "synonyms": [
+        "/contentmarketing"
+      ]
+    },
+    "/hashtagresearch": {
+      "id": "MKT-SOC-008",
+      "domain_id": "13",
+      "synonyms": [
+        "/keywordresearch"
+      ]
+    },
+    "/audienceanalysis": {
+      "id": "MKT-AUD-001",
+      "domain_id": "13",
+      "synonyms": [
+        "/customerpersona"
+      ]
+    },
+    "/customerpersona": {
+      "id": "MKT-AUD-002",
+      "domain_id": "13",
+      "synonyms": [
+        "/userresearch"
+      ]
+    },
+    "/engagementanalysis": {
+      "id": "MKT-AUD-003",
+      "domain_id": "13",
+      "synonyms": [
+        "/conversionanalysis"
+      ]
+    },
+    "/sentimentanalysis": {
+      "id": "MKT-AUD-004",
+      "domain_id": "13",
+      "synonyms": [
+        "/reviewanalysis"
+      ]
+    },
+    "/conversionanalysis": {
+      "id": "MKT-AUD-005",
+      "domain_id": "13",
+      "synonyms": [
+        "/abtesting"
+      ]
+    },
+    "/abtesting": {
+      "id": "MKT-AUD-006",
+      "domain_id": "13",
+      "synonyms": [
+        "/statisticalanalysis"
+      ]
+    },
+    "/educationalcontent": {
+      "id": "EDU-DID-001",
+      "domain_id": "14",
+      "synonyms": [
+        "/teach"
+      ]
+    },
+    "/worksheets": {
+      "id": "EDU-DID-002",
+      "domain_id": "14",
+      "synonyms": [
+        "/exercises"
+      ]
+    },
+    "/exercises": {
+      "id": "EDU-DID-003",
+      "domain_id": "14",
+      "synonyms": [
+        "/worksheets"
+      ]
+    },
+    "/lessonstructure": {
+      "id": "EDU-DID-004",
+      "domain_id": "14",
+      "synonyms": [
+        "/lessonplan"
+      ]
+    },
+    "/learningobjectives": {
+      "id": "EDU-DID-005",
+      "domain_id": "14",
+      "synonyms": [
+        "/curriculumdesign"
+      ]
+    },
+    "/curriculumdesign": {
+      "id": "EDU-DID-006",
+      "domain_id": "14",
+      "synonyms": [
+        "/learningobjectives"
+      ]
+    },
+    "/multiplechoice": {
+      "id": "EDU-EVL-001",
+      "domain_id": "14",
+      "synonyms": [
+        "/quiz"
+      ]
+    },
+    "/truefalse": {
+      "id": "EDU-EVL-002",
+      "domain_id": "14",
+      "synonyms": [
+        "/multiplechoice"
+      ]
+    },
+    "/openquestions": {
+      "id": "EDU-EVL-003",
+      "domain_id": "14",
+      "synonyms": [
+        "/socraticmethod"
+      ]
+    },
+    "/quiz": {
+      "id": "EDU-EVL-004",
+      "domain_id": "14",
+      "synonyms": [
+        "/quizgeneration"
+      ]
+    },
+    "/examgenerator": {
+      "id": "EDU-EVL-005",
+      "domain_id": "14",
+      "synonyms": [
+        "/answerkey"
+      ]
+    },
+    "/answerkey": {
+      "id": "EDU-EVL-006",
+      "domain_id": "14",
+      "synonyms": [
+        "/gradingrubric"
+      ]
+    },
+    "/gradingrubric": {
+      "id": "EDU-EVL-007",
+      "domain_id": "14",
+      "synonyms": [
+        "/answerkey"
+      ]
+    },
+    "/activelearning": {
+      "id": "EDU-LRN-001",
+      "domain_id": "14",
+      "synonyms": [
+        "/projectbasedlearning"
+      ]
+    },
+    "/spacedrepetition": {
+      "id": "EDU-LRN-002",
+      "domain_id": "14",
+      "synonyms": [
+        "/flashcards"
+      ]
+    },
+    "/retrievalpractice": {
+      "id": "EDU-LRN-003",
+      "domain_id": "14",
+      "synonyms": [
+        "/knowledgecheck"
+      ]
+    },
+    "/socraticmethod": {
+      "id": "EDU-LRN-004",
+      "domain_id": "14",
+      "synonyms": [
+        "/teach"
+      ]
+    },
+    "/projectbasedlearning": {
+      "id": "EDU-LRN-005",
+      "domain_id": "14",
+      "synonyms": [
+        "/activelearning"
+      ]
+    },
+    "/gamification": {
+      "id": "EDU-LRN-006",
+      "domain_id": "14",
+      "synonyms": [
+        "/activelearning"
+      ]
+    },
+    "/beginnerlevel": {
+      "id": "EDU-ADP-001",
+      "domain_id": "14",
+      "synonyms": [
+        "/simplifylesson"
+      ]
+    },
+    "/intermediatelevel": {
+      "id": "EDU-ADP-002",
+      "domain_id": "14",
+      "synonyms": [
+        "/beginnerlevel"
+      ]
+    },
+    "/advancedlevel": {
+      "id": "EDU-ADP-003",
+      "domain_id": "14",
+      "synonyms": [
+        "/intermediatelevel"
+      ]
+    },
+    "/simplifylesson": {
+      "id": "EDU-ADP-004",
+      "domain_id": "14",
+      "synonyms": [
+        "/simplifytext"
+      ]
+    },
+    "/adaptlearning": {
+      "id": "EDU-ADP-005",
+      "domain_id": "14",
+      "synonyms": [
+        "/activelearning"
+      ]
+    },
+    "/multilinguallearning": {
+      "id": "EDU-ADP-006",
+      "domain_id": "14",
+      "synonyms": [
+        "/multilingual"
+      ]
+    },
+    "/automation": {
+      "id": "AGT-AUT-001",
+      "domain_id": "15",
+      "synonyms": [
+        "/workflowautomation",
+        "/devopsautomation"
+      ]
+    },
+    "/workflowautomation": {
+      "id": "AGT-AUT-002",
+      "domain_id": "15",
+      "synonyms": [
+        "/apiworkflow"
+      ]
+    },
+    "/taskautomation": {
+      "id": "AGT-AUT-003",
+      "domain_id": "15",
+      "synonyms": [
+        "/fileautomation"
+      ]
+    },
+    "/browserautomation": {
+      "id": "AGT-AUT-004",
+      "domain_id": "15",
+      "synonyms": [
+        "/integrationtest"
+      ]
+    },
+    "/fileautomation": {
+      "id": "AGT-AUT-005",
+      "domain_id": "15",
+      "synonyms": [
+        "/taskautomation"
+      ]
+    },
+    "/scheduledtasks": {
+      "id": "AGT-AUT-006",
+      "domain_id": "15",
+      "synonyms": [
+        "/eventtrigger"
+      ]
+    },
+    "/aiagent": {
+      "id": "AGT-AGN-001",
+      "domain_id": "15",
+      "synonyms": [
+        "/assistantagent"
+      ]
+    },
+    "/multiagent": {
+      "id": "AGT-AGN-002",
+      "domain_id": "15",
+      "synonyms": [
+        "/agentorchestration"
+      ]
+    },
+    "/researchagent": {
+      "id": "AGT-AGN-003",
+      "domain_id": "15",
+      "synonyms": [
+        "/research"
+      ]
+    },
+    "/codingagent": {
+      "id": "AGT-AGN-004",
+      "domain_id": "15",
+      "synonyms": [
+        "/debug"
+      ]
+    },
+    "/assistantagent": {
+      "id": "AGT-AGN-005",
+      "domain_id": "15",
+      "synonyms": [
+        "/personalassistant"
+      ]
+    },
+    "/planneragent": {
+      "id": "AGT-AGN-006",
+      "domain_id": "15",
+      "synonyms": [
+        "/agentorchestration"
+      ]
+    },
+    "/agentorchestration": {
+      "id": "AGT-AGN-007",
+      "domain_id": "15",
+      "synonyms": [
+        "/orchestration",
+        "/multiagent"
+      ]
+    },
+    "/toolcalling": {
+      "id": "AGT-INT-001",
+      "domain_id": "15",
+      "synonyms": [
+        "/apiworkflow"
+      ]
+    },
+    "/apiworkflow": {
+      "id": "AGT-INT-002",
+      "domain_id": "15",
+      "synonyms": [
+        "/apiintegration"
+      ]
+    },
+    "/webhook": {
+      "id": "AGT-INT-003",
+      "domain_id": "15",
+      "synonyms": [
+        "/eventtrigger"
+      ]
+    },
+    "/dataintegration": {
+      "id": "AGT-INT-004",
+      "domain_id": "15",
+      "synonyms": [
+        "/datatransformation"
+      ]
+    },
+    "/connector": {
+      "id": "AGT-INT-005",
+      "domain_id": "15",
+      "synonyms": [
+        "/apiintegration"
+      ]
+    },
+    "/eventtrigger": {
+      "id": "AGT-INT-006",
+      "domain_id": "15",
+      "synonyms": [
+        "/webhook",
+        "/scheduledtasks"
+      ]
+    },
+    "/agentmonitoring": {
+      "id": "AGT-MON-001",
+      "domain_id": "15",
+      "synonyms": [
+        "/monitoring"
+      ]
+    },
+    "/executiontrace": {
+      "id": "AGT-MON-002",
+      "domain_id": "15",
+      "synonyms": [
+        "/logging"
+      ]
+    },
+    "/errorhandling": {
+      "id": "AGT-MON-003",
+      "domain_id": "15",
+      "synonyms": [
+        "/workflowvalidation"
+      ]
+    },
+    "/humanapproval": {
+      "id": "AGT-MON-004",
+      "domain_id": "15",
+      "synonyms": [
+        "/humanoversight"
+      ]
+    },
+    "/workflowvalidation": {
+      "id": "AGT-MON-005",
+      "domain_id": "15",
+      "synonyms": [
+        "/outputvalidation"
+      ]
+    },
+    "/securityaudit": {
+      "id": "SEC-CYB-001",
+      "domain_id": "16",
+      "synonyms": [
+        "/securityreview"
+      ]
+    },
+    "/threatmodeling": {
+      "id": "SEC-CYB-002",
+      "domain_id": "16",
+      "synonyms": [
+        "/securityaudit"
+      ]
+    },
+    "/vulnerabilityassessment": {
+      "id": "SEC-CYB-003",
+      "domain_id": "16",
+      "synonyms": [
+        "/dependencyaudit"
+      ]
+    },
+    "/securecoding": {
+      "id": "SEC-CYB-004",
+      "domain_id": "16",
+      "synonyms": [
+        "/securityreview"
+      ]
+    },
+    "/penetrationtesting": {
+      "id": "SEC-CYB-005",
+      "domain_id": "16",
+      "synonyms": [
+        "/securityaudit"
+      ]
+    },
+    "/incidentresponse": {
+      "id": "SEC-CYB-006",
+      "domain_id": "16",
+      "synonyms": [
+        "/risktreatment"
+      ]
+    },
+    "/privacyreview": {
+      "id": "SEC-PRV-001",
+      "domain_id": "16",
+      "synonyms": [
+        "/gdprreview"
+      ]
+    },
+    "/dataminimization": {
+      "id": "SEC-PRV-002",
+      "domain_id": "16",
+      "synonyms": [
+        "/privacyreview"
+      ]
+    },
+    "/anonymization": {
+      "id": "SEC-PRV-003",
+      "domain_id": "16",
+      "synonyms": [
+        "/pseudonymization"
+      ]
+    },
+    "/pseudonymization": {
+      "id": "SEC-PRV-004",
+      "domain_id": "16",
+      "synonyms": [
+        "/anonymization"
+      ]
+    },
+    "/privacyimpactassessment": {
+      "id": "SEC-PRV-005",
+      "domain_id": "16",
+      "synonyms": [
+        "/gdprreview"
+      ]
+    },
+    "/inputvalidation": {
+      "id": "SEC-APS-001",
+      "domain_id": "16",
+      "synonyms": [
+        "/securecoding"
+      ]
+    },
+    "/authentication": {
+      "id": "SEC-APS-002",
+      "domain_id": "16",
+      "synonyms": [
+        "/authorization"
+      ]
+    },
+    "/authorization": {
+      "id": "SEC-APS-003",
+      "domain_id": "16",
+      "synonyms": [
+        "/authentication"
+      ]
+    },
+    "/encryption": {
+      "id": "SEC-APS-004",
+      "domain_id": "16",
+      "synonyms": [
+        "/securestorage"
+      ]
+    },
+    "/securestorage": {
+      "id": "SEC-APS-005",
+      "domain_id": "16",
+      "synonyms": [
+        "/encryption"
+      ]
+    },
+    "/dependencyaudit": {
+      "id": "SEC-APS-006",
+      "domain_id": "16",
+      "synonyms": [
+        "/vulnerabilityassessment"
+      ]
+    },
+    "/aisafety": {
+      "id": "SEC-AIS-001",
+      "domain_id": "16",
+      "synonyms": [
+        "/modelriskassessment"
+      ]
+    },
+    "/biasassessment": {
+      "id": "SEC-AIS-002",
+      "domain_id": "16",
+      "synonyms": [
+        "/aisafety"
+      ]
+    },
+    "/hallucinationcheck": {
+      "id": "SEC-AIS-003",
+      "domain_id": "16",
+      "synonyms": [
+        "/factcheck"
+      ]
+    },
+    "/outputvalidation": {
+      "id": "SEC-AIS-004",
+      "domain_id": "16",
+      "synonyms": [
+        "/workflowvalidation"
+      ]
+    },
+    "/promptinjectiondefense": {
+      "id": "SEC-AIS-005",
+      "domain_id": "16",
+      "synonyms": [
+        "/humanapproval"
+      ]
+    },
+    "/modelriskassessment": {
+      "id": "SEC-AIS-006",
+      "domain_id": "16",
+      "synonyms": [
+        "/riskclassification"
+      ]
+    },
+    "/dailyplanning": {
+      "id": "PRD-ORG-001",
+      "domain_id": "17",
+      "synonyms": [
+        "/timemanagement"
+      ]
+    },
+    "/weeklyplanning": {
+      "id": "PRD-ORG-002",
+      "domain_id": "17",
+      "synonyms": [
+        "/dailyplanning"
+      ]
+    },
+    "/goalsetting": {
+      "id": "PRD-ORG-003",
+      "domain_id": "17",
+      "synonyms": [
+        "/okr"
+      ]
+    },
+    "/taskprioritization": {
+      "id": "PRD-ORG-004",
+      "domain_id": "17",
+      "synonyms": [
+        "/prioritize"
+      ]
+    },
+    "/timemanagement": {
+      "id": "PRD-ORG-005",
+      "domain_id": "17",
+      "synonyms": [
+        "/dailyplanning"
+      ]
+    },
+    "/habittracking": {
+      "id": "PRD-ORG-006",
+      "domain_id": "17",
+      "synonyms": [
+        "/goalsetting"
+      ]
+    },
+    "/documentcreation": {
+      "id": "PRD-DCM-001",
+      "domain_id": "17",
+      "synonyms": [
+        "/professionalreport"
+      ]
+    },
+    "/documentformatting": {
+      "id": "PRD-DCM-002",
+      "domain_id": "17",
+      "synonyms": [
+        "/standardize"
+      ]
+    },
+    "/documentreview": {
+      "id": "PRD-DCM-003",
+      "domain_id": "17",
+      "synonyms": [
+        "/proofread"
+      ]
+    },
+    "/pdfsummary": {
+      "id": "PRD-DCM-004",
+      "domain_id": "17",
+      "synonyms": [
+        "/summarize"
+      ]
+    },
+    "/spreadsheetanalysis": {
+      "id": "PRD-DCM-005",
+      "domain_id": "17",
+      "synonyms": [
+        "/dataanalysis"
+      ]
+    },
+    "/presentationcreation": {
+      "id": "PRD-DCM-006",
+      "domain_id": "17",
+      "synonyms": [
+        "/presentation"
+      ]
+    },
+    "/messagewriting": {
+      "id": "PRD-MSG-001",
+      "domain_id": "17",
+      "synonyms": [
+        "/emailwriting"
+      ]
+    },
+    "/emailreply": {
+      "id": "PRD-MSG-002",
+      "domain_id": "17",
+      "synonyms": [
+        "/emailwriting"
+      ]
+    },
+    "/meetingpreparation": {
+      "id": "PRD-MSG-003",
+      "domain_id": "17",
+      "synonyms": [
+        "/meetingminutes"
+      ]
+    },
+    "/conversationsummary": {
+      "id": "PRD-MSG-004",
+      "domain_id": "17",
+      "synonyms": [
+        "/meetingminutes"
+      ]
+    },
+    "/negotiationpreparation": {
+      "id": "PRD-MSG-005",
+      "domain_id": "17",
+      "synonyms": [
+        "/decisionassistant"
+      ]
+    },
+    "/personalassistant": {
+      "id": "PRD-AST-001",
+      "domain_id": "17",
+      "synonyms": [
+        "/dailyplanning"
+      ]
+    },
+    "/decisionassistant": {
+      "id": "PRD-AST-002",
+      "domain_id": "17",
+      "synonyms": [
+        "/decisionmatrix"
+      ]
+    },
+    "/brainstorming": {
+      "id": "PRD-AST-003",
+      "domain_id": "17",
+      "synonyms": [
+        "/ideageneration"
+      ]
+    },
+    "/ideageneration": {
+      "id": "PRD-AST-004",
+      "domain_id": "17",
+      "synonyms": [
+        "/brainstorming"
+      ]
+    },
+    "/problemsolving": {
+      "id": "PRD-AST-005",
+      "domain_id": "17",
+      "synonyms": [
+        "/analyze"
+      ]
+    },
+    "/translation": {
+      "id": "TRN-TRN-001",
+      "domain_id": "18",
+      "synonyms": [
+        "/translate"
+      ]
+    },
+    "/literarytranslation": {
+      "id": "TRN-TRN-002",
+      "domain_id": "18",
+      "synonyms": [
+        "/translation"
+      ]
+    },
+    "/technicaltranslation": {
+      "id": "TRN-TRN-003",
+      "domain_id": "18",
+      "synonyms": [
+        "/technicalwriting"
+      ]
+    },
+    "/legaltranslation": {
+      "id": "TRN-TRN-004",
+      "domain_id": "18",
+      "synonyms": [
+        "/contractreview"
+      ]
+    },
+    "/medicaltranslation": {
+      "id": "TRN-TRN-005",
+      "domain_id": "18",
+      "synonyms": [
+        "/medicalterminology"
+      ]
+    },
+    "/subtitletranslation": {
+      "id": "TRN-TRN-006",
+      "domain_id": "18",
+      "synonyms": [
+        "/captionlocalization"
+      ]
+    },
+    "/grammar": {
+      "id": "TRN-LNG-001",
+      "domain_id": "18",
+      "synonyms": [
+        "/grammarcheck"
+      ]
+    },
+    "/spelling": {
+      "id": "TRN-LNG-002",
+      "domain_id": "18",
+      "synonyms": [
+        "/proofreading"
+      ]
+    },
+    "/punctuation": {
+      "id": "TRN-LNG-003",
+      "domain_id": "18",
+      "synonyms": [
+        "/grammar"
+      ]
+    },
+    "/stylecorrection": {
+      "id": "TRN-LNG-004",
+      "domain_id": "18",
+      "synonyms": [
+        "/rewrite"
+      ]
+    },
+    "/proofreading": {
+      "id": "TRN-LNG-005",
+      "domain_id": "18",
+      "synonyms": [
+        "/proofread"
+      ]
+    },
+    "/nativefluency": {
+      "id": "TRN-LNG-006",
+      "domain_id": "18",
+      "synonyms": [
+        "/stylecorrection"
+      ]
+    },
+    "/localization": {
+      "id": "TRN-LOC-001",
+      "domain_id": "18",
+      "synonyms": [
+        "/localize"
+      ]
+    },
+    "/regionaladaptation": {
+      "id": "TRN-LOC-002",
+      "domain_id": "18",
+      "synonyms": [
+        "/dialectadaptation"
+      ]
+    },
+    "/dialectadaptation": {
+      "id": "TRN-LOC-003",
+      "domain_id": "18",
+      "synonyms": [
+        "/regionaladaptation"
+      ]
+    },
+    "/culturaladaptation": {
+      "id": "TRN-LOC-004",
+      "domain_id": "18",
+      "synonyms": [
+        "/adaptculture"
+      ]
+    },
+    "/transcreation": {
+      "id": "TRN-LOC-005",
+      "domain_id": "18",
+      "synonyms": [
+        "/copywriting"
+      ]
+    },
+    "/languagelearning": {
+      "id": "TRN-LGL-001",
+      "domain_id": "18",
+      "synonyms": [
+        "/studyguide"
+      ]
+    },
+    "/vocabularybuilder": {
+      "id": "TRN-LGL-002",
+      "domain_id": "18",
+      "synonyms": [
+        "/flashcards"
+      ]
+    },
+    "/pronunciation": {
+      "id": "TRN-LGL-003",
+      "domain_id": "18",
+      "synonyms": [
+        "/languagelearning"
+      ]
+    },
+    "/conversationpractice": {
+      "id": "TRN-LGL-004",
+      "domain_id": "18",
+      "synonyms": [
+        "/languagelearning"
+      ]
+    },
+    "/grammarlesson": {
+      "id": "TRN-LGL-005",
+      "domain_id": "18",
+      "synonyms": [
+        "/teach"
+      ]
+    },
+    "/ecommercedesign": {
+      "id": "ECM-STR-001",
+      "domain_id": "19",
+      "synonyms": [
+        "/websitedesign"
+      ]
+    },
+    "/productlisting": {
+      "id": "ECM-STR-002",
+      "domain_id": "19",
+      "synonyms": [
+        "/productdescription"
+      ]
+    },
+    "/productcatalog": {
+      "id": "ECM-STR-003",
+      "domain_id": "19",
+      "synonyms": [
+        "/taxonomy"
+      ]
+    },
+    "/productdescription": {
+      "id": "ECM-STR-004",
+      "domain_id": "19",
+      "synonyms": [
+        "/productcopy"
+      ]
+    },
+    "/productcomparison": {
+      "id": "ECM-STR-005",
+      "domain_id": "19",
+      "synonyms": [
+        "/compare"
+      ]
+    },
+    "/shoppingassistant": {
+      "id": "ECM-STR-006",
+      "domain_id": "19",
+      "synonyms": [
+        "/productrecommendation"
+      ]
+    },
+    "/priceanalysis": {
+      "id": "ECM-PRC-001",
+      "domain_id": "19",
+      "synonyms": [
+        "/pricingstrategy"
+      ]
+    },
+    "/pricingstrategy": {
+      "id": "ECM-PRC-002",
+      "domain_id": "19",
+      "synonyms": [
+        "/priceanalysis"
+      ]
+    },
+    "/competitorpricing": {
+      "id": "ECM-PRC-003",
+      "domain_id": "19",
+      "synonyms": [
+        "/competitoranalysis"
+      ]
+    },
+    "/discountstrategy": {
+      "id": "ECM-PRC-004",
+      "domain_id": "19",
+      "synonyms": [
+        "/pricingstrategy"
+      ]
+    },
+    "/demandforecast": {
+      "id": "ECM-PRC-005",
+      "domain_id": "19",
+      "synonyms": [
+        "/forecasting",
+        "/stockforecast"
+      ]
+    },
+    "/productrecommendation": {
+      "id": "ECM-CXP-001",
+      "domain_id": "19",
+      "synonyms": [
+        "/shoppingassistant"
+      ]
+    },
+    "/customersupport": {
+      "id": "ECM-CXP-002",
+      "domain_id": "19",
+      "synonyms": [
+        "/emailreply"
+      ]
+    },
+    "/shoppingguide": {
+      "id": "ECM-CXP-003",
+      "domain_id": "19",
+      "synonyms": [
+        "/productcomparison"
+      ]
+    },
+    "/reviewanalysis": {
+      "id": "ECM-CXP-004",
+      "domain_id": "19",
+      "synonyms": [
+        "/sentimentanalysis"
+      ]
+    },
+    "/returnpolicy": {
+      "id": "ECM-CXP-005",
+      "domain_id": "19",
+      "synonyms": [
+        "/policyreview"
+      ]
+    },
+    "/inventorymanagement": {
+      "id": "ECM-OPS-001",
+      "domain_id": "19",
+      "synonyms": [
+        "/stockforecast"
+      ]
+    },
+    "/stockforecast": {
+      "id": "ECM-OPS-002",
+      "domain_id": "19",
+      "synonyms": [
+        "/demandforecast"
+      ]
+    },
+    "/orderprocessing": {
+      "id": "ECM-OPS-003",
+      "domain_id": "19",
+      "synonyms": [
+        "/workflow"
+      ]
+    },
+    "/supplieranalysis": {
+      "id": "ECM-OPS-004",
+      "domain_id": "19",
+      "synonyms": [
+        "/decisionmatrix"
+      ]
+    },
+    "/logisticsoptimization": {
+      "id": "ECM-OPS-005",
+      "domain_id": "19",
+      "synonyms": [
+        "/optimization"
+      ]
+    },
+    "/legalresearch": {
+      "id": "LEG-DOC-001",
+      "domain_id": "20",
+      "synonyms": [
+        "/regulatoryanalysis"
+      ]
+    },
+    "/contractreview": {
+      "id": "LEG-DOC-002",
+      "domain_id": "20",
+      "synonyms": [
+        "/clauseanalysis"
+      ]
+    },
+    "/contractsummary": {
+      "id": "LEG-DOC-003",
+      "domain_id": "20",
+      "synonyms": [
+        "/contractreview"
+      ]
+    },
+    "/clauseanalysis": {
+      "id": "LEG-DOC-004",
+      "domain_id": "20",
+      "synonyms": [
+        "/contractreview"
+      ]
+    },
+    "/legaldocumentdraft": {
+      "id": "LEG-DOC-005",
+      "domain_id": "20",
+      "synonyms": [
+        "/policydocument"
+      ]
+    },
+    "/compliancecheck": {
+      "id": "LEG-CMP-001",
+      "domain_id": "20",
+      "synonyms": [
+        "/auditpreparation"
+      ]
+    },
+    "/gdprreview": {
+      "id": "LEG-CMP-002",
+      "domain_id": "20",
+      "synonyms": [
+        "/privacyreview"
+      ]
+    },
+    "/policyreview": {
+      "id": "LEG-CMP-003",
+      "domain_id": "20",
+      "synonyms": [
+        "/policydocument"
+      ]
+    },
+    "/regulatoryanalysis": {
+      "id": "LEG-CMP-004",
+      "domain_id": "20",
+      "synonyms": [
+        "/aigovernance"
+      ]
+    },
+    "/auditpreparation": {
+      "id": "LEG-CMP-005",
+      "domain_id": "20",
+      "synonyms": [
+        "/compliancecheck"
+      ]
+    },
+    "/aigovernance": {
+      "id": "LEG-GOV-001",
+      "domain_id": "20",
+      "synonyms": [
+        "/policydocument"
+      ]
+    },
+    "/modeldocumentation": {
+      "id": "LEG-GOV-002",
+      "domain_id": "20",
+      "synonyms": [
+        "/documentation"
+      ]
+    },
+    "/aiaudit": {
+      "id": "LEG-GOV-003",
+      "domain_id": "20",
+      "synonyms": [
+        "/aisafety"
+      ]
+    },
+    "/riskclassification": {
+      "id": "LEG-GOV-004",
+      "domain_id": "20",
+      "synonyms": [
+        "/modelriskassessment"
+      ]
+    },
+    "/humanoversight": {
+      "id": "LEG-GOV-005",
+      "domain_id": "20",
+      "synonyms": [
+        "/humanapproval"
+      ]
+    },
+    "/physics": {
+      "id": "SCI-PHY-001",
+      "domain_id": "21",
+      "synonyms": [
+        "/physicsanalysis"
+      ]
+    },
+    "/quantumphysics": {
+      "id": "SCI-PHY-002",
+      "domain_id": "21",
+      "synonyms": [
+        "/physics"
+      ]
+    },
+    "/classicalmechanics": {
+      "id": "SCI-PHY-003",
+      "domain_id": "21",
+      "synonyms": [
+        "/mechanicalengineering"
+      ]
+    },
+    "/thermodynamics": {
+      "id": "SCI-PHY-004",
+      "domain_id": "21",
+      "synonyms": [
+        "/energyoptimization"
+      ]
+    },
+    "/electromagnetism": {
+      "id": "SCI-PHY-005",
+      "domain_id": "21",
+      "synonyms": [
+        "/electricalengineering"
+      ]
+    },
+    "/mathematicalmodeling": {
+      "id": "SCI-PHY-006",
+      "domain_id": "21",
+      "synonyms": [
+        "/scientificmodeling"
+      ]
+    },
+    "/numericalanalysis": {
+      "id": "SCI-PHY-007",
+      "domain_id": "21",
+      "synonyms": [
+        "/mathematicalmodeling"
+      ]
+    },
+    "/molecularmodeling": {
+      "id": "SCI-BIO-001",
+      "domain_id": "21",
+      "synonyms": [
+        "/chemicalsimulation"
+      ]
+    },
+    "/chemicalsimulation": {
+      "id": "SCI-BIO-002",
+      "domain_id": "21",
+      "synonyms": [
+        "/chemistryanalysis"
+      ]
+    },
+    "/biologicalanalysis": {
+      "id": "SCI-BIO-003",
+      "domain_id": "21",
+      "synonyms": [
+        "/biologyanalysis"
+      ]
+    },
+    "/genomicsresearch": {
+      "id": "SCI-BIO-004",
+      "domain_id": "21",
+      "synonyms": [
+        "/bioinformatics"
+      ]
+    },
+    "/bioinformatics": {
+      "id": "SCI-BIO-005",
+      "domain_id": "21",
+      "synonyms": [
+        "/genomicsresearch"
+      ]
+    },
+    "/mechanicalengineering": {
+      "id": "SCI-ENG-001",
+      "domain_id": "21",
+      "synonyms": [
+        "/finiteelementanalysis"
+      ]
+    },
+    "/electricalengineering": {
+      "id": "SCI-ENG-002",
+      "domain_id": "21",
+      "synonyms": [
+        "/electronicsdesign"
+      ]
+    },
+    "/civilengineering": {
+      "id": "SCI-ENG-003",
+      "domain_id": "21",
+      "synonyms": [
+        "/architecture"
+      ]
+    },
+    "/electronicsdesign": {
+      "id": "SCI-ENG-004",
+      "domain_id": "21",
+      "synonyms": [
+        "/electricalengineering"
+      ]
+    },
+    "/cadmodeling": {
+      "id": "SCI-ENG-005",
+      "domain_id": "21",
+      "synonyms": [
+        "/hardsurface"
+      ]
+    },
+    "/finiteelementanalysis": {
+      "id": "SCI-ENG-006",
+      "domain_id": "21",
+      "synonyms": [
+        "/mechanicalengineering"
+      ]
+    },
+    "/industrialautomation": {
+      "id": "SCI-IND-001",
+      "domain_id": "21",
+      "synonyms": [
+        "/robotics"
+      ]
+    },
+    "/predictivemaintenance": {
+      "id": "SCI-IND-002",
+      "domain_id": "21",
+      "synonyms": [
+        "/anomalydetection"
+      ]
+    },
+    "/qualitycontrol": {
+      "id": "SCI-IND-003",
+      "domain_id": "21",
+      "synonyms": [
+        "/processoptimization"
+      ]
+    },
+    "/processsimulation": {
+      "id": "SCI-IND-004",
+      "domain_id": "21",
+      "synonyms": [
+        "/simulation"
+      ]
+    },
+    "/robotics": {
+      "id": "SCI-IND-005",
+      "domain_id": "21",
+      "synonyms": [
+        "/industrialautomation"
+      ]
+    },
+    "/manufacturingoptimization": {
+      "id": "SCI-IND-006",
+      "domain_id": "21",
+      "synonyms": [
+        "/processoptimization"
+      ]
+    },
+    "/workoutplanning": {
+      "id": "HLT-FIT-001",
+      "domain_id": "22",
+      "synonyms": [
+        "/fitnessprogram"
+      ]
+    },
+    "/fitnessprogram": {
+      "id": "HLT-FIT-002",
+      "domain_id": "22",
+      "synonyms": [
+        "/workoutplanning"
+      ]
+    },
+    "/exerciseguide": {
+      "id": "HLT-FIT-003",
+      "domain_id": "22",
+      "synonyms": [
+        "/workoutplanning"
+      ]
+    },
+    "/traininganalysis": {
+      "id": "HLT-FIT-004",
+      "domain_id": "22",
+      "synonyms": [
+        "/fitnessprogress"
+      ]
+    },
+    "/fitnessprogress": {
+      "id": "HLT-FIT-005",
+      "domain_id": "22",
+      "synonyms": [
+        "/habittracking"
+      ]
+    },
+    "/mealplanning": {
+      "id": "HLT-NUT-001",
+      "domain_id": "22",
+      "synonyms": [
+        "/groceryplanning"
+      ]
+    },
+    "/nutritionanalysis": {
+      "id": "HLT-NUT-002",
+      "domain_id": "22",
+      "synonyms": [
+        "/calorieestimation"
+      ]
+    },
+    "/recipegeneration": {
+      "id": "HLT-NUT-003",
+      "domain_id": "22",
+      "synonyms": [
+        "/mealplanning"
+      ]
+    },
+    "/calorieestimation": {
+      "id": "HLT-NUT-004",
+      "domain_id": "22",
+      "synonyms": [
+        "/nutritionanalysis"
+      ]
+    },
+    "/groceryplanning": {
+      "id": "HLT-NUT-005",
+      "domain_id": "22",
+      "synonyms": [
+        "/mealplanning"
+      ]
+    },
+    "/wellnessplanning": {
+      "id": "HLT-WLN-001",
+      "domain_id": "22",
+      "synonyms": [
+        "/habittracking"
+      ]
+    },
+    "/sleepeducation": {
+      "id": "HLT-WLN-002",
+      "domain_id": "22",
+      "synonyms": [
+        "/wellnessplanning"
+      ]
+    },
+    "/mindfulness": {
+      "id": "HLT-WLN-003",
+      "domain_id": "22",
+      "synonyms": [
+        "/relaxation"
+      ]
+    },
+    "/relaxation": {
+      "id": "HLT-WLN-004",
+      "domain_id": "22",
+      "synonyms": [
+        "/mindfulness"
+      ]
+    },
+    "/stressmanagement": {
+      "id": "HLT-WLN-005",
+      "domain_id": "22",
+      "synonyms": [
+        "/wellnessplanning"
+      ]
+    },
+    "/medicaleducation": {
+      "id": "HLT-MED-001",
+      "domain_id": "22",
+      "synonyms": [
+        "/healthliteracy"
+      ]
+    },
+    "/medicalterminology": {
+      "id": "HLT-MED-002",
+      "domain_id": "22",
+      "synonyms": [
+        "/medicaleducation"
+      ]
+    },
+    "/healthliteracy": {
+      "id": "HLT-MED-003",
+      "domain_id": "22",
+      "synonyms": [
+        "/medicaleducation"
+      ]
+    },
+    "/medicaldocumentsummary": {
+      "id": "HLT-MED-004",
+      "domain_id": "22",
+      "synonyms": [
+        "/summarize"
+      ]
+    },
+    "/gamedevelopment": {
+      "id": "GAM-GDV-001",
+      "domain_id": "23",
+      "synonyms": [
+        "/gameconcept"
+      ]
+    },
+    "/gameconcept": {
+      "id": "GAM-GDV-002",
+      "domain_id": "23",
+      "synonyms": [
+        "/gamedevelopment"
+      ]
+    },
+    "/gameleveldesign": {
+      "id": "GAM-GDV-003",
+      "domain_id": "23",
+      "synonyms": [
+        "/environmentdesign"
+      ]
+    },
+    "/gamebalancing": {
+      "id": "GAM-GDV-004",
+      "domain_id": "23",
+      "synonyms": [
+        "/gamemechanics"
+      ]
+    },
+    "/gamemechanics": {
+      "id": "GAM-GDV-005",
+      "domain_id": "23",
+      "synonyms": [
+        "/gamebalancing"
+      ]
+    },
+    "/questdesign": {
+      "id": "GAM-GDV-006",
+      "domain_id": "23",
+      "synonyms": [
+        "/questgenerator"
+      ]
+    },
+    "/gamecharacter": {
+      "id": "GAM-GCH-001",
+      "domain_id": "23",
+      "synonyms": [
+        "/characterart"
+      ]
+    },
+    "/npcdialogue": {
+      "id": "GAM-GCH-002",
+      "domain_id": "23",
+      "synonyms": [
+        "/dialoguewriting"
+      ]
+    },
+    "/gameworldbuilding": {
+      "id": "GAM-GCH-003",
+      "domain_id": "23",
+      "synonyms": [
+        "/worldbuilding"
+      ]
+    },
+    "/environmentdesign": {
+      "id": "GAM-GCH-004",
+      "domain_id": "23",
+      "synonyms": [
+        "/environmentart"
+      ]
+    },
+    "/creaturedesign": {
+      "id": "GAM-GCH-005",
+      "domain_id": "23",
+      "synonyms": [
+        "/fantasyart"
+      ]
+    },
+    "/gamesprite": {
+      "id": "GAM-GAS-001",
+      "domain_id": "23",
+      "synonyms": [
+        "/pixelart"
+      ]
+    },
+    "/gameicon": {
+      "id": "GAM-GAS-002",
+      "domain_id": "23",
+      "synonyms": [
+        "/gameasset"
+      ]
+    },
+    "/gameinterface": {
+      "id": "GAM-GAS-003",
+      "domain_id": "23",
+      "synonyms": [
+        "/uidesign"
+      ]
+    },
+    "/gameasset": {
+      "id": "GAM-GAS-004",
+      "domain_id": "23",
+      "synonyms": [
+        "/gameart"
+      ]
+    },
+    "/gametexture": {
+      "id": "GAM-GAS-005",
+      "domain_id": "23",
+      "synonyms": [
+        "/pbr"
+      ]
+    },
+    "/branchingstory": {
+      "id": "GAM-GNR-001",
+      "domain_id": "23",
+      "synonyms": [
+        "/interactivefiction"
+      ]
+    },
+    "/interactivefiction": {
+      "id": "GAM-GNR-002",
+      "domain_id": "23",
+      "synonyms": [
+        "/branchingstory"
+      ]
+    },
+    "/dialoguesystem": {
+      "id": "GAM-GNR-003",
+      "domain_id": "23",
+      "synonyms": [
+        "/npcdialogue"
+      ]
+    },
+    "/gamestory": {
+      "id": "GAM-GNR-004",
+      "domain_id": "23",
+      "synonyms": [
+        "/novelwriting"
+      ]
+    },
+    "/questgenerator": {
+      "id": "GAM-GNR-005",
+      "domain_id": "23",
+      "synonyms": [
+        "/questdesign"
+      ]
+    },
+    "/fashiondesign": {
+      "id": "FSH-FSH-001",
+      "domain_id": "24",
+      "synonyms": [
+        "/outfitdesign"
+      ]
+    },
+    "/outfitdesign": {
+      "id": "FSH-FSH-002",
+      "domain_id": "24",
+      "synonyms": [
+        "/personalstyle"
+      ]
+    },
+    "/fashioneditorial": {
+      "id": "FSH-FSH-003",
+      "domain_id": "24",
+      "synonyms": [
+        "/editorialphotography"
+      ]
+    },
+    "/fashionillustration": {
+      "id": "FSH-FSH-004",
+      "domain_id": "24",
+      "synonyms": [
+        "/editorialillustration"
+      ]
+    },
+    "/textiledesign": {
+      "id": "FSH-FSH-005",
+      "domain_id": "24",
+      "synonyms": [
+        "/fabrictexture"
+      ]
+    },
+    "/fashiontrendanalysis": {
+      "id": "FSH-FSH-006",
+      "domain_id": "24",
+      "synonyms": [
+        "/marketanalysis"
+      ]
+    },
+    "/makeupdesign": {
+      "id": "FSH-BTY-001",
+      "domain_id": "24",
+      "synonyms": [
+        "/beautyeditorial"
+      ]
+    },
+    "/hairstyledesign": {
+      "id": "FSH-BTY-002",
+      "domain_id": "24",
+      "synonyms": [
+        "/portrait"
+      ]
+    },
+    "/beautyeditorial": {
+      "id": "FSH-BTY-003",
+      "domain_id": "24",
+      "synonyms": [
+        "/beautyportrait"
+      ]
+    },
+    "/skincareeducation": {
+      "id": "FSH-BTY-004",
+      "domain_id": "24",
+      "synonyms": [
+        "/healthliteracy"
+      ]
+    },
+    "/lifestylephotography": {
+      "id": "FSH-LIF-001",
+      "domain_id": "24",
+      "synonyms": [
+        "/realisticphoto"
+      ]
+    },
+    "/interiorlifestyle": {
+      "id": "FSH-LIF-002",
+      "domain_id": "24",
+      "synonyms": [
+        "/interiordesign"
+      ]
+    },
+    "/travelstyle": {
+      "id": "FSH-LIF-003",
+      "domain_id": "24",
+      "synonyms": [
+        "/outfitdesign"
+      ]
+    },
+    "/personalstyle": {
+      "id": "FSH-LIF-004",
+      "domain_id": "24",
+      "synonyms": [
+        "/outfitdesign"
+      ]
+    },
+    "/travelplanning": {
+      "id": "TRV-TRV-001",
+      "domain_id": "25",
+      "synonyms": [
+        "/itinerary"
+      ]
+    },
+    "/itinerary": {
+      "id": "TRV-TRV-002",
+      "domain_id": "25",
+      "synonyms": [
+        "/travelplanning"
+      ]
+    },
+    "/destinationguide": {
+      "id": "TRV-TRV-003",
+      "domain_id": "25",
+      "synonyms": [
+        "/travelrecommendation"
+      ]
+    },
+    "/travelbudget": {
+      "id": "TRV-TRV-004",
+      "domain_id": "25",
+      "synonyms": [
+        "/budgetplanning"
+      ]
+    },
+    "/travelrecommendation": {
+      "id": "TRV-TRV-005",
+      "domain_id": "25",
+      "synonyms": [
+        "/destinationguide"
+      ]
+    },
+    "/geographicalanalysis": {
+      "id": "TRV-GEO-001",
+      "domain_id": "25",
+      "synonyms": [
+        "/geospatialanalysis"
+      ]
+    },
+    "/cartography": {
+      "id": "TRV-GEO-002",
+      "domain_id": "25",
+      "synonyms": [
+        "/mapdesign"
+      ]
+    },
+    "/mapdesign": {
+      "id": "TRV-GEO-003",
+      "domain_id": "25",
+      "synonyms": [
+        "/cartography"
+      ]
+    },
+    "/terrainvisualization": {
+      "id": "TRV-GEO-004",
+      "domain_id": "25",
+      "synonyms": [
+        "/mapdesign"
+      ]
+    },
+    "/geospatialanalysis": {
+      "id": "TRV-GEO-005",
+      "domain_id": "25",
+      "synonyms": [
+        "/geographicalanalysis"
+      ]
+    },
+    "/historicalresearch": {
+      "id": "TRV-CLT-001",
+      "domain_id": "25",
+      "synonyms": [
+        "/historicaltimeline"
+      ]
+    },
+    "/culturalanalysis": {
+      "id": "TRV-CLT-002",
+      "domain_id": "25",
+      "synonyms": [
+        "/culturaladaptation"
+      ]
+    },
+    "/historicaltimeline": {
+      "id": "TRV-CLT-003",
+      "domain_id": "25",
+      "synonyms": [
+        "/historicalresearch"
+      ]
+    },
+    "/heritagepreservation": {
+      "id": "TRV-CLT-004",
+      "domain_id": "25",
+      "synonyms": [
+        "/museumexhibition"
+      ]
+    },
+    "/museumexhibition": {
+      "id": "TRV-CLT-005",
+      "domain_id": "25",
+      "synonyms": [
+        "/heritagepreservation"
+      ]
+    },
+    "/agriculturalplanning": {
+      "id": "AGR-AGR-001",
+      "domain_id": "26",
+      "synonyms": [
+        "/irrigationplanning"
+      ]
+    },
+    "/cropmonitoring": {
+      "id": "AGR-AGR-002",
+      "domain_id": "26",
+      "synonyms": [
+        "/geospatialanalysis"
+      ]
+    },
+    "/soilanalysis": {
+      "id": "AGR-AGR-003",
+      "domain_id": "26",
+      "synonyms": [
+        "/agriculturalplanning"
+      ]
+    },
+    "/irrigationplanning": {
+      "id": "AGR-AGR-004",
+      "domain_id": "26",
+      "synonyms": [
+        "/agriculturalplanning"
+      ]
+    },
+    "/yieldforecast": {
+      "id": "AGR-AGR-005",
+      "domain_id": "26",
+      "synonyms": [
+        "/forecasting"
+      ]
+    },
+    "/environmentalmonitoring": {
+      "id": "AGR-ENV-001",
+      "domain_id": "26",
+      "synonyms": [
+        "/anomalydetection"
+      ]
+    },
+    "/climateanalysis": {
+      "id": "AGR-ENV-002",
+      "domain_id": "26",
+      "synonyms": [
+        "/timeseries"
+      ]
+    },
+    "/biodiversity": {
+      "id": "AGR-ENV-003",
+      "domain_id": "26",
+      "synonyms": [
+        "/ecosystemmodeling"
+      ]
+    },
+    "/ecosystemmodeling": {
+      "id": "AGR-ENV-004",
+      "domain_id": "26",
+      "synonyms": [
+        "/biodiversity"
+      ]
+    },
+    "/sustainabilityassessment": {
+      "id": "AGR-ENV-005",
+      "domain_id": "26",
+      "synonyms": [
+        "/energyoptimization"
+      ]
+    },
+    "/energyoptimization": {
+      "id": "AGR-ENR-001",
+      "domain_id": "26",
+      "synonyms": [
+        "/sustainabilityassessment"
+      ]
+    },
+    "/solarenergy": {
+      "id": "AGR-ENR-002",
+      "domain_id": "26",
+      "synonyms": [
+        "/energyoptimization"
+      ]
+    },
+    "/windenergy": {
+      "id": "AGR-ENR-003",
+      "domain_id": "26",
+      "synonyms": [
+        "/solarenergy"
+      ]
+    },
+    "/energyforecasting": {
+      "id": "AGR-ENR-004",
+      "domain_id": "26",
+      "synonyms": [
+        "/timeseries"
+      ]
+    },
+    "/smartgrid": {
+      "id": "AGR-ENR-005",
+      "domain_id": "26",
+      "synonyms": [
+        "/energyoptimization"
+      ]
+    },
+    "/presentation": {
+      "id": "DOC-PRS-001",
+      "domain_id": "27",
+      "synonyms": [
+        "/presentationcreation"
+      ]
+    },
+    "/pitchdeck": {
+      "id": "DOC-PRS-002",
+      "domain_id": "27",
+      "synonyms": [
+        "/businessplan"
+      ]
+    },
+    "/businesspresentation": {
+      "id": "DOC-PRS-003",
+      "domain_id": "27",
+      "synonyms": [
+        "/reportwriting"
+      ]
+    },
+    "/educationalpresentation": {
+      "id": "DOC-PRS-004",
+      "domain_id": "27",
+      "synonyms": [
+        "/lessonplan"
+      ]
+    },
+    "/slidedesign": {
+      "id": "DOC-PRS-005",
+      "domain_id": "27",
+      "synonyms": [
+        "/presentation"
+      ]
+    },
+    "/speakernotes": {
+      "id": "DOC-PRS-006",
+      "domain_id": "27",
+      "synonyms": [
+        "speakerNotes",
+        "/presentation"
+      ]
+    },
+    "/professionalreport": {
+      "id": "DOC-DOC-001",
+      "domain_id": "27",
+      "synonyms": [
+        "/reportwriting"
+      ]
+    },
+    "/whitepaper": {
+      "id": "DOC-DOC-002",
+      "domain_id": "27",
+      "synonyms": [
+        "/professionalreport"
+      ]
+    },
+    "/ebook": {
+      "id": "DOC-DOC-003",
+      "domain_id": "27",
+      "synonyms": [
+        "/outline"
+      ]
+    },
+    "/manual": {
+      "id": "DOC-DOC-004",
+      "domain_id": "27",
+      "synonyms": [
+        "/technicaldocumentation"
+      ]
+    },
+    "/technicaldocumentation": {
+      "id": "DOC-DOC-005",
+      "domain_id": "27",
+      "synonyms": [
+        "/documentation"
+      ]
+    },
+    "/policydocument": {
+      "id": "DOC-DOC-006",
+      "domain_id": "27",
+      "synonyms": [
+        "/policyreview"
+      ]
+    },
+    "/markdown": {
+      "id": "DOC-FMT-001",
+      "domain_id": "27",
+      "synonyms": [
+        "/markdownoutput"
+      ]
+    },
+    "/html": {
+      "id": "DOC-FMT-002",
+      "domain_id": "27",
+      "synonyms": [
+        "/htmloutput"
+      ]
+    },
+    "/pdf": {
+      "id": "DOC-FMT-003",
+      "domain_id": "27",
+      "synonyms": [
+        "/professionalreport"
+      ]
+    },
+    "/docx": {
+      "id": "DOC-FMT-004",
+      "domain_id": "27",
+      "synonyms": [
+        "/documentcreation"
+      ]
+    },
+    "/xlsx": {
+      "id": "DOC-FMT-005",
+      "domain_id": "27",
+      "synonyms": [
+        "/spreadsheetanalysis"
+      ]
+    },
+    "/csv": {
+      "id": "DOC-FMT-006",
+      "domain_id": "27",
+      "synonyms": [
+        "/xlsx"
+      ]
+    },
+    "/json": {
+      "id": "DOC-FMT-007",
+      "domain_id": "27",
+      "synonyms": [
+        "/jsonoutput"
+      ]
+    },
+    "/xml": {
+      "id": "DOC-FMT-008",
+      "domain_id": "27",
+      "synonyms": [
+        "/json"
+      ]
+    },
+    "/yaml": {
+      "id": "DOC-FMT-009",
+      "domain_id": "27",
+      "synonyms": [
+        "/json"
+      ]
+    },
+    "/brief": {
+      "id": "CTL-DTL-001",
+      "domain_id": "28",
+      "synonyms": [
+        "/short"
+      ]
+    },
+    "/detailed": {
+      "id": "CTL-DTL-002",
+      "domain_id": "28",
+      "synonyms": [
+        "/expandtext"
+      ]
+    },
+    "/comprehensive": {
+      "id": "CTL-DTL-003",
+      "domain_id": "28",
+      "synonyms": [
+        "/deepdive"
+      ]
+    },
+    "/deepdive": {
+      "id": "CTL-DTL-004",
+      "domain_id": "28",
+      "synonyms": [
+        "/comprehensive"
+      ]
+    },
+    "/stepbystep": {
+      "id": "CTL-DTL-005",
+      "domain_id": "28",
+      "synonyms": [
+        "/numberedlist"
+      ]
+    },
+    "/executivesummary": {
+      "id": "CTL-DTL-006",
+      "domain_id": "28",
+      "synonyms": [
+        "/executivebrief",
+        "/summarize"
+      ]
+    },
+    "/professional": {
+      "id": "CTL-TON-001",
+      "domain_id": "28",
+      "synonyms": [
+        "/formal"
+      ]
+    },
+    "/formal": {
+      "id": "CTL-TON-002",
+      "domain_id": "28",
+      "synonyms": [
+        "/professional"
+      ]
+    },
+    "/casual": {
+      "id": "CTL-TON-003",
+      "domain_id": "28",
+      "synonyms": [
+        "/friendly"
+      ]
+    },
+    "/friendly": {
+      "id": "CTL-TON-004",
+      "domain_id": "28",
+      "synonyms": [
+        "/casual"
+      ]
+    },
+    "/academic": {
+      "id": "CTL-TON-005",
+      "domain_id": "28",
+      "synonyms": [
+        "/academicwriting"
+      ]
+    },
+    "/technical": {
+      "id": "CTL-TON-006",
+      "domain_id": "28",
+      "synonyms": [
+        "/technicalwriting"
+      ]
+    },
+    "/persuasive": {
+      "id": "CTL-TON-007",
+      "domain_id": "28",
+      "synonyms": [
+        "/persuasivewriting"
+      ]
+    },
+    "/neutral": {
+      "id": "CTL-TON-008",
+      "domain_id": "28",
+      "synonyms": [
+        "/evidencebased"
+      ]
+    },
+    "/creative": {
+      "id": "CTL-TON-009",
+      "domain_id": "28",
+      "synonyms": [
+        "/creativewriting"
+      ]
+    },
+    "/humorous": {
+      "id": "CTL-TON-010",
+      "domain_id": "28",
+      "synonyms": [
+        "/casual"
+      ]
+    },
+    "/bulletpoints": {
+      "id": "CTL-OUT-001",
+      "domain_id": "28",
+      "synonyms": [
+        "/structuredbullets"
+      ]
+    },
+    "/numberedlist": {
+      "id": "CTL-OUT-002",
+      "domain_id": "28",
+      "synonyms": [
+        "/stepbystep"
+      ]
+    },
+    "/table": {
+      "id": "CTL-OUT-003",
+      "domain_id": "28",
+      "synonyms": [
+        "/comparison"
+      ]
+    },
+    "/checklist": {
+      "id": "CTL-OUT-004",
+      "domain_id": "28",
+      "synonyms": [
+        "/taskplanning"
+      ]
+    },
+    "/jsonoutput": {
+      "id": "CTL-OUT-005",
+      "domain_id": "28",
+      "synonyms": [
+        "/json"
+      ]
+    },
+    "/markdownoutput": {
+      "id": "CTL-OUT-006",
+      "domain_id": "28",
+      "synonyms": [
+        "/markdown"
+      ]
+    },
+    "/htmloutput": {
+      "id": "CTL-OUT-007",
+      "domain_id": "28",
+      "synonyms": [
+        "/html"
+      ]
+    },
+    "/structuredreport": {
+      "id": "CTL-OUT-008",
+      "domain_id": "28",
+      "synonyms": [
+        "/professionalreport"
+      ]
+    },
+    "/comparison": {
+      "id": "CTL-OUT-009",
+      "domain_id": "28",
+      "synonyms": [
+        "/compare",
+        "/table"
+      ]
+    },
+    "/analyze": {
+      "id": "CTL-VER-001",
+      "domain_id": "28",
+      "synonyms": [
+        "/evaluate"
+      ]
+    },
+    "/compare": {
+      "id": "CTL-VER-002",
+      "domain_id": "28",
+      "synonyms": [
+        "/comparison"
+      ]
+    },
+    "/evaluate": {
+      "id": "CTL-VER-003",
+      "domain_id": "28",
+      "synonyms": [
+        "/critique"
+      ]
+    },
+    "/verify": {
+      "id": "CTL-VER-004",
+      "domain_id": "28",
+      "synonyms": [
+        "/factcheck"
+      ]
+    },
+    "/factcheck": {
+      "id": "CTL-VER-005",
+      "domain_id": "28",
+      "synonyms": [
+        "/textverification",
+        "/sourceverification",
+        "/hallucinationcheck"
+      ]
+    },
+    "/critique": {
+      "id": "CTL-VER-006",
+      "domain_id": "28",
+      "synonyms": [
+        "/evaluate"
+      ]
+    },
+    "/identifyerrors": {
+      "id": "CTL-VER-007",
+      "domain_id": "28",
+      "synonyms": [
+        "/debug",
+        "/proofread"
+      ]
+    },
+    "/findduplicates": {
+      "id": "CTL-VER-008",
+      "domain_id": "28",
+      "synonyms": [
+        "/avoidduplicates"
+      ]
+    },
+    "/consistencycheck": {
+      "id": "CTL-VER-009",
+      "domain_id": "28",
+      "synonyms": [
+        "/standardize"
+      ]
+    },
+    "/optimize": {
+      "id": "CTL-OPT-001",
+      "domain_id": "28",
+      "synonyms": [
+        "/improve"
+      ]
+    },
+    "/simplify": {
+      "id": "CTL-OPT-002",
+      "domain_id": "28",
+      "synonyms": [
+        "/simplifytext"
+      ]
+    },
+    "/improve": {
+      "id": "CTL-OPT-003",
+      "domain_id": "28",
+      "synonyms": [
+        "/enhance"
+      ]
+    },
+    "/enhance": {
+      "id": "CTL-OPT-004",
+      "domain_id": "28",
+      "synonyms": [
+        "/improve"
+      ]
+    },
+    "/refine": {
+      "id": "CTL-OPT-005",
+      "domain_id": "28",
+      "synonyms": [
+        "/stylecorrection"
+      ]
+    },
+    "/restructure": {
+      "id": "CTL-OPT-006",
+      "domain_id": "28",
+      "synonyms": [
+        "/outline"
+      ]
+    },
+    "/prioritize": {
+      "id": "CTL-OPT-007",
+      "domain_id": "28",
+      "synonyms": [
+        "/taskprioritization"
+      ]
+    },
+    "/standardize": {
+      "id": "CTL-OPT-008",
+      "domain_id": "28",
+      "synonyms": [
+        "/consistencycheck"
+      ]
+    },
+    "/noassumptions": {
+      "id": "CTL-RST-001",
+      "domain_id": "28",
+      "synonyms": [
+        "/askforclarification"
+      ]
+    },
+    "/noinventedfacts": {
+      "id": "CTL-RST-002",
+      "domain_id": "28",
+      "synonyms": [
+        "/hallucinationcheck",
+        "/factcheck"
+      ]
+    },
+    "/useexamples": {
+      "id": "CTL-RST-003",
+      "domain_id": "28",
+      "synonyms": [
+        "/explain"
+      ]
+    },
+    "/citesources": {
+      "id": "CTL-RST-004",
+      "domain_id": "28",
+      "synonyms": [
+        "cite sources",
+        "/sourceverification"
+      ]
+    },
+    "/preserveformat": {
+      "id": "CTL-RST-005",
+      "domain_id": "28",
+      "synonyms": [
+        "/documentformatting"
+      ]
+    },
+    "/avoidduplicates": {
+      "id": "CTL-RST-006",
+      "domain_id": "28",
+      "synonyms": [
+        "/findduplicates"
+      ]
+    },
+    "/followinstructions": {
+      "id": "CTL-RST-007",
+      "domain_id": "28",
+      "synonyms": [
+        "/noassumptions"
+      ]
+    },
+    "/askforclarification": {
+      "id": "CTL-RST-008",
+      "domain_id": "28",
+      "synonyms": [
+        "/noassumptions"
+      ]
+    },
+    "/4k": {
+      "id": "PRM-PIM-001",
+      "domain_id": "29",
+      "synonyms": [
+        "/8k",
+        "/highresolution"
+      ]
+    },
+    "/8k": {
+      "id": "PRM-PIM-002",
+      "domain_id": "29",
+      "synonyms": [
+        "/4k",
+        "/highresolution"
+      ]
+    },
+    "/highresolution": {
+      "id": "PRM-PIM-003",
+      "domain_id": "29",
+      "synonyms": [
+        "/4k",
+        "/8k"
+      ]
+    },
+    "/16:9": {
+      "id": "PRM-PIM-004",
+      "domain_id": "29",
+      "synonyms": [
+        "--ar",
+        "/horizontalvideo"
+      ]
+    },
+    "/9:16": {
+      "id": "PRM-PIM-005",
+      "domain_id": "29",
+      "synonyms": [
+        "--ar",
+        "/verticalvideo"
+      ]
+    },
+    "/1:1": {
+      "id": "PRM-PIM-006",
+      "domain_id": "29",
+      "synonyms": [
+        "--ar",
+        "/squarevideo"
+      ]
+    },
+    "/4:5": {
+      "id": "PRM-PIM-007",
+      "domain_id": "29",
+      "synonyms": [
+        "--ar"
+      ]
+    },
+    "/3:2": {
+      "id": "PRM-PIM-008",
+      "domain_id": "29",
+      "synonyms": [
+        "--ar"
+      ]
+    },
+    "/highdetail": {
+      "id": "PRM-PIM-009",
+      "domain_id": "29",
+      "synonyms": [
+        "/ultradetailed"
+      ]
+    },
+    "/ultradetailed": {
+      "id": "PRM-PIM-010",
+      "domain_id": "29",
+      "synonyms": [
+        "/highdetail"
+      ]
+    },
+    "/transparentbackground": {
+      "id": "PRM-PIM-011",
+      "domain_id": "29",
+      "synonyms": [
+        "/whitebackground"
+      ]
+    },
+    "/whitebackground": {
+      "id": "PRM-PIM-012",
+      "domain_id": "29",
+      "synonyms": [
+        "/transparentbackground"
+      ]
+    },
+    "/sharpfocus": {
+      "id": "PRM-PIM-013",
+      "domain_id": "29",
+      "synonyms": [
+        "/softfocus"
+      ]
+    },
+    "/softfocus": {
+      "id": "PRM-PIM-014",
+      "domain_id": "29",
+      "synonyms": [
+        "/sharpfocus",
+        "/bloom"
+      ]
+    },
+    "/consistentstyle": {
+      "id": "PRM-PIM-015",
+      "domain_id": "29",
+      "synonyms": [
+        "--sref"
+      ]
+    },
+    "/centeredcomposition": {
+      "id": "PRM-PIM-016",
+      "domain_id": "29",
+      "synonyms": [
+        "/symmetrical"
+      ]
+    },
+    "/5seconds": {
+      "id": "PRM-PVD-001",
+      "domain_id": "29",
+      "synonyms": [
+        "/10seconds"
+      ]
+    },
+    "/10seconds": {
+      "id": "PRM-PVD-002",
+      "domain_id": "29",
+      "synonyms": [
+        "/5seconds",
+        "/30seconds"
+      ]
+    },
+    "/30seconds": {
+      "id": "PRM-PVD-003",
+      "domain_id": "29",
+      "synonyms": [
+        "/10seconds"
+      ]
+    },
+    "/24fps": {
+      "id": "PRM-PVD-004",
+      "domain_id": "29",
+      "synonyms": [
+        "/30fps",
+        "/60fps"
+      ]
+    },
+    "/30fps": {
+      "id": "PRM-PVD-005",
+      "domain_id": "29",
+      "synonyms": [
+        "/24fps",
+        "/60fps"
+      ]
+    },
+    "/60fps": {
+      "id": "PRM-PVD-006",
+      "domain_id": "29",
+      "synonyms": [
+        "/24fps",
+        "/30fps"
+      ]
+    },
+    "/verticalvideo": {
+      "id": "PRM-PVD-007",
+      "domain_id": "29",
+      "synonyms": [
+        "/9:16",
+        "/horizontalvideo"
+      ]
+    },
+    "/horizontalvideo": {
+      "id": "PRM-PVD-008",
+      "domain_id": "29",
+      "synonyms": [
+        "/16:9",
+        "/verticalvideo"
+      ]
+    },
+    "/squarevideo": {
+      "id": "PRM-PVD-009",
+      "domain_id": "29",
+      "synonyms": [
+        "/1:1"
+      ]
+    },
+    "/smoothmotion": {
+      "id": "PRM-PVD-010",
+      "domain_id": "29",
+      "synonyms": [
+        "/dynamicmotion"
+      ]
+    },
+    "/dynamicmotion": {
+      "id": "PRM-PVD-011",
+      "domain_id": "29",
+      "synonyms": [
+        "/smoothmotion"
+      ]
+    },
+    "/consistentcharacter": {
+      "id": "PRM-PVD-012",
+      "domain_id": "29",
+      "synonyms": [
+        "--cref"
+      ]
+    },
+    "/consistentenvironment": {
+      "id": "PRM-PVD-013",
+      "domain_id": "29",
+      "synonyms": [
+        "/consistentcharacter"
+      ]
+    },
+    "/short": {
+      "id": "PRM-PTX-001",
+      "domain_id": "29",
+      "synonyms": [
+        "/brief"
+      ]
+    },
+    "/medium": {
+      "id": "PRM-PTX-002",
+      "domain_id": "29",
+      "synonyms": [
+        "/short",
+        "/long"
+      ]
+    },
+    "/long": {
+      "id": "PRM-PTX-003",
+      "domain_id": "29",
+      "synonyms": [
+        "/comprehensive"
+      ]
+    },
+    "/english": {
+      "id": "PRM-PTX-004",
+      "domain_id": "29",
+      "synonyms": [
+        "/romanian",
+        "/serbian"
+      ]
+    },
+    "/serbian": {
+      "id": "PRM-PTX-005",
+      "domain_id": "29",
+      "synonyms": [
+        "/romanian",
+        "/english"
+      ]
+    },
+    "/romanian": {
+      "id": "PRM-PTX-006",
+      "domain_id": "29",
+      "synonyms": [
+        "/serbian",
+        "/english"
+      ]
+    },
+    "/beginner": {
+      "id": "PRM-PTX-007",
+      "domain_id": "29",
+      "synonyms": [
+        "/beginnerlevel"
+      ]
+    },
+    "/intermediate": {
+      "id": "PRM-PTX-008",
+      "domain_id": "29",
+      "synonyms": [
+        "/intermediatelevel"
+      ]
+    },
+    "/expert": {
+      "id": "PRM-PTX-009",
+      "domain_id": "29",
+      "synonyms": [
+        "/advancedlevel"
+      ]
+    },
+    "/forstudents": {
+      "id": "PRM-PTX-010",
+      "domain_id": "29",
+      "synonyms": [
+        "/educationalcontent"
+      ]
+    },
+    "/forprofessionals": {
+      "id": "PRM-PTX-011",
+      "domain_id": "29",
+      "synonyms": [
+        "/professional"
+      ]
+    },
+    "/forchildren": {
+      "id": "PRM-PTX-012",
+      "domain_id": "29",
+      "synonyms": [
+        "/beginner"
+      ]
+    },
+    "/withheadings": {
+      "id": "PRM-PTX-013",
+      "domain_id": "29",
+      "synonyms": [
+        "/outline"
+      ]
+    },
+    "/withreferences": {
+      "id": "PRM-PTX-014",
+      "domain_id": "29",
+      "synonyms": [
+        "/citesources"
+      ]
+    },
+    "/withconclusion": {
+      "id": "PRM-PTX-015",
+      "domain_id": "29",
+      "synonyms": [
+        "/executivesummary"
+      ]
+    },
+    "/crossbrowser": {
+      "id": "PRM-PDV-001",
+      "domain_id": "29",
+      "synonyms": [
+        "/responsive"
+      ]
+    },
+    "/mobilefirst": {
+      "id": "PRM-PDV-002",
+      "domain_id": "29",
+      "synonyms": [
+        "/responsive"
+      ]
+    },
+    "/cleanarchitecture": {
+      "id": "PRM-PDV-003",
+      "domain_id": "29",
+      "synonyms": [
+        "/maintainablecode"
+      ]
+    },
+    "/maintainablecode": {
+      "id": "PRM-PDV-004",
+      "domain_id": "29",
+      "synonyms": [
+        "/cleanarchitecture"
+      ]
+    },
+    "/fastloading": {
+      "id": "PRM-PDV-005",
+      "domain_id": "29",
+      "synonyms": [
+        "/lightweight"
+      ]
+    },
+    "/lightweight": {
+      "id": "PRM-PDV-006",
+      "domain_id": "29",
+      "synonyms": [
+        "/fastloading"
+      ]
+    },
+    "/securebydesign": {
+      "id": "PRM-PDV-007",
+      "domain_id": "29",
+      "synonyms": [
+        "/securecoding"
+      ]
+    },
+    "/wellcommented": {
+      "id": "PRM-PDV-008",
+      "domain_id": "29",
+      "synonyms": [
+        "/documentedcode"
+      ]
+    },
+    "/documentedcode": {
+      "id": "PRM-PDV-009",
+      "domain_id": "29",
+      "synonyms": [
+        "/wellcommented"
+      ]
+    },
+    "/tested": {
+      "id": "PRM-PDV-010",
+      "domain_id": "29",
+      "synonyms": [
+        "/unittest",
+        "/testcoverage"
+      ]
+    },
+    "/testcoverage": {
+      "id": "PRM-PDV-011",
+      "domain_id": "29",
+      "synonyms": [
+        "/tested"
+      ]
+    },
+    "--ar": {
+      "id": "PLT-MDJ-006",
+      "domain_id": "30",
+      "synonyms": [
+        "/16:9",
+        "/9:16",
+        "/4:5"
+      ]
+    },
+    "--stylize": {
+      "id": "PLT-MDJ-008",
+      "domain_id": "30",
+      "synonyms": [
+        "--s"
+      ]
+    },
+    "--chaos": {
+      "id": "PLT-MDJ-009",
+      "domain_id": "30",
+      "synonyms": [
+        "--c"
+      ]
+    },
+    "--no": {
+      "id": "PLT-MDJ-010",
+      "domain_id": "30",
+      "synonyms": [
+        "negative_prompt"
+      ]
+    },
+    "--cref": {
+      "id": "PLT-MDJ-012",
+      "domain_id": "30",
+      "synonyms": [
+        "/consistentcharacter"
+      ]
+    },
+    "--sref": {
+      "id": "PLT-MDJ-013",
+      "domain_id": "30",
+      "synonyms": [
+        "/consistentstyle"
+      ]
+    },
+    "--tile": {
+      "id": "PLT-MDJ-014",
+      "domain_id": "30",
+      "synonyms": [
+        "/gametexture",
+        "/textiledesign"
+      ]
+    },
+    "--raw": {
+      "id": "PLT-MDJ-015",
+      "domain_id": "30",
+      "synonyms": [
+        "--stylize"
+      ]
+    },
+    "negative_prompt": {
+      "id": "PLT-STB-002",
+      "domain_id": "30",
+      "synonyms": [
+        "--no"
+      ]
+    },
+    "/search": {
+      "id": "PLT-OAI-001",
+      "domain_id": "30",
+      "synonyms": [
+        "focus:academic"
+      ]
+    },
+    "response_format:json_object": {
+      "id": "PLT-OAI-007",
+      "domain_id": "30",
+      "synonyms": [
+        "/jsonoutput"
+      ]
+    },
+    "/compact": {
+      "id": "PLT-CLD-001",
+      "domain_id": "30",
+      "synonyms": [
+        "/clear"
+      ]
+    },
+    "/clear": {
+      "id": "PLT-CLD-002",
+      "domain_id": "30",
+      "synonyms": [
+        "/compact"
+      ]
+    },
+    "/review": {
+      "id": "PLT-CLD-004",
+      "domain_id": "30",
+      "synonyms": [
+        "/codeaudit"
+      ]
+    },
+    "@files": {
+      "id": "PLT-IDE-002",
+      "domain_id": "30",
+      "synonyms": [
+        "#file"
+      ]
+    },
+    "/fix": {
+      "id": "PLT-IDE-004",
+      "domain_id": "30",
+      "synonyms": [
+        "/debug"
+      ]
+    },
+    "/tests": {
+      "id": "PLT-IDE-005",
+      "domain_id": "30",
+      "synonyms": [
+        "/unittest"
+      ]
+    },
+    "/doc": {
+      "id": "PLT-IDE-006",
+      "domain_id": "30",
+      "synonyms": [
+        "/documentedcode"
+      ]
+    },
+    "camera_control": {
+      "id": "PLT-VDP-001",
+      "domain_id": "30",
+      "synonyms": [
+        "/camerapan",
+        "/dollyin"
+      ]
+    },
+    "first_frame_lock": {
+      "id": "PLT-VDP-003",
+      "domain_id": "30",
+      "synonyms": [
+        "/consistentenvironment"
+      ]
+    },
+    "extend_video": {
+      "id": "PLT-VDP-004",
+      "domain_id": "30",
+      "synonyms": [
+        "/10seconds"
+      ]
+    },
+    "focus:academic": {
+      "id": "PLT-PPL-001",
+      "domain_id": "30",
+      "synonyms": [
+        "/literaturereview"
+      ]
+    },
+    "site:domain.com": {
+      "id": "PLT-PPL-002",
+      "domain_id": "30",
+      "synonyms": [
+        "/research"
+      ]
+    },
+    "filetype:pdf": {
+      "id": "PLT-PPL-003",
+      "domain_id": "30",
+      "synonyms": [
+        "/pdfsummary"
+      ]
+    }
+  }
+}

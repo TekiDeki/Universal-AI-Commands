@@ -1,0 +1,2401 @@
+{
+  "domain": {
+    "num": "13",
+    "code": "MKT",
+    "folder": "13-MARKETING-SEO",
+    "group": "domain",
+    "name": {
+      "ro": "Marketing și SEO",
+      "sr-Latn": "Marketing i SEO",
+      "sr-Cyrl": "Маркетинг и SEO",
+      "en": "AI Marketing & SEO"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Perplexity"
+    ]
+  },
+  "count": 30,
+  "commands": [
+    {
+      "id": "MKT-SEO-001",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.1",
+      "category": {
+        "ro": "Optimizare SEO",
+        "sr-Latn": "SEO optimizacija",
+        "sr-Cyrl": "SEO оптимизација",
+        "en": "SEO"
+      },
+      "subcategory": {
+        "ro": "Strategie SEO",
+        "sr-Latn": "SEO strategija",
+        "sr-Cyrl": "SEO стратегија",
+        "en": "SEO Strategy"
+      },
+      "specialization": {
+        "ro": "Audit și strategie SEO",
+        "sr-Latn": "Opšti SEO i strategija",
+        "sr-Cyrl": "Општи SEO и стратегија",
+        "en": "SEO General"
+      },
+      "command": "/seo",
+      "name": {
+        "ro": "Audit și strategie SEO",
+        "sr-Latn": "Opšti SEO i strategija",
+        "sr-Cyrl": "Општи SEO и стратегија",
+        "en": "SEO General"
+      },
+      "description": {
+        "ro": "Îmbunătățește vizibilitatea organică în motoarele de căutare prin audit și strategie SEO, bazat pe intenție reală și structură curată.",
+        "sr-Latn": "Poboljšava organsku vidljivost na pretraživačima pomoću «Opšti SEO i strategija», zasnovano na nameri korisnika i čistoj strukturi.",
+        "sr-Cyrl": "Побољшава органску видљивост на претраживачима помоћу «Општи SEO и стратегија», засновано на намери корисника и чистој структури.",
+        "en": "Improves organic search visibility through SEO general, grounded in search intent and clean technical markup."
+      },
+      "purpose": {
+        "ro": "Atrage trafic organic relevant și sustenabil pentru site-uri și publicații (strategie SEO).",
+        "sr-Latn": "Privlači relevantan i održiv organski saobraćaj za sajtove i publikacije («SEO strategija»).",
+        "sr-Cyrl": "Привлачи релевантан и одржив органски саобраћај за сајтове и публикације («SEO стратегија»).",
+        "en": "Drives relevant, sustainable organic traffic for websites and digital publications (SEO strategy)."
+      },
+      "example": "/seo design a 90-day topic-cluster SEO roadmap for a multilingual technical documentation hub",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/onpageseo"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-SEO-002",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.1",
+      "category": {
+        "ro": "Optimizare SEO",
+        "sr-Latn": "SEO optimizacija",
+        "sr-Cyrl": "SEO оптимизација",
+        "en": "SEO"
+      },
+      "subcategory": {
+        "ro": "Cercetare căutări",
+        "sr-Latn": "Istraživanje pretrage",
+        "sr-Cyrl": "Истраживање претраге",
+        "en": "Search Research"
+      },
+      "specialization": {
+        "ro": "Cercetare cuvinte-cheie",
+        "sr-Latn": "Istraživanje ključnih reči",
+        "sr-Cyrl": "Истраживање кључних речи",
+        "en": "Keyword Research"
+      },
+      "command": "/keywordresearch",
+      "name": {
+        "ro": "Cercetare cuvinte-cheie",
+        "sr-Latn": "Istraživanje ključnih reči",
+        "sr-Cyrl": "Истраживање кључних речи",
+        "en": "Keyword Research"
+      },
+      "description": {
+        "ro": "Îmbunătățește vizibilitatea organică în motoarele de căutare prin cercetare cuvinte-cheie, bazat pe intenție reală și structură curată.",
+        "sr-Latn": "Poboljšava organsku vidljivost na pretraživačima pomoću «Istraživanje ključnih reči», zasnovano na nameri korisnika i čistoj strukturi.",
+        "sr-Cyrl": "Побољшава органску видљивост на претраживачима помоћу «Истраживање кључних речи», засновано на намери корисника и чистој структури.",
+        "en": "Improves organic search visibility through keyword research, grounded in search intent and clean technical markup."
+      },
+      "purpose": {
+        "ro": "Atrage trafic organic relevant și sustenabil pentru site-uri și publicații (cercetare căutări).",
+        "sr-Latn": "Privlači relevantan i održiv organski saobraćaj za sajtove i publikacije («Istraživanje pretrage»).",
+        "sr-Cyrl": "Привлачи релевантан и одржив органски саобраћај за сајтове и публикације («Истраживање претраге»).",
+        "en": "Drives relevant, sustainable organic traffic for websites and digital publications (search research)."
+      },
+      "example": "/keywordresearch group 30 long-tail keywords by informational, commercial, and transactional intent",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/searchintent"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-SEO-003",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.1",
+      "category": {
+        "ro": "Optimizare SEO",
+        "sr-Latn": "SEO optimizacija",
+        "sr-Cyrl": "SEO оптимизација",
+        "en": "SEO"
+      },
+      "subcategory": {
+        "ro": "Cercetare căutări",
+        "sr-Latn": "Istraživanje pretrage",
+        "sr-Cyrl": "Истраживање претраге",
+        "en": "Search Research"
+      },
+      "specialization": {
+        "ro": "Analiză intenție de căutare",
+        "sr-Latn": "Analiza namere pretrage",
+        "sr-Cyrl": "Анализа намере претраге",
+        "en": "Search Intent"
+      },
+      "command": "/searchintent",
+      "name": {
+        "ro": "Analiză intenție de căutare",
+        "sr-Latn": "Analiza namere pretrage",
+        "sr-Cyrl": "Анализа намере претраге",
+        "en": "Search Intent"
+      },
+      "description": {
+        "ro": "Îmbunătățește vizibilitatea organică în motoarele de căutare prin analiză intenție de căutare, bazat pe intenție reală și structură curată.",
+        "sr-Latn": "Poboljšava organsku vidljivost na pretraživačima pomoću «Analiza namere pretrage», zasnovano na nameri korisnika i čistoj strukturi.",
+        "sr-Cyrl": "Побољшава органску видљивост на претраживачима помоћу «Анализа намере претраге», засновано на намери корисника и чистој структури.",
+        "en": "Improves organic search visibility through search intent, grounded in search intent and clean technical markup."
+      },
+      "purpose": {
+        "ro": "Atrage trafic organic relevant și sustenabil pentru site-uri și publicații (cercetare căutări).",
+        "sr-Latn": "Privlači relevantan i održiv organski saobraćaj za sajtove i publikacije («Istraživanje pretrage»).",
+        "sr-Cyrl": "Привлачи релевантан и одржив органски саобраћај за сајтове и публикације («Истраживање претраге»).",
+        "en": "Drives relevant, sustainable organic traffic for websites and digital publications (search research)."
+      },
+      "example": "/searchintent classify user queries and specify the ideal content format each query expects",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/keywordresearch"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-SEO-004",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.1",
+      "category": {
+        "ro": "Optimizare SEO",
+        "sr-Latn": "SEO optimizacija",
+        "sr-Cyrl": "SEO оптимизација",
+        "en": "SEO"
+      },
+      "subcategory": {
+        "ro": "Optimizare conținut",
+        "sr-Latn": "Optimizacija sadržaja",
+        "sr-Cyrl": "Оптимизација садржаја",
+        "en": "Content Optimization"
+      },
+      "specialization": {
+        "ro": "SEO On-Page",
+        "sr-Latn": "On-Page SEO",
+        "sr-Cyrl": "On-Page SEO",
+        "en": "On-Page SEO"
+      },
+      "command": "/onpageseo",
+      "name": {
+        "ro": "SEO On-Page",
+        "sr-Latn": "On-Page SEO",
+        "sr-Cyrl": "On-Page SEO",
+        "en": "On-Page SEO"
+      },
+      "description": {
+        "ro": "Îmbunătățește vizibilitatea organică în motoarele de căutare prin SEO On-Page, bazat pe intenție reală și structură curată.",
+        "sr-Latn": "Poboljšava organsku vidljivost na pretraživačima pomoću «On-Page SEO», zasnovano na nameri korisnika i čistoj strukturi.",
+        "sr-Cyrl": "Побољшава органску видљивост на претраживачима помоћу «On-Page SEO», засновано на намери корисника и чистој структури.",
+        "en": "Improves organic search visibility through On-Page SEO, grounded in search intent and clean technical markup."
+      },
+      "purpose": {
+        "ro": "Atrage trafic organic relevant și sustenabil pentru site-uri și publicații (optimizare conținut).",
+        "sr-Latn": "Privlači relevantan i održiv organski saobraćaj za sajtove i publikacije («Optimizacija sadržaja»).",
+        "sr-Cyrl": "Привлачи релевантан и одржив органски саобраћај за сајтове и публикације («Оптимизација садржаја»).",
+        "en": "Drives relevant, sustainable organic traffic for websites and digital publications (content optimization)."
+      },
+      "example": "/onpageseo optimize H1–H3 hierarchy, internal anchors, image alt text, and readability for this guide",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/metadescription"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-SEO-005",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.1",
+      "category": {
+        "ro": "Optimizare SEO",
+        "sr-Latn": "SEO optimizacija",
+        "sr-Cyrl": "SEO оптимизација",
+        "en": "SEO"
+      },
+      "subcategory": {
+        "ro": "Infrastructură web",
+        "sr-Latn": "Veb infrastruktura",
+        "sr-Cyrl": "Веб инфраструктура",
+        "en": "Web Infrastructure"
+      },
+      "specialization": {
+        "ro": "SEO Tehnic",
+        "sr-Latn": "Tehnički SEO",
+        "sr-Cyrl": "Технички SEO",
+        "en": "Technical SEO"
+      },
+      "command": "/technicalseo",
+      "name": {
+        "ro": "SEO Tehnic",
+        "sr-Latn": "Tehnički SEO",
+        "sr-Cyrl": "Технички SEO",
+        "en": "Technical SEO"
+      },
+      "description": {
+        "ro": "Îmbunătățește vizibilitatea organică în motoarele de căutare prin SEO tehnic, bazat pe intenție reală și structură curată.",
+        "sr-Latn": "Poboljšava organsku vidljivost na pretraživačima pomoću «Tehnički SEO», zasnovano na nameri korisnika i čistoj strukturi.",
+        "sr-Cyrl": "Побољшава органску видљивост на претраживачима помоћу «Технички SEO», засновано на намери корисника и чистој структури.",
+        "en": "Improves organic search visibility through technical SEO, grounded in search intent and clean technical markup."
+      },
+      "purpose": {
+        "ro": "Atrage trafic organic relevant și sustenabil pentru site-uri și publicații (infrastructură web).",
+        "sr-Latn": "Privlači relevantan i održiv organski saobraćaj za sajtove i publikacije («Veb infrastruktura»).",
+        "sr-Cyrl": "Привлачи релевантан и одржив органски саобраћај за сајтове и публикације («Веб инфраструктура»).",
+        "en": "Drives relevant, sustainable organic traffic for websites and digital publications (web infrastructure)."
+      },
+      "example": "/technicalseo audit crawlability, XML sitemaps, hreflang tags for RO/SR/EN, and canonical rules",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/seooptimization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-SEO-006",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.1",
+      "category": {
+        "ro": "Optimizare SEO",
+        "sr-Latn": "SEO optimizacija",
+        "sr-Cyrl": "SEO оптимизација",
+        "en": "SEO"
+      },
+      "subcategory": {
+        "ro": "Arhitectură site",
+        "sr-Latn": "Arhitektura sajta",
+        "sr-Cyrl": "Архитектура сајта",
+        "en": "Site Architecture"
+      },
+      "specialization": {
+        "ro": "Strategie linkuri interne",
+        "sr-Latn": "Interno povezivanje stranica",
+        "sr-Cyrl": "Интерно повезивање страница",
+        "en": "Internal Linking"
+      },
+      "command": "/internallinking",
+      "name": {
+        "ro": "Strategie linkuri interne",
+        "sr-Latn": "Interno povezivanje stranica",
+        "sr-Cyrl": "Интерно повезивање страница",
+        "en": "Internal Linking"
+      },
+      "description": {
+        "ro": "Îmbunătățește vizibilitatea organică în motoarele de căutare prin strategie linkuri interne, bazat pe intenție reală și structură curată.",
+        "sr-Latn": "Poboljšava organsku vidljivost na pretraživačima pomoću «Interno povezivanje stranica», zasnovano na nameri korisnika i čistoj strukturi.",
+        "sr-Cyrl": "Побољшава органску видљивост на претраживачима помоћу «Интерно повезивање страница», засновано на намери корисника и чистој структури.",
+        "en": "Improves organic search visibility through internal linking, grounded in search intent and clean technical markup."
+      },
+      "purpose": {
+        "ro": "Atrage trafic organic relevant și sustenabil pentru site-uri și publicații (arhitectură site).",
+        "sr-Latn": "Privlači relevantan i održiv organski saobraćaj za sajtove i publikacije («Arhitektura sajta»).",
+        "sr-Cyrl": "Привлачи релевантан и одржив органски саобраћај за сајтове и публикације («Архитектура сајта»).",
+        "en": "Drives relevant, sustainable organic traffic for websites and digital publications (site architecture)."
+      },
+      "example": "/internallinking design hub-and-spoke internal link map connecting pillar pages and subtopics",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/onpageseo"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-SEO-007",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.1",
+      "category": {
+        "ro": "Optimizare SEO",
+        "sr-Latn": "SEO optimizacija",
+        "sr-Cyrl": "SEO оптимизација",
+        "en": "SEO"
+      },
+      "subcategory": {
+        "ro": "SERP",
+        "sr-Latn": "SERP prikaz",
+        "sr-Cyrl": "SERP приказ",
+        "en": "SERP Snippets"
+      },
+      "specialization": {
+        "ro": "Meta descrieri și titluri",
+        "sr-Latn": "Meta opisi i naslovi",
+        "sr-Cyrl": "Мета описи и наслови",
+        "en": "Meta Description"
+      },
+      "command": "/metadescription",
+      "name": {
+        "ro": "Meta descrieri și titluri",
+        "sr-Latn": "Meta opisi i naslovi",
+        "sr-Cyrl": "Мета описи и наслови",
+        "en": "Meta Description"
+      },
+      "description": {
+        "ro": "Îmbunătățește vizibilitatea organică în motoarele de căutare prin meta descrieri și titluri, bazat pe intenție reală și structură curată.",
+        "sr-Latn": "Poboljšava organsku vidljivost na pretraživačima pomoću «Meta opisi i naslovi», zasnovano na nameri korisnika i čistoj strukturi.",
+        "sr-Cyrl": "Побољшава органску видљивост на претраживачима помоћу «Мета описи и наслови», засновано на намери корисника и чистој структури.",
+        "en": "Improves organic search visibility through meta description, grounded in search intent and clean technical markup."
+      },
+      "purpose": {
+        "ro": "Atrage trafic organic relevant și sustenabil pentru site-uri și publicații (SERP).",
+        "sr-Latn": "Privlači relevantan i održiv organski saobraćaj za sajtove i publikacije («SERP prikaz»).",
+        "sr-Cyrl": "Привлачи релевантан и одржив органски саобраћај за сајтове и публикације («SERP приказ»).",
+        "en": "Drives relevant, sustainable organic traffic for websites and digital publications (SERP snippets)."
+      },
+      "example": "/metadescription write 5 compelling SEO title tags (<=60 chars) and meta descriptions (<=155 chars)",
+      "parameters": [
+        "/numberedlist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/headline"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-SEO-008",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.1",
+      "category": {
+        "ro": "Optimizare SEO",
+        "sr-Latn": "SEO optimizacija",
+        "sr-Cyrl": "SEO оптимизација",
+        "en": "SEO"
+      },
+      "subcategory": {
+        "ro": "Date structurate",
+        "sr-Latn": "Strukturisani podaci",
+        "sr-Cyrl": "Структурисани подаци",
+        "en": "Structured Data"
+      },
+      "specialization": {
+        "ro": "Date structurate Schema.org",
+        "sr-Latn": "Strukturisani podaci Schema.org",
+        "sr-Cyrl": "Структурисани подаци Schema.org",
+        "en": "Schema.org Markup"
+      },
+      "command": "/schemaorg",
+      "name": {
+        "ro": "Date structurate Schema.org",
+        "sr-Latn": "Strukturisani podaci Schema.org",
+        "sr-Cyrl": "Структурисани подаци Schema.org",
+        "en": "Schema.org Markup"
+      },
+      "description": {
+        "ro": "Îmbunătățește vizibilitatea organică în motoarele de căutare prin date structurate Schema.org, bazat pe intenție reală și structură curată.",
+        "sr-Latn": "Poboljšava organsku vidljivost na pretraživačima pomoću «Strukturisani podaci Schema.org», zasnovano na nameri korisnika i čistoj strukturi.",
+        "sr-Cyrl": "Побољшава органску видљивост на претраживачима помоћу «Структурисани подаци Schema.org», засновано на намери корисника и чистој структури.",
+        "en": "Improves organic search visibility through Schema.org markup, grounded in search intent and clean technical markup."
+      },
+      "purpose": {
+        "ro": "Atrage trafic organic relevant și sustenabil pentru site-uri și publicații (date structurate).",
+        "sr-Latn": "Privlači relevantan i održiv organski saobraćaj za sajtove i publikacije («Strukturisani podaci»).",
+        "sr-Cyrl": "Привлачи релевантан и одржив органски саобраћај за сајтове и публикације («Структурисани подаци»).",
+        "en": "Drives relevant, sustainable organic traffic for websites and digital publications (structured data)."
+      },
+      "example": "/schemaorg generate valid JSON-LD FAQPage and SoftwareApplication structured markup",
+      "parameters": [
+        "/json"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/technicalseo"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-SEO-009",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.1",
+      "category": {
+        "ro": "Optimizare SEO",
+        "sr-Latn": "SEO optimizacija",
+        "sr-Cyrl": "SEO оптимизација",
+        "en": "SEO"
+      },
+      "subcategory": {
+        "ro": "Evaluare conținut",
+        "sr-Latn": "Procena sadržaja",
+        "sr-Cyrl": "Процена садржаја",
+        "en": "Content Review"
+      },
+      "specialization": {
+        "ro": "Audit de conținut",
+        "sr-Latn": "Revizija sadržaja (Content Audit)",
+        "sr-Cyrl": "Ревизија садржаја (Content Audit)",
+        "en": "Content Audit"
+      },
+      "command": "/contentaudit",
+      "name": {
+        "ro": "Audit de conținut",
+        "sr-Latn": "Revizija sadržaja (Content Audit)",
+        "sr-Cyrl": "Ревизија садржаја (Content Audit)",
+        "en": "Content Audit"
+      },
+      "description": {
+        "ro": "Îmbunătățește vizibilitatea organică în motoarele de căutare prin audit de conținut, bazat pe intenție reală și structură curată.",
+        "sr-Latn": "Poboljšava organsku vidljivost na pretraživačima pomoću «Revizija sadržaja (Content Audit)», zasnovano na nameri korisnika i čistoj strukturi.",
+        "sr-Cyrl": "Побољшава органску видљивост на претраживачима помоћу «Ревизија садржаја (Content Audit)», засновано на намери корисника и чистој структури.",
+        "en": "Improves organic search visibility through content audit, grounded in search intent and clean technical markup."
+      },
+      "purpose": {
+        "ro": "Atrage trafic organic relevant și sustenabil pentru site-uri și publicații (evaluare conținut).",
+        "sr-Latn": "Privlači relevantan i održiv organski saobraćaj za sajtove i publikacije («Procena sadržaja»).",
+        "sr-Cyrl": "Привлачи релевантан и одржив органски саобраћај за сајтове и публикације («Процена садржаја»).",
+        "en": "Drives relevant, sustainable organic traffic for websites and digital publications (content review)."
+      },
+      "example": "/contentaudit categorize existing blog posts into keep, refresh, consolidate, or prune",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/contentmarketing"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-DMK-001",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.2",
+      "category": {
+        "ro": "Marketing digital",
+        "sr-Latn": "Digitalni marketing",
+        "sr-Cyrl": "Дигитални маркетинг",
+        "en": "Digital Marketing"
+      },
+      "subcategory": {
+        "ro": "Strategie digitală",
+        "sr-Latn": "Digitalna strategija",
+        "sr-Cyrl": "Дигитална стратегија",
+        "en": "Digital Strategy"
+      },
+      "specialization": {
+        "ro": "Marketing digital integrat",
+        "sr-Latn": "Integrisani digitalni marketing",
+        "sr-Cyrl": "Интегрисани дигитални маркетинг",
+        "en": "Digital Marketing"
+      },
+      "command": "/digitalmarketing",
+      "name": {
+        "ro": "Marketing digital integrat",
+        "sr-Latn": "Integrisani digitalni marketing",
+        "sr-Cyrl": "Интегрисани дигитални маркетинг",
+        "en": "Digital Marketing"
+      },
+      "description": {
+        "ro": "Planifică și optimizează campanii multicanal prin marketing digital integrat, orientate spre achiziție, retenție și rentabilitate.",
+        "sr-Latn": "Planira i optimizuje višekanalne kampanje kroz «Integrisani digitalni marketing», usmerene na akviziciju, zadržavanje i isplativost.",
+        "sr-Cyrl": "Планира и оптимизује вишеканалне кампање кроз «Интегрисани дигитални маркетинг», усмерене на аквизицију, задржавање и исплативост.",
+        "en": "Plans and optimizes multichannel campaigns via digital marketing, focused on acquisition, retention, and ROI."
+      },
+      "purpose": {
+        "ro": "Coordonare strategică a canalelor digitale pentru branduri și produse (strategie digitală).",
+        "sr-Latn": "Strateška koordinacija digitalnih kanala za brendove i proizvode («Digitalna strategija»).",
+        "sr-Cyrl": "Стратешка координација дигиталних канала за брендове и производе («Дигитална стратегија»).",
+        "en": "Strategic orchestration of digital acquisition and retention channels (digital strategy)."
+      },
+      "example": "/digitalmarketing full-funnel launch campaign blueprint combining organic search, email, and social",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/contentmarketing"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-DMK-002",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.2",
+      "category": {
+        "ro": "Marketing digital",
+        "sr-Latn": "Digitalni marketing",
+        "sr-Cyrl": "Дигитални маркетинг",
+        "en": "Digital Marketing"
+      },
+      "subcategory": {
+        "ro": "Conținut",
+        "sr-Latn": "Sadržaj",
+        "sr-Cyrl": "Садржај",
+        "en": "Content"
+      },
+      "specialization": {
+        "ro": "Content Marketing",
+        "sr-Latn": "Content marketing",
+        "sr-Cyrl": "Цонтент маркетинг",
+        "en": "Content Marketing"
+      },
+      "command": "/contentmarketing",
+      "name": {
+        "ro": "Content Marketing",
+        "sr-Latn": "Content marketing",
+        "sr-Cyrl": "Цонтент маркетинг",
+        "en": "Content Marketing"
+      },
+      "description": {
+        "ro": "Planifică și optimizează campanii multicanal prin content marketing, orientate spre achiziție, retenție și rentabilitate.",
+        "sr-Latn": "Planira i optimizuje višekanalne kampanje kroz «Content marketing», usmerene na akviziciju, zadržavanje i isplativost.",
+        "sr-Cyrl": "Планира и оптимизује вишеканалне кампање кроз «Цонтент маркетинг», усмерене на аквизицију, задржавање и исплативост.",
+        "en": "Plans and optimizes multichannel campaigns via content marketing, focused on acquisition, retention, and ROI."
+      },
+      "purpose": {
+        "ro": "Coordonare strategică a canalelor digitale pentru branduri și produse (conținut).",
+        "sr-Latn": "Strateška koordinacija digitalnih kanala za brendove i proizvode («Sadržaj»).",
+        "sr-Cyrl": "Стратешка координација дигиталних канала за брендове и производе («Садржај»).",
+        "en": "Strategic orchestration of digital acquisition and retention channels (content)."
+      },
+      "example": "/contentmarketing create quarterly editorial pillars aligning educational articles with buyer journey",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/contentcalendar"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-DMK-003",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.2",
+      "category": {
+        "ro": "Marketing digital",
+        "sr-Latn": "Digitalni marketing",
+        "sr-Cyrl": "Дигитални маркетинг",
+        "en": "Digital Marketing"
+      },
+      "subcategory": {
+        "ro": "Retenție",
+        "sr-Latn": "Zadržavanje",
+        "sr-Cyrl": "Задржавање",
+        "en": "Retention"
+      },
+      "specialization": {
+        "ro": "Strategie Email Marketing",
+        "sr-Latn": "Strategija imejl marketinga",
+        "sr-Cyrl": "Стратегија имејл маркетинга",
+        "en": "Email Marketing Strategy"
+      },
+      "command": "/emailmarketing",
+      "name": {
+        "ro": "Strategie Email Marketing",
+        "sr-Latn": "Strategija imejl marketinga",
+        "sr-Cyrl": "Стратегија имејл маркетинга",
+        "en": "Email Marketing Strategy"
+      },
+      "description": {
+        "ro": "Planifică și optimizează campanii multicanal prin strategie email marketing, orientate spre achiziție, retenție și rentabilitate.",
+        "sr-Latn": "Planira i optimizuje višekanalne kampanje kroz «Strategija imejl marketinga», usmerene na akviziciju, zadržavanje i isplativost.",
+        "sr-Cyrl": "Планира и оптимизује вишеканалне кампање кроз «Стратегија имејл маркетинга», усмерене на аквизицију, задржавање и исплативост.",
+        "en": "Plans and optimizes multichannel campaigns via email marketing strategy, focused on acquisition, retention, and ROI."
+      },
+      "purpose": {
+        "ro": "Coordonare strategică a canalelor digitale pentru branduri și produse (retenție).",
+        "sr-Latn": "Strateška koordinacija digitalnih kanala za brendove i proizvode («Zadržavanje»).",
+        "sr-Cyrl": "Стратешка координација дигиталних канала за брендове и производе («Задржавање»).",
+        "en": "Strategic orchestration of digital acquisition and retention channels (retention)."
+      },
+      "example": "/emailmarketing design lifecycle segmentation, newsletter cadence, and deliverability hygiene checklist",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/marketingemailcopy"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-DMK-004",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.2",
+      "category": {
+        "ro": "Marketing digital",
+        "sr-Latn": "Digitalni marketing",
+        "sr-Cyrl": "Дигитални маркетинг",
+        "en": "Digital Marketing"
+      },
+      "subcategory": {
+        "ro": "Social Media",
+        "sr-Latn": "Društvene mreže",
+        "sr-Cyrl": "Друштвене мреже",
+        "en": "Social Media"
+      },
+      "specialization": {
+        "ro": "Social Media Marketing",
+        "sr-Latn": "Marketing na društvenim mrežama",
+        "sr-Cyrl": "Маркетинг на друштвеним мрежама",
+        "en": "Social Media Marketing"
+      },
+      "command": "/socialmediamarketing",
+      "name": {
+        "ro": "Social Media Marketing",
+        "sr-Latn": "Marketing na društvenim mrežama",
+        "sr-Cyrl": "Маркетинг на друштвеним мрежама",
+        "en": "Social Media Marketing"
+      },
+      "description": {
+        "ro": "Planifică și optimizează campanii multicanal prin social media marketing, orientate spre achiziție, retenție și rentabilitate.",
+        "sr-Latn": "Planira i optimizuje višekanalne kampanje kroz «Marketing na društvenim mrežama», usmerene na akviziciju, zadržavanje i isplativost.",
+        "sr-Cyrl": "Планира и оптимизује вишеканалне кампање кроз «Маркетинг на друштвеним мрежама», усмерене на аквизицију, задржавање и исплативост.",
+        "en": "Plans and optimizes multichannel campaigns via social media marketing, focused on acquisition, retention, and ROI."
+      },
+      "purpose": {
+        "ro": "Coordonare strategică a canalelor digitale pentru branduri și produse (social media).",
+        "sr-Latn": "Strateška koordinacija digitalnih kanala za brendove i proizvode («Društvene mreže»).",
+        "sr-Cyrl": "Стратешка координација дигиталних канала за брендове и производе («Друштвене мреже»).",
+        "en": "Strategic orchestration of digital acquisition and retention channels (social media)."
+      },
+      "example": "/socialmediamarketing channel mix strategy defining content formats and KPIs per platform",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/socialmediapost"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-DMK-005",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.2",
+      "category": {
+        "ro": "Marketing digital",
+        "sr-Latn": "Digitalni marketing",
+        "sr-Cyrl": "Дигитални маркетинг",
+        "en": "Digital Marketing"
+      },
+      "subcategory": {
+        "ro": "Parteneriate",
+        "sr-Latn": "Partnerstva",
+        "sr-Cyrl": "Партнерства",
+        "en": "Partnerships"
+      },
+      "specialization": {
+        "ro": "Influencer Marketing",
+        "sr-Latn": "Influenser marketing",
+        "sr-Cyrl": "Инфлуенсер маркетинг",
+        "en": "Influencer Marketing"
+      },
+      "command": "/influencermarketing",
+      "name": {
+        "ro": "Influencer Marketing",
+        "sr-Latn": "Influenser marketing",
+        "sr-Cyrl": "Инфлуенсер маркетинг",
+        "en": "Influencer Marketing"
+      },
+      "description": {
+        "ro": "Planifică și optimizează campanii multicanal prin influencer marketing, orientate spre achiziție, retenție și rentabilitate.",
+        "sr-Latn": "Planira i optimizuje višekanalne kampanje kroz «Influenser marketing», usmerene na akviziciju, zadržavanje i isplativost.",
+        "sr-Cyrl": "Планира и оптимизује вишеканалне кампање кроз «Инфлуенсер маркетинг», усмерене на аквизицију, задржавање и исплативост.",
+        "en": "Plans and optimizes multichannel campaigns via influencer marketing, focused on acquisition, retention, and ROI."
+      },
+      "purpose": {
+        "ro": "Coordonare strategică a canalelor digitale pentru branduri și produse (parteneriate).",
+        "sr-Latn": "Strateška koordinacija digitalnih kanala za brendove i proizvode («Partnerstva»).",
+        "sr-Cyrl": "Стратешка координација дигиталних канала за брендове и производе («Партнерства»).",
+        "en": "Strategic orchestration of digital acquisition and retention channels (partnerships)."
+      },
+      "example": "/influencermarketing creator vetting rubric, outreach brief, and campaign attribution framework",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/brandstrategy"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-DMK-006",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.2",
+      "category": {
+        "ro": "Marketing digital",
+        "sr-Latn": "Digitalni marketing",
+        "sr-Cyrl": "Дигитални маркетинг",
+        "en": "Digital Marketing"
+      },
+      "subcategory": {
+        "ro": "Parteneriate",
+        "sr-Latn": "Partnerstva",
+        "sr-Cyrl": "Партнерства",
+        "en": "Partnerships"
+      },
+      "specialization": {
+        "ro": "Marketing afiliat",
+        "sr-Latn": "Afilijejt marketing",
+        "sr-Cyrl": "Афилијејт маркетинг",
+        "en": "Affiliate Marketing"
+      },
+      "command": "/affiliatemarketing",
+      "name": {
+        "ro": "Marketing afiliat",
+        "sr-Latn": "Afilijejt marketing",
+        "sr-Cyrl": "Афилијејт маркетинг",
+        "en": "Affiliate Marketing"
+      },
+      "description": {
+        "ro": "Planifică și optimizează campanii multicanal prin marketing afiliat, orientate spre achiziție, retenție și rentabilitate.",
+        "sr-Latn": "Planira i optimizuje višekanalne kampanje kroz «Afilijejt marketing», usmerene na akviziciju, zadržavanje i isplativost.",
+        "sr-Cyrl": "Планира и оптимизује вишеканалне кампање кроз «Афилијејт маркетинг», усмерене на аквизицију, задржавање и исплативост.",
+        "en": "Plans and optimizes multichannel campaigns via affiliate marketing, focused on acquisition, retention, and ROI."
+      },
+      "purpose": {
+        "ro": "Coordonare strategică a canalelor digitale pentru branduri și produse (parteneriate).",
+        "sr-Latn": "Strateška koordinacija digitalnih kanala za brendove i proizvode («Partnerstva»).",
+        "sr-Cyrl": "Стратешка координација дигиталних канала за брендове и производе («Партнерства»).",
+        "en": "Strategic orchestration of digital acquisition and retention channels (partnerships)."
+      },
+      "example": "/affiliatemarketing structure commission tiers, partner onboarding kit, and compliance guidelines",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "affiliate marketing",
+        "/growthstrategy"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-DMK-007",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.2",
+      "category": {
+        "ro": "Marketing digital",
+        "sr-Latn": "Digitalni marketing",
+        "sr-Cyrl": "Дигитални маркетинг",
+        "en": "Digital Marketing"
+      },
+      "subcategory": {
+        "ro": "Achiziție plătită",
+        "sr-Latn": "Plaćena akvizicija",
+        "sr-Cyrl": "Плаћена аквизиција",
+        "en": "Paid Acquisition"
+      },
+      "specialization": {
+        "ro": "Publicitate plătită (PPC)",
+        "sr-Latn": "Plaćeno oglašavanje (PPC)",
+        "sr-Cyrl": "Плаћено оглашавање (PPC)",
+        "en": "Paid Advertising"
+      },
+      "command": "/paidadvertising",
+      "name": {
+        "ro": "Publicitate plătită (PPC)",
+        "sr-Latn": "Plaćeno oglašavanje (PPC)",
+        "sr-Cyrl": "Плаћено оглашавање (PPC)",
+        "en": "Paid Advertising"
+      },
+      "description": {
+        "ro": "Planifică și optimizează campanii multicanal prin publicitate plătită (PPC), orientate spre achiziție, retenție și rentabilitate.",
+        "sr-Latn": "Planira i optimizuje višekanalne kampanje kroz «Plaćeno oglašavanje (PPC)», usmerene na akviziciju, zadržavanje i isplativost.",
+        "sr-Cyrl": "Планира и оптимизује вишеканалне кампање кроз «Плаћено оглашавање (PPC)», усмерене на аквизицију, задржавање и исплативост.",
+        "en": "Plans and optimizes multichannel campaigns via paid advertising, focused on acquisition, retention, and ROI."
+      },
+      "purpose": {
+        "ro": "Coordonare strategică a canalelor digitale pentru branduri și produse (achiziție plătită).",
+        "sr-Latn": "Strateška koordinacija digitalnih kanala za brendove i proizvode («Plaćena akvizicija»).",
+        "sr-Cyrl": "Стратешка координација дигиталних канала за брендове и производе («Плаћена аквизиција»).",
+        "en": "Strategic orchestration of digital acquisition and retention channels (paid acquisition)."
+      },
+      "example": "/paidadvertising outline campaign structure, audience targeting tests, and CPA guardrails",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/adcopy",
+        "/abtesting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-SOC-001",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.3",
+      "category": {
+        "ro": "Social Media",
+        "sr-Latn": "Društvene mreže (Social Media)",
+        "sr-Cyrl": "Друштвене мреже (Социал Медиа)",
+        "en": "Social Media"
+      },
+      "subcategory": {
+        "ro": "Conținut general",
+        "sr-Latn": "Opšti sadržaj",
+        "sr-Cyrl": "Општи садржај",
+        "en": "General Social"
+      },
+      "specialization": {
+        "ro": "Postare Social Media",
+        "sr-Latn": "Objava za društvene mreže",
+        "sr-Cyrl": "Објава за друштвене мреже",
+        "en": "Social Media Post"
+      },
+      "command": "/socialmediapost",
+      "name": {
+        "ro": "Postare Social Media",
+        "sr-Latn": "Objava za društvene mreže",
+        "sr-Cyrl": "Објава за друштвене мреже",
+        "en": "Social Media Post"
+      },
+      "description": {
+        "ro": "Creează și planifică conținut nativ pentru rețelele sociale prin postare social media, adaptat formatului și algoritmului fiecărei platforme.",
+        "sr-Latn": "Kreira i planira izvorno prilagođen sadržaj za društvene mreže kroz «Objava za društvene mreže», u skladu sa formatom svake platforme.",
+        "sr-Cyrl": "Креира и планира изворно прилагођен садржај за друштвене мреже кроз «Објава за друштвене мреже», у складу са форматом сваке платформе.",
+        "en": "Creates and plans platform-native social content via social media post, tailored to each network's format and rhythm."
+      },
+      "purpose": {
+        "ro": "Susține prezența consecventă și creșterea comunităților online (conținut general).",
+        "sr-Latn": "Podržava dosledno prisustvo i rast onlajn zajednica («Opšti sadržaj»).",
+        "sr-Cyrl": "Подржава доследно присуство и раст онлајн заједница («Општи садржај»).",
+        "en": "Sustains consistent publishing cadence and audience engagement across social platforms (general social)."
+      },
+      "example": "/socialmediapost craft an engaging launch announcement post with hook, core benefit, and question CTA",
+      "parameters": [
+        "/short",
+        "/friendly"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/socialmediadesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-SOC-002",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.3",
+      "category": {
+        "ro": "Social Media",
+        "sr-Latn": "Društvene mreže (Social Media)",
+        "sr-Cyrl": "Друштвене мреже (Социал Медиа)",
+        "en": "Social Media"
+      },
+      "subcategory": {
+        "ro": "Platforme",
+        "sr-Latn": "Platforme",
+        "sr-Cyrl": "Платформе",
+        "en": "Platforms"
+      },
+      "specialization": {
+        "ro": "Conținut Instagram",
+        "sr-Latn": "Instagram sadržaj",
+        "sr-Cyrl": "Instagram садржај",
+        "en": "Instagram Content"
+      },
+      "command": "/instagramcontent",
+      "name": {
+        "ro": "Conținut Instagram",
+        "sr-Latn": "Instagram sadržaj",
+        "sr-Cyrl": "Instagram садржај",
+        "en": "Instagram Content"
+      },
+      "description": {
+        "ro": "Creează și planifică conținut nativ pentru rețelele sociale prin conținut Instagram, adaptat formatului și algoritmului fiecărei platforme.",
+        "sr-Latn": "Kreira i planira izvorno prilagođen sadržaj za društvene mreže kroz «Instagram sadržaj», u skladu sa formatom svake platforme.",
+        "sr-Cyrl": "Креира и планира изворно прилагођен садржај за друштвене мреже кроз «Instagram садржај», у складу са форматом сваке платформе.",
+        "en": "Creates and plans platform-native social content via Instagram content, tailored to each network's format and rhythm."
+      },
+      "purpose": {
+        "ro": "Susține prezența consecventă și creșterea comunităților online (platforme).",
+        "sr-Latn": "Podržava dosledno prisustvo i rast onlajn zajednica («Platforme»).",
+        "sr-Cyrl": "Подржава доследно присуство и раст онлајн заједница («Платформе»).",
+        "en": "Sustains consistent publishing cadence and audience engagement across social platforms (platforms)."
+      },
+      "example": "/instagramcontent outline a 7-slide educational carousel with crisp visual captions and saveable summary",
+      "parameters": [
+        "/numberedlist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/socialmediadesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-SOC-003",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.3",
+      "category": {
+        "ro": "Social Media",
+        "sr-Latn": "Društvene mreže (Social Media)",
+        "sr-Cyrl": "Друштвене мреже (Социал Медиа)",
+        "en": "Social Media"
+      },
+      "subcategory": {
+        "ro": "Platforme",
+        "sr-Latn": "Platforme",
+        "sr-Cyrl": "Платформе",
+        "en": "Platforms"
+      },
+      "specialization": {
+        "ro": "Conținut Facebook",
+        "sr-Latn": "Facebook sadržaj",
+        "sr-Cyrl": "Facebook садржај",
+        "en": "Facebook Content"
+      },
+      "command": "/facebookcontent",
+      "name": {
+        "ro": "Conținut Facebook",
+        "sr-Latn": "Facebook sadržaj",
+        "sr-Cyrl": "Facebook садржај",
+        "en": "Facebook Content"
+      },
+      "description": {
+        "ro": "Creează și planifică conținut nativ pentru rețelele sociale prin conținut Facebook, adaptat formatului și algoritmului fiecărei platforme.",
+        "sr-Latn": "Kreira i planira izvorno prilagođen sadržaj za društvene mreže kroz «Facebook sadržaj», u skladu sa formatom svake platforme.",
+        "sr-Cyrl": "Креира и планира изворно прилагођен садржај за друштвене мреже кроз «Facebook садржај», у складу са форматом сваке платформе.",
+        "en": "Creates and plans platform-native social content via Facebook content, tailored to each network's format and rhythm."
+      },
+      "purpose": {
+        "ro": "Susține prezența consecventă și creșterea comunităților online (platforme).",
+        "sr-Latn": "Podržava dosledno prisustvo i rast onlajn zajednica («Platforme»).",
+        "sr-Cyrl": "Подржава доследно присуство и раст онлајн заједница («Платформе»).",
+        "en": "Sustains consistent publishing cadence and audience engagement across social platforms (platforms)."
+      },
+      "example": "/facebookcontent write community discussion post announcing local workshop with event details",
+      "parameters": [
+        "/short",
+        "/friendly"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/socialmediapost"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-SOC-004",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.3",
+      "category": {
+        "ro": "Social Media",
+        "sr-Latn": "Društvene mreže (Social Media)",
+        "sr-Cyrl": "Друштвене мреже (Социал Медиа)",
+        "en": "Social Media"
+      },
+      "subcategory": {
+        "ro": "Video social",
+        "sr-Latn": "Video platforme",
+        "sr-Cyrl": "Видео платформе",
+        "en": "Video Platforms"
+      },
+      "specialization": {
+        "ro": "Conținut YouTube",
+        "sr-Latn": "YouTube sadržaj",
+        "sr-Cyrl": "YouTube садржај",
+        "en": "YouTube Content"
+      },
+      "command": "/youtubecontent",
+      "name": {
+        "ro": "Conținut YouTube",
+        "sr-Latn": "YouTube sadržaj",
+        "sr-Cyrl": "YouTube садржај",
+        "en": "YouTube Content"
+      },
+      "description": {
+        "ro": "Creează și planifică conținut nativ pentru rețelele sociale prin conținut YouTube, adaptat formatului și algoritmului fiecărei platforme.",
+        "sr-Latn": "Kreira i planira izvorno prilagođen sadržaj za društvene mreže kroz «YouTube sadržaj», u skladu sa formatom svake platforme.",
+        "sr-Cyrl": "Креира и планира изворно прилагођен садржај за друштвене мреже кроз «YouTube садржај», у складу са форматом сваке платформе.",
+        "en": "Creates and plans platform-native social content via YouTube content, tailored to each network's format and rhythm."
+      },
+      "purpose": {
+        "ro": "Susține prezența consecventă și creșterea comunităților online (video social).",
+        "sr-Latn": "Podržava dosledno prisustvo i rast onlajn zajednica («Video platforme»).",
+        "sr-Cyrl": "Подржава доследно присуство и раст онлајн заједница («Видео платформе»).",
+        "en": "Sustains consistent publishing cadence and audience engagement across social platforms (video platforms)."
+      },
+      "example": "/youtubecontent draft 8-minute tutorial script with 15-second retention hook, chapters, and title ideas",
+      "parameters": [
+        "/withheadings"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/explaineranimation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-SOC-005",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.3",
+      "category": {
+        "ro": "Social Media",
+        "sr-Latn": "Društvene mreže (Social Media)",
+        "sr-Cyrl": "Друштвене мреже (Социал Медиа)",
+        "en": "Social Media"
+      },
+      "subcategory": {
+        "ro": "Video scurt",
+        "sr-Latn": "Kratki video",
+        "sr-Cyrl": "Кратки видео",
+        "en": "Short-Form Video"
+      },
+      "specialization": {
+        "ro": "Conținut TikTok / Reels",
+        "sr-Latn": "TikTok / Reels sadržaj",
+        "sr-Cyrl": "TikTok / Реелс садржај",
+        "en": "TikTok Content"
+      },
+      "command": "/tiktokcontent",
+      "name": {
+        "ro": "Conținut TikTok / Reels",
+        "sr-Latn": "TikTok / Reels sadržaj",
+        "sr-Cyrl": "TikTok / Реелс садржај",
+        "en": "TikTok Content"
+      },
+      "description": {
+        "ro": "Creează și planifică conținut nativ pentru rețelele sociale prin conținut TikTok / reels, adaptat formatului și algoritmului fiecărei platforme.",
+        "sr-Latn": "Kreira i planira izvorno prilagođen sadržaj za društvene mreže kroz «TikTok / Reels sadržaj», u skladu sa formatom svake platforme.",
+        "sr-Cyrl": "Креира и планира изворно прилагођен садржај за друштвене мреже кроз «TikTok / Реелс садржај», у складу са форматом сваке платформе.",
+        "en": "Creates and plans platform-native social content via TikTok content, tailored to each network's format and rhythm."
+      },
+      "purpose": {
+        "ro": "Susține prezența consecventă și creșterea comunităților online (video scurt).",
+        "sr-Latn": "Podržava dosledno prisustvo i rast onlajn zajednica («Kratki video»).",
+        "sr-Cyrl": "Подржава доследно присуство и раст онлајн заједница («Кратки видео»).",
+        "en": "Sustains consistent publishing cadence and audience engagement across social platforms (Short-Form video)."
+      },
+      "example": "/tiktokcontent script a 35-second fast-paced visual hook demonstrating 3 AI prompt tips",
+      "parameters": [
+        "/short",
+        "/verticalvideo"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/socialmediapost"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-SOC-006",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.3",
+      "category": {
+        "ro": "Social Media",
+        "sr-Latn": "Društvene mreže (Social Media)",
+        "sr-Cyrl": "Друштвене мреже (Социал Медиа)",
+        "en": "Social Media"
+      },
+      "subcategory": {
+        "ro": "Rețea profesională",
+        "sr-Latn": "Poslovna mreža",
+        "sr-Cyrl": "Пословна мрежа",
+        "en": "Professional Network"
+      },
+      "specialization": {
+        "ro": "Conținut LinkedIn",
+        "sr-Latn": "LinkedIn sadržaj",
+        "sr-Cyrl": "LinkedIn садржај",
+        "en": "LinkedIn Content"
+      },
+      "command": "/linkedincontent",
+      "name": {
+        "ro": "Conținut LinkedIn",
+        "sr-Latn": "LinkedIn sadržaj",
+        "sr-Cyrl": "LinkedIn садржај",
+        "en": "LinkedIn Content"
+      },
+      "description": {
+        "ro": "Creează și planifică conținut nativ pentru rețelele sociale prin conținut LinkedIn, adaptat formatului și algoritmului fiecărei platforme.",
+        "sr-Latn": "Kreira i planira izvorno prilagođen sadržaj za društvene mreže kroz «LinkedIn sadržaj», u skladu sa formatom svake platforme.",
+        "sr-Cyrl": "Креира и планира изворно прилагођен садржај за друштвене мреже кроз «LinkedIn садржај», у складу са форматом сваке платформе.",
+        "en": "Creates and plans platform-native social content via LinkedIn content, tailored to each network's format and rhythm."
+      },
+      "purpose": {
+        "ro": "Susține prezența consecventă și creșterea comunităților online (rețea profesională).",
+        "sr-Latn": "Podržava dosledno prisustvo i rast onlajn zajednica («Poslovna mreža»).",
+        "sr-Cyrl": "Подржава доследно присуство и раст онлајн заједница («Пословна мрежа»).",
+        "en": "Sustains consistent publishing cadence and audience engagement across social platforms (professional network)."
+      },
+      "example": "/linkedincontent write an insightful thought-leadership post sharing lessons learned from a system migration",
+      "parameters": [
+        "/medium",
+        "/professional"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/storytelling"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-SOC-007",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.3",
+      "category": {
+        "ro": "Social Media",
+        "sr-Latn": "Društvene mreže (Social Media)",
+        "sr-Cyrl": "Друштвене мреже (Социал Медиа)",
+        "en": "Social Media"
+      },
+      "subcategory": {
+        "ro": "Planificare",
+        "sr-Latn": "Planiranje",
+        "sr-Cyrl": "Планирање",
+        "en": "Planning"
+      },
+      "specialization": {
+        "ro": "Calendar editorial",
+        "sr-Latn": "Kalendar sadržaja",
+        "sr-Cyrl": "Календар садржаја",
+        "en": "Content Calendar"
+      },
+      "command": "/contentcalendar",
+      "name": {
+        "ro": "Calendar editorial",
+        "sr-Latn": "Kalendar sadržaja",
+        "sr-Cyrl": "Календар садржаја",
+        "en": "Content Calendar"
+      },
+      "description": {
+        "ro": "Creează și planifică conținut nativ pentru rețelele sociale prin calendar editorial, adaptat formatului și algoritmului fiecărei platforme.",
+        "sr-Latn": "Kreira i planira izvorno prilagođen sadržaj za društvene mreže kroz «Kalendar sadržaja», u skladu sa formatom svake platforme.",
+        "sr-Cyrl": "Креира и планира изворно прилагођен садржај за друштвене мреже кроз «Календар садржаја», у складу са форматом сваке платформе.",
+        "en": "Creates and plans platform-native social content via content calendar, tailored to each network's format and rhythm."
+      },
+      "purpose": {
+        "ro": "Susține prezența consecventă și creșterea comunităților online (planificare).",
+        "sr-Latn": "Podržava dosledno prisustvo i rast onlajn zajednica («Planiranje»).",
+        "sr-Cyrl": "Подржава доследно присуство и раст онлајн заједница («Планирање»).",
+        "en": "Sustains consistent publishing cadence and audience engagement across social platforms (planning)."
+      },
+      "example": "/contentcalendar build a 4-week cross-channel publishing schedule table with themes and formats",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/contentmarketing"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-SOC-008",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.3",
+      "category": {
+        "ro": "Social Media",
+        "sr-Latn": "Društvene mreže (Social Media)",
+        "sr-Cyrl": "Друштвене мреже (Социал Медиа)",
+        "en": "Social Media"
+      },
+      "subcategory": {
+        "ro": "Descoperire",
+        "sr-Latn": "Otkrivanje",
+        "sr-Cyrl": "Откривање",
+        "en": "Discovery"
+      },
+      "specialization": {
+        "ro": "Cercetare hashtag-uri",
+        "sr-Latn": "Istraživanje heštegova",
+        "sr-Cyrl": "Истраживање хештегова",
+        "en": "Hashtag Research"
+      },
+      "command": "/hashtagresearch",
+      "name": {
+        "ro": "Cercetare hashtag-uri",
+        "sr-Latn": "Istraživanje heštegova",
+        "sr-Cyrl": "Истраживање хештегова",
+        "en": "Hashtag Research"
+      },
+      "description": {
+        "ro": "Creează și planifică conținut nativ pentru rețelele sociale prin cercetare hashtag-uri, adaptat formatului și algoritmului fiecărei platforme.",
+        "sr-Latn": "Kreira i planira izvorno prilagođen sadržaj za društvene mreže kroz «Istraživanje heštegova», u skladu sa formatom svake platforme.",
+        "sr-Cyrl": "Креира и планира изворно прилагођен садржај за друштвене мреже кроз «Истраживање хештегова», у складу са форматом сваке платформе.",
+        "en": "Creates and plans platform-native social content via hashtag research, tailored to each network's format and rhythm."
+      },
+      "purpose": {
+        "ro": "Susține prezența consecventă și creșterea comunităților online (descoperire).",
+        "sr-Latn": "Podržava dosledno prisustvo i rast onlajn zajednica («Otkrivanje»).",
+        "sr-Cyrl": "Подржава доследно присуство и раст онлајн заједница («Откривање»).",
+        "en": "Sustains consistent publishing cadence and audience engagement across social platforms (discovery)."
+      },
+      "example": "/hashtagresearch curate 3 tiers of relevant niche, mid-size, and broad hashtags without spam tags",
+      "parameters": [
+        "/bulletpoints"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/keywordresearch"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-AUD-001",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.4",
+      "category": {
+        "ro": "Analiza audienței",
+        "sr-Latn": "Analiza publike",
+        "sr-Cyrl": "Анализа публике",
+        "en": "Audience Analysis"
+      },
+      "subcategory": {
+        "ro": "Profilare",
+        "sr-Latn": "Profilisanje",
+        "sr-Cyrl": "Профилисање",
+        "en": "Profiling"
+      },
+      "specialization": {
+        "ro": "Analiză de audiență",
+        "sr-Latn": "Analiza publike",
+        "sr-Cyrl": "Анализа публике",
+        "en": "Audience Analysis"
+      },
+      "command": "/audienceanalysis",
+      "name": {
+        "ro": "Analiză de audiență",
+        "sr-Latn": "Analiza publike",
+        "sr-Cyrl": "Анализа публике",
+        "en": "Audience Analysis"
+      },
+      "description": {
+        "ro": "Înțelege comportamentul, sentimentul și motivațiile publicului prin analiză de audiență pentru mesaje și produse mai relevante.",
+        "sr-Latn": "Razume ponašanje, osećanja i motive publike kroz «Analiza publike» radi relevantnijih poruka i proizvoda.",
+        "sr-Cyrl": "Разуме понашање, осећања и мотиве публике кроз «Анализа публике» ради релевантнијих порука и производа.",
+        "en": "Uncovers audience motivations, sentiment, and conversion behavior through audience analysis."
+      },
+      "purpose": {
+        "ro": "Înlocuiește presupunerile de marketing cu date reale despre clienți (profilare).",
+        "sr-Latn": "Zamenjuje marketinške pretpostavke stvarnim uvidima u kupce («Profilisanje»).",
+        "sr-Cyrl": "Замењује маркетиншке претпоставке стварним увидима у купце («Профилисање»).",
+        "en": "Replaces marketing guesswork with structured customer insights and experimentation (profiling)."
+      },
+      "example": "/audienceanalysis identify goals, objections, preferred channels, and buying triggers of indie developers",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/customerpersona"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-AUD-002",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.4",
+      "category": {
+        "ro": "Analiza audienței",
+        "sr-Latn": "Analiza publike",
+        "sr-Cyrl": "Анализа публике",
+        "en": "Audience Analysis"
+      },
+      "subcategory": {
+        "ro": "Profilare",
+        "sr-Latn": "Profilisanje",
+        "sr-Cyrl": "Профилисање",
+        "en": "Profiling"
+      },
+      "specialization": {
+        "ro": "Profil client ideal (Persona)",
+        "sr-Latn": "Profil idealnog kupca (Persona)",
+        "sr-Cyrl": "Профил идеалног купца (Персона)",
+        "en": "Customer Persona"
+      },
+      "command": "/customerpersona",
+      "name": {
+        "ro": "Profil client ideal (Persona)",
+        "sr-Latn": "Profil idealnog kupca (Persona)",
+        "sr-Cyrl": "Профил идеалног купца (Персона)",
+        "en": "Customer Persona"
+      },
+      "description": {
+        "ro": "Înțelege comportamentul, sentimentul și motivațiile publicului prin profil client ideal (Persona) pentru mesaje și produse mai relevante.",
+        "sr-Latn": "Razume ponašanje, osećanja i motive publike kroz «Profil idealnog kupca (Persona)» radi relevantnijih poruka i proizvoda.",
+        "sr-Cyrl": "Разуме понашање, осећања и мотиве публике кроз «Профил идеалног купца (Персона)» ради релевантнијих порука и производа.",
+        "en": "Uncovers audience motivations, sentiment, and conversion behavior through customer persona."
+      },
+      "purpose": {
+        "ro": "Înlocuiește presupunerile de marketing cu date reale despre clienți (profilare).",
+        "sr-Latn": "Zamenjuje marketinške pretpostavke stvarnim uvidima u kupce («Profilisanje»).",
+        "sr-Cyrl": "Замењује маркетиншке претпоставке стварним увидима у купце («Профилисање»).",
+        "en": "Replaces marketing guesswork with structured customer insights and experimentation (profiling)."
+      },
+      "example": "/customerpersona build 3 evidence-based buyer personas with jobs-to-be-done and pain points",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/userresearch"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-AUD-003",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.4",
+      "category": {
+        "ro": "Analiza audienței",
+        "sr-Latn": "Analiza publike",
+        "sr-Cyrl": "Анализа публике",
+        "en": "Audience Analysis"
+      },
+      "subcategory": {
+        "ro": "Performanță",
+        "sr-Latn": "Performanse",
+        "sr-Cyrl": "Перформансе",
+        "en": "Performance"
+      },
+      "specialization": {
+        "ro": "Analiză engagement",
+        "sr-Latn": "Analiza angažovanja (Engagement)",
+        "sr-Cyrl": "Анализа ангажовања (Енгагемент)",
+        "en": "Engagement Analysis"
+      },
+      "command": "/engagementanalysis",
+      "name": {
+        "ro": "Analiză engagement",
+        "sr-Latn": "Analiza angažovanja (Engagement)",
+        "sr-Cyrl": "Анализа ангажовања (Енгагемент)",
+        "en": "Engagement Analysis"
+      },
+      "description": {
+        "ro": "Înțelege comportamentul, sentimentul și motivațiile publicului prin analiză engagement pentru mesaje și produse mai relevante.",
+        "sr-Latn": "Razume ponašanje, osećanja i motive publike kroz «Analiza angažovanja (Engagement)» radi relevantnijih poruka i proizvoda.",
+        "sr-Cyrl": "Разуме понашање, осећања и мотиве публике кроз «Анализа ангажовања (Енгагемент)» ради релевантнијих порука и производа.",
+        "en": "Uncovers audience motivations, sentiment, and conversion behavior through engagement analysis."
+      },
+      "purpose": {
+        "ro": "Înlocuiește presupunerile de marketing cu date reale despre clienți (performanță).",
+        "sr-Latn": "Zamenjuje marketinške pretpostavke stvarnim uvidima u kupce («Performanse»).",
+        "sr-Cyrl": "Замењује маркетиншке претпоставке стварним увидима у купце («Перформансе»).",
+        "en": "Replaces marketing guesswork with structured customer insights and experimentation (performance)."
+      },
+      "example": "/engagementanalysis diagnose which content pillars drive saves, shares, and meaningful comments",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/conversionanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-AUD-004",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.4",
+      "category": {
+        "ro": "Analiza audienței",
+        "sr-Latn": "Analiza publike",
+        "sr-Cyrl": "Анализа публике",
+        "en": "Audience Analysis"
+      },
+      "subcategory": {
+        "ro": "Feedback",
+        "sr-Latn": "Povratne informacije",
+        "sr-Cyrl": "Повратне информације",
+        "en": "Feedback"
+      },
+      "specialization": {
+        "ro": "Analiză de sentiment",
+        "sr-Latn": "Analiza sentimenta",
+        "sr-Cyrl": "Анализа сентимента",
+        "en": "Sentiment Analysis"
+      },
+      "command": "/sentimentanalysis",
+      "name": {
+        "ro": "Analiză de sentiment",
+        "sr-Latn": "Analiza sentimenta",
+        "sr-Cyrl": "Анализа сентимента",
+        "en": "Sentiment Analysis"
+      },
+      "description": {
+        "ro": "Înțelege comportamentul, sentimentul și motivațiile publicului prin analiză de sentiment pentru mesaje și produse mai relevante.",
+        "sr-Latn": "Razume ponašanje, osećanja i motive publike kroz «Analiza sentimenta» radi relevantnijih poruka i proizvoda.",
+        "sr-Cyrl": "Разуме понашање, осећања и мотиве публике кроз «Анализа сентимента» ради релевантнијих порука и производа.",
+        "en": "Uncovers audience motivations, sentiment, and conversion behavior through sentiment analysis."
+      },
+      "purpose": {
+        "ro": "Înlocuiește presupunerile de marketing cu date reale despre clienți (feedback).",
+        "sr-Latn": "Zamenjuje marketinške pretpostavke stvarnim uvidima u kupce («Povratne informacije»).",
+        "sr-Cyrl": "Замењује маркетиншке претпоставке стварним увидима у купце («Повратне информације»).",
+        "en": "Replaces marketing guesswork with structured customer insights and experimentation (feedback)."
+      },
+      "example": "/sentimentanalysis classify 100 customer reviews into positive, neutral, and negative themes",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/reviewanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-AUD-005",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.4",
+      "category": {
+        "ro": "Analiza audienței",
+        "sr-Latn": "Analiza publike",
+        "sr-Cyrl": "Анализа публике",
+        "en": "Audience Analysis"
+      },
+      "subcategory": {
+        "ro": "Optimizare",
+        "sr-Latn": "Optimizacija",
+        "sr-Cyrl": "Оптимизација",
+        "en": "Optimization"
+      },
+      "specialization": {
+        "ro": "Analiză de conversie (CRO)",
+        "sr-Latn": "Analiza konverzije (CRO)",
+        "sr-Cyrl": "Анализа конверзије (CRO)",
+        "en": "Conversion Analysis"
+      },
+      "command": "/conversionanalysis",
+      "name": {
+        "ro": "Analiză de conversie (CRO)",
+        "sr-Latn": "Analiza konverzije (CRO)",
+        "sr-Cyrl": "Анализа конверзије (CRO)",
+        "en": "Conversion Analysis"
+      },
+      "description": {
+        "ro": "Înțelege comportamentul, sentimentul și motivațiile publicului prin analiză de conversie (CRO) pentru mesaje și produse mai relevante.",
+        "sr-Latn": "Razume ponašanje, osećanja i motive publike kroz «Analiza konverzije (CRO)» radi relevantnijih poruka i proizvoda.",
+        "sr-Cyrl": "Разуме понашање, осећања и мотиве публике кроз «Анализа конверзије (CRO)» ради релевантнијих порука и производа.",
+        "en": "Uncovers audience motivations, sentiment, and conversion behavior through conversion analysis."
+      },
+      "purpose": {
+        "ro": "Înlocuiește presupunerile de marketing cu date reale despre clienți (optimizare).",
+        "sr-Latn": "Zamenjuje marketinške pretpostavke stvarnim uvidima u kupce («Optimizacija»).",
+        "sr-Cyrl": "Замењује маркетиншке претпоставке стварним увидима у купце («Оптимизација»).",
+        "en": "Replaces marketing guesswork with structured customer insights and experimentation (optimization)."
+      },
+      "example": "/conversionanalysis audit landing page funnel drop-offs and prioritize top 5 friction fixes",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/abtesting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "MKT-AUD-006",
+      "domain_id": "13",
+      "domain_code": "MKT",
+      "domain": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "domain_group": "domain",
+      "category_id": "13.4",
+      "category": {
+        "ro": "Analiza audienței",
+        "sr-Latn": "Analiza publike",
+        "sr-Cyrl": "Анализа публике",
+        "en": "Audience Analysis"
+      },
+      "subcategory": {
+        "ro": "Experimentare",
+        "sr-Latn": "Eksperimentisanje",
+        "sr-Cyrl": "Експериментисање",
+        "en": "Experimentation"
+      },
+      "specialization": {
+        "ro": "Testare A/B",
+        "sr-Latn": "A/B testiranje",
+        "sr-Cyrl": "A/B тестирање",
+        "en": "A/B Testing"
+      },
+      "command": "/abtesting",
+      "name": {
+        "ro": "Testare A/B",
+        "sr-Latn": "A/B testiranje",
+        "sr-Cyrl": "A/B тестирање",
+        "en": "A/B Testing"
+      },
+      "description": {
+        "ro": "Înțelege comportamentul, sentimentul și motivațiile publicului prin testare A/B pentru mesaje și produse mai relevante.",
+        "sr-Latn": "Razume ponašanje, osećanja i motive publike kroz «A/B testiranje» radi relevantnijih poruka i proizvoda.",
+        "sr-Cyrl": "Разуме понашање, осећања и мотиве публике кроз «A/B тестирање» ради релевантнијих порука и производа.",
+        "en": "Uncovers audience motivations, sentiment, and conversion behavior through A/B testing."
+      },
+      "purpose": {
+        "ro": "Înlocuiește presupunerile de marketing cu date reale despre clienți (experimentare).",
+        "sr-Latn": "Zamenjuje marketinške pretpostavke stvarnim uvidima u kupce («Eksperimentisanje»).",
+        "sr-Cyrl": "Замењује маркетиншке претпоставке стварним увидима у купце («Експериментисање»).",
+        "en": "Replaces marketing guesswork with structured customer insights and experimentation (experimentation)."
+      },
+      "example": "/abtesting formulate hypothesis, control vs variant copy, primary metric, and sample-size plan",
+      "parameters": [
+        "/table",
+        "/noassumptions"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/statisticalanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

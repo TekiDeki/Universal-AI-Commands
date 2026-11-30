@@ -1,0 +1,1214 @@
+{
+  "domain": {
+    "num": "25",
+    "code": "TRV",
+    "folder": "25-TRAVEL-GEOGRAPHY",
+    "group": "domain",
+    "name": {
+      "ro": "Călătorii, geografie și cultură",
+      "sr-Latn": "Putovanja, geografija i kultura",
+      "sr-Cyrl": "Путовања, географија и култура",
+      "en": "AI Travel, Geography & Culture"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "ChatGPT",
+      "Claude",
+      "Perplexity",
+      "Gemini"
+    ]
+  },
+  "count": 15,
+  "commands": [
+    {
+      "id": "TRV-TRV-001",
+      "domain_id": "25",
+      "domain_code": "TRV",
+      "domain": {
+        "ro": "Călătorii, geografie și cultură",
+        "sr-Latn": "Putovanja, geografija i kultura",
+        "sr-Cyrl": "Путовања, географија и култура",
+        "en": "AI Travel, Geography & Culture"
+      },
+      "domain_group": "domain",
+      "category_id": "25.1",
+      "category": {
+        "ro": "Călătorii și turism",
+        "sr-Latn": "Putovanja i turizam",
+        "sr-Cyrl": "Путовања и туризам",
+        "en": "Travel"
+      },
+      "subcategory": {
+        "ro": "Organizare",
+        "sr-Latn": "Organizacija",
+        "sr-Cyrl": "Организација",
+        "en": "Trip Planning"
+      },
+      "specialization": {
+        "ro": "Planificare călătorie",
+        "sr-Latn": "Planiranje putovanja",
+        "sr-Cyrl": "Планирање путовања",
+        "en": "Travel Planning"
+      },
+      "command": "/travelplanning",
+      "name": {
+        "ro": "Planificare călătorie",
+        "sr-Latn": "Planiranje putovanja",
+        "sr-Cyrl": "Планирање путовања",
+        "en": "Travel Planning"
+      },
+      "description": {
+        "ro": "Planifică experiențe de călătorie realiste și bine ritmate prin planificare călătorie, ținând cont de buget, sezon și logistică.",
+        "sr-Latn": "Planira realistična i dobro tempirana putovanja pomoću «Planiranje putovanja», uzimajući u obzir budžet, sezonu i logistiku.",
+        "sr-Cyrl": "Планира реалистична и добро темпирана путовања помоћу «Планирање путовања», узимајући у обзир буџет, сезону и логистику.",
+        "en": "Plans realistic, well-paced travel experiences via travel planning, balancing logistics, season, and budget."
+      },
+      "purpose": {
+        "ro": "Economisește ore de cercetare și organizează vacanțe memorabile fără stres (organizare).",
+        "sr-Latn": "Štedi sate istraživanja i organizuje nezaboravna putovanja bez stresa («Organizacija»).",
+        "sr-Cyrl": "Штеди сате истраживања и организује незаборавна путовања без стреса («Организација»).",
+        "en": "Saves hours of trip research and builds stress-free, memorable itineraries (trip planning)."
+      },
+      "example": "/travelplanning organize a 5-day autumn cultural road trip across Vojvodina and Transylvania",
+      "parameters": [
+        "/table",
+        "/withheadings"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/itinerary"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRV-TRV-002",
+      "domain_id": "25",
+      "domain_code": "TRV",
+      "domain": {
+        "ro": "Călătorii, geografie și cultură",
+        "sr-Latn": "Putovanja, geografija i kultura",
+        "sr-Cyrl": "Путовања, географија и култура",
+        "en": "AI Travel, Geography & Culture"
+      },
+      "domain_group": "domain",
+      "category_id": "25.1",
+      "category": {
+        "ro": "Călătorii și turism",
+        "sr-Latn": "Putovanja i turizam",
+        "sr-Cyrl": "Путовања и туризам",
+        "en": "Travel"
+      },
+      "subcategory": {
+        "ro": "Program zilnic",
+        "sr-Latn": "Dnevni raspored",
+        "sr-Cyrl": "Дневни распоред",
+        "en": "Daily Schedule"
+      },
+      "specialization": {
+        "ro": "Itinerariu zilnic",
+        "sr-Latn": "Dnevni itinerer",
+        "sr-Cyrl": "Дневни итинерер",
+        "en": "Itinerary"
+      },
+      "command": "/itinerary",
+      "name": {
+        "ro": "Itinerariu zilnic",
+        "sr-Latn": "Dnevni itinerer",
+        "sr-Cyrl": "Дневни итинерер",
+        "en": "Itinerary"
+      },
+      "description": {
+        "ro": "Planifică experiențe de călătorie realiste și bine ritmate prin itinerariu zilnic, ținând cont de buget, sezon și logistică.",
+        "sr-Latn": "Planira realistična i dobro tempirana putovanja pomoću «Dnevni itinerer», uzimajući u obzir budžet, sezonu i logistiku.",
+        "sr-Cyrl": "Планира реалистична и добро темпирана путовања помоћу «Дневни итинерер», узимајући у обзир буџет, сезону и логистику.",
+        "en": "Plans realistic, well-paced travel experiences via itinerary, balancing logistics, season, and budget."
+      },
+      "purpose": {
+        "ro": "Economisește ore de cercetare și organizează vacanțe memorabile fără stres (program zilnic).",
+        "sr-Latn": "Štedi sate istraživanja i organizuje nezaboravna putovanja bez stresa («Dnevni raspored»).",
+        "sr-Cyrl": "Штеди сате истраживања и организује незаборавна путовања без стреса («Дневни распоред»).",
+        "en": "Saves hours of trip research and builds stress-free, memorable itineraries (daily schedule)."
+      },
+      "example": "/itinerary create a relaxed 3-day Vienna walking itinerary grouped by neighborhood to minimize transit",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/travelplanning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRV-TRV-003",
+      "domain_id": "25",
+      "domain_code": "TRV",
+      "domain": {
+        "ro": "Călătorii, geografie și cultură",
+        "sr-Latn": "Putovanja, geografija i kultura",
+        "sr-Cyrl": "Путовања, географија и култура",
+        "en": "AI Travel, Geography & Culture"
+      },
+      "domain_group": "domain",
+      "category_id": "25.1",
+      "category": {
+        "ro": "Călătorii și turism",
+        "sr-Latn": "Putovanja i turizam",
+        "sr-Cyrl": "Путовања и туризам",
+        "en": "Travel"
+      },
+      "subcategory": {
+        "ro": "Destinații",
+        "sr-Latn": "Destinacije",
+        "sr-Cyrl": "Дестинације",
+        "en": "Destinations"
+      },
+      "specialization": {
+        "ro": "Ghid de destinație",
+        "sr-Latn": "Vodič za destinaciju",
+        "sr-Cyrl": "Водич за дестинацију",
+        "en": "Destination Guide"
+      },
+      "command": "/destinationguide",
+      "name": {
+        "ro": "Ghid de destinație",
+        "sr-Latn": "Vodič za destinaciju",
+        "sr-Cyrl": "Водич за дестинацију",
+        "en": "Destination Guide"
+      },
+      "description": {
+        "ro": "Planifică experiențe de călătorie realiste și bine ritmate prin ghid de destinație, ținând cont de buget, sezon și logistică.",
+        "sr-Latn": "Planira realistična i dobro tempirana putovanja pomoću «Vodič za destinaciju», uzimajući u obzir budžet, sezonu i logistiku.",
+        "sr-Cyrl": "Планира реалистична и добро темпирана путовања помоћу «Водич за дестинацију», узимајући у обзир буџет, сезону и логистику.",
+        "en": "Plans realistic, well-paced travel experiences via destination guide, balancing logistics, season, and budget."
+      },
+      "purpose": {
+        "ro": "Economisește ore de cercetare și organizează vacanțe memorabile fără stres (destinații).",
+        "sr-Latn": "Štedi sate istraživanja i organizuje nezaboravna putovanja bez stresa («Destinacije»).",
+        "sr-Cyrl": "Штеди сате истраживања и организује незаборавна путовања без стреса («Дестинације»).",
+        "en": "Saves hours of trip research and builds stress-free, memorable itineraries (destinations)."
+      },
+      "example": "/destinationguide practical guide to Ljubljana covering local cuisine, transit passes, and hidden gems",
+      "parameters": [
+        "/withheadings"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/travelrecommendation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRV-TRV-004",
+      "domain_id": "25",
+      "domain_code": "TRV",
+      "domain": {
+        "ro": "Călătorii, geografie și cultură",
+        "sr-Latn": "Putovanja, geografija i kultura",
+        "sr-Cyrl": "Путовања, географија и култура",
+        "en": "AI Travel, Geography & Culture"
+      },
+      "domain_group": "domain",
+      "category_id": "25.1",
+      "category": {
+        "ro": "Călătorii și turism",
+        "sr-Latn": "Putovanja i turizam",
+        "sr-Cyrl": "Путовања и туризам",
+        "en": "Travel"
+      },
+      "subcategory": {
+        "ro": "Finanțe călătorie",
+        "sr-Latn": "Troškovi putovanja",
+        "sr-Cyrl": "Трошкови путовања",
+        "en": "Trip Budget"
+      },
+      "specialization": {
+        "ro": "Buget de călătorie",
+        "sr-Latn": "Budžet putovanja",
+        "sr-Cyrl": "Буџет путовања",
+        "en": "Travel Budget"
+      },
+      "command": "/travelbudget",
+      "name": {
+        "ro": "Buget de călătorie",
+        "sr-Latn": "Budžet putovanja",
+        "sr-Cyrl": "Буџет путовања",
+        "en": "Travel Budget"
+      },
+      "description": {
+        "ro": "Planifică experiențe de călătorie realiste și bine ritmate prin buget de călătorie, ținând cont de buget, sezon și logistică.",
+        "sr-Latn": "Planira realistična i dobro tempirana putovanja pomoću «Budžet putovanja», uzimajući u obzir budžet, sezonu i logistiku.",
+        "sr-Cyrl": "Планира реалистична и добро темпирана путовања помоћу «Буџет путовања», узимајући у обзир буџет, сезону и логистику.",
+        "en": "Plans realistic, well-paced travel experiences via travel budget, balancing logistics, season, and budget."
+      },
+      "purpose": {
+        "ro": "Economisește ore de cercetare și organizează vacanțe memorabile fără stres (finanțe călătorie).",
+        "sr-Latn": "Štedi sate istraživanja i organizuje nezaboravna putovanja bez stresa («Troškovi putovanja»).",
+        "sr-Cyrl": "Штеди сате истраживања и организује незаборавна путовања без стреса («Трошкови путовања»).",
+        "en": "Saves hours of trip research and builds stress-free, memorable itineraries (trip budget)."
+      },
+      "example": "/travelbudget break down daily accommodation, food, transit, and museum costs across 3 budget tiers",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/budgetplanning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRV-TRV-005",
+      "domain_id": "25",
+      "domain_code": "TRV",
+      "domain": {
+        "ro": "Călătorii, geografie și cultură",
+        "sr-Latn": "Putovanja, geografija i kultura",
+        "sr-Cyrl": "Путовања, географија и култура",
+        "en": "AI Travel, Geography & Culture"
+      },
+      "domain_group": "domain",
+      "category_id": "25.1",
+      "category": {
+        "ro": "Călătorii și turism",
+        "sr-Latn": "Putovanja i turizam",
+        "sr-Cyrl": "Путовања и туризам",
+        "en": "Travel"
+      },
+      "subcategory": {
+        "ro": "Descoperire",
+        "sr-Latn": "Otkrivanje",
+        "sr-Cyrl": "Откривање",
+        "en": "Discovery"
+      },
+      "specialization": {
+        "ro": "Recomandări destinații",
+        "sr-Latn": "Preporuke destinacija",
+        "sr-Cyrl": "Препоруке дестинација",
+        "en": "Travel Recommendation"
+      },
+      "command": "/travelrecommendation",
+      "name": {
+        "ro": "Recomandări destinații",
+        "sr-Latn": "Preporuke destinacija",
+        "sr-Cyrl": "Препоруке дестинација",
+        "en": "Travel Recommendation"
+      },
+      "description": {
+        "ro": "Planifică experiențe de călătorie realiste și bine ritmate prin recomandări destinații, ținând cont de buget, sezon și logistică.",
+        "sr-Latn": "Planira realistična i dobro tempirana putovanja pomoću «Preporuke destinacija», uzimajući u obzir budžet, sezonu i logistiku.",
+        "sr-Cyrl": "Планира реалистична и добро темпирана путовања помоћу «Препоруке дестинација», узимајући у обзир буџет, сезону и логистику.",
+        "en": "Plans realistic, well-paced travel experiences via travel recommendation, balancing logistics, season, and budget."
+      },
+      "purpose": {
+        "ro": "Economisește ore de cercetare și organizează vacanțe memorabile fără stres (descoperire).",
+        "sr-Latn": "Štedi sate istraživanja i organizuje nezaboravna putovanja bez stresa («Otkrivanje»).",
+        "sr-Cyrl": "Штеди сате истраживања и организује незаборавна путовања без стреса («Откривање»).",
+        "en": "Saves hours of trip research and builds stress-free, memorable itineraries (discovery)."
+      },
+      "example": "/travelrecommendation suggest 5 scenic European mountain train towns ideal for October photography",
+      "parameters": [
+        "/numberedlist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/destinationguide"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRV-GEO-001",
+      "domain_id": "25",
+      "domain_code": "TRV",
+      "domain": {
+        "ro": "Călătorii, geografie și cultură",
+        "sr-Latn": "Putovanja, geografija i kultura",
+        "sr-Cyrl": "Путовања, географија и култура",
+        "en": "AI Travel, Geography & Culture"
+      },
+      "domain_group": "domain",
+      "category_id": "25.2",
+      "category": {
+        "ro": "Geografie și cartografie",
+        "sr-Latn": "Geografija i kartografija",
+        "sr-Cyrl": "Географија и картографија",
+        "en": "Geography & Cartography"
+      },
+      "subcategory": {
+        "ro": "Geografie",
+        "sr-Latn": "Geografija",
+        "sr-Cyrl": "Географија",
+        "en": "Geography"
+      },
+      "specialization": {
+        "ro": "Analiză geografică",
+        "sr-Latn": "Geografska analiza",
+        "sr-Cyrl": "Географска анализа",
+        "en": "Geographical Analysis"
+      },
+      "command": "/geographicalanalysis",
+      "name": {
+        "ro": "Analiză geografică",
+        "sr-Latn": "Geografska analiza",
+        "sr-Cyrl": "Географска анализа",
+        "en": "Geographical Analysis"
+      },
+      "description": {
+        "ro": "Analizează și vizualizează spațiul geografic prin analiză geografică, îmbinând rigoarea spațială cu claritatea grafică.",
+        "sr-Latn": "Analizira i vizuelizuje geografski prostor pomoću «Geografska analiza», spajajući prostornu tačnost sa vizuelnom jasnoćom.",
+        "sr-Cyrl": "Анализира и визуелизује географски простор помоћу «Географска анализа», спајајући просторну тачност са визуелном јасноћом.",
+        "en": "Analyzes and visualizes geographic space via geographical analysis, combining spatial accuracy with visual clarity."
+      },
+      "purpose": {
+        "ro": "Util în educație, turism, urbanism, GIS și ilustrație cartografică (geografie).",
+        "sr-Latn": "Korisno u obrazovanju, turizmu, urbanizmu, GIS-u i kartografskim ilustracijama («Geografija»).",
+        "sr-Cyrl": "Корисно у образовању, туризму, урбанизму, GIS-у и картографским илустрацијама («Географија»).",
+        "en": "Used across education, tourism, GIS analytics, urban studies, and illustrated cartography (geography)."
+      },
+      "example": "/geographicalanalysis explain how the Pannonian Basin climate and soils shape Banat agriculture",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/geospatialanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRV-GEO-002",
+      "domain_id": "25",
+      "domain_code": "TRV",
+      "domain": {
+        "ro": "Călătorii, geografie și cultură",
+        "sr-Latn": "Putovanja, geografija i kultura",
+        "sr-Cyrl": "Путовања, географија и култура",
+        "en": "AI Travel, Geography & Culture"
+      },
+      "domain_group": "domain",
+      "category_id": "25.2",
+      "category": {
+        "ro": "Geografie și cartografie",
+        "sr-Latn": "Geografija i kartografija",
+        "sr-Cyrl": "Географија и картографија",
+        "en": "Geography & Cartography"
+      },
+      "subcategory": {
+        "ro": "Hărți",
+        "sr-Latn": "Karte",
+        "sr-Cyrl": "Карте",
+        "en": "Maps"
+      },
+      "specialization": {
+        "ro": "Cartografie",
+        "sr-Latn": "Kartografija",
+        "sr-Cyrl": "Картографија",
+        "en": "Cartography"
+      },
+      "command": "/cartography",
+      "name": {
+        "ro": "Cartografie",
+        "sr-Latn": "Kartografija",
+        "sr-Cyrl": "Картографија",
+        "en": "Cartography"
+      },
+      "description": {
+        "ro": "Analizează și vizualizează spațiul geografic prin cartografie, îmbinând rigoarea spațială cu claritatea grafică.",
+        "sr-Latn": "Analizira i vizuelizuje geografski prostor pomoću «Kartografija», spajajući prostornu tačnost sa vizuelnom jasnoćom.",
+        "sr-Cyrl": "Анализира и визуелизује географски простор помоћу «Картографија», спајајући просторну тачност са визуелном јасноћом.",
+        "en": "Analyzes and visualizes geographic space via cartography, combining spatial accuracy with visual clarity."
+      },
+      "purpose": {
+        "ro": "Util în educație, turism, urbanism, GIS și ilustrație cartografică (hărți).",
+        "sr-Latn": "Korisno u obrazovanju, turizmu, urbanizmu, GIS-u i kartografskim ilustracijama («Karte»).",
+        "sr-Cyrl": "Корисно у образовању, туризму, урбанизму, GIS-у и картографским илустрацијама («Карте»).",
+        "en": "Used across education, tourism, GIS analytics, urban studies, and illustrated cartography (maps)."
+      },
+      "example": "/cartography outline map projection trade-offs (Mercator vs Equal Earth) and topographic legend design",
+      "parameters": [
+        "/comparison"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/mapdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRV-GEO-003",
+      "domain_id": "25",
+      "domain_code": "TRV",
+      "domain": {
+        "ro": "Călătorii, geografie și cultură",
+        "sr-Latn": "Putovanja, geografija i kultura",
+        "sr-Cyrl": "Путовања, географија и култура",
+        "en": "AI Travel, Geography & Culture"
+      },
+      "domain_group": "domain",
+      "category_id": "25.2",
+      "category": {
+        "ro": "Geografie și cartografie",
+        "sr-Latn": "Geografija i kartografija",
+        "sr-Cyrl": "Географија и картографија",
+        "en": "Geography & Cartography"
+      },
+      "subcategory": {
+        "ro": "Hărți",
+        "sr-Latn": "Karte",
+        "sr-Cyrl": "Карте",
+        "en": "Maps"
+      },
+      "specialization": {
+        "ro": "Design de hartă",
+        "sr-Latn": "Dizajn mape",
+        "sr-Cyrl": "Дизајн мапе",
+        "en": "Map Design"
+      },
+      "command": "/mapdesign",
+      "name": {
+        "ro": "Design de hartă",
+        "sr-Latn": "Dizajn mape",
+        "sr-Cyrl": "Дизајн мапе",
+        "en": "Map Design"
+      },
+      "description": {
+        "ro": "Analizează și vizualizează spațiul geografic prin design de hartă, îmbinând rigoarea spațială cu claritatea grafică.",
+        "sr-Latn": "Analizira i vizuelizuje geografski prostor pomoću «Dizajn mape», spajajući prostornu tačnost sa vizuelnom jasnoćom.",
+        "sr-Cyrl": "Анализира и визуелизује географски простор помоћу «Дизајн мапе», спајајући просторну тачност са визуелном јасноћом.",
+        "en": "Analyzes and visualizes geographic space via map design, combining spatial accuracy with visual clarity."
+      },
+      "purpose": {
+        "ro": "Util în educație, turism, urbanism, GIS și ilustrație cartografică (hărți).",
+        "sr-Latn": "Korisno u obrazovanju, turizmu, urbanizmu, GIS-u i kartografskim ilustracijama («Karte»).",
+        "sr-Cyrl": "Корисно у образовању, туризму, урбанизму, GIS-у и картографским илустрацијама («Карте»).",
+        "en": "Used across education, tourism, GIS analytics, urban studies, and illustrated cartography (maps)."
+      },
+      "example": "/mapdesign vintage-inspired illustrated hiking trail map of Carpathian ridge with clear elevation contours",
+      "parameters": [
+        "/16:9",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/cartography"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRV-GEO-004",
+      "domain_id": "25",
+      "domain_code": "TRV",
+      "domain": {
+        "ro": "Călătorii, geografie și cultură",
+        "sr-Latn": "Putovanja, geografija i kultura",
+        "sr-Cyrl": "Путовања, географија и култура",
+        "en": "AI Travel, Geography & Culture"
+      },
+      "domain_group": "domain",
+      "category_id": "25.2",
+      "category": {
+        "ro": "Geografie și cartografie",
+        "sr-Latn": "Geografija i kartografija",
+        "sr-Cyrl": "Географија и картографија",
+        "en": "Geography & Cartography"
+      },
+      "subcategory": {
+        "ro": "Relief 3D",
+        "sr-Latn": "3D reljef",
+        "sr-Cyrl": "3D рељеф",
+        "en": "3D Relief"
+      },
+      "specialization": {
+        "ro": "Vizualizare relief",
+        "sr-Latn": "Vizuelizacija reljefa",
+        "sr-Cyrl": "Визуелизација рељефа",
+        "en": "Terrain Visualization"
+      },
+      "command": "/terrainvisualization",
+      "name": {
+        "ro": "Vizualizare relief",
+        "sr-Latn": "Vizuelizacija reljefa",
+        "sr-Cyrl": "Визуелизација рељефа",
+        "en": "Terrain Visualization"
+      },
+      "description": {
+        "ro": "Analizează și vizualizează spațiul geografic prin vizualizare relief, îmbinând rigoarea spațială cu claritatea grafică.",
+        "sr-Latn": "Analizira i vizuelizuje geografski prostor pomoću «Vizuelizacija reljefa», spajajući prostornu tačnost sa vizuelnom jasnoćom.",
+        "sr-Cyrl": "Анализира и визуелизује географски простор помоћу «Визуелизација рељефа», спајајући просторну тачност са визуелном јасноћом.",
+        "en": "Analyzes and visualizes geographic space via terrain visualization, combining spatial accuracy with visual clarity."
+      },
+      "purpose": {
+        "ro": "Util în educație, turism, urbanism, GIS și ilustrație cartografică (relief 3D).",
+        "sr-Latn": "Korisno u obrazovanju, turizmu, urbanizmu, GIS-u i kartografskim ilustracijama («3D reljef»).",
+        "sr-Cyrl": "Корисно у образовању, туризму, урбанизму, GIS-у и картографским илустрацијама («3D рељеф»).",
+        "en": "Used across education, tourism, GIS analytics, urban studies, and illustrated cartography (3D relief)."
+      },
+      "example": "/terrainvisualization shaded relief hypsometric tint visualization of Danube Iron Gates gorge",
+      "parameters": [
+        "/16:9",
+        "/4k"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/mapdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRV-GEO-005",
+      "domain_id": "25",
+      "domain_code": "TRV",
+      "domain": {
+        "ro": "Călătorii, geografie și cultură",
+        "sr-Latn": "Putovanja, geografija i kultura",
+        "sr-Cyrl": "Путовања, географија и култура",
+        "en": "AI Travel, Geography & Culture"
+      },
+      "domain_group": "domain",
+      "category_id": "25.2",
+      "category": {
+        "ro": "Geografie și cartografie",
+        "sr-Latn": "Geografija i kartografija",
+        "sr-Cyrl": "Географија и картографија",
+        "en": "Geography & Cartography"
+      },
+      "subcategory": {
+        "ro": "GIS",
+        "sr-Latn": "GIS",
+        "sr-Cyrl": "GIS",
+        "en": "GIS"
+      },
+      "specialization": {
+        "ro": "Analiză geospațială (GIS)",
+        "sr-Latn": "Geoprostorna analiza (GIS)",
+        "sr-Cyrl": "Геопросторна анализа (GIS)",
+        "en": "Geospatial Analysis"
+      },
+      "command": "/geospatialanalysis",
+      "name": {
+        "ro": "Analiză geospațială (GIS)",
+        "sr-Latn": "Geoprostorna analiza (GIS)",
+        "sr-Cyrl": "Геопросторна анализа (GIS)",
+        "en": "Geospatial Analysis"
+      },
+      "description": {
+        "ro": "Analizează și vizualizează spațiul geografic prin analiză geospațială (GIS), îmbinând rigoarea spațială cu claritatea grafică.",
+        "sr-Latn": "Analizira i vizuelizuje geografski prostor pomoću «Geoprostorna analiza (GIS)», spajajući prostornu tačnost sa vizuelnom jasnoćom.",
+        "sr-Cyrl": "Анализира и визуелизује географски простор помоћу «Геопросторна анализа (GIS)», спајајући просторну тачност са визуелном јасноћом.",
+        "en": "Analyzes and visualizes geographic space via geospatial analysis, combining spatial accuracy with visual clarity."
+      },
+      "purpose": {
+        "ro": "Util în educație, turism, urbanism, GIS și ilustrație cartografică (GIS).",
+        "sr-Latn": "Korisno u obrazovanju, turizmu, urbanizmu, GIS-u i kartografskim ilustracijama («GIS»).",
+        "sr-Cyrl": "Корисно у образовању, туризму, урбанизму, GIS-у и картографским илустрацијама («GIS»).",
+        "en": "Used across education, tourism, GIS analytics, urban studies, and illustrated cartography (GIS)."
+      },
+      "example": "/geospatialanalysis write Python GeoPandas script computing 500m green-space accessibility buffers",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/geographicalanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRV-CLT-001",
+      "domain_id": "25",
+      "domain_code": "TRV",
+      "domain": {
+        "ro": "Călătorii, geografie și cultură",
+        "sr-Latn": "Putovanja, geografija i kultura",
+        "sr-Cyrl": "Путовања, географија и култура",
+        "en": "AI Travel, Geography & Culture"
+      },
+      "domain_group": "domain",
+      "category_id": "25.3",
+      "category": {
+        "ro": "Istorie și cultură",
+        "sr-Latn": "Istorija i kultura",
+        "sr-Cyrl": "Историја и култура",
+        "en": "History & Culture"
+      },
+      "subcategory": {
+        "ro": "Istorie",
+        "sr-Latn": "Istorija",
+        "sr-Cyrl": "Историја",
+        "en": "History"
+      },
+      "specialization": {
+        "ro": "Cercetare istorică",
+        "sr-Latn": "Istorijsko istraživanje",
+        "sr-Cyrl": "Историјско истраживање",
+        "en": "Historical Research"
+      },
+      "command": "/historicalresearch",
+      "name": {
+        "ro": "Cercetare istorică",
+        "sr-Latn": "Istorijsko istraživanje",
+        "sr-Cyrl": "Историјско истраживање",
+        "en": "Historical Research"
+      },
+      "description": {
+        "ro": "Documentează și prezintă patrimoniul istoric și cultural prin cercetare istorică, cu rigoare factuală și context bogat.",
+        "sr-Latn": "Dokumentuje i predstavlja istorijsko i kulturno nasleđe kroz «Istorijsko istraživanje», uz činjeničnu tačnost i bogat kontekst.",
+        "sr-Cyrl": "Документује и представља историјско и културно наслеђе кроз «Историјско истраживање», уз чињеничну тачност и богат контекст.",
+        "en": "Documents and interprets historical and cultural heritage via historical research with factual rigor and context."
+      },
+      "purpose": {
+        "ro": "Ideal pentru muzee, proiecte culturale, documentare și educație istorică (istorie).",
+        "sr-Latn": "Idealno za muzeje, kulturne projekte, dokumentarce i istorijsku edukaciju («Istorija»).",
+        "sr-Cyrl": "Идеално за музеје, културне пројекте, документарце и историјску едукацију («Историја»).",
+        "en": "Ideal for museums, cultural curation, documentary research, and history education (history)."
+      },
+      "example": "/historicalresearch trace the architectural evolution of Central European railway stations (1850–1920)",
+      "parameters": [
+        "/citesources",
+        "/noinventedfacts"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/historicaltimeline"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRV-CLT-002",
+      "domain_id": "25",
+      "domain_code": "TRV",
+      "domain": {
+        "ro": "Călătorii, geografie și cultură",
+        "sr-Latn": "Putovanja, geografija i kultura",
+        "sr-Cyrl": "Путовања, географија и култура",
+        "en": "AI Travel, Geography & Culture"
+      },
+      "domain_group": "domain",
+      "category_id": "25.3",
+      "category": {
+        "ro": "Istorie și cultură",
+        "sr-Latn": "Istorija i kultura",
+        "sr-Cyrl": "Историја и култура",
+        "en": "History & Culture"
+      },
+      "subcategory": {
+        "ro": "Cultură",
+        "sr-Latn": "Kultura",
+        "sr-Cyrl": "Култура",
+        "en": "Culture"
+      },
+      "specialization": {
+        "ro": "Analiză culturală",
+        "sr-Latn": "Kulturološka analiza",
+        "sr-Cyrl": "Културолошка анализа",
+        "en": "Cultural Analysis"
+      },
+      "command": "/culturalanalysis",
+      "name": {
+        "ro": "Analiză culturală",
+        "sr-Latn": "Kulturološka analiza",
+        "sr-Cyrl": "Културолошка анализа",
+        "en": "Cultural Analysis"
+      },
+      "description": {
+        "ro": "Documentează și prezintă patrimoniul istoric și cultural prin analiză culturală, cu rigoare factuală și context bogat.",
+        "sr-Latn": "Dokumentuje i predstavlja istorijsko i kulturno nasleđe kroz «Kulturološka analiza», uz činjeničnu tačnost i bogat kontekst.",
+        "sr-Cyrl": "Документује и представља историјско и културно наслеђе кроз «Културолошка анализа», уз чињеничну тачност и богат контекст.",
+        "en": "Documents and interprets historical and cultural heritage via cultural analysis with factual rigor and context."
+      },
+      "purpose": {
+        "ro": "Ideal pentru muzee, proiecte culturale, documentare și educație istorică (cultură).",
+        "sr-Latn": "Idealno za muzeje, kulturne projekte, dokumentarce i istorijsku edukaciju («Kultura»).",
+        "sr-Cyrl": "Идеално за музеје, културне пројекте, документарце и историјску едукацију («Култура»).",
+        "en": "Ideal for museums, cultural curation, documentary research, and history education (culture)."
+      },
+      "example": "/culturalanalysis compare traditional textile motifs and hospitality customs across Southeastern Europe",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/culturaladaptation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRV-CLT-003",
+      "domain_id": "25",
+      "domain_code": "TRV",
+      "domain": {
+        "ro": "Călătorii, geografie și cultură",
+        "sr-Latn": "Putovanja, geografija i kultura",
+        "sr-Cyrl": "Путовања, географија и култура",
+        "en": "AI Travel, Geography & Culture"
+      },
+      "domain_group": "domain",
+      "category_id": "25.3",
+      "category": {
+        "ro": "Istorie și cultură",
+        "sr-Latn": "Istorija i kultura",
+        "sr-Cyrl": "Историја и култура",
+        "en": "History & Culture"
+      },
+      "subcategory": {
+        "ro": "Istorie",
+        "sr-Latn": "Istorija",
+        "sr-Cyrl": "Историја",
+        "en": "History"
+      },
+      "specialization": {
+        "ro": "Cronologie istorică",
+        "sr-Latn": "Istorijska hronologija",
+        "sr-Cyrl": "Историјска хронологија",
+        "en": "Historical Timeline"
+      },
+      "command": "/historicaltimeline",
+      "name": {
+        "ro": "Cronologie istorică",
+        "sr-Latn": "Istorijska hronologija",
+        "sr-Cyrl": "Историјска хронологија",
+        "en": "Historical Timeline"
+      },
+      "description": {
+        "ro": "Documentează și prezintă patrimoniul istoric și cultural prin cronologie istorică, cu rigoare factuală și context bogat.",
+        "sr-Latn": "Dokumentuje i predstavlja istorijsko i kulturno nasleđe kroz «Istorijska hronologija», uz činjeničnu tačnost i bogat kontekst.",
+        "sr-Cyrl": "Документује и представља историјско и културно наслеђе кроз «Историјска хронологија», уз чињеничну тачност и богат контекст.",
+        "en": "Documents and interprets historical and cultural heritage via historical timeline with factual rigor and context."
+      },
+      "purpose": {
+        "ro": "Ideal pentru muzee, proiecte culturale, documentare și educație istorică (istorie).",
+        "sr-Latn": "Idealno za muzeje, kulturne projekte, dokumentarce i istorijsku edukaciju («Istorija»).",
+        "sr-Cyrl": "Идеално за музеје, културне пројекте, документарце и историјску едукацију («Историја»).",
+        "en": "Ideal for museums, cultural curation, documentary research, and history education (history)."
+      },
+      "example": "/historicaltimeline create a chronological table of major breakthroughs in computing from 1843 to 2026",
+      "parameters": [
+        "/table",
+        "/noinventedfacts"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/historicalresearch"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRV-CLT-004",
+      "domain_id": "25",
+      "domain_code": "TRV",
+      "domain": {
+        "ro": "Călătorii, geografie și cultură",
+        "sr-Latn": "Putovanja, geografija i kultura",
+        "sr-Cyrl": "Путовања, географија и култура",
+        "en": "AI Travel, Geography & Culture"
+      },
+      "domain_group": "domain",
+      "category_id": "25.3",
+      "category": {
+        "ro": "Istorie și cultură",
+        "sr-Latn": "Istorija i kultura",
+        "sr-Cyrl": "Историја и култура",
+        "en": "History & Culture"
+      },
+      "subcategory": {
+        "ro": "Patrimoniu",
+        "sr-Latn": "Nasleđe",
+        "sr-Cyrl": "Наслеђе",
+        "en": "Heritage"
+      },
+      "specialization": {
+        "ro": "Conservare patrimoniu",
+        "sr-Latn": "Očuvanje kulturnog nasleđa",
+        "sr-Cyrl": "Очување културног наслеђа",
+        "en": "Heritage Preservation"
+      },
+      "command": "/heritagepreservation",
+      "name": {
+        "ro": "Conservare patrimoniu",
+        "sr-Latn": "Očuvanje kulturnog nasleđa",
+        "sr-Cyrl": "Очување културног наслеђа",
+        "en": "Heritage Preservation"
+      },
+      "description": {
+        "ro": "Documentează și prezintă patrimoniul istoric și cultural prin conservare patrimoniu, cu rigoare factuală și context bogat.",
+        "sr-Latn": "Dokumentuje i predstavlja istorijsko i kulturno nasleđe kroz «Očuvanje kulturnog nasleđa», uz činjeničnu tačnost i bogat kontekst.",
+        "sr-Cyrl": "Документује и представља историјско и културно наслеђе кроз «Очување културног наслеђа», уз чињеничну тачност и богат контекст.",
+        "en": "Documents and interprets historical and cultural heritage via heritage preservation with factual rigor and context."
+      },
+      "purpose": {
+        "ro": "Ideal pentru muzee, proiecte culturale, documentare și educație istorică (patrimoniu).",
+        "sr-Latn": "Idealno za muzeje, kulturne projekte, dokumentarce i istorijsku edukaciju («Nasleđe»).",
+        "sr-Cyrl": "Идеално за музеје, културне пројекте, документарце и историјску едукацију («Наслеђе»).",
+        "en": "Ideal for museums, cultural curation, documentary research, and history education (heritage)."
+      },
+      "example": "/heritagepreservation outline digital photogrammetry archiving standards for historic wood carvings",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/museumexhibition"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRV-CLT-005",
+      "domain_id": "25",
+      "domain_code": "TRV",
+      "domain": {
+        "ro": "Călătorii, geografie și cultură",
+        "sr-Latn": "Putovanja, geografija i kultura",
+        "sr-Cyrl": "Путовања, географија и култура",
+        "en": "AI Travel, Geography & Culture"
+      },
+      "domain_group": "domain",
+      "category_id": "25.3",
+      "category": {
+        "ro": "Istorie și cultură",
+        "sr-Latn": "Istorija i kultura",
+        "sr-Cyrl": "Историја и култура",
+        "en": "History & Culture"
+      },
+      "subcategory": {
+        "ro": "Muzee",
+        "sr-Latn": "Muzeji",
+        "sr-Cyrl": "Музеји",
+        "en": "Museums"
+      },
+      "specialization": {
+        "ro": "Curatoriat expoziție muzeală",
+        "sr-Latn": "Kustoski koncept izložbe",
+        "sr-Cyrl": "Кустоски концепт изложбе",
+        "en": "Museum Exhibition"
+      },
+      "command": "/museumexhibition",
+      "name": {
+        "ro": "Curatoriat expoziție muzeală",
+        "sr-Latn": "Kustoski koncept izložbe",
+        "sr-Cyrl": "Кустоски концепт изложбе",
+        "en": "Museum Exhibition"
+      },
+      "description": {
+        "ro": "Documentează și prezintă patrimoniul istoric și cultural prin curatoriat expoziție muzeală, cu rigoare factuală și context bogat.",
+        "sr-Latn": "Dokumentuje i predstavlja istorijsko i kulturno nasleđe kroz «Kustoski koncept izložbe», uz činjeničnu tačnost i bogat kontekst.",
+        "sr-Cyrl": "Документује и представља историјско и културно наслеђе кроз «Кустоски концепт изложбе», уз чињеничну тачност и богат контекст.",
+        "en": "Documents and interprets historical and cultural heritage via museum exhibition with factual rigor and context."
+      },
+      "purpose": {
+        "ro": "Ideal pentru muzee, proiecte culturale, documentare și educație istorică (muzee).",
+        "sr-Latn": "Idealno za muzeje, kulturne projekte, dokumentarce i istorijsku edukaciju («Muzeji»).",
+        "sr-Cyrl": "Идеално за музеје, културне пројекте, документарце и историјску едукацију («Музеји»).",
+        "en": "Ideal for museums, cultural curation, documentary research, and history education (museums)."
+      },
+      "example": "/museumexhibition structure thematic gallery rooms, accessible wall labels, and audio-guide stops",
+      "parameters": [
+        "/withheadings"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/heritagepreservation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

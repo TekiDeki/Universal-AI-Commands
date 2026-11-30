@@ -1,0 +1,1303 @@
+{
+  "category_id": "01.2",
+  "count": 16,
+  "commands": [
+    {
+      "id": "IMG-ART-001",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.2",
+      "category": {
+        "ro": "Stiluri artistice",
+        "sr-Latn": "Umetnički stilovi",
+        "sr-Cyrl": "Уметнички стилови",
+        "en": "Artistic Styles"
+      },
+      "subcategory": {
+        "ro": "Artă tradițională",
+        "sr-Latn": "Tradicionalna umetnost",
+        "sr-Cyrl": "Традиционална уметност",
+        "en": "Traditional Art"
+      },
+      "specialization": {
+        "ro": "Pictură în ulei",
+        "sr-Latn": "Ulje na platnu",
+        "sr-Cyrl": "Уље на платну",
+        "en": "Oil Painting"
+      },
+      "command": "/oilpainting",
+      "name": {
+        "ro": "Pictură în ulei",
+        "sr-Latn": "Ulje na platnu",
+        "sr-Cyrl": "Уље на платну",
+        "en": "Oil Painting"
+      },
+      "description": {
+        "ro": "Generează sau descrie o lucrare vizuală în stilul pictură în ulei, păstrând tehnicile de pensulație, paleta cromatică și compoziția specifică curentului.",
+        "sr-Latn": "Generiše ili opisuje vizuelno delo u stilu «Ulje na platnu», čuvajući karakteristične poteze četkice, paletu boja i kompoziciju pravca.",
+        "sr-Cyrl": "Генерише или описује визуелно дело у стилу «Уље на платну», чувајући карактеристичне потезе четкице, палету боја и композицију правца.",
+        "en": "Creates or describes artwork in oil painting style, capturing signature brushwork, color harmonies, and movement aesthetics."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru ilustrații expresive, postere artistice, coperte și concepte inspirate din artă tradițională.",
+        "sr-Latn": "Koristi se za izražajne ilustracije, umetničke postere, naslovnice i koncepte inspirisane oblasti «Tradicionalna umetnost».",
+        "sr-Cyrl": "Користи се за изражајне илустрације, уметничке постере, насловнице и концепте инспирисане области «Традиционална уметност».",
+        "en": "Used for expressive illustrations, art prints, covers, and visual concepts rooted in traditional Art."
+      },
+      "example": "/oilpainting majestic mountain landscape at sunset, impasto brushstrokes, warm ochre sky",
+      "parameters": [
+        "/4:5",
+        "/highdetail",
+        "/dramaticlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/acrylicpainting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ART-002",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.2",
+      "category": {
+        "ro": "Stiluri artistice",
+        "sr-Latn": "Umetnički stilovi",
+        "sr-Cyrl": "Уметнички стилови",
+        "en": "Artistic Styles"
+      },
+      "subcategory": {
+        "ro": "Artă tradițională",
+        "sr-Latn": "Tradicionalna umetnost",
+        "sr-Cyrl": "Традиционална уметност",
+        "en": "Traditional Art"
+      },
+      "specialization": {
+        "ro": "Acuarelă",
+        "sr-Latn": "Akvarel",
+        "sr-Cyrl": "Акварел",
+        "en": "Watercolor"
+      },
+      "command": "/watercolor",
+      "name": {
+        "ro": "Acuarelă",
+        "sr-Latn": "Akvarel",
+        "sr-Cyrl": "Акварел",
+        "en": "Watercolor"
+      },
+      "description": {
+        "ro": "Generează sau descrie o lucrare vizuală în stilul acuarelă, păstrând tehnicile de pensulație, paleta cromatică și compoziția specifică curentului.",
+        "sr-Latn": "Generiše ili opisuje vizuelno delo u stilu «Akvarel», čuvajući karakteristične poteze četkice, paletu boja i kompoziciju pravca.",
+        "sr-Cyrl": "Генерише или описује визуелно дело у стилу «Акварел», чувајући карактеристичне потезе четкице, палету боја и композицију правца.",
+        "en": "Creates or describes artwork in watercolor style, capturing signature brushwork, color harmonies, and movement aesthetics."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru ilustrații expresive, postere artistice, coperte și concepte inspirate din artă tradițională.",
+        "sr-Latn": "Koristi se za izražajne ilustracije, umetničke postere, naslovnice i koncepte inspirisane oblasti «Tradicionalna umetnost».",
+        "sr-Cyrl": "Користи се за изражајне илустрације, уметничке постере, насловнице и концепте инспирисане области «Традиционална уметност».",
+        "en": "Used for expressive illustrations, art prints, covers, and visual concepts rooted in traditional Art."
+      },
+      "example": "/watercolor botanical lavender and wildflower meadow, soft wet-on-wet pigment bleeds on cold-press paper",
+      "parameters": [
+        "/4:5",
+        "/papertexture"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/gouache"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ART-003",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.2",
+      "category": {
+        "ro": "Stiluri artistice",
+        "sr-Latn": "Umetnički stilovi",
+        "sr-Cyrl": "Уметнички стилови",
+        "en": "Artistic Styles"
+      },
+      "subcategory": {
+        "ro": "Artă tradițională",
+        "sr-Latn": "Tradicionalna umetnost",
+        "sr-Cyrl": "Традиционална уметност",
+        "en": "Traditional Art"
+      },
+      "specialization": {
+        "ro": "Pictură acrilică",
+        "sr-Latn": "Akrilno slikarstvo",
+        "sr-Cyrl": "Акрилно сликарство",
+        "en": "Acrylic Painting"
+      },
+      "command": "/acrylicpainting",
+      "name": {
+        "ro": "Pictură acrilică",
+        "sr-Latn": "Akrilno slikarstvo",
+        "sr-Cyrl": "Акрилно сликарство",
+        "en": "Acrylic Painting"
+      },
+      "description": {
+        "ro": "Generează sau descrie o lucrare vizuală în stilul pictură acrilică, păstrând tehnicile de pensulație, paleta cromatică și compoziția specifică curentului.",
+        "sr-Latn": "Generiše ili opisuje vizuelno delo u stilu «Akrilno slikarstvo», čuvajući karakteristične poteze četkice, paletu boja i kompoziciju pravca.",
+        "sr-Cyrl": "Генерише или описује визуелно дело у стилу «Акрилно сликарство», чувајући карактеристичне потезе четкице, палету боја и композицију правца.",
+        "en": "Creates or describes artwork in acrylic painting style, capturing signature brushwork, color harmonies, and movement aesthetics."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru ilustrații expresive, postere artistice, coperte și concepte inspirate din artă tradițională.",
+        "sr-Latn": "Koristi se za izražajne ilustracije, umetničke postere, naslovnice i koncepte inspirisane oblasti «Tradicionalna umetnost».",
+        "sr-Cyrl": "Користи се за изражајне илустрације, уметничке постере, насловнице и концепте инспирисане области «Традиционална уметност».",
+        "en": "Used for expressive illustrations, art prints, covers, and visual concepts rooted in traditional Art."
+      },
+      "example": "/acrylicpainting vibrant coastal harbor boats, bold saturated palette knife texture",
+      "parameters": [
+        "/3:2",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/oilpainting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ART-004",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.2",
+      "category": {
+        "ro": "Stiluri artistice",
+        "sr-Latn": "Umetnički stilovi",
+        "sr-Cyrl": "Уметнички стилови",
+        "en": "Artistic Styles"
+      },
+      "subcategory": {
+        "ro": "Artă tradițională",
+        "sr-Latn": "Tradicionalna umetnost",
+        "sr-Cyrl": "Традиционална уметност",
+        "en": "Traditional Art"
+      },
+      "specialization": {
+        "ro": "Pictură în guașă",
+        "sr-Latn": "Gvaš slikarstvo",
+        "sr-Cyrl": "Гваш сликарство",
+        "en": "Gouache"
+      },
+      "command": "/gouache",
+      "name": {
+        "ro": "Pictură în guașă",
+        "sr-Latn": "Gvaš slikarstvo",
+        "sr-Cyrl": "Гваш сликарство",
+        "en": "Gouache"
+      },
+      "description": {
+        "ro": "Generează sau descrie o lucrare vizuală în stilul pictură în guașă, păstrând tehnicile de pensulație, paleta cromatică și compoziția specifică curentului.",
+        "sr-Latn": "Generiše ili opisuje vizuelno delo u stilu «Gvaš slikarstvo», čuvajući karakteristične poteze četkice, paletu boja i kompoziciju pravca.",
+        "sr-Cyrl": "Генерише или описује визуелно дело у стилу «Гваш сликарство», чувајући карактеристичне потезе четкице, палету боја и композицију правца.",
+        "en": "Creates or describes artwork in gouache style, capturing signature brushwork, color harmonies, and movement aesthetics."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru ilustrații expresive, postere artistice, coperte și concepte inspirate din artă tradițională.",
+        "sr-Latn": "Koristi se za izražajne ilustracije, umetničke postere, naslovnice i koncepte inspirisane oblasti «Tradicionalna umetnost».",
+        "sr-Cyrl": "Користи се за изражајне илустрације, уметничке постере, насловнице и концепте инспирисане области «Традиционална уметност».",
+        "en": "Used for expressive illustrations, art prints, covers, and visual concepts rooted in traditional Art."
+      },
+      "example": "/gouache cozy alpine bakery storefront in winter snow, matte opaque pigments",
+      "parameters": [
+        "/4:5",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/watercolor"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ART-005",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.2",
+      "category": {
+        "ro": "Stiluri artistice",
+        "sr-Latn": "Umetnički stilovi",
+        "sr-Cyrl": "Уметнички стилови",
+        "en": "Artistic Styles"
+      },
+      "subcategory": {
+        "ro": "Artă tradițională",
+        "sr-Latn": "Tradicionalna umetnost",
+        "sr-Cyrl": "Традиционална уметност",
+        "en": "Traditional Art"
+      },
+      "specialization": {
+        "ro": "Pictură în tempera",
+        "sr-Latn": "Tempera slikarstvo",
+        "sr-Cyrl": "Темпера сликарство",
+        "en": "Tempera"
+      },
+      "command": "/tempera",
+      "name": {
+        "ro": "Pictură în tempera",
+        "sr-Latn": "Tempera slikarstvo",
+        "sr-Cyrl": "Темпера сликарство",
+        "en": "Tempera"
+      },
+      "description": {
+        "ro": "Generează sau descrie o lucrare vizuală în stilul pictură în tempera, păstrând tehnicile de pensulație, paleta cromatică și compoziția specifică curentului.",
+        "sr-Latn": "Generiše ili opisuje vizuelno delo u stilu «Tempera slikarstvo», čuvajući karakteristične poteze četkice, paletu boja i kompoziciju pravca.",
+        "sr-Cyrl": "Генерише или описује визуелно дело у стилу «Темпера сликарство», чувајући карактеристичне потезе четкице, палету боја и композицију правца.",
+        "en": "Creates or describes artwork in tempera style, capturing signature brushwork, color harmonies, and movement aesthetics."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru ilustrații expresive, postere artistice, coperte și concepte inspirate din artă tradițională.",
+        "sr-Latn": "Koristi se za izražajne ilustracije, umetničke postere, naslovnice i koncepte inspirisane oblasti «Tradicionalna umetnost».",
+        "sr-Cyrl": "Користи се за изражајне илустрације, уметничке постере, насловнице и концепте инспирисане области «Традиционална уметност».",
+        "en": "Used for expressive illustrations, art prints, covers, and visual concepts rooted in traditional Art."
+      },
+      "example": "/tempera medieval orchard panel with luminous egg-tempera glazes and fine hatching",
+      "parameters": [
+        "/4:5",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/renaissance"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ART-006",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.2",
+      "category": {
+        "ro": "Stiluri artistice",
+        "sr-Latn": "Umetnički stilovi",
+        "sr-Cyrl": "Уметнички стилови",
+        "en": "Artistic Styles"
+      },
+      "subcategory": {
+        "ro": "Curente clasice și moderne",
+        "sr-Latn": "Klasični i moderni pravci",
+        "sr-Cyrl": "Класични и модерни правци",
+        "en": "Art Movements"
+      },
+      "specialization": {
+        "ro": "Impresionism",
+        "sr-Latn": "Impresionizam",
+        "sr-Cyrl": "Импресионизам",
+        "en": "Impressionism"
+      },
+      "command": "/impressionism",
+      "name": {
+        "ro": "Impresionism",
+        "sr-Latn": "Impresionizam",
+        "sr-Cyrl": "Импресионизам",
+        "en": "Impressionism"
+      },
+      "description": {
+        "ro": "Generează sau descrie o lucrare vizuală în stilul impresionism, păstrând tehnicile de pensulație, paleta cromatică și compoziția specifică curentului.",
+        "sr-Latn": "Generiše ili opisuje vizuelno delo u stilu «Impresionizam», čuvajući karakteristične poteze četkice, paletu boja i kompoziciju pravca.",
+        "sr-Cyrl": "Генерише или описује визуелно дело у стилу «Импресионизам», чувајући карактеристичне потезе четкице, палету боја и композицију правца.",
+        "en": "Creates or describes artwork in impressionism style, capturing signature brushwork, color harmonies, and movement aesthetics."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru ilustrații expresive, postere artistice, coperte și concepte inspirate din curente clasice și moderne.",
+        "sr-Latn": "Koristi se za izražajne ilustracije, umetničke postere, naslovnice i koncepte inspirisane oblasti «Klasični i moderni pravci».",
+        "sr-Cyrl": "Користи се за изражајне илустрације, уметничке постере, насловнице и концепте инспирисане области «Класични и модерни правци».",
+        "en": "Used for expressive illustrations, art prints, covers, and visual concepts rooted in Art movements."
+      },
+      "example": "/impressionism sunlit lily pond with shimmering reflections, broken pastel brushwork",
+      "parameters": [
+        "/16:9",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/oilpainting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ART-007",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.2",
+      "category": {
+        "ro": "Stiluri artistice",
+        "sr-Latn": "Umetnički stilovi",
+        "sr-Cyrl": "Уметнички стилови",
+        "en": "Artistic Styles"
+      },
+      "subcategory": {
+        "ro": "Curente clasice și moderne",
+        "sr-Latn": "Klasični i moderni pravci",
+        "sr-Cyrl": "Класични и модерни правци",
+        "en": "Art Movements"
+      },
+      "specialization": {
+        "ro": "Expresionism",
+        "sr-Latn": "Ekspresionizam",
+        "sr-Cyrl": "Експресионизам",
+        "en": "Expressionism"
+      },
+      "command": "/expressionism",
+      "name": {
+        "ro": "Expresionism",
+        "sr-Latn": "Ekspresionizam",
+        "sr-Cyrl": "Експресионизам",
+        "en": "Expressionism"
+      },
+      "description": {
+        "ro": "Generează sau descrie o lucrare vizuală în stilul expresionism, păstrând tehnicile de pensulație, paleta cromatică și compoziția specifică curentului.",
+        "sr-Latn": "Generiše ili opisuje vizuelno delo u stilu «Ekspresionizam», čuvajući karakteristične poteze četkice, paletu boja i kompoziciju pravca.",
+        "sr-Cyrl": "Генерише или описује визуелно дело у стилу «Експресионизам», чувајући карактеристичне потезе четкице, палету боја и композицију правца.",
+        "en": "Creates or describes artwork in expressionism style, capturing signature brushwork, color harmonies, and movement aesthetics."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru ilustrații expresive, postere artistice, coperte și concepte inspirate din curente clasice și moderne.",
+        "sr-Latn": "Koristi se za izražajne ilustracije, umetničke postere, naslovnice i koncepte inspirisane oblasti «Klasični i moderni pravci».",
+        "sr-Cyrl": "Користи се за изражајне илустрације, уметничке постере, насловнице и концепте инспирисане области «Класични и модерни правци».",
+        "en": "Used for expressive illustrations, art prints, covers, and visual concepts rooted in Art movements."
+      },
+      "example": "/expressionism stormy city boulevard at dusk, intense emotional colors and bold strokes",
+      "parameters": [
+        "/4:5",
+        "/dramaticlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/abstractart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ART-008",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.2",
+      "category": {
+        "ro": "Stiluri artistice",
+        "sr-Latn": "Umetnički stilovi",
+        "sr-Cyrl": "Уметнички стилови",
+        "en": "Artistic Styles"
+      },
+      "subcategory": {
+        "ro": "Curente clasice și moderne",
+        "sr-Latn": "Klasični i moderni pravci",
+        "sr-Cyrl": "Класични и модерни правци",
+        "en": "Art Movements"
+      },
+      "specialization": {
+        "ro": "Suprarealism",
+        "sr-Latn": "Nadrealizam",
+        "sr-Cyrl": "Надреализам",
+        "en": "Surrealism"
+      },
+      "command": "/surrealism",
+      "name": {
+        "ro": "Suprarealism",
+        "sr-Latn": "Nadrealizam",
+        "sr-Cyrl": "Надреализам",
+        "en": "Surrealism"
+      },
+      "description": {
+        "ro": "Generează sau descrie o lucrare vizuală în stilul suprarealism, păstrând tehnicile de pensulație, paleta cromatică și compoziția specifică curentului.",
+        "sr-Latn": "Generiše ili opisuje vizuelno delo u stilu «Nadrealizam», čuvajući karakteristične poteze četkice, paletu boja i kompoziciju pravca.",
+        "sr-Cyrl": "Генерише или описује визуелно дело у стилу «Надреализам», чувајући карактеристичне потезе четкице, палету боја и композицију правца.",
+        "en": "Creates or describes artwork in surrealism style, capturing signature brushwork, color harmonies, and movement aesthetics."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru ilustrații expresive, postere artistice, coperte și concepte inspirate din curente clasice și moderne.",
+        "sr-Latn": "Koristi se za izražajne ilustracije, umetničke postere, naslovnice i koncepte inspirisane oblasti «Klasični i moderni pravci».",
+        "sr-Cyrl": "Користи се за изражајне илустрације, уметничке постере, насловнице и концепте инспирисане области «Класични и модерни правци».",
+        "en": "Used for expressive illustrations, art prints, covers, and visual concepts rooted in Art movements."
+      },
+      "example": "/surrealism floating library islands above desert dunes, dreamlike clocks and crisp shadows",
+      "parameters": [
+        "/16:9",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/fantasyart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ART-009",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.2",
+      "category": {
+        "ro": "Stiluri artistice",
+        "sr-Latn": "Umetnički stilovi",
+        "sr-Cyrl": "Уметнички стилови",
+        "en": "Artistic Styles"
+      },
+      "subcategory": {
+        "ro": "Curente clasice și moderne",
+        "sr-Latn": "Klasični i moderni pravci",
+        "sr-Cyrl": "Класични и модерни правци",
+        "en": "Art Movements"
+      },
+      "specialization": {
+        "ro": "Cubism",
+        "sr-Latn": "Kubizam",
+        "sr-Cyrl": "Кубизам",
+        "en": "Cubism"
+      },
+      "command": "/cubism",
+      "name": {
+        "ro": "Cubism",
+        "sr-Latn": "Kubizam",
+        "sr-Cyrl": "Кубизам",
+        "en": "Cubism"
+      },
+      "description": {
+        "ro": "Generează sau descrie o lucrare vizuală în stilul cubism, păstrând tehnicile de pensulație, paleta cromatică și compoziția specifică curentului.",
+        "sr-Latn": "Generiše ili opisuje vizuelno delo u stilu «Kubizam», čuvajući karakteristične poteze četkice, paletu boja i kompoziciju pravca.",
+        "sr-Cyrl": "Генерише или описује визуелно дело у стилу «Кубизам», чувајући карактеристичне потезе четкице, палету боја и композицију правца.",
+        "en": "Creates or describes artwork in cubism style, capturing signature brushwork, color harmonies, and movement aesthetics."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru ilustrații expresive, postere artistice, coperte și concepte inspirate din curente clasice și moderne.",
+        "sr-Latn": "Koristi se za izražajne ilustracije, umetničke postere, naslovnice i koncepte inspirisane oblasti «Klasični i moderni pravci».",
+        "sr-Cyrl": "Користи се за изражајне илустрације, уметничке постере, насловнице и концепте инспирисане области «Класични и модерни правци».",
+        "en": "Used for expressive illustrations, art prints, covers, and visual concepts rooted in Art movements."
+      },
+      "example": "/cubism still life with acoustic guitar and espresso cup, fragmented geometric planes",
+      "parameters": [
+        "/1:1",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/abstractart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ART-010",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.2",
+      "category": {
+        "ro": "Stiluri artistice",
+        "sr-Latn": "Umetnički stilovi",
+        "sr-Cyrl": "Уметнички стилови",
+        "en": "Artistic Styles"
+      },
+      "subcategory": {
+        "ro": "Curente clasice și moderne",
+        "sr-Latn": "Klasični i moderni pravci",
+        "sr-Cyrl": "Класични и модерни правци",
+        "en": "Art Movements"
+      },
+      "specialization": {
+        "ro": "Artă abstractă",
+        "sr-Latn": "Apstraktna umetnost",
+        "sr-Cyrl": "Апстрактна уметност",
+        "en": "Abstract Art"
+      },
+      "command": "/abstractart",
+      "name": {
+        "ro": "Artă abstractă",
+        "sr-Latn": "Apstraktna umetnost",
+        "sr-Cyrl": "Апстрактна уметност",
+        "en": "Abstract Art"
+      },
+      "description": {
+        "ro": "Generează sau descrie o lucrare vizuală în stilul artă abstractă, păstrând tehnicile de pensulație, paleta cromatică și compoziția specifică curentului.",
+        "sr-Latn": "Generiše ili opisuje vizuelno delo u stilu «Apstraktna umetnost», čuvajući karakteristične poteze četkice, paletu boja i kompoziciju pravca.",
+        "sr-Cyrl": "Генерише или описује визуелно дело у стилу «Апстрактна уметност», чувајући карактеристичне потезе четкице, палету боја и композицију правца.",
+        "en": "Creates or describes artwork in abstract Art style, capturing signature brushwork, color harmonies, and movement aesthetics."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru ilustrații expresive, postere artistice, coperte și concepte inspirate din curente clasice și moderne.",
+        "sr-Latn": "Koristi se za izražajne ilustracije, umetničke postere, naslovnice i koncepte inspirisane oblasti «Klasični i moderni pravci».",
+        "sr-Cyrl": "Користи се за изражајне илустрације, уметничке постере, насловнице и концепте инспирисане области «Класични и модерни правци».",
+        "en": "Used for expressive illustrations, art prints, covers, and visual concepts rooted in Art movements."
+      },
+      "example": "/abstractart fluid cobalt and gold geometric composition, dynamic balance and layered texture",
+      "parameters": [
+        "/16:9",
+        "/4k"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/minimalistart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ART-011",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.2",
+      "category": {
+        "ro": "Stiluri artistice",
+        "sr-Latn": "Umetnički stilovi",
+        "sr-Cyrl": "Уметнички стилови",
+        "en": "Artistic Styles"
+      },
+      "subcategory": {
+        "ro": "Curente grafice",
+        "sr-Latn": "Grafički pravci",
+        "sr-Cyrl": "Графички правци",
+        "en": "Graphic Movements"
+      },
+      "specialization": {
+        "ro": "Pop Art",
+        "sr-Latn": "Pop Art",
+        "sr-Cyrl": "Pop Art",
+        "en": "Pop Art"
+      },
+      "command": "/popart",
+      "name": {
+        "ro": "Pop Art",
+        "sr-Latn": "Pop Art",
+        "sr-Cyrl": "Pop Art",
+        "en": "Pop Art"
+      },
+      "description": {
+        "ro": "Generează sau descrie o lucrare vizuală în stilul Pop Art, păstrând tehnicile de pensulație, paleta cromatică și compoziția specifică curentului.",
+        "sr-Latn": "Generiše ili opisuje vizuelno delo u stilu «Pop Art», čuvajući karakteristične poteze četkice, paletu boja i kompoziciju pravca.",
+        "sr-Cyrl": "Генерише или описује визуелно дело у стилу «Pop Art», чувајући карактеристичне потезе четкице, палету боја и композицију правца.",
+        "en": "Creates or describes artwork in Pop Art style, capturing signature brushwork, color harmonies, and movement aesthetics."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru ilustrații expresive, postere artistice, coperte și concepte inspirate din curente grafice.",
+        "sr-Latn": "Koristi se za izražajne ilustracije, umetničke postere, naslovnice i koncepte inspirisane oblasti «Grafički pravci».",
+        "sr-Cyrl": "Користи се за изражајне илустрације, уметничке постере, насловнице и концепте инспирисане области «Графички правци».",
+        "en": "Used for expressive illustrations, art prints, covers, and visual concepts rooted in graphic movements."
+      },
+      "example": "/popart retro soda bottle graphic with halftone Ben-Day dots and primary colors",
+      "parameters": [
+        "/1:1",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/comicart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ART-012",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.2",
+      "category": {
+        "ro": "Stiluri artistice",
+        "sr-Latn": "Umetnički stilovi",
+        "sr-Cyrl": "Уметнички стилови",
+        "en": "Artistic Styles"
+      },
+      "subcategory": {
+        "ro": "Curente decorative",
+        "sr-Latn": "Dekorativni pravci",
+        "sr-Cyrl": "Декоративни правци",
+        "en": "Decorative Movements"
+      },
+      "specialization": {
+        "ro": "Art Nouveau",
+        "sr-Latn": "Art Nouveau (Secesija)",
+        "sr-Cyrl": "Art Nouveau (Сецесија)",
+        "en": "Art Nouveau"
+      },
+      "command": "/artnouveau",
+      "name": {
+        "ro": "Art Nouveau",
+        "sr-Latn": "Art Nouveau (Secesija)",
+        "sr-Cyrl": "Art Nouveau (Сецесија)",
+        "en": "Art Nouveau"
+      },
+      "description": {
+        "ro": "Generează sau descrie o lucrare vizuală în stilul Art Nouveau, păstrând tehnicile de pensulație, paleta cromatică și compoziția specifică curentului.",
+        "sr-Latn": "Generiše ili opisuje vizuelno delo u stilu «Art Nouveau (Secesija)», čuvajući karakteristične poteze četkice, paletu boja i kompoziciju pravca.",
+        "sr-Cyrl": "Генерише или описује визуелно дело у стилу «Art Nouveau (Сецесија)», чувајући карактеристичне потезе четкице, палету боја и композицију правца.",
+        "en": "Creates or describes artwork in Art Nouveau style, capturing signature brushwork, color harmonies, and movement aesthetics."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru ilustrații expresive, postere artistice, coperte și concepte inspirate din curente decorative.",
+        "sr-Latn": "Koristi se za izražajne ilustracije, umetničke postere, naslovnice i koncepte inspirisane oblasti «Dekorativni pravci».",
+        "sr-Cyrl": "Користи се за изражајне илустрације, уметничке постере, насловнице и концепте инспирисане области «Декоративни правци».",
+        "en": "Used for expressive illustrations, art prints, covers, and visual concepts rooted in decorative movements."
+      },
+      "example": "/artnouveau botanical poster with sinuous whiplash floral borders and gilded elegance",
+      "parameters": [
+        "/4:5",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/artdeco"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ART-013",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.2",
+      "category": {
+        "ro": "Stiluri artistice",
+        "sr-Latn": "Umetnički stilovi",
+        "sr-Cyrl": "Уметнички стилови",
+        "en": "Artistic Styles"
+      },
+      "subcategory": {
+        "ro": "Curente decorative",
+        "sr-Latn": "Dekorativni pravci",
+        "sr-Cyrl": "Декоративни правци",
+        "en": "Decorative Movements"
+      },
+      "specialization": {
+        "ro": "Art Deco",
+        "sr-Latn": "Art Deco",
+        "sr-Cyrl": "Art Deco",
+        "en": "Art Deco"
+      },
+      "command": "/artdeco",
+      "name": {
+        "ro": "Art Deco",
+        "sr-Latn": "Art Deco",
+        "sr-Cyrl": "Art Deco",
+        "en": "Art Deco"
+      },
+      "description": {
+        "ro": "Generează sau descrie o lucrare vizuală în stilul Art Deco, păstrând tehnicile de pensulație, paleta cromatică și compoziția specifică curentului.",
+        "sr-Latn": "Generiše ili opisuje vizuelno delo u stilu «Art Deco», čuvajući karakteristične poteze četkice, paletu boja i kompoziciju pravca.",
+        "sr-Cyrl": "Генерише или описује визуелно дело у стилу «Art Deco», чувајући карактеристичне потезе четкице, палету боја и композицију правца.",
+        "en": "Creates or describes artwork in Art Deco style, capturing signature brushwork, color harmonies, and movement aesthetics."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru ilustrații expresive, postere artistice, coperte și concepte inspirate din curente decorative.",
+        "sr-Latn": "Koristi se za izražajne ilustracije, umetničke postere, naslovnice i koncepte inspirisane oblasti «Dekorativni pravci».",
+        "sr-Cyrl": "Користи се за изражајне илустрације, уметничке постере, насловнице и концепте инспирисане области «Декоративни правци».",
+        "en": "Used for expressive illustrations, art prints, covers, and visual concepts rooted in decorative movements."
+      },
+      "example": "/artdeco 1920s grand hotel ballroom poster, geometric gold sunburst and emerald symmetry",
+      "parameters": [
+        "/4:5",
+        "/symmetrical"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/artnouveau"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ART-014",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.2",
+      "category": {
+        "ro": "Stiluri artistice",
+        "sr-Latn": "Umetnički stilovi",
+        "sr-Cyrl": "Уметнички стилови",
+        "en": "Artistic Styles"
+      },
+      "subcategory": {
+        "ro": "Curente istorice",
+        "sr-Latn": "Istorijski pravci",
+        "sr-Cyrl": "Историјски правци",
+        "en": "Historical Movements"
+      },
+      "specialization": {
+        "ro": "Baroc",
+        "sr-Latn": "Barok",
+        "sr-Cyrl": "Барок",
+        "en": "Baroque"
+      },
+      "command": "/baroque",
+      "name": {
+        "ro": "Baroc",
+        "sr-Latn": "Barok",
+        "sr-Cyrl": "Барок",
+        "en": "Baroque"
+      },
+      "description": {
+        "ro": "Generează sau descrie o lucrare vizuală în stilul baroc, păstrând tehnicile de pensulație, paleta cromatică și compoziția specifică curentului.",
+        "sr-Latn": "Generiše ili opisuje vizuelno delo u stilu «Barok», čuvajući karakteristične poteze četkice, paletu boja i kompoziciju pravca.",
+        "sr-Cyrl": "Генерише или описује визуелно дело у стилу «Барок», чувајући карактеристичне потезе четкице, палету боја и композицију правца.",
+        "en": "Creates or describes artwork in baroque style, capturing signature brushwork, color harmonies, and movement aesthetics."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru ilustrații expresive, postere artistice, coperte și concepte inspirate din curente istorice.",
+        "sr-Latn": "Koristi se za izražajne ilustracije, umetničke postere, naslovnice i koncepte inspirisane oblasti «Istorijski pravci».",
+        "sr-Cyrl": "Користи се за изражајне илустрације, уметничке постере, насловнице и концепте инспирисане области «Историјски правци».",
+        "en": "Used for expressive illustrations, art prints, covers, and visual concepts rooted in historical movements."
+      },
+      "example": "/baroque dramatic chiaroscuro still life with velvet drapery and silver goblet",
+      "parameters": [
+        "/4:5",
+        "/dramaticlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/renaissance"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ART-015",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.2",
+      "category": {
+        "ro": "Stiluri artistice",
+        "sr-Latn": "Umetnički stilovi",
+        "sr-Cyrl": "Уметнички стилови",
+        "en": "Artistic Styles"
+      },
+      "subcategory": {
+        "ro": "Curente istorice",
+        "sr-Latn": "Istorijski pravci",
+        "sr-Cyrl": "Историјски правци",
+        "en": "Historical Movements"
+      },
+      "specialization": {
+        "ro": "Renaștere",
+        "sr-Latn": "Renesansa",
+        "sr-Cyrl": "Ренесанса",
+        "en": "Renaissance"
+      },
+      "command": "/renaissance",
+      "name": {
+        "ro": "Renaștere",
+        "sr-Latn": "Renesansa",
+        "sr-Cyrl": "Ренесанса",
+        "en": "Renaissance"
+      },
+      "description": {
+        "ro": "Generează sau descrie o lucrare vizuală în stilul renaștere, păstrând tehnicile de pensulație, paleta cromatică și compoziția specifică curentului.",
+        "sr-Latn": "Generiše ili opisuje vizuelno delo u stilu «Renesansa», čuvajući karakteristične poteze četkice, paletu boja i kompoziciju pravca.",
+        "sr-Cyrl": "Генерише или описује визуелно дело у стилу «Ренесанса», чувајући карактеристичне потезе четкице, палету боја и композицију правца.",
+        "en": "Creates or describes artwork in renaissance style, capturing signature brushwork, color harmonies, and movement aesthetics."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru ilustrații expresive, postere artistice, coperte și concepte inspirate din curente istorice.",
+        "sr-Latn": "Koristi se za izražajne ilustracije, umetničke postere, naslovnice i koncepte inspirisane oblasti «Istorijski pravci».",
+        "sr-Cyrl": "Користи се за изражајне илустрације, уметничке постере, насловнице и концепте инспирисане области «Историјски правци».",
+        "en": "Used for expressive illustrations, art prints, covers, and visual concepts rooted in historical movements."
+      },
+      "example": "/renaissance classical portrait with sfumato lighting and harmonious Italian villa background",
+      "parameters": [
+        "/4:5",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/baroque"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ART-016",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.2",
+      "category": {
+        "ro": "Stiluri artistice",
+        "sr-Latn": "Umetnički stilovi",
+        "sr-Cyrl": "Уметнички стилови",
+        "en": "Artistic Styles"
+      },
+      "subcategory": {
+        "ro": "Artă contemporană",
+        "sr-Latn": "Savremena umetnost",
+        "sr-Cyrl": "Савремена уметност",
+        "en": "Contemporary Art"
+      },
+      "specialization": {
+        "ro": "Artă minimalistă",
+        "sr-Latn": "Minimalistička umetnost",
+        "sr-Cyrl": "Минималистичка уметност",
+        "en": "Minimalist Art"
+      },
+      "command": "/minimalistart",
+      "name": {
+        "ro": "Artă minimalistă",
+        "sr-Latn": "Minimalistička umetnost",
+        "sr-Cyrl": "Минималистичка уметност",
+        "en": "Minimalist Art"
+      },
+      "description": {
+        "ro": "Generează sau descrie o lucrare vizuală în stilul artă minimalistă, păstrând tehnicile de pensulație, paleta cromatică și compoziția specifică curentului.",
+        "sr-Latn": "Generiše ili opisuje vizuelno delo u stilu «Minimalistička umetnost», čuvajući karakteristične poteze četkice, paletu boja i kompoziciju pravca.",
+        "sr-Cyrl": "Генерише или описује визуелно дело у стилу «Минималистичка уметност», чувајући карактеристичне потезе четкице, палету боја и композицију правца.",
+        "en": "Creates or describes artwork in minimalist Art style, capturing signature brushwork, color harmonies, and movement aesthetics."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru ilustrații expresive, postere artistice, coperte și concepte inspirate din artă contemporană.",
+        "sr-Latn": "Koristi se za izražajne ilustracije, umetničke postere, naslovnice i koncepte inspirisane oblasti «Savremena umetnost».",
+        "sr-Cyrl": "Користи се за изражајне илустрације, уметничке постере, насловнице и концепте инспирисане области «Савремена уметност».",
+        "en": "Used for expressive illustrations, art prints, covers, and visual concepts rooted in contemporary Art."
+      },
+      "example": "/minimalistart solitary black pine silhouette on warm ivory canvas, generous negative space",
+      "parameters": [
+        "/4:5",
+        "/centeredcomposition"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/abstractart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "from_version": "1.0.0",
+  "to_version": "1.1.0",
+  "audited_date": "2026-11-30",
+  "changes": [
+    {
+      "type": "syntax_space",
+      "original": "/noise reduction",
+      "updated": "/noisereduction",
+      "domain": "04",
+      "rule": "Regula 3 (Fără spații)",
+      "reason": {
+        "ro": "Eliminat spațiul intern conform Regulii 3 din Partea VI; forma veche păstrată ca sinonim.",
+        "sr-Latn": "Uklonjen unutrašnji razmak prema Pravilu 3 iz Dela VI; stari oblik sačuvan kao sinonim.",
+        "sr-Cyrl": "Уклоњен унутрашњи размак према Правилу 3 из Дела ВИ; стари облик сачуван као синоним.",
+        "en": "Removed internal space per Part VI Rule 3; original form retained as synonym reference."
+      }
+    },
+    {
+      "type": "syntax_space",
+      "original": "/nature sounds",
+      "updated": "/naturesounds",
+      "domain": "04",
+      "rule": "Regula 3 (Fără spații)",
+      "reason": {
+        "ro": "Eliminat spațiul intern conform Regulii 3 din Partea VI.",
+        "sr-Latn": "Uklonjen unutrašnji razmak prema Pravilu 3 iz Dela VI.",
+        "sr-Cyrl": "Уклоњен унутрашњи размак према Правилу 3 из Дела ВИ.",
+        "en": "Removed internal space per Part VI Rule 3."
+      }
+    },
+    {
+      "type": "syntax_space",
+      "original": "/affiliate marketing",
+      "updated": "/affiliatemarketing",
+      "domain": "13",
+      "rule": "Regula 3 (Fără spații)",
+      "reason": {
+        "ro": "Eliminat spațiul intern conform Regulii 3 din Partea VI.",
+        "sr-Latn": "Uklonjen unutrašnji razmak prema Pravilu 3 iz Dela VI.",
+        "sr-Cyrl": "Уклоњен унутрашњи размак према Правилу 3 из Дела ВИ.",
+        "en": "Removed internal space per Part VI Rule 3."
+      }
+    },
+    {
+      "type": "syntax_space",
+      "original": "/cite sources",
+      "updated": "/citesources",
+      "domain": "28",
+      "rule": "Regula 3 (Fără spații)",
+      "reason": {
+        "ro": "Eliminat spațiul intern conform Regulii 3 din Partea VI.",
+        "sr-Latn": "Uklonjen unutrašnji razmak prema Pravilu 3 iz Dela VI.",
+        "sr-Cyrl": "Уклоњен унутрашњи размак према Правилу 3 из Дела ВИ.",
+        "en": "Removed internal space per Part VI Rule 3."
+      }
+    },
+    {
+      "type": "syntax_case",
+      "original": "/hardSurface",
+      "updated": "/hardsurface",
+      "domain": "08",
+      "rule": "Regula 2 (Doar litere mici)",
+      "reason": {
+        "ro": "Convertit complet la litere mici conform Regulii 2 din Partea VI.",
+        "sr-Latn": "Konvertovano u mala slova prema Pravilu 2 iz Dela VI.",
+        "sr-Cyrl": "Конвертовано у мала слова према Правилу 2 из Дела ВИ.",
+        "en": "Normalized to lowercase per Part VI Rule 2."
+      }
+    },
+    {
+      "type": "syntax_case",
+      "original": "/speakerNotes",
+      "updated": "/speakernotes",
+      "domain": "27",
+      "rule": "Regula 2 (Doar litere mici)",
+      "reason": {
+        "ro": "Convertit complet la litere mici conform Regulii 2 din Partea VI.",
+        "sr-Latn": "Konvertovano u mala slova prema Pravilu 2 iz Dela VI.",
+        "sr-Cyrl": "Конвертовано у мала слова према Правилу 2 из Дела ВИ.",
+        "en": "Normalized to lowercase per Part VI Rule 2."
+      }
+    },
+    {
+      "type": "typo",
+      "original": "/unitest",
+      "updated": "/unittest",
+      "domain": "05",
+      "rule": "Regula 5 (Corectitudine EN)",
+      "reason": {
+        "ro": "Corectată eroarea de tastare din /unitest în /unittest.",
+        "sr-Latn": "Ispravljena slovna greška iz /unitest u /unittest.",
+        "sr-Cyrl": "Исправљена словна грешка из /unitest у /unittest.",
+        "en": "Fixed spelling typo from /unitest to /unittest."
+      }
+    },
+    {
+      "type": "syntax_hyphen",
+      "original": "/birds-eye-view, /worms-eye-view",
+      "updated": "/birdseyeview, /wormseyeview",
+      "domain": "01",
+      "rule": "Regula 5 (Uniformitate lexicală)",
+      "reason": {
+        "ro": "Uniformizate fără cratime pentru consistență cu restul catalogului; variantele cu cratime sunt păstrate în sinonime.",
+        "sr-Latn": "Ujednačeno bez crtica radi doslednosti sa ostatkom kataloga; oblici sa crticama sačuvani su kao sinonimi.",
+        "sr-Cyrl": "Уједначено без цртица ради доследности са остатком каталога; облици са цртицама сачувани су као синоними.",
+        "en": "Normalized without hyphens to match catalog convention; hyphenated forms retained in synonyms."
+      }
+    },
+    {
+      "type": "duplicate",
+      "original": "/closeup (01.1 & 01.8)",
+      "updated": "/macrocloseup (01.1) + /closeup (01.8)",
+      "domain": "01",
+      "rule": "Regulile 7 & 9 (Fără duplicate / diferențiere prin scop)",
+      "reason": {
+        "ro": "Păstrat /closeup în 01.8 (Compoziție și încadrare); în 01.1 (Macro) diferențiat ca /macrocloseup cu legătură de sinonim.",
+        "sr-Latn": "Sačuvano /closeup u 01.8 (Kompozicija i kadriranje); u 01.1 (Makro) razdvojeno kao /macrocloseup sa vezom sinonima.",
+        "sr-Cyrl": "Сачувано /closeup у 01.8 (Композиција и кадрирање); у 01.1 (Макро) раздвојено као /macrocloseup са везом синонима.",
+        "en": "Kept /closeup in 01.8 (Composition); differentiated 01.1 (Macro photography) as /macrocloseup with synonym link."
+      }
+    },
+    {
+      "type": "duplicate",
+      "original": "/futuristicarchitecture (01.6 & 09.1)",
+      "updated": "/scifiarchitecture (01.6) + /futuristicarchitecture (09.1)",
+      "domain": "01 / 09",
+      "rule": "Regulile 7 & 9 (Diferențiere prin scop)",
+      "reason": {
+        "ro": "Separat conceptul artistic sci-fi (/scifiarchitecture, 01.6) de proiectarea arhitecturală (/futuristicarchitecture, 09.1).",
+        "sr-Latn": "Razdvojen sci-fi umetnički koncept (/scifiarchitecture, 01.6) od arhitektonskog projektovanja (/futuristicarchitecture, 09.1).",
+        "sr-Cyrl": "Раздвојен сци-фи уметнички концепт (/scifiarchitecture, 01.6) од архитектонског пројектовања (/futuristicarchitecture, 09.1).",
+        "en": "Separated sci-fi artistic concept (/scifiarchitecture, 01.6) from architectural design (/futuristicarchitecture, 09.1)."
+      }
+    },
+    {
+      "type": "duplicate",
+      "original": "/datavisualization (06.4 & 10.2)",
+      "updated": "/editorialdataviz (06.4) + /datavisualization (10.2)",
+      "domain": "06 / 10",
+      "rule": "Regulile 7 & 9 (Diferențiere prin scop)",
+      "reason": {
+        "ro": "Păstrat /datavisualization în 10.2 (Data Science); în 06.4 (Design editorial) diferențiat ca /editorialdataviz.",
+        "sr-Latn": "Sačuvano /datavisualization u 10.2 (Nauka o podacima); u 06.4 (Uređivački dizajn) izdvojeno kao /editorialdataviz.",
+        "sr-Cyrl": "Сачувано /datavisualization у 10.2 (Наука о подацима); у 06.4 (Уређивачки дизајн) издвојено као /editorialdataviz.",
+        "en": "Kept /datavisualization in 10.2 (Data Science); differentiated editorial graphic visualization in 06.4 as /editorialdataviz."
+      }
+    },
+    {
+      "type": "duplicate",
+      "original": "/factcheck (03.5, 11.1 & 28.4)",
+      "updated": "/textverification (03.5), /sourceverification (11.1), /factcheck (28.4)",
+      "domain": "03 / 11 / 28",
+      "rule": "Regulile 7 & 9 (Fără duplicate)",
+      "reason": {
+        "ro": "Păstrat /factcheck ca comandă universală de control (28.4); diferențiate variantele specifice de text (03.5) și cercetare (11.1).",
+        "sr-Latn": "Sačuvano /factcheck kao univerzalna komanda kontrole (28.4); razdvojene varijante za tekst (03.5) i istraživanje (11.1).",
+        "sr-Cyrl": "Сачувано /factcheck као универзална команда контроле (28.4); раздвојене варијанте за текст (03.5) и истраживање (11.1).",
+        "en": "Kept /factcheck as canonical universal control (28.4); specialized text (03.5) and research source (11.1) checks."
+      }
+    },
+    {
+      "type": "duplicate",
+      "original": "/executivesummary (03.3 & 28.1)",
+      "updated": "/executivebrief (03.3) + /executivesummary (28.1)",
+      "domain": "03 / 28",
+      "rule": "Regulile 7 & 9 (Fără duplicate)",
+      "reason": {
+        "ro": "Păstrat /executivesummary în 28.1 (Control universal de detaliu); în 03.3 (Comunicare profesională) diferențiat ca /executivebrief.",
+        "sr-Latn": "Sačuvano /executivesummary u 28.1 (Univerzalna kontrola detalja); u 03.3 izdvojeno kao /executivebrief.",
+        "sr-Cyrl": "Сачувано /executivesummary у 28.1 (Универзална контрола детаља); у 03.3 издвојено као /executivebrief.",
+        "en": "Kept /executivesummary in 28.1 (Universal detail level); differentiated business memo format in 03.3 as /executivebrief."
+      }
+    },
+    {
+      "type": "duplicate",
+      "original": "/bulletpoints (03.5 & 28.3)",
+      "updated": "/structuredbullets (03.5) + /bulletpoints (28.3)",
+      "domain": "03 / 28",
+      "rule": "Regulile 7 & 9 (Fără duplicate)",
+      "reason": {
+        "ro": "Păstrat /bulletpoints în 28.3 (Format universal); în 03.5 diferențiat ca /structuredbullets pentru rezumare editorială.",
+        "sr-Latn": "Sačuvano /bulletpoints u 28.3 (Univerzalni format); u 03.5 izdvojeno kao /structuredbullets za uređivačko sažimanje.",
+        "sr-Cyrl": "Сачувано /bulletpoints у 28.3 (Универзални формат); у 03.5 издвојено као /structuredbullets за уређивачко сажимање.",
+        "en": "Kept /bulletpoints in 28.3 (Universal output format); differentiated summary structuring in 03.5 as /structuredbullets."
+      }
+    },
+    {
+      "type": "duplicate",
+      "original": "/emailmarketing (03.4 & 13.2)",
+      "updated": "/marketingemailcopy (03.4) + /emailmarketing (13.2)",
+      "domain": "03 / 13",
+      "rule": "Regulile 7 & 9 (Diferențiere prin scop)",
+      "reason": {
+        "ro": "Separat copywriting-ul de email (/marketingemailcopy, 03.4) de strategia de campanie (/emailmarketing, 13.2).",
+        "sr-Latn": "Razdvojeno pisanje prodajnih mejlova (/marketingemailcopy, 03.4) od strategije kampanja (/emailmarketing, 13.2).",
+        "sr-Cyrl": "Раздвојено писање продајних мејлова (/marketingemailcopy, 03.4) од стратегије кампања (/emailmarketing, 13.2).",
+        "en": "Separated persuasive email copywriting (/marketingemailcopy, 03.4) from campaign strategy (/emailmarketing, 13.2)."
+      }
+    },
+    {
+      "type": "duplicate",
+      "original": "/productdescription (03.4 & 19.1)",
+      "updated": "/productcopy (03.4) + /productdescription (19.1)",
+      "domain": "03 / 19",
+      "rule": "Regulile 7 & 9 (Diferențiere prin scop)",
+      "reason": {
+        "ro": "Păstrat /productdescription în 19.1 (E-Commerce); în 03.4 (Copywriting) diferențiat ca /productcopy.",
+        "sr-Latn": "Sačuvano /productdescription u 19.1 (E-commerce); u 03.4 (Copywriting) izdvojeno kao /productcopy.",
+        "sr-Cyrl": "Сачувано /productdescription у 19.1 (E-commerce); у 03.4 (Copywriting) издвојено као /productcopy.",
+        "en": "Kept /productdescription in 19.1 (E-Commerce catalog); differentiated persuasive ad copy in 03.4 as /productcopy."
+      }
+    },
+    {
+      "type": "duplicate",
+      "original": "/subtitletranslation (03.6 & 18.1)",
+      "updated": "/captionlocalization (03.6) + /subtitletranslation (18.1)",
+      "domain": "03 / 18",
+      "rule": "Regulile 7 & 9 (Diferențiere prin scop)",
+      "reason": {
+        "ro": "Păstrat /subtitletranslation în 18.1 (Traducere); în 03.6 diferențiat ca /captionlocalization pentru adaptare text/video.",
+        "sr-Latn": "Sačuvano /subtitletranslation u 18.1 (Prevođenje); u 03.6 izdvojeno kao /captionlocalization za prilagođavanje titlova.",
+        "sr-Cyrl": "Сачувано /subtitletranslation у 18.1 (Превођење); у 03.6 издвојено као /captionlocalization за прилагођавање титлова.",
+        "en": "Kept /subtitletranslation in 18.1 (Translation); differentiated social/video caption adaptation in 03.6 as /captionlocalization."
+      }
+    },
+    {
+      "type": "duplicate",
+      "original": "/classification (10.3 & 11.4)",
+      "updated": "/classification (10.3) + /knowledgeclassification (11.4)",
+      "domain": "10 / 11",
+      "rule": "Regulile 7 & 9 (Diferențiere prin scop)",
+      "reason": {
+        "ro": "Separat clasificarea algoritmică ML (/classification, 10.3) de clasificarea cunoștințelor (/knowledgeclassification, 11.4).",
+        "sr-Latn": "Razdvojena ML algoritamska klasifikacija (/classification, 10.3) od klasifikacije znanja (/knowledgeclassification, 11.4).",
+        "sr-Cyrl": "Раздвојена ML алгоритамска класификација (/classification, 10.3) од класификације знања (/knowledgeclassification, 11.4).",
+        "en": "Separated ML predictive classification (/classification, 10.3) from knowledge taxonomy classification (/knowledgeclassification, 11.4)."
+      }
+    },
+    {
+      "type": "duplicate",
+      "original": "/automation (05.6 & 15.1)",
+      "updated": "/devopsautomation (05.6) + /automation (15.1)",
+      "domain": "05 / 15",
+      "rule": "Regulile 7 & 9 (Diferențiere prin scop)",
+      "reason": {
+        "ro": "Păstrat /automation în 15.1 (Automatizare AI); în 05.6 (DevOps) diferențiat ca /devopsautomation.",
+        "sr-Latn": "Sačuvano /automation u 15.1 (AI automatizacija); u 05.6 (DevOps) izdvojeno kao /devopsautomation.",
+        "sr-Cyrl": "Сачувано /automation у 15.1 (AI аутоматизација); у 05.6 (DevOps) издвојено као /devopsautomation.",
+        "en": "Kept /automation in 15.1 (AI Automation); differentiated DevOps pipeline scripting in 05.6 as /devopsautomation."
+      }
+    },
+    {
+      "type": "duplicate",
+      "original": "/orchestration (04.2 & 15.2)",
+      "updated": "/musicorchestration (04.2) + /agentorchestration (15.2)",
+      "domain": "04 / 15",
+      "rule": "Regulile 7 & 9 (Eliminare ambiguitate)",
+      "reason": {
+        "ro": "Eliminată ambiguitatea dintre orchestrația muzicală (/musicorchestration) și orchestrarea agenților AI (/agentorchestration); /orchestration păstrat ca sinonim.",
+        "sr-Latn": "Uklonjena dvosmislenost između muzičke orkestracije (/musicorchestration) i orkestracije AI agenata (/agentorchestration); /orchestration sačuvano kao sinonim.",
+        "sr-Cyrl": "Уклоњена двосмисленост између музичке оркестрације (/musicorchestration) и оркестрације AI агената (/agentorchestration); /orchestration сачувано као синоним.",
+        "en": "Disambiguated musical orchestration (/musicorchestration) from AI agent orchestration (/agentorchestration); /orchestration retained as synonym."
+      }
+    },
+    {
+      "type": "duplicate",
+      "original": "/markdown & /json (27.3 & 28.3)",
+      "updated": "/markdown, /json (27.3) + /markdownoutput, /jsonoutput (28.3)",
+      "domain": "27 / 28",
+      "rule": "Regulile 7 & 9 (Aliniere cu /htmloutput)",
+      "reason": {
+        "ro": "Păstrate /markdown și /json ca formate de conversie documente (27.3); aliniate în 28.3 ca /markdownoutput și /jsonoutput (identic cu /htmloutput).",
+        "sr-Latn": "Sačuvani /markdown i /json kao formati konverzije dokumenata (27.3); ujednačeni u 28.3 kao /markdownoutput i /jsonoutput (isto kao /htmloutput).",
+        "sr-Cyrl": "Сачувани /markdown и /json као формати конверзије докумената (27.3); уједначени у 28.3 као /markdownoutput и /jsonoutput (исто као /htmloutput).",
+        "en": "Kept /markdown and /json as document conversion formats (27.3); aligned 28.3 output controls as /markdownoutput and /jsonoutput (matching /htmloutput)."
+      }
+    },
+    {
+      "type": "addition",
+      "original": "- (lipsește în schița v1.0)",
+      "updated": "Domeniul 30 – 30-PLATFORM-SPECIFIC (54 comenzi reale verificate)",
+      "domain": "30",
+      "rule": "Regula 10 & Secțiunea 33 (Separare strictă)",
+      "reason": {
+        "ro": "Adăugat Domeniul 30 cu sintaxă reală verificată (Midjourney, Stable Diffusion, ChatGPT, Claude/Claude Code, Cursor, GitHub Copilot, Suno/Udio, Runway/Kling, Perplexity), separat strict de comenzile descriptive.",
+        "sr-Latn": "Dodat Domen 30 sa proverenom stvarnom sintaksom (Midjourney, Stable Diffusion, ChatGPT, Claude/Claude Code, Cursor, GitHub Copilot, Suno/Udio, Runway/Kling, Perplexity), strogo odvojen od opisnih komandi.",
+        "sr-Cyrl": "Додат Домен 30 са провереном стварном синтаксом (Midjourney, Stable Diffusion, ChatGPT, Claude/Claude Code, Cursor, GitHub Copilot, Suno/Udio, Runway/Kling, Perplexity), строго одвојен од описних команди.",
+        "en": "Added Domain 30 containing verified real native syntax (Midjourney, Stable Diffusion, ChatGPT, Claude/Claude Code, Cursor, GitHub Copilot, Suno/Udio, Runway/Kling, Perplexity), strictly separated from descriptive commands."
+      }
+    }
+  ]
+}

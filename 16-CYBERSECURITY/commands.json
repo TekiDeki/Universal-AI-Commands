@@ -1,0 +1,1845 @@
+{
+  "domain": {
+    "num": "16",
+    "code": "SEC",
+    "folder": "16-CYBERSECURITY",
+    "group": "domain",
+    "name": {
+      "ro": "Securitate cibernetică și confidențialitate",
+      "sr-Latn": "Sajber bezbednost i privatnost",
+      "sr-Cyrl": "Сајбер безбедност и приватност",
+      "en": "AI Cybersecurity & Privacy"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "Claude",
+      "ChatGPT",
+      "Cursor",
+      "Gemini"
+    ]
+  },
+  "count": 23,
+  "commands": [
+    {
+      "id": "SEC-CYB-001",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.1",
+      "category": {
+        "ro": "Securitate informatică",
+        "sr-Latn": "Informaciona bezbednost",
+        "sr-Cyrl": "Информациона безбедност",
+        "en": "Cybersecurity"
+      },
+      "subcategory": {
+        "ro": "Evaluare defensivă",
+        "sr-Latn": "Odbrambena procena",
+        "sr-Cyrl": "Одбрамбена процена",
+        "en": "Defensive Review"
+      },
+      "specialization": {
+        "ro": "Audit de securitate",
+        "sr-Latn": "Bezbednosna revizija",
+        "sr-Cyrl": "Безбедносна ревизија",
+        "en": "Security Audit"
+      },
+      "command": "/securityaudit",
+      "name": {
+        "ro": "Audit de securitate",
+        "sr-Latn": "Bezbednosna revizija",
+        "sr-Cyrl": "Безбедносна ревизија",
+        "en": "Security Audit"
+      },
+      "description": {
+        "ro": "Evaluează și consolidează postura defensivă a sistemelor prin audit de securitate, identificând proactiv riscurile tehnice.",
+        "sr-Latn": "Procenjuje i jača odbrambenu otpornost sistema pomoću «Bezbednosna revizija», proaktivno otkrivajući tehničke rizike.",
+        "sr-Cyrl": "Процењује и јача одбрамбену отпорност система помоћу «Безбедносна ревизија», проактивно откривајући техничке ризике.",
+        "en": "Assesses and hardens defensive system posture via security audit, proactively identifying technical risks."
+      },
+      "purpose": {
+        "ro": "Protejează aplicațiile, datele și infrastructura împotriva amenințărilor moderne (evaluare defensivă).",
+        "sr-Latn": "Štiti aplikacije, podatke i infrastrukturu od savremenih bezbednosnih pretnji («Odbrambena procena»).",
+        "sr-Cyrl": "Штити апликације, податке и инфраструктуру од савремених безбедносних претњи («Одбрамбена процена»).",
+        "en": "Protects applications, data, and infrastructure against modern security threats (defensive review)."
+      },
+      "example": "/securityaudit structured defensive audit checklist covering OWASP Top 10 and cloud IAM controls",
+      "parameters": [
+        "/checklist",
+        "/securebydesign"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/securityreview"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-CYB-002",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.1",
+      "category": {
+        "ro": "Securitate informatică",
+        "sr-Latn": "Informaciona bezbednost",
+        "sr-Cyrl": "Информациона безбедност",
+        "en": "Cybersecurity"
+      },
+      "subcategory": {
+        "ro": "Arhitectură sigură",
+        "sr-Latn": "Bezbedna arhitektura",
+        "sr-Cyrl": "Безбедна архитектура",
+        "en": "Secure Architecture"
+      },
+      "specialization": {
+        "ro": "Modelare amenințări (STRIDE)",
+        "sr-Latn": "Modelovanje pretnji (STRIDE)",
+        "sr-Cyrl": "Моделовање претњи (STRIDE)",
+        "en": "Threat Modeling"
+      },
+      "command": "/threatmodeling",
+      "name": {
+        "ro": "Modelare amenințări (STRIDE)",
+        "sr-Latn": "Modelovanje pretnji (STRIDE)",
+        "sr-Cyrl": "Моделовање претњи (STRIDE)",
+        "en": "Threat Modeling"
+      },
+      "description": {
+        "ro": "Evaluează și consolidează postura defensivă a sistemelor prin modelare amenințări (STRIDE), identificând proactiv riscurile tehnice.",
+        "sr-Latn": "Procenjuje i jača odbrambenu otpornost sistema pomoću «Modelovanje pretnji (STRIDE)», proaktivno otkrivajući tehničke rizike.",
+        "sr-Cyrl": "Процењује и јача одбрамбену отпорност система помоћу «Моделовање претњи (STRIDE)», проактивно откривајући техничке ризике.",
+        "en": "Assesses and hardens defensive system posture via threat modeling, proactively identifying technical risks."
+      },
+      "purpose": {
+        "ro": "Protejează aplicațiile, datele și infrastructura împotriva amenințărilor moderne (arhitectură sigură).",
+        "sr-Latn": "Štiti aplikacije, podatke i infrastrukturu od savremenih bezbednosnih pretnji («Bezbedna arhitektura»).",
+        "sr-Cyrl": "Штити апликације, податке и инфраструктуру од савремених безбедносних претњи («Безбедна архитектура»).",
+        "en": "Protects applications, data, and infrastructure against modern security threats (secure architecture)."
+      },
+      "example": "/threatmodeling apply STRIDE methodology to a multi-tenant web application data-flow diagram",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/securityaudit"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-CYB-003",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.1",
+      "category": {
+        "ro": "Securitate informatică",
+        "sr-Latn": "Informaciona bezbednost",
+        "sr-Cyrl": "Информациона безбедност",
+        "en": "Cybersecurity"
+      },
+      "subcategory": {
+        "ro": "Evaluare defensivă",
+        "sr-Latn": "Odbrambena procena",
+        "sr-Cyrl": "Одбрамбена процена",
+        "en": "Defensive Review"
+      },
+      "specialization": {
+        "ro": "Evaluare vulnerabilități",
+        "sr-Latn": "Procena ranjivosti",
+        "sr-Cyrl": "Процена рањивости",
+        "en": "Vulnerability Assessment"
+      },
+      "command": "/vulnerabilityassessment",
+      "name": {
+        "ro": "Evaluare vulnerabilități",
+        "sr-Latn": "Procena ranjivosti",
+        "sr-Cyrl": "Процена рањивости",
+        "en": "Vulnerability Assessment"
+      },
+      "description": {
+        "ro": "Evaluează și consolidează postura defensivă a sistemelor prin evaluare vulnerabilități, identificând proactiv riscurile tehnice.",
+        "sr-Latn": "Procenjuje i jača odbrambenu otpornost sistema pomoću «Procena ranjivosti», proaktivno otkrivajući tehničke rizike.",
+        "sr-Cyrl": "Процењује и јача одбрамбену отпорност система помоћу «Процена рањивости», проактивно откривајући техничке ризике.",
+        "en": "Assesses and hardens defensive system posture via vulnerability assessment, proactively identifying technical risks."
+      },
+      "purpose": {
+        "ro": "Protejează aplicațiile, datele și infrastructura împotriva amenințărilor moderne (evaluare defensivă).",
+        "sr-Latn": "Štiti aplikacije, podatke i infrastrukturu od savremenih bezbednosnih pretnji («Odbrambena procena»).",
+        "sr-Cyrl": "Штити апликације, податке и инфраструктуру од савремених безбедносних претњи («Одбрамбена процена»).",
+        "en": "Protects applications, data, and infrastructure against modern security threats (defensive review)."
+      },
+      "example": "/vulnerabilityassessment prioritize CVE findings by exploitability, blast radius, and patch effort",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/dependencyaudit"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-CYB-004",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.1",
+      "category": {
+        "ro": "Securitate informatică",
+        "sr-Latn": "Informaciona bezbednost",
+        "sr-Cyrl": "Информациона безбедност",
+        "en": "Cybersecurity"
+      },
+      "subcategory": {
+        "ro": "Dezvoltare sigură",
+        "sr-Latn": "Bezbedan razvoj",
+        "sr-Cyrl": "Безбедан развој",
+        "en": "Secure Development"
+      },
+      "specialization": {
+        "ro": "Programare securizată",
+        "sr-Latn": "Bezbedno kodiranje",
+        "sr-Cyrl": "Безбедно кодирање",
+        "en": "Secure Coding"
+      },
+      "command": "/securecoding",
+      "name": {
+        "ro": "Programare securizată",
+        "sr-Latn": "Bezbedno kodiranje",
+        "sr-Cyrl": "Безбедно кодирање",
+        "en": "Secure Coding"
+      },
+      "description": {
+        "ro": "Evaluează și consolidează postura defensivă a sistemelor prin programare securizată, identificând proactiv riscurile tehnice.",
+        "sr-Latn": "Procenjuje i jača odbrambenu otpornost sistema pomoću «Bezbedno kodiranje», proaktivno otkrivajući tehničke rizike.",
+        "sr-Cyrl": "Процењује и јача одбрамбену отпорност система помоћу «Безбедно кодирање», проактивно откривајући техничке ризике.",
+        "en": "Assesses and hardens defensive system posture via secure coding, proactively identifying technical risks."
+      },
+      "purpose": {
+        "ro": "Protejează aplicațiile, datele și infrastructura împotriva amenințărilor moderne (dezvoltare sigură).",
+        "sr-Latn": "Štiti aplikacije, podatke i infrastrukturu od savremenih bezbednosnih pretnji («Bezbedan razvoj»).",
+        "sr-Cyrl": "Штити апликације, податке и инфраструктуру од савремених безбедносних претњи («Безбедан развој»).",
+        "en": "Protects applications, data, and infrastructure against modern security threats (secure development)."
+      },
+      "example": "/securecoding refactor file-upload handler to prevent path traversal, MIME spoofing, and DoS",
+      "parameters": [
+        "/securebydesign",
+        "/cleanarchitecture"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/securityreview"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-CYB-005",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.1",
+      "category": {
+        "ro": "Securitate informatică",
+        "sr-Latn": "Informaciona bezbednost",
+        "sr-Cyrl": "Информациона безбедност",
+        "en": "Cybersecurity"
+      },
+      "subcategory": {
+        "ro": "Testare defensivă",
+        "sr-Latn": "Odbrambeno testiranje",
+        "sr-Cyrl": "Одбрамбено тестирање",
+        "en": "Defensive Testing"
+      },
+      "specialization": {
+        "ro": "Plan testare penetrare autorizată",
+        "sr-Latn": "Plan ovlašćenog penetracionog testiranja",
+        "sr-Cyrl": "План овлашћеног пенетрационог тестирања",
+        "en": "Authorized Penetration Testing Plan"
+      },
+      "command": "/penetrationtesting",
+      "name": {
+        "ro": "Plan testare penetrare autorizată",
+        "sr-Latn": "Plan ovlašćenog penetracionog testiranja",
+        "sr-Cyrl": "План овлашћеног пенетрационог тестирања",
+        "en": "Authorized Penetration Testing Plan"
+      },
+      "description": {
+        "ro": "Evaluează și consolidează postura defensivă a sistemelor prin plan testare penetrare autorizată, identificând proactiv riscurile tehnice.",
+        "sr-Latn": "Procenjuje i jača odbrambenu otpornost sistema pomoću «Plan ovlašćenog penetracionog testiranja», proaktivno otkrivajući tehničke rizike.",
+        "sr-Cyrl": "Процењује и јача одбрамбену отпорност система помоћу «План овлашћеног пенетрационог тестирања», проактивно откривајући техничке ризике.",
+        "en": "Assesses and hardens defensive system posture via authorized penetration testing plan, proactively identifying technical risks."
+      },
+      "purpose": {
+        "ro": "Protejează aplicațiile, datele și infrastructura împotriva amenințărilor moderne (testare defensivă).",
+        "sr-Latn": "Štiti aplikacije, podatke i infrastrukturu od savremenih bezbednosnih pretnji («Odbrambeno testiranje»).",
+        "sr-Cyrl": "Штити апликације, податке и инфраструктуру од савремених безбедносних претњи («Одбрамбено тестирање»).",
+        "en": "Protects applications, data, and infrastructure against modern security threats (defensive testing)."
+      },
+      "example": "/penetrationtesting draft rules-of-engagement scope, authorization checklist, and remediation report template",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/securityaudit"
+      ],
+      "restrictions": {
+        "ro": "Exclusiv pentru testare defensivă autorizată în medii proprii sau cu acord scris explicit.",
+        "sr-Latn": "Isključivo za ovlašćeno odbrambeno testiranje u sopstvenim sistemima ili uz pisanu saglasnost.",
+        "sr-Cyrl": "Искључиво за овлашћено одбрамбено тестирање у сопственим системима или уз писану сагласност.",
+        "en": "Strictly for authorized defensive testing on systems you own or have explicit written permission to test."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-CYB-006",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.1",
+      "category": {
+        "ro": "Securitate informatică",
+        "sr-Latn": "Informaciona bezbednost",
+        "sr-Cyrl": "Информациона безбедност",
+        "en": "Cybersecurity"
+      },
+      "subcategory": {
+        "ro": "Operațiuni securitate",
+        "sr-Latn": "Bezbednosne operacije",
+        "sr-Cyrl": "Безбедносне операције",
+        "en": "Security Ops"
+      },
+      "specialization": {
+        "ro": "Răspuns la incidente",
+        "sr-Latn": "Odgovor na bezbednosne incidente",
+        "sr-Cyrl": "Одговор на безбедносне инциденте",
+        "en": "Incident Response"
+      },
+      "command": "/incidentresponse",
+      "name": {
+        "ro": "Răspuns la incidente",
+        "sr-Latn": "Odgovor na bezbednosne incidente",
+        "sr-Cyrl": "Одговор на безбедносне инциденте",
+        "en": "Incident Response"
+      },
+      "description": {
+        "ro": "Evaluează și consolidează postura defensivă a sistemelor prin răspuns la incidente, identificând proactiv riscurile tehnice.",
+        "sr-Latn": "Procenjuje i jača odbrambenu otpornost sistema pomoću «Odgovor na bezbednosne incidente», proaktivno otkrivajući tehničke rizike.",
+        "sr-Cyrl": "Процењује и јача одбрамбену отпорност система помоћу «Одговор на безбедносне инциденте», проактивно откривајући техничке ризике.",
+        "en": "Assesses and hardens defensive system posture via incident response, proactively identifying technical risks."
+      },
+      "purpose": {
+        "ro": "Protejează aplicațiile, datele și infrastructura împotriva amenințărilor moderne (operațiuni securitate).",
+        "sr-Latn": "Štiti aplikacije, podatke i infrastrukturu od savremenih bezbednosnih pretnji («Bezbednosne operacije»).",
+        "sr-Cyrl": "Штити апликације, податке и инфраструктуру од савремених безбедносних претњи («Безбедносне операције»).",
+        "en": "Protects applications, data, and infrastructure against modern security threats (security ops)."
+      },
+      "example": "/incidentresponse build step-by-step containment, eradication, recovery, and post-mortem playbook",
+      "parameters": [
+        "/stepbystep",
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/risktreatment"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-PRV-001",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.2",
+      "category": {
+        "ro": "Protecția datelor",
+        "sr-Latn": "Zaštita podataka i privatnost",
+        "sr-Cyrl": "Заштита података и приватност",
+        "en": "Data Protection & Privacy"
+      },
+      "subcategory": {
+        "ro": "Evaluare confidențialitate",
+        "sr-Latn": "Procena privatnosti",
+        "sr-Cyrl": "Процена приватности",
+        "en": "Privacy Assessment"
+      },
+      "specialization": {
+        "ro": "Revizie confidențialitate",
+        "sr-Latn": "Pregled privatnosti",
+        "sr-Cyrl": "Преглед приватности",
+        "en": "Privacy Review"
+      },
+      "command": "/privacyreview",
+      "name": {
+        "ro": "Revizie confidențialitate",
+        "sr-Latn": "Pregled privatnosti",
+        "sr-Cyrl": "Преглед приватности",
+        "en": "Privacy Review"
+      },
+      "description": {
+        "ro": "Implementează principii de confidențialitate prin design folosind revizie confidențialitate pentru minimizarea expunerii datelor personale.",
+        "sr-Latn": "Primenjuje principe privatnosti po dizajnu pomoću «Pregled privatnosti» radi smanjenja izloženosti ličnih podataka.",
+        "sr-Cyrl": "Примењује принципе приватности по дизајну помоћу «Преглед приватности» ради смањења изложености личних података.",
+        "en": "Implements privacy-by-design controls via privacy review to minimize personal data exposure and compliance risk."
+      },
+      "purpose": {
+        "ro": "Asigură protecția utilizatorilor și conformitatea cu reglementările de confidențialitate (evaluare confidențialitate).",
+        "sr-Latn": "Obezbeđuje zaštitu korisnika i usklađenost sa propisima o zaštiti podataka («Procena privatnosti»).",
+        "sr-Cyrl": "Обезбеђује заштиту корисника и усклађеност са прописима о заштити података («Процена приватности»).",
+        "en": "Protects user privacy and supports regulatory compliance across data pipelines (privacy assessment)."
+      },
+      "example": "/privacyreview audit data collection endpoints, retention periods, and third-party cookie disclosures",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/gdprreview"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-PRV-002",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.2",
+      "category": {
+        "ro": "Protecția datelor",
+        "sr-Latn": "Zaštita podataka i privatnost",
+        "sr-Cyrl": "Заштита података и приватност",
+        "en": "Data Protection & Privacy"
+      },
+      "subcategory": {
+        "ro": "Privacy by Design",
+        "sr-Latn": "Privatnost po dizajnu",
+        "sr-Cyrl": "Приватност по дизајну",
+        "en": "Privacy by Design"
+      },
+      "specialization": {
+        "ro": "Minimizare date",
+        "sr-Latn": "Minimizacija podataka",
+        "sr-Cyrl": "Минимизација података",
+        "en": "Data Minimization"
+      },
+      "command": "/dataminimization",
+      "name": {
+        "ro": "Minimizare date",
+        "sr-Latn": "Minimizacija podataka",
+        "sr-Cyrl": "Минимизација података",
+        "en": "Data Minimization"
+      },
+      "description": {
+        "ro": "Implementează principii de confidențialitate prin design folosind minimizare date pentru minimizarea expunerii datelor personale.",
+        "sr-Latn": "Primenjuje principe privatnosti po dizajnu pomoću «Minimizacija podataka» radi smanjenja izloženosti ličnih podataka.",
+        "sr-Cyrl": "Примењује принципе приватности по дизајну помоћу «Минимизација података» ради смањења изложености личних података.",
+        "en": "Implements privacy-by-design controls via data minimization to minimize personal data exposure and compliance risk."
+      },
+      "purpose": {
+        "ro": "Asigură protecția utilizatorilor și conformitatea cu reglementările de confidențialitate (privacy by design).",
+        "sr-Latn": "Obezbeđuje zaštitu korisnika i usklađenost sa propisima o zaštiti podataka («Privatnost po dizajnu»).",
+        "sr-Cyrl": "Обезбеђује заштиту корисника и усклађеност са прописима о заштити података («Приватност по дизајну»).",
+        "en": "Protects user privacy and supports regulatory compliance across data pipelines (privacy by design)."
+      },
+      "example": "/dataminimization strip unnecessary PII fields from telemetry payloads and set automatic TTL expiry",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/privacyreview"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-PRV-003",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.2",
+      "category": {
+        "ro": "Protecția datelor",
+        "sr-Latn": "Zaštita podataka i privatnost",
+        "sr-Cyrl": "Заштита података и приватност",
+        "en": "Data Protection & Privacy"
+      },
+      "subcategory": {
+        "ro": "Tehnici protecție",
+        "sr-Latn": "Tehnike zaštite",
+        "sr-Cyrl": "Технике заштите",
+        "en": "Protection Techniques"
+      },
+      "specialization": {
+        "ro": "Anonimizare date",
+        "sr-Latn": "Anonimizacija podataka",
+        "sr-Cyrl": "Анонимизација података",
+        "en": "Data Anonymization"
+      },
+      "command": "/anonymization",
+      "name": {
+        "ro": "Anonimizare date",
+        "sr-Latn": "Anonimizacija podataka",
+        "sr-Cyrl": "Анонимизација података",
+        "en": "Data Anonymization"
+      },
+      "description": {
+        "ro": "Implementează principii de confidențialitate prin design folosind anonimizare date pentru minimizarea expunerii datelor personale.",
+        "sr-Latn": "Primenjuje principe privatnosti po dizajnu pomoću «Anonimizacija podataka» radi smanjenja izloženosti ličnih podataka.",
+        "sr-Cyrl": "Примењује принципе приватности по дизајну помоћу «Анонимизација података» ради смањења изложености личних података.",
+        "en": "Implements privacy-by-design controls via data anonymization to minimize personal data exposure and compliance risk."
+      },
+      "purpose": {
+        "ro": "Asigură protecția utilizatorilor și conformitatea cu reglementările de confidențialitate (tehnici protecție).",
+        "sr-Latn": "Obezbeđuje zaštitu korisnika i usklađenost sa propisima o zaštiti podataka («Tehnike zaštite»).",
+        "sr-Cyrl": "Обезбеђује заштиту корисника и усклађеност са прописима о заштити података («Технике заштите»).",
+        "en": "Protects user privacy and supports regulatory compliance across data pipelines (protection techniques)."
+      },
+      "example": "/anonymization design irreversible k-anonymity aggregation pipeline before sharing analytics dataset",
+      "parameters": [
+        "/technical"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/pseudonymization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-PRV-004",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.2",
+      "category": {
+        "ro": "Protecția datelor",
+        "sr-Latn": "Zaštita podataka i privatnost",
+        "sr-Cyrl": "Заштита података и приватност",
+        "en": "Data Protection & Privacy"
+      },
+      "subcategory": {
+        "ro": "Tehnici protecție",
+        "sr-Latn": "Tehnike zaštite",
+        "sr-Cyrl": "Технике заштите",
+        "en": "Protection Techniques"
+      },
+      "specialization": {
+        "ro": "Pseudonimizare",
+        "sr-Latn": "Pseudonimizacija",
+        "sr-Cyrl": "Псеудонимизација",
+        "en": "Pseudonymization"
+      },
+      "command": "/pseudonymization",
+      "name": {
+        "ro": "Pseudonimizare",
+        "sr-Latn": "Pseudonimizacija",
+        "sr-Cyrl": "Псеудонимизација",
+        "en": "Pseudonymization"
+      },
+      "description": {
+        "ro": "Implementează principii de confidențialitate prin design folosind pseudonimizare pentru minimizarea expunerii datelor personale.",
+        "sr-Latn": "Primenjuje principe privatnosti po dizajnu pomoću «Pseudonimizacija» radi smanjenja izloženosti ličnih podataka.",
+        "sr-Cyrl": "Примењује принципе приватности по дизајну помоћу «Псеудонимизација» ради смањења изложености личних података.",
+        "en": "Implements privacy-by-design controls via pseudonymization to minimize personal data exposure and compliance risk."
+      },
+      "purpose": {
+        "ro": "Asigură protecția utilizatorilor și conformitatea cu reglementările de confidențialitate (tehnici protecție).",
+        "sr-Latn": "Obezbeđuje zaštitu korisnika i usklađenost sa propisima o zaštiti podataka («Tehnike zaštite»).",
+        "sr-Cyrl": "Обезбеђује заштиту корисника и усклађеност са прописима о заштити података («Технике заштите»).",
+        "en": "Protects user privacy and supports regulatory compliance across data pipelines (protection techniques)."
+      },
+      "example": "/pseudonymization replace direct user identifiers with keyed cryptographic tokens stored separately",
+      "parameters": [
+        "/securebydesign"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/anonymization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-PRV-005",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.2",
+      "category": {
+        "ro": "Protecția datelor",
+        "sr-Latn": "Zaštita podataka i privatnost",
+        "sr-Cyrl": "Заштита података и приватност",
+        "en": "Data Protection & Privacy"
+      },
+      "subcategory": {
+        "ro": "Guvernanță date",
+        "sr-Latn": "Upravljanje podacima",
+        "sr-Cyrl": "Управљање подацима",
+        "en": "Data Governance"
+      },
+      "specialization": {
+        "ro": "Evaluare impact confidențialitate (DPIA)",
+        "sr-Latn": "Procena uticaja na privatnost (DPIA)",
+        "sr-Cyrl": "Процена утицаја на приватност (DPIA)",
+        "en": "Privacy Impact Assessment"
+      },
+      "command": "/privacyimpactassessment",
+      "name": {
+        "ro": "Evaluare impact confidențialitate (DPIA)",
+        "sr-Latn": "Procena uticaja na privatnost (DPIA)",
+        "sr-Cyrl": "Процена утицаја на приватност (DPIA)",
+        "en": "Privacy Impact Assessment"
+      },
+      "description": {
+        "ro": "Implementează principii de confidențialitate prin design folosind evaluare impact confidențialitate (DPIA) pentru minimizarea expunerii datelor personale.",
+        "sr-Latn": "Primenjuje principe privatnosti po dizajnu pomoću «Procena uticaja na privatnost (DPIA)» radi smanjenja izloženosti ličnih podataka.",
+        "sr-Cyrl": "Примењује принципе приватности по дизајну помоћу «Процена утицаја на приватност (DPIA)» ради смањења изложености личних података.",
+        "en": "Implements privacy-by-design controls via privacy impact assessment to minimize personal data exposure and compliance risk."
+      },
+      "purpose": {
+        "ro": "Asigură protecția utilizatorilor și conformitatea cu reglementările de confidențialitate (guvernanță date).",
+        "sr-Latn": "Obezbeđuje zaštitu korisnika i usklađenost sa propisima o zaštiti podataka («Upravljanje podacima»).",
+        "sr-Cyrl": "Обезбеђује заштиту корисника и усклађеност са прописима о заштити података («Управљање подацима»).",
+        "en": "Protects user privacy and supports regulatory compliance across data pipelines (data governance)."
+      },
+      "example": "/privacyimpactassessment draft DPIA documenting processing purpose, proportionality, and safeguards",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/gdprreview"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-APS-001",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.3",
+      "category": {
+        "ro": "Securitatea aplicațiilor",
+        "sr-Latn": "Bezbednost aplikacija",
+        "sr-Cyrl": "Безбедност апликација",
+        "en": "Application Security"
+      },
+      "subcategory": {
+        "ro": "Apărare perimetru",
+        "sr-Latn": "Odbrana ulaza",
+        "sr-Cyrl": "Одбрана улаза",
+        "en": "Input Hygiene"
+      },
+      "specialization": {
+        "ro": "Validare intrări",
+        "sr-Latn": "Validacija ulaznih podataka",
+        "sr-Cyrl": "Валидација улазних података",
+        "en": "Input Validation"
+      },
+      "command": "/inputvalidation",
+      "name": {
+        "ro": "Validare intrări",
+        "sr-Latn": "Validacija ulaznih podataka",
+        "sr-Cyrl": "Валидација улазних података",
+        "en": "Input Validation"
+      },
+      "description": {
+        "ro": "Implementează mecanisme tehnice robuste de validare intrări în codul aplicațiilor web, mobile și API.",
+        "sr-Latn": "Implementira pouzdane tehničke mehanizme za «Validacija ulaznih podataka» u kodu veb, mobilnih i API aplikacija.",
+        "sr-Cyrl": "Имплементира поуздане техничке механизме за «Валидација улазних података» у коду веб, мобилних и API апликација.",
+        "en": "Implements robust input validation engineering controls across web, mobile, and API codebases."
+      },
+      "purpose": {
+        "ro": "Previne clasele majore de vulnerabilități din producție (apărare perimetru).",
+        "sr-Latn": "Sprečava najčešće klase ranjivosti u produkcionim aplikacijama («Odbrana ulaza»).",
+        "sr-Cyrl": "Спречава најчешће класе рањивости у продукционим апликацијама («Одбрана улаза»).",
+        "en": "Prevents major production vulnerability classes at the application layer (input hygiene)."
+      },
+      "example": "/inputvalidation write allowlist schema validation and output HTML escaping to block XSS",
+      "parameters": [
+        "/securebydesign"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/securecoding"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-APS-002",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.3",
+      "category": {
+        "ro": "Securitatea aplicațiilor",
+        "sr-Latn": "Bezbednost aplikacija",
+        "sr-Cyrl": "Безбедност апликација",
+        "en": "Application Security"
+      },
+      "subcategory": {
+        "ro": "Identitate",
+        "sr-Latn": "Identitet",
+        "sr-Cyrl": "Идентитет",
+        "en": "Identity"
+      },
+      "specialization": {
+        "ro": "Autentificare sigură",
+        "sr-Latn": "Bezbedna autentifikacija",
+        "sr-Cyrl": "Безбедна аутентификација",
+        "en": "Authentication"
+      },
+      "command": "/authentication",
+      "name": {
+        "ro": "Autentificare sigură",
+        "sr-Latn": "Bezbedna autentifikacija",
+        "sr-Cyrl": "Безбедна аутентификација",
+        "en": "Authentication"
+      },
+      "description": {
+        "ro": "Implementează mecanisme tehnice robuste de autentificare sigură în codul aplicațiilor web, mobile și API.",
+        "sr-Latn": "Implementira pouzdane tehničke mehanizme za «Bezbedna autentifikacija» u kodu veb, mobilnih i API aplikacija.",
+        "sr-Cyrl": "Имплементира поуздане техничке механизме за «Безбедна аутентификација» у коду веб, мобилних и API апликација.",
+        "en": "Implements robust authentication engineering controls across web, mobile, and API codebases."
+      },
+      "purpose": {
+        "ro": "Previne clasele majore de vulnerabilități din producție (identitate).",
+        "sr-Latn": "Sprečava najčešće klase ranjivosti u produkcionim aplikacijama («Identitet»).",
+        "sr-Cyrl": "Спречава најчешће класе рањивости у продукционим апликацијама («Идентитет»).",
+        "en": "Prevents major production vulnerability classes at the application layer (identity)."
+      },
+      "example": "/authentication design password hashing (Argon2id), MFA, and secure HttpOnly session cookies",
+      "parameters": [
+        "/securebydesign"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/authorization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-APS-003",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.3",
+      "category": {
+        "ro": "Securitatea aplicațiilor",
+        "sr-Latn": "Bezbednost aplikacija",
+        "sr-Cyrl": "Безбедност апликација",
+        "en": "Application Security"
+      },
+      "subcategory": {
+        "ro": "Identitate",
+        "sr-Latn": "Identitet",
+        "sr-Cyrl": "Идентитет",
+        "en": "Identity"
+      },
+      "specialization": {
+        "ro": "Autorizare și control acces",
+        "sr-Latn": "Autorizacija i kontrola pristupa",
+        "sr-Cyrl": "Ауторизација и контрола приступа",
+        "en": "Authorization"
+      },
+      "command": "/authorization",
+      "name": {
+        "ro": "Autorizare și control acces",
+        "sr-Latn": "Autorizacija i kontrola pristupa",
+        "sr-Cyrl": "Ауторизација и контрола приступа",
+        "en": "Authorization"
+      },
+      "description": {
+        "ro": "Implementează mecanisme tehnice robuste de autorizare și control acces în codul aplicațiilor web, mobile și API.",
+        "sr-Latn": "Implementira pouzdane tehničke mehanizme za «Autorizacija i kontrola pristupa» u kodu veb, mobilnih i API aplikacija.",
+        "sr-Cyrl": "Имплементира поуздане техничке механизме за «Ауторизација и контрола приступа» у коду веб, мобилних и API апликација.",
+        "en": "Implements robust authorization engineering controls across web, mobile, and API codebases."
+      },
+      "purpose": {
+        "ro": "Previne clasele majore de vulnerabilități din producție (identitate).",
+        "sr-Latn": "Sprečava najčešće klase ranjivosti u produkcionim aplikacijama («Identitet»).",
+        "sr-Cyrl": "Спречава најчешће класе рањивости у продукционим апликацијама («Идентитет»).",
+        "en": "Prevents major production vulnerability classes at the application layer (identity)."
+      },
+      "example": "/authorization implement role-based (RBAC) and object-level ownership checks preventing IDOR",
+      "parameters": [
+        "/securebydesign"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/authentication"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-APS-004",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.3",
+      "category": {
+        "ro": "Securitatea aplicațiilor",
+        "sr-Latn": "Bezbednost aplikacija",
+        "sr-Cyrl": "Безбедност апликација",
+        "en": "Application Security"
+      },
+      "subcategory": {
+        "ro": "Criptografie",
+        "sr-Latn": "Kriptografija",
+        "sr-Cyrl": "Криптографија",
+        "en": "Cryptography"
+      },
+      "specialization": {
+        "ro": "Criptare date",
+        "sr-Latn": "Šifrovanje podataka (Encryption)",
+        "sr-Cyrl": "Шифровање података (Енцрyптион)",
+        "en": "Encryption"
+      },
+      "command": "/encryption",
+      "name": {
+        "ro": "Criptare date",
+        "sr-Latn": "Šifrovanje podataka (Encryption)",
+        "sr-Cyrl": "Шифровање података (Енцрyптион)",
+        "en": "Encryption"
+      },
+      "description": {
+        "ro": "Implementează mecanisme tehnice robuste de criptare date în codul aplicațiilor web, mobile și API.",
+        "sr-Latn": "Implementira pouzdane tehničke mehanizme za «Šifrovanje podataka (Encryption)» u kodu veb, mobilnih i API aplikacija.",
+        "sr-Cyrl": "Имплементира поуздане техничке механизме за «Шифровање података (Енцрyптион)» у коду веб, мобилних и API апликација.",
+        "en": "Implements robust encryption engineering controls across web, mobile, and API codebases."
+      },
+      "purpose": {
+        "ro": "Previne clasele majore de vulnerabilități din producție (criptografie).",
+        "sr-Latn": "Sprečava najčešće klase ranjivosti u produkcionim aplikacijama («Kriptografija»).",
+        "sr-Cyrl": "Спречава најчешће класе рањивости у продукционим апликацијама («Криптографија»).",
+        "en": "Prevents major production vulnerability classes at the application layer (cryptography)."
+      },
+      "example": "/encryption specify TLS 1.3 in transit and AES-256-GCM at rest with key rotation strategy",
+      "parameters": [
+        "/technical"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/securestorage"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-APS-005",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.3",
+      "category": {
+        "ro": "Securitatea aplicațiilor",
+        "sr-Latn": "Bezbednost aplikacija",
+        "sr-Cyrl": "Безбедност апликација",
+        "en": "Application Security"
+      },
+      "subcategory": {
+        "ro": "Stocare",
+        "sr-Latn": "Skladištenje",
+        "sr-Cyrl": "Складиштење",
+        "en": "Storage"
+      },
+      "specialization": {
+        "ro": "Stocare securizată",
+        "sr-Latn": "Bezbedno skladištenje",
+        "sr-Cyrl": "Безбедно складиштење",
+        "en": "Secure Storage"
+      },
+      "command": "/securestorage",
+      "name": {
+        "ro": "Stocare securizată",
+        "sr-Latn": "Bezbedno skladištenje",
+        "sr-Cyrl": "Безбедно складиштење",
+        "en": "Secure Storage"
+      },
+      "description": {
+        "ro": "Implementează mecanisme tehnice robuste de stocare securizată în codul aplicațiilor web, mobile și API.",
+        "sr-Latn": "Implementira pouzdane tehničke mehanizme za «Bezbedno skladištenje» u kodu veb, mobilnih i API aplikacija.",
+        "sr-Cyrl": "Имплементира поуздане техничке механизме за «Безбедно складиштење» у коду веб, мобилних и API апликација.",
+        "en": "Implements robust secure storage engineering controls across web, mobile, and API codebases."
+      },
+      "purpose": {
+        "ro": "Previne clasele majore de vulnerabilități din producție (stocare).",
+        "sr-Latn": "Sprečava najčešće klase ranjivosti u produkcionim aplikacijama («Skladištenje»).",
+        "sr-Cyrl": "Спречава најчешће класе рањивости у продукционим апликацијама («Складиштење»).",
+        "en": "Prevents major production vulnerability classes at the application layer (storage)."
+      },
+      "example": "/securestorage store secrets in environment vault rather than git repo or browser localStorage",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/encryption"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-APS-006",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.3",
+      "category": {
+        "ro": "Securitatea aplicațiilor",
+        "sr-Latn": "Bezbednost aplikacija",
+        "sr-Cyrl": "Безбедност апликација",
+        "en": "Application Security"
+      },
+      "subcategory": {
+        "ro": "Lanț de aprovizionare",
+        "sr-Latn": "Lanac snabdevanja",
+        "sr-Cyrl": "Ланац снабдевања",
+        "en": "Supply Chain"
+      },
+      "specialization": {
+        "ro": "Audit dependențe",
+        "sr-Latn": "Revizija zavisnosti (Dependencies)",
+        "sr-Cyrl": "Ревизија зависности (Депенденциес)",
+        "en": "Dependency Audit"
+      },
+      "command": "/dependencyaudit",
+      "name": {
+        "ro": "Audit dependențe",
+        "sr-Latn": "Revizija zavisnosti (Dependencies)",
+        "sr-Cyrl": "Ревизија зависности (Депенденциес)",
+        "en": "Dependency Audit"
+      },
+      "description": {
+        "ro": "Implementează mecanisme tehnice robuste de audit dependențe în codul aplicațiilor web, mobile și API.",
+        "sr-Latn": "Implementira pouzdane tehničke mehanizme za «Revizija zavisnosti (Dependencies)» u kodu veb, mobilnih i API aplikacija.",
+        "sr-Cyrl": "Имплементира поуздане техничке механизме за «Ревизија зависности (Депенденциес)» у коду веб, мобилних и API апликација.",
+        "en": "Implements robust dependency audit engineering controls across web, mobile, and API codebases."
+      },
+      "purpose": {
+        "ro": "Previne clasele majore de vulnerabilități din producție (lanț de aprovizionare).",
+        "sr-Latn": "Sprečava najčešće klase ranjivosti u produkcionim aplikacijama («Lanac snabdevanja»).",
+        "sr-Cyrl": "Спречава најчешће класе рањивости у продукционим апликацијама («Ланац снабдевања»).",
+        "en": "Prevents major production vulnerability classes at the application layer (supply chain)."
+      },
+      "example": "/dependencyaudit review lockfile packages for known CVEs, abandoned libraries, and license risks",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/vulnerabilityassessment"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-AIS-001",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.4",
+      "category": {
+        "ro": "Siguranța AI",
+        "sr-Latn": "Bezbednost AI sistema",
+        "sr-Cyrl": "Безбедност AI система",
+        "en": "AI Safety"
+      },
+      "subcategory": {
+        "ro": "Guvernanță tehnică",
+        "sr-Latn": "Tehničko upravljanje",
+        "sr-Cyrl": "Техничко управљање",
+        "en": "Safety Engineering"
+      },
+      "specialization": {
+        "ro": "Siguranță AI generală",
+        "sr-Latn": "Opšta bezbednost AI",
+        "sr-Cyrl": "Општа безбедност AI",
+        "en": "AI Safety"
+      },
+      "command": "/aisafety",
+      "name": {
+        "ro": "Siguranță AI generală",
+        "sr-Latn": "Opšta bezbednost AI",
+        "sr-Cyrl": "Општа безбедност AI",
+        "en": "AI Safety"
+      },
+      "description": {
+        "ro": "Aplică controale specializate de siguranță AI generală pentru a reduce halucinațiile, prejudecățile și atacurile asupra modelelor AI.",
+        "sr-Latn": "Primenjuje specijalizovane kontrole za «Opšta bezbednost AI» radi smanjenja halucinacija, pristrasnosti i napada na AI modele.",
+        "sr-Cyrl": "Примењује специјализоване контроле за «Општа безбедност AI» ради смањења халуцинација, пристрасности и напада на AI моделе.",
+        "en": "Applies specialized AI safety safeguards to mitigate hallucinations, bias, and adversarial prompt attacks."
+      },
+      "purpose": {
+        "ro": "Esential pentru sistemele AI fiabile, etice și rezistente în producție (guvernanță tehnică).",
+        "sr-Latn": "Ključno za pouzdane, etične i otporne AI sisteme u produkciji («Tehničko upravljanje»).",
+        "sr-Cyrl": "Кључно за поуздане, етичне и отпорне AI системе у продукцији («Техничко управљање»).",
+        "en": "Essential for trustworthy, ethical, and resilient AI deployments (safety engineering)."
+      },
+      "example": "/aisafety establish pre-launch safety evaluation checklist covering misuse, privacy, and reliability",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/modelriskassessment"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-AIS-002",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.4",
+      "category": {
+        "ro": "Siguranța AI",
+        "sr-Latn": "Bezbednost AI sistema",
+        "sr-Cyrl": "Безбедност AI система",
+        "en": "AI Safety"
+      },
+      "subcategory": {
+        "ro": "Echitate",
+        "sr-Latn": "Pravičnost",
+        "sr-Cyrl": "Правичност",
+        "en": "Fairness"
+      },
+      "specialization": {
+        "ro": "Evaluare prejudecăți (Bias)",
+        "sr-Latn": "Procena pristrasnosti (Bias)",
+        "sr-Cyrl": "Процена пристрасности (Биас)",
+        "en": "Bias Assessment"
+      },
+      "command": "/biasassessment",
+      "name": {
+        "ro": "Evaluare prejudecăți (Bias)",
+        "sr-Latn": "Procena pristrasnosti (Bias)",
+        "sr-Cyrl": "Процена пристрасности (Биас)",
+        "en": "Bias Assessment"
+      },
+      "description": {
+        "ro": "Aplică controale specializate de evaluare prejudecăți (Bias) pentru a reduce halucinațiile, prejudecățile și atacurile asupra modelelor AI.",
+        "sr-Latn": "Primenjuje specijalizovane kontrole za «Procena pristrasnosti (Bias)» radi smanjenja halucinacija, pristrasnosti i napada na AI modele.",
+        "sr-Cyrl": "Примењује специјализоване контроле за «Процена пристрасности (Биас)» ради смањења халуцинација, пристрасности и напада на AI моделе.",
+        "en": "Applies specialized bias assessment safeguards to mitigate hallucinations, bias, and adversarial prompt attacks."
+      },
+      "purpose": {
+        "ro": "Esential pentru sistemele AI fiabile, etice și rezistente în producție (echitate).",
+        "sr-Latn": "Ključno za pouzdane, etične i otporne AI sisteme u produkciji («Pravičnost»).",
+        "sr-Cyrl": "Кључно за поуздане, етичне и отпорне AI системе у продукцији («Правичност»).",
+        "en": "Essential for trustworthy, ethical, and resilient AI deployments (fairness)."
+      },
+      "example": "/biasassessment design counterfactual test prompts measuring demographic fairness across outputs",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/aisafety"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-AIS-003",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.4",
+      "category": {
+        "ro": "Siguranța AI",
+        "sr-Latn": "Bezbednost AI sistema",
+        "sr-Cyrl": "Безбедност AI система",
+        "en": "AI Safety"
+      },
+      "subcategory": {
+        "ro": "Acuratețe",
+        "sr-Latn": "Tačnost",
+        "sr-Cyrl": "Тачност",
+        "en": "Accuracy"
+      },
+      "specialization": {
+        "ro": "Verificare halucinații",
+        "sr-Latn": "Provera halucinacija",
+        "sr-Cyrl": "Провера халуцинација",
+        "en": "Hallucination Check"
+      },
+      "command": "/hallucinationcheck",
+      "name": {
+        "ro": "Verificare halucinații",
+        "sr-Latn": "Provera halucinacija",
+        "sr-Cyrl": "Провера халуцинација",
+        "en": "Hallucination Check"
+      },
+      "description": {
+        "ro": "Aplică controale specializate de verificare halucinații pentru a reduce halucinațiile, prejudecățile și atacurile asupra modelelor AI.",
+        "sr-Latn": "Primenjuje specijalizovane kontrole za «Provera halucinacija» radi smanjenja halucinacija, pristrasnosti i napada na AI modele.",
+        "sr-Cyrl": "Примењује специјализоване контроле за «Провера халуцинација» ради смањења халуцинација, пристрасности и напада на AI моделе.",
+        "en": "Applies specialized hallucination check safeguards to mitigate hallucinations, bias, and adversarial prompt attacks."
+      },
+      "purpose": {
+        "ro": "Esential pentru sistemele AI fiabile, etice și rezistente în producție (acuratețe).",
+        "sr-Latn": "Ključno za pouzdane, etične i otporne AI sisteme u produkciji («Tačnost»).",
+        "sr-Cyrl": "Кључно за поуздане, етичне и отпорне AI системе у продукцији («Тачност»).",
+        "en": "Essential for trustworthy, ethical, and resilient AI deployments (accuracy)."
+      },
+      "example": "/hallucinationcheck compare model claims line by line against provided source documents and flag unsupported text",
+      "parameters": [
+        "/noinventedfacts",
+        "/citesources"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/factcheck"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-AIS-004",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.4",
+      "category": {
+        "ro": "Siguranța AI",
+        "sr-Latn": "Bezbednost AI sistema",
+        "sr-Cyrl": "Безбедност AI система",
+        "en": "AI Safety"
+      },
+      "subcategory": {
+        "ro": "Calitate",
+        "sr-Latn": "Kvalitet",
+        "sr-Cyrl": "Квалитет",
+        "en": "Quality"
+      },
+      "specialization": {
+        "ro": "Validare rezultate AI",
+        "sr-Latn": "Validacija AI rezultata",
+        "sr-Cyrl": "Валидација AI резултата",
+        "en": "Output Validation"
+      },
+      "command": "/outputvalidation",
+      "name": {
+        "ro": "Validare rezultate AI",
+        "sr-Latn": "Validacija AI rezultata",
+        "sr-Cyrl": "Валидација AI резултата",
+        "en": "Output Validation"
+      },
+      "description": {
+        "ro": "Aplică controale specializate de validare rezultate AI pentru a reduce halucinațiile, prejudecățile și atacurile asupra modelelor AI.",
+        "sr-Latn": "Primenjuje specijalizovane kontrole za «Validacija AI rezultata» radi smanjenja halucinacija, pristrasnosti i napada na AI modele.",
+        "sr-Cyrl": "Примењује специјализоване контроле за «Валидација AI резултата» ради смањења халуцинација, пристрасности и напада на AI моделе.",
+        "en": "Applies specialized output validation safeguards to mitigate hallucinations, bias, and adversarial prompt attacks."
+      },
+      "purpose": {
+        "ro": "Esential pentru sistemele AI fiabile, etice și rezistente în producție (calitate).",
+        "sr-Latn": "Ključno za pouzdane, etične i otporne AI sisteme u produkciji («Kvalitet»).",
+        "sr-Cyrl": "Кључно за поуздане, етичне и отпорне AI системе у продукцији («Квалитет»).",
+        "en": "Essential for trustworthy, ethical, and resilient AI deployments (quality)."
+      },
+      "example": "/outputvalidation enforce strict JSON schema parsing, bounds checking, and automated policy filters",
+      "parameters": [
+        "/json"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/workflowvalidation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-AIS-005",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.4",
+      "category": {
+        "ro": "Siguranța AI",
+        "sr-Latn": "Bezbednost AI sistema",
+        "sr-Cyrl": "Безбедност AI система",
+        "en": "AI Safety"
+      },
+      "subcategory": {
+        "ro": "Securitate LLM",
+        "sr-Latn": "LLM bezbednost",
+        "sr-Cyrl": "LLM безбедност",
+        "en": "LLM Security"
+      },
+      "specialization": {
+        "ro": "Apărare împotriva Prompt Injection",
+        "sr-Latn": "Odbrana od Prompt Injection napada",
+        "sr-Cyrl": "Одбрана од Prompt Injection напада",
+        "en": "Prompt Injection Defense"
+      },
+      "command": "/promptinjectiondefense",
+      "name": {
+        "ro": "Apărare împotriva Prompt Injection",
+        "sr-Latn": "Odbrana od Prompt Injection napada",
+        "sr-Cyrl": "Одбрана од Prompt Injection напада",
+        "en": "Prompt Injection Defense"
+      },
+      "description": {
+        "ro": "Aplică controale specializate de apărare împotriva prompt injection pentru a reduce halucinațiile, prejudecățile și atacurile asupra modelelor AI.",
+        "sr-Latn": "Primenjuje specijalizovane kontrole za «Odbrana od Prompt Injection napada» radi smanjenja halucinacija, pristrasnosti i napada na AI modele.",
+        "sr-Cyrl": "Примењује специјализоване контроле за «Одбрана од Prompt Injection напада» ради смањења халуцинација, пристрасности и напада на AI моделе.",
+        "en": "Applies specialized prompt injection defense safeguards to mitigate hallucinations, bias, and adversarial prompt attacks."
+      },
+      "purpose": {
+        "ro": "Esential pentru sistemele AI fiabile, etice și rezistente în producție (securitate LLM).",
+        "sr-Latn": "Ključno za pouzdane, etične i otporne AI sisteme u produkciji («LLM bezbednost»).",
+        "sr-Cyrl": "Кључно за поуздане, етичне и отпорне AI системе у продукцији («LLM безбедност»).",
+        "en": "Essential for trustworthy, ethical, and resilient AI deployments (LLM security)."
+      },
+      "example": "/promptinjectiondefense isolate untrusted user data with delimiters, least-privilege tools, and approval gates",
+      "parameters": [
+        "/securebydesign"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/humanapproval"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SEC-AIS-006",
+      "domain_id": "16",
+      "domain_code": "SEC",
+      "domain": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "domain_group": "domain",
+      "category_id": "16.4",
+      "category": {
+        "ro": "Siguranța AI",
+        "sr-Latn": "Bezbednost AI sistema",
+        "sr-Cyrl": "Безбедност AI система",
+        "en": "AI Safety"
+      },
+      "subcategory": {
+        "ro": "Guvernanță tehnică",
+        "sr-Latn": "Tehničko upravljanje",
+        "sr-Cyrl": "Техничко управљање",
+        "en": "Safety Engineering"
+      },
+      "specialization": {
+        "ro": "Evaluare risc model AI",
+        "sr-Latn": "Procena rizika AI modela",
+        "sr-Cyrl": "Процена ризика AI модела",
+        "en": "Model Risk Assessment"
+      },
+      "command": "/modelriskassessment",
+      "name": {
+        "ro": "Evaluare risc model AI",
+        "sr-Latn": "Procena rizika AI modela",
+        "sr-Cyrl": "Процена ризика AI модела",
+        "en": "Model Risk Assessment"
+      },
+      "description": {
+        "ro": "Aplică controale specializate de evaluare risc model AI pentru a reduce halucinațiile, prejudecățile și atacurile asupra modelelor AI.",
+        "sr-Latn": "Primenjuje specijalizovane kontrole za «Procena rizika AI modela» radi smanjenja halucinacija, pristrasnosti i napada na AI modele.",
+        "sr-Cyrl": "Примењује специјализоване контроле за «Процена ризика AI модела» ради смањења халуцинација, пристрасности и напада на AI моделе.",
+        "en": "Applies specialized model risk assessment safeguards to mitigate hallucinations, bias, and adversarial prompt attacks."
+      },
+      "purpose": {
+        "ro": "Esential pentru sistemele AI fiabile, etice și rezistente în producție (guvernanță tehnică).",
+        "sr-Latn": "Ključno za pouzdane, etične i otporne AI sisteme u produkciji («Tehničko upravljanje»).",
+        "sr-Cyrl": "Кључно за поуздане, етичне и отпорне AI системе у продукцији («Техничко управљање»).",
+        "en": "Essential for trustworthy, ethical, and resilient AI deployments (safety engineering)."
+      },
+      "example": "/modelriskassessment classify model failure modes, severity, monitoring triggers, and fallback paths",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/riskclassification"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

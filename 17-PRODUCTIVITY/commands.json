@@ -1,0 +1,1770 @@
+{
+  "domain": {
+    "num": "17",
+    "code": "PRD",
+    "folder": "17-PRODUCTIVITY",
+    "group": "domain",
+    "name": {
+      "ro": "Productivitate și asistență personală",
+      "sr-Latn": "Produktivnost i lična asistencija",
+      "sr-Cyrl": "Продуктивност и лична асистенција",
+      "en": "AI Productivity & Personal Assistance"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Notion"
+    ]
+  },
+  "count": 22,
+  "commands": [
+    {
+      "id": "PRD-ORG-001",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.1",
+      "category": {
+        "ro": "Organizare personală",
+        "sr-Latn": "Lična organizacija",
+        "sr-Cyrl": "Лична организација",
+        "en": "Personal Organization"
+      },
+      "subcategory": {
+        "ro": "Planificare timp",
+        "sr-Latn": "Planiranje vremena",
+        "sr-Cyrl": "Планирање времена",
+        "en": "Time Planning"
+      },
+      "specialization": {
+        "ro": "Planificare zilnică",
+        "sr-Latn": "Dnevno planiranje",
+        "sr-Cyrl": "Дневно планирање",
+        "en": "Daily Planning"
+      },
+      "command": "/dailyplanning",
+      "name": {
+        "ro": "Planificare zilnică",
+        "sr-Latn": "Dnevno planiranje",
+        "sr-Cyrl": "Дневно планирање",
+        "en": "Daily Planning"
+      },
+      "description": {
+        "ro": "Structurează timpul, prioritățile și obiectivele zilnice prin planificare zilnică pentru claritate și execuție calmă.",
+        "sr-Latn": "Strukturira vreme, prioritete i dnevne ciljeve pomoću «Dnevno planiranje» radi jasnoće i mirnog izvršavanja.",
+        "sr-Cyrl": "Структурира време, приоритете и дневне циљеве помоћу «Дневно планирање» ради јасноће и мирног извршавања.",
+        "en": "Structures time, priorities, and daily objectives through daily planning for focused, calm execution."
+      },
+      "purpose": {
+        "ro": "Elimină supraîncărcarea mentală și transformă intențiile în rutine realizabile (planificare timp).",
+        "sr-Latn": "Uklanja mentalno preopterećenje i pretvara namere u ostvarive rutine («Planiranje vremena»).",
+        "sr-Cyrl": "Уклања ментално преоптерећење и претвара намере у оствариве рутине («Планирање времена»).",
+        "en": "Reduces cognitive overload and turns intentions into achievable daily systems (time planning)."
+      },
+      "example": "/dailyplanning organize my 8 tasks into deep-work morning blocks, quick wins, and realistic breaks",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/timemanagement"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-ORG-002",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.1",
+      "category": {
+        "ro": "Organizare personală",
+        "sr-Latn": "Lična organizacija",
+        "sr-Cyrl": "Лична организација",
+        "en": "Personal Organization"
+      },
+      "subcategory": {
+        "ro": "Planificare timp",
+        "sr-Latn": "Planiranje vremena",
+        "sr-Cyrl": "Планирање времена",
+        "en": "Time Planning"
+      },
+      "specialization": {
+        "ro": "Planificare săptămânală",
+        "sr-Latn": "Nedeljno planiranje",
+        "sr-Cyrl": "Недељно планирање",
+        "en": "Weekly Planning"
+      },
+      "command": "/weeklyplanning",
+      "name": {
+        "ro": "Planificare săptămânală",
+        "sr-Latn": "Nedeljno planiranje",
+        "sr-Cyrl": "Недељно планирање",
+        "en": "Weekly Planning"
+      },
+      "description": {
+        "ro": "Structurează timpul, prioritățile și obiectivele zilnice prin planificare săptămânală pentru claritate și execuție calmă.",
+        "sr-Latn": "Strukturira vreme, prioritete i dnevne ciljeve pomoću «Nedeljno planiranje» radi jasnoće i mirnog izvršavanja.",
+        "sr-Cyrl": "Структурира време, приоритете и дневне циљеве помоћу «Недељно планирање» ради јасноће и мирног извршавања.",
+        "en": "Structures time, priorities, and daily objectives through weekly planning for focused, calm execution."
+      },
+      "purpose": {
+        "ro": "Elimină supraîncărcarea mentală și transformă intențiile în rutine realizabile (planificare timp).",
+        "sr-Latn": "Uklanja mentalno preopterećenje i pretvara namere u ostvarive rutine («Planiranje vremena»).",
+        "sr-Cyrl": "Уклања ментално преоптерећење и претвара намере у оствариве рутине («Планирање времена»).",
+        "en": "Reduces cognitive overload and turns intentions into achievable daily systems (time planning)."
+      },
+      "example": "/weeklyplanning design balanced Mon–Fri focus themes protecting 3 major deliverables",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/dailyplanning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-ORG-003",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.1",
+      "category": {
+        "ro": "Organizare personală",
+        "sr-Latn": "Lična organizacija",
+        "sr-Cyrl": "Лична организација",
+        "en": "Personal Organization"
+      },
+      "subcategory": {
+        "ro": "Obiective",
+        "sr-Latn": "Ciljevi",
+        "sr-Cyrl": "Циљеви",
+        "en": "Goals"
+      },
+      "specialization": {
+        "ro": "Stabilire obiective",
+        "sr-Latn": "Postavljanje ciljeva",
+        "sr-Cyrl": "Постављање циљева",
+        "en": "Goal Setting"
+      },
+      "command": "/goalsetting",
+      "name": {
+        "ro": "Stabilire obiective",
+        "sr-Latn": "Postavljanje ciljeva",
+        "sr-Cyrl": "Постављање циљева",
+        "en": "Goal Setting"
+      },
+      "description": {
+        "ro": "Structurează timpul, prioritățile și obiectivele zilnice prin stabilire obiective pentru claritate și execuție calmă.",
+        "sr-Latn": "Strukturira vreme, prioritete i dnevne ciljeve pomoću «Postavljanje ciljeva» radi jasnoće i mirnog izvršavanja.",
+        "sr-Cyrl": "Структурира време, приоритете и дневне циљеве помоћу «Постављање циљева» ради јасноће и мирног извршавања.",
+        "en": "Structures time, priorities, and daily objectives through goal setting for focused, calm execution."
+      },
+      "purpose": {
+        "ro": "Elimină supraîncărcarea mentală și transformă intențiile în rutine realizabile (obiective).",
+        "sr-Latn": "Uklanja mentalno preopterećenje i pretvara namere u ostvarive rutine («Ciljevi»).",
+        "sr-Cyrl": "Уклања ментално преоптерећење и претвара намере у оствариве рутине («Циљеви»).",
+        "en": "Reduces cognitive overload and turns intentions into achievable daily systems (goals)."
+      },
+      "example": "/goalsetting turn vague resolution into 3 SMART quarterly milestones with weekly leading indicators",
+      "parameters": [
+        "/numberedlist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/okr"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-ORG-004",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.1",
+      "category": {
+        "ro": "Organizare personală",
+        "sr-Latn": "Lična organizacija",
+        "sr-Cyrl": "Лична организација",
+        "en": "Personal Organization"
+      },
+      "subcategory": {
+        "ro": "Priorități",
+        "sr-Latn": "Prioriteti",
+        "sr-Cyrl": "Приоритети",
+        "en": "Priorities"
+      },
+      "specialization": {
+        "ro": "Prioritizare sarcini",
+        "sr-Latn": "Prioritizacija zadataka",
+        "sr-Cyrl": "Приоритизација задатака",
+        "en": "Task Prioritization"
+      },
+      "command": "/taskprioritization",
+      "name": {
+        "ro": "Prioritizare sarcini",
+        "sr-Latn": "Prioritizacija zadataka",
+        "sr-Cyrl": "Приоритизација задатака",
+        "en": "Task Prioritization"
+      },
+      "description": {
+        "ro": "Structurează timpul, prioritățile și obiectivele zilnice prin prioritizare sarcini pentru claritate și execuție calmă.",
+        "sr-Latn": "Strukturira vreme, prioritete i dnevne ciljeve pomoću «Prioritizacija zadataka» radi jasnoće i mirnog izvršavanja.",
+        "sr-Cyrl": "Структурира време, приоритете и дневне циљеве помоћу «Приоритизација задатака» ради јасноће и мирног извршавања.",
+        "en": "Structures time, priorities, and daily objectives through task prioritization for focused, calm execution."
+      },
+      "purpose": {
+        "ro": "Elimină supraîncărcarea mentală și transformă intențiile în rutine realizabile (priorități).",
+        "sr-Latn": "Uklanja mentalno preopterećenje i pretvara namere u ostvarive rutine («Prioriteti»).",
+        "sr-Cyrl": "Уклања ментално преоптерећење и претвара намере у оствариве рутине («Приоритети»).",
+        "en": "Reduces cognitive overload and turns intentions into achievable daily systems (priorities)."
+      },
+      "example": "/taskprioritization sort these 15 tasks using the Eisenhower urgent/important matrix",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/prioritize"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-ORG-005",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.1",
+      "category": {
+        "ro": "Organizare personală",
+        "sr-Latn": "Lična organizacija",
+        "sr-Cyrl": "Лична организација",
+        "en": "Personal Organization"
+      },
+      "subcategory": {
+        "ro": "Planificare timp",
+        "sr-Latn": "Planiranje vremena",
+        "sr-Cyrl": "Планирање времена",
+        "en": "Time Planning"
+      },
+      "specialization": {
+        "ro": "Managementul timpului",
+        "sr-Latn": "Upravljanje vremenom",
+        "sr-Cyrl": "Управљање временом",
+        "en": "Time Management"
+      },
+      "command": "/timemanagement",
+      "name": {
+        "ro": "Managementul timpului",
+        "sr-Latn": "Upravljanje vremenom",
+        "sr-Cyrl": "Управљање временом",
+        "en": "Time Management"
+      },
+      "description": {
+        "ro": "Structurează timpul, prioritățile și obiectivele zilnice prin managementul timpului pentru claritate și execuție calmă.",
+        "sr-Latn": "Strukturira vreme, prioritete i dnevne ciljeve pomoću «Upravljanje vremenom» radi jasnoće i mirnog izvršavanja.",
+        "sr-Cyrl": "Структурира време, приоритете и дневне циљеве помоћу «Управљање временом» ради јасноће и мирног извршавања.",
+        "en": "Structures time, priorities, and daily objectives through time management for focused, calm execution."
+      },
+      "purpose": {
+        "ro": "Elimină supraîncărcarea mentală și transformă intențiile în rutine realizabile (planificare timp).",
+        "sr-Latn": "Uklanja mentalno preopterećenje i pretvara namere u ostvarive rutine («Planiranje vremena»).",
+        "sr-Cyrl": "Уклања ментално преоптерећење и претвара намере у оствариве рутине («Планирање времена»).",
+        "en": "Reduces cognitive overload and turns intentions into achievable daily systems (time planning)."
+      },
+      "example": "/timemanagement audit my weekly calendar to consolidate meetings and reclaim 6 hours of focus",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/dailyplanning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-ORG-006",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.1",
+      "category": {
+        "ro": "Organizare personală",
+        "sr-Latn": "Lična organizacija",
+        "sr-Cyrl": "Лична организација",
+        "en": "Personal Organization"
+      },
+      "subcategory": {
+        "ro": "Rutine",
+        "sr-Latn": "Rutine",
+        "sr-Cyrl": "Рутине",
+        "en": "Routines"
+      },
+      "specialization": {
+        "ro": "Urmărire obiceiuri",
+        "sr-Latn": "Praćenje navika",
+        "sr-Cyrl": "Праћење навика",
+        "en": "Habit Tracking"
+      },
+      "command": "/habittracking",
+      "name": {
+        "ro": "Urmărire obiceiuri",
+        "sr-Latn": "Praćenje navika",
+        "sr-Cyrl": "Праћење навика",
+        "en": "Habit Tracking"
+      },
+      "description": {
+        "ro": "Structurează timpul, prioritățile și obiectivele zilnice prin urmărire obiceiuri pentru claritate și execuție calmă.",
+        "sr-Latn": "Strukturira vreme, prioritete i dnevne ciljeve pomoću «Praćenje navika» radi jasnoće i mirnog izvršavanja.",
+        "sr-Cyrl": "Структурира време, приоритете и дневне циљеве помоћу «Праћење навика» ради јасноће и мирног извршавања.",
+        "en": "Structures time, priorities, and daily objectives through habit tracking for focused, calm execution."
+      },
+      "purpose": {
+        "ro": "Elimină supraîncărcarea mentală și transformă intențiile în rutine realizabile (rutine).",
+        "sr-Latn": "Uklanja mentalno preopterećenje i pretvara namere u ostvarive rutine («Rutine»).",
+        "sr-Cyrl": "Уклања ментално преоптерећење и претвара намере у оствариве рутине («Рутине»).",
+        "en": "Reduces cognitive overload and turns intentions into achievable daily systems (routines)."
+      },
+      "example": "/habittracking design a minimal 30-day habit tracker with tiny-step cues and recovery rules",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/goalsetting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-DCM-001",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.2",
+      "category": {
+        "ro": "Documente și productivitate",
+        "sr-Latn": "Dokumenti i produktivnost",
+        "sr-Cyrl": "Документи и продуктивност",
+        "en": "Documents & Files"
+      },
+      "subcategory": {
+        "ro": "Redactare",
+        "sr-Latn": "Izrada",
+        "sr-Cyrl": "Израда",
+        "en": "Authoring"
+      },
+      "specialization": {
+        "ro": "Creare document",
+        "sr-Latn": "Izrada dokumenta",
+        "sr-Cyrl": "Израда документа",
+        "en": "Document Creation"
+      },
+      "command": "/documentcreation",
+      "name": {
+        "ro": "Creare document",
+        "sr-Latn": "Izrada dokumenta",
+        "sr-Cyrl": "Израда документа",
+        "en": "Document Creation"
+      },
+      "description": {
+        "ro": "Accelerează crearea, formatarea și analiza fișierelor de birou prin creare document.",
+        "sr-Latn": "Ubrzava izradu, oblikovanje i analizu kancelarijskih fajlova pomoću «Izrada dokumenta».",
+        "sr-Cyrl": "Убрзава израду, обликовање и анализу канцеларијских фајлова помоћу «Израда документа».",
+        "en": "Accelerates creating, formatting, and extracting insights from office documents via document creation."
+      },
+      "purpose": {
+        "ro": "Reduce orele de muncă administrativă asupra documentelor, foilor de calcul și prezentărilor (redactare).",
+        "sr-Latn": "Smanjuje sate administrativnog rada na dokumentima, tabelama i prezentacijama («Izrada»).",
+        "sr-Cyrl": "Смањује сате административног рада на документима, табелама и презентацијама («Израда»).",
+        "en": "Cuts administrative overhead across reports, PDFs, spreadsheets, and slide decks (authoring)."
+      },
+      "example": "/documentcreation draft clean standard operating procedure (SOP) ready for DOCX export",
+      "parameters": [
+        "/withheadings",
+        "/docx"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/professionalreport"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-DCM-002",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.2",
+      "category": {
+        "ro": "Documente și productivitate",
+        "sr-Latn": "Dokumenti i produktivnost",
+        "sr-Cyrl": "Документи и продуктивност",
+        "en": "Documents & Files"
+      },
+      "subcategory": {
+        "ro": "Editare",
+        "sr-Latn": "Uređivanje",
+        "sr-Cyrl": "Уређивање",
+        "en": "Formatting"
+      },
+      "specialization": {
+        "ro": "Formatare document",
+        "sr-Latn": "Formatiranje dokumenta",
+        "sr-Cyrl": "Форматирање документа",
+        "en": "Document Formatting"
+      },
+      "command": "/documentformatting",
+      "name": {
+        "ro": "Formatare document",
+        "sr-Latn": "Formatiranje dokumenta",
+        "sr-Cyrl": "Форматирање документа",
+        "en": "Document Formatting"
+      },
+      "description": {
+        "ro": "Accelerează crearea, formatarea și analiza fișierelor de birou prin formatare document.",
+        "sr-Latn": "Ubrzava izradu, oblikovanje i analizu kancelarijskih fajlova pomoću «Formatiranje dokumenta».",
+        "sr-Cyrl": "Убрзава израду, обликовање и анализу канцеларијских фајлова помоћу «Форматирање документа».",
+        "en": "Accelerates creating, formatting, and extracting insights from office documents via document formatting."
+      },
+      "purpose": {
+        "ro": "Reduce orele de muncă administrativă asupra documentelor, foilor de calcul și prezentărilor (editare).",
+        "sr-Latn": "Smanjuje sate administrativnog rada na dokumentima, tabelama i prezentacijama («Uređivanje»).",
+        "sr-Cyrl": "Смањује сате административног рада на документима, табелама и презентацијама («Уређивање»).",
+        "en": "Cuts administrative overhead across reports, PDFs, spreadsheets, and slide decks (formatting)."
+      },
+      "example": "/documentformatting standardize heading hierarchy, callout boxes, and tables across raw notes",
+      "parameters": [
+        "/preserveformat",
+        "/markdown"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/standardize"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-DCM-003",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.2",
+      "category": {
+        "ro": "Documente și productivitate",
+        "sr-Latn": "Dokumenti i produktivnost",
+        "sr-Cyrl": "Документи и продуктивност",
+        "en": "Documents & Files"
+      },
+      "subcategory": {
+        "ro": "Verificare",
+        "sr-Latn": "Provera",
+        "sr-Cyrl": "Провера",
+        "en": "Review"
+      },
+      "specialization": {
+        "ro": "Revizuire document",
+        "sr-Latn": "Pregled dokumenta",
+        "sr-Cyrl": "Преглед документа",
+        "en": "Document Review"
+      },
+      "command": "/documentreview",
+      "name": {
+        "ro": "Revizuire document",
+        "sr-Latn": "Pregled dokumenta",
+        "sr-Cyrl": "Преглед документа",
+        "en": "Document Review"
+      },
+      "description": {
+        "ro": "Accelerează crearea, formatarea și analiza fișierelor de birou prin revizuire document.",
+        "sr-Latn": "Ubrzava izradu, oblikovanje i analizu kancelarijskih fajlova pomoću «Pregled dokumenta».",
+        "sr-Cyrl": "Убрзава израду, обликовање и анализу канцеларијских фајлова помоћу «Преглед документа».",
+        "en": "Accelerates creating, formatting, and extracting insights from office documents via document review."
+      },
+      "purpose": {
+        "ro": "Reduce orele de muncă administrativă asupra documentelor, foilor de calcul și prezentărilor (verificare).",
+        "sr-Latn": "Smanjuje sate administrativnog rada na dokumentima, tabelama i prezentacijama («Provera»).",
+        "sr-Cyrl": "Смањује сате административног рада на документима, табелама и презентацијама («Провера»).",
+        "en": "Cuts administrative overhead across reports, PDFs, spreadsheets, and slide decks (review)."
+      },
+      "example": "/documentreview inspect draft for structural gaps, unclear arguments, and inconsistent terminology",
+      "parameters": [
+        "/consistencycheck"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/proofread"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-DCM-004",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.2",
+      "category": {
+        "ro": "Documente și productivitate",
+        "sr-Latn": "Dokumenti i produktivnost",
+        "sr-Cyrl": "Документи и продуктивност",
+        "en": "Documents & Files"
+      },
+      "subcategory": {
+        "ro": "Analiză fișiere",
+        "sr-Latn": "Analiza fajlova",
+        "sr-Cyrl": "Анализа фајлова",
+        "en": "File Analysis"
+      },
+      "specialization": {
+        "ro": "Rezumat PDF",
+        "sr-Latn": "Sažetak PDF dokumenta",
+        "sr-Cyrl": "Сажетак PDF документа",
+        "en": "PDF Summary"
+      },
+      "command": "/pdfsummary",
+      "name": {
+        "ro": "Rezumat PDF",
+        "sr-Latn": "Sažetak PDF dokumenta",
+        "sr-Cyrl": "Сажетак PDF документа",
+        "en": "PDF Summary"
+      },
+      "description": {
+        "ro": "Accelerează crearea, formatarea și analiza fișierelor de birou prin rezumat PDF.",
+        "sr-Latn": "Ubrzava izradu, oblikovanje i analizu kancelarijskih fajlova pomoću «Sažetak PDF dokumenta».",
+        "sr-Cyrl": "Убрзава израду, обликовање и анализу канцеларијских фајлова помоћу «Сажетак PDF документа».",
+        "en": "Accelerates creating, formatting, and extracting insights from office documents via PDF summary."
+      },
+      "purpose": {
+        "ro": "Reduce orele de muncă administrativă asupra documentelor, foilor de calcul și prezentărilor (analiză fișiere).",
+        "sr-Latn": "Smanjuje sate administrativnog rada na dokumentima, tabelama i prezentacijama («Analiza fajlova»).",
+        "sr-Cyrl": "Смањује сате административног рада на документима, табелама и презентацијама («Анализа фајлова»).",
+        "en": "Cuts administrative overhead across reports, PDFs, spreadsheets, and slide decks (file analysis)."
+      },
+      "example": "/pdfsummary summarize this 40-page PDF report into key findings, data tables, and open questions",
+      "parameters": [
+        "/executivesummary",
+        "/bulletpoints"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/summarize"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-DCM-005",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.2",
+      "category": {
+        "ro": "Documente și productivitate",
+        "sr-Latn": "Dokumenti i produktivnost",
+        "sr-Cyrl": "Документи и продуктивност",
+        "en": "Documents & Files"
+      },
+      "subcategory": {
+        "ro": "Analiză fișiere",
+        "sr-Latn": "Analiza fajlova",
+        "sr-Cyrl": "Анализа фајлова",
+        "en": "File Analysis"
+      },
+      "specialization": {
+        "ro": "Analiză foi de calcul",
+        "sr-Latn": "Analiza tabela (Spreadsheet)",
+        "sr-Cyrl": "Анализа табела (Спреадсхеет)",
+        "en": "Spreadsheet Analysis"
+      },
+      "command": "/spreadsheetanalysis",
+      "name": {
+        "ro": "Analiză foi de calcul",
+        "sr-Latn": "Analiza tabela (Spreadsheet)",
+        "sr-Cyrl": "Анализа табела (Спреадсхеет)",
+        "en": "Spreadsheet Analysis"
+      },
+      "description": {
+        "ro": "Accelerează crearea, formatarea și analiza fișierelor de birou prin analiză foi de calcul.",
+        "sr-Latn": "Ubrzava izradu, oblikovanje i analizu kancelarijskih fajlova pomoću «Analiza tabela (Spreadsheet)».",
+        "sr-Cyrl": "Убрзава израду, обликовање и анализу канцеларијских фајлова помоћу «Анализа табела (Спреадсхеет)».",
+        "en": "Accelerates creating, formatting, and extracting insights from office documents via spreadsheet analysis."
+      },
+      "purpose": {
+        "ro": "Reduce orele de muncă administrativă asupra documentelor, foilor de calcul și prezentărilor (analiză fișiere).",
+        "sr-Latn": "Smanjuje sate administrativnog rada na dokumentima, tabelama i prezentacijama («Analiza fajlova»).",
+        "sr-Cyrl": "Смањује сате административног рада на документима, табелама и презентацијама («Анализа фајлова»).",
+        "en": "Cuts administrative overhead across reports, PDFs, spreadsheets, and slide decks (file analysis)."
+      },
+      "example": "/spreadsheetanalysis audit formulas, summarize pivot insights, and flag outlier rows in this XLSX",
+      "parameters": [
+        "/xlsx",
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/dataanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-DCM-006",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.2",
+      "category": {
+        "ro": "Documente și productivitate",
+        "sr-Latn": "Dokumenti i produktivnost",
+        "sr-Cyrl": "Документи и продуктивност",
+        "en": "Documents & Files"
+      },
+      "subcategory": {
+        "ro": "Prezentări",
+        "sr-Latn": "Prezentacije",
+        "sr-Cyrl": "Презентације",
+        "en": "Presentations"
+      },
+      "specialization": {
+        "ro": "Creare prezentare",
+        "sr-Latn": "Izrada prezentacije",
+        "sr-Cyrl": "Израда презентације",
+        "en": "Presentation Creation"
+      },
+      "command": "/presentationcreation",
+      "name": {
+        "ro": "Creare prezentare",
+        "sr-Latn": "Izrada prezentacije",
+        "sr-Cyrl": "Израда презентације",
+        "en": "Presentation Creation"
+      },
+      "description": {
+        "ro": "Accelerează crearea, formatarea și analiza fișierelor de birou prin creare prezentare.",
+        "sr-Latn": "Ubrzava izradu, oblikovanje i analizu kancelarijskih fajlova pomoću «Izrada prezentacije».",
+        "sr-Cyrl": "Убрзава израду, обликовање и анализу канцеларијских фајлова помоћу «Израда презентације».",
+        "en": "Accelerates creating, formatting, and extracting insights from office documents via presentation creation."
+      },
+      "purpose": {
+        "ro": "Reduce orele de muncă administrativă asupra documentelor, foilor de calcul și prezentărilor (prezentări).",
+        "sr-Latn": "Smanjuje sate administrativnog rada na dokumentima, tabelama i prezentacijama («Prezentacije»).",
+        "sr-Cyrl": "Смањује сате административног рада на документима, табелама и презентацијама («Презентације»).",
+        "en": "Cuts administrative overhead across reports, PDFs, spreadsheets, and slide decks (presentations)."
+      },
+      "example": "/presentationcreation convert this report into a crisp 10-slide outline with visual suggestions",
+      "parameters": [
+        "/numberedlist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/presentation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-MSG-001",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.3",
+      "category": {
+        "ro": "Comunicare zilnică",
+        "sr-Latn": "Svakodnevna komunikacija",
+        "sr-Cyrl": "Свакодневна комуникација",
+        "en": "Communication"
+      },
+      "subcategory": {
+        "ro": "Mesagerie",
+        "sr-Latn": "Poruke",
+        "sr-Cyrl": "Поруке",
+        "en": "Messaging"
+      },
+      "specialization": {
+        "ro": "Redactare mesaj",
+        "sr-Latn": "Pisanje poruke",
+        "sr-Cyrl": "Писање поруке",
+        "en": "Message Writing"
+      },
+      "command": "/messagewriting",
+      "name": {
+        "ro": "Redactare mesaj",
+        "sr-Latn": "Pisanje poruke",
+        "sr-Cyrl": "Писање поруке",
+        "en": "Message Writing"
+      },
+      "description": {
+        "ro": "Redactează și pregătește mesaje clare, empatice și eficiente prin redactare mesaj.",
+        "sr-Latn": "Piše i priprema jasne, taktične i efikasne poruke pomoću «Pisanje poruke».",
+        "sr-Cyrl": "Пише и припрема јасне, тактичне и ефикасне поруке помоћу «Писање поруке».",
+        "en": "Drafts and prepares clear, tactful, and effective interpersonal communications via message writing."
+      },
+      "purpose": {
+        "ro": "Îmbunătățește claritatea în emailuri, întâlniri și negocieri (mesagerie).",
+        "sr-Latn": "Poboljšava jasnoću u mejlovima, sastancima i pregovorima («Poruke»).",
+        "sr-Cyrl": "Побољшава јасноћу у мејловима, састанцима и преговорима («Поруке»).",
+        "en": "Improves clarity across daily messages, meetings, and high-stakes conversations (messaging)."
+      },
+      "example": "/messagewriting write a concise, appreciative Slack update aligning three teams on release timing",
+      "parameters": [
+        "/short",
+        "/friendly"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/emailwriting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-MSG-002",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.3",
+      "category": {
+        "ro": "Comunicare zilnică",
+        "sr-Latn": "Svakodnevna komunikacija",
+        "sr-Cyrl": "Свакодневна комуникација",
+        "en": "Communication"
+      },
+      "subcategory": {
+        "ro": "Mesagerie",
+        "sr-Latn": "Poruke",
+        "sr-Cyrl": "Поруке",
+        "en": "Messaging"
+      },
+      "specialization": {
+        "ro": "Răspuns email",
+        "sr-Latn": "Odgovor na imejl",
+        "sr-Cyrl": "Одговор на имејл",
+        "en": "Email Reply"
+      },
+      "command": "/emailreply",
+      "name": {
+        "ro": "Răspuns email",
+        "sr-Latn": "Odgovor na imejl",
+        "sr-Cyrl": "Одговор на имејл",
+        "en": "Email Reply"
+      },
+      "description": {
+        "ro": "Redactează și pregătește mesaje clare, empatice și eficiente prin răspuns email.",
+        "sr-Latn": "Piše i priprema jasne, taktične i efikasne poruke pomoću «Odgovor na imejl».",
+        "sr-Cyrl": "Пише и припрема јасне, тактичне и ефикасне поруке помоћу «Одговор на имејл».",
+        "en": "Drafts and prepares clear, tactful, and effective interpersonal communications via email reply."
+      },
+      "purpose": {
+        "ro": "Îmbunătățește claritatea în emailuri, întâlniri și negocieri (mesagerie).",
+        "sr-Latn": "Poboljšava jasnoću u mejlovima, sastancima i pregovorima («Poruke»).",
+        "sr-Cyrl": "Побољшава јасноћу у мејловима, састанцима и преговорима («Поруке»).",
+        "en": "Improves clarity across daily messages, meetings, and high-stakes conversations (messaging)."
+      },
+      "example": "/emailreply draft polite diplomatic reply declining scope creep while offering a Phase 2 option",
+      "parameters": [
+        "/short",
+        "/professional"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/emailwriting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-MSG-003",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.3",
+      "category": {
+        "ro": "Comunicare zilnică",
+        "sr-Latn": "Svakodnevna komunikacija",
+        "sr-Cyrl": "Свакодневна комуникација",
+        "en": "Communication"
+      },
+      "subcategory": {
+        "ro": "Întâlniri",
+        "sr-Latn": "Sastanci",
+        "sr-Cyrl": "Састанци",
+        "en": "Meetings"
+      },
+      "specialization": {
+        "ro": "Pregătire ședință",
+        "sr-Latn": "Priprema za sastanak",
+        "sr-Cyrl": "Припрема за састанак",
+        "en": "Meeting Preparation"
+      },
+      "command": "/meetingpreparation",
+      "name": {
+        "ro": "Pregătire ședință",
+        "sr-Latn": "Priprema za sastanak",
+        "sr-Cyrl": "Припрема за састанак",
+        "en": "Meeting Preparation"
+      },
+      "description": {
+        "ro": "Redactează și pregătește mesaje clare, empatice și eficiente prin pregătire ședință.",
+        "sr-Latn": "Piše i priprema jasne, taktične i efikasne poruke pomoću «Priprema za sastanak».",
+        "sr-Cyrl": "Пише и припрема јасне, тактичне и ефикасне поруке помоћу «Припрема за састанак».",
+        "en": "Drafts and prepares clear, tactful, and effective interpersonal communications via meeting preparation."
+      },
+      "purpose": {
+        "ro": "Îmbunătățește claritatea în emailuri, întâlniri și negocieri (întâlniri).",
+        "sr-Latn": "Poboljšava jasnoću u mejlovima, sastancima i pregovorima («Sastanci»).",
+        "sr-Cyrl": "Побољшава јасноћу у мејловима, састанцима и преговорима («Састанци»).",
+        "en": "Improves clarity across daily messages, meetings, and high-stakes conversations (meetings)."
+      },
+      "example": "/meetingpreparation create 30-minute timed agenda, key decisions needed, and pre-read questions",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/meetingminutes"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-MSG-004",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.3",
+      "category": {
+        "ro": "Comunicare zilnică",
+        "sr-Latn": "Svakodnevna komunikacija",
+        "sr-Cyrl": "Свакодневна комуникација",
+        "en": "Communication"
+      },
+      "subcategory": {
+        "ro": "Sinteză",
+        "sr-Latn": "Sinteza",
+        "sr-Cyrl": "Синтеза",
+        "en": "Synthesis"
+      },
+      "specialization": {
+        "ro": "Rezumat conversație",
+        "sr-Latn": "Sažetak razgovora",
+        "sr-Cyrl": "Сажетак разговора",
+        "en": "Conversation Summary"
+      },
+      "command": "/conversationsummary",
+      "name": {
+        "ro": "Rezumat conversație",
+        "sr-Latn": "Sažetak razgovora",
+        "sr-Cyrl": "Сажетак разговора",
+        "en": "Conversation Summary"
+      },
+      "description": {
+        "ro": "Redactează și pregătește mesaje clare, empatice și eficiente prin rezumat conversație.",
+        "sr-Latn": "Piše i priprema jasne, taktične i efikasne poruke pomoću «Sažetak razgovora».",
+        "sr-Cyrl": "Пише и припрема јасне, тактичне и ефикасне поруке помоћу «Сажетак разговора».",
+        "en": "Drafts and prepares clear, tactful, and effective interpersonal communications via conversation summary."
+      },
+      "purpose": {
+        "ro": "Îmbunătățește claritatea în emailuri, întâlniri și negocieri (sinteză).",
+        "sr-Latn": "Poboljšava jasnoću u mejlovima, sastancima i pregovorima («Sinteza»).",
+        "sr-Cyrl": "Побољшава јасноћу у мејловима, састанцима и преговорима («Синтеза»).",
+        "en": "Improves clarity across daily messages, meetings, and high-stakes conversations (synthesis)."
+      },
+      "example": "/conversationsummary distill long chat thread into agreed decisions, open questions, and next owners",
+      "parameters": [
+        "/bulletpoints"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/meetingminutes"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-MSG-005",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.3",
+      "category": {
+        "ro": "Comunicare zilnică",
+        "sr-Latn": "Svakodnevna komunikacija",
+        "sr-Cyrl": "Свакодневна комуникација",
+        "en": "Communication"
+      },
+      "subcategory": {
+        "ro": "Strategie dialog",
+        "sr-Latn": "Strategija razgovora",
+        "sr-Cyrl": "Стратегија разговора",
+        "en": "Dialogue Strategy"
+      },
+      "specialization": {
+        "ro": "Pregătire negociere",
+        "sr-Latn": "Priprema za pregovore",
+        "sr-Cyrl": "Припрема за преговоре",
+        "en": "Negotiation Preparation"
+      },
+      "command": "/negotiationpreparation",
+      "name": {
+        "ro": "Pregătire negociere",
+        "sr-Latn": "Priprema za pregovore",
+        "sr-Cyrl": "Припрема за преговоре",
+        "en": "Negotiation Preparation"
+      },
+      "description": {
+        "ro": "Redactează și pregătește mesaje clare, empatice și eficiente prin pregătire negociere.",
+        "sr-Latn": "Piše i priprema jasne, taktične i efikasne poruke pomoću «Priprema za pregovore».",
+        "sr-Cyrl": "Пише и припрема јасне, тактичне и ефикасне поруке помоћу «Припрема за преговоре».",
+        "en": "Drafts and prepares clear, tactful, and effective interpersonal communications via negotiation preparation."
+      },
+      "purpose": {
+        "ro": "Îmbunătățește claritatea în emailuri, întâlniri și negocieri (strategie dialog).",
+        "sr-Latn": "Poboljšava jasnoću u mejlovima, sastancima i pregovorima («Strategija razgovora»).",
+        "sr-Cyrl": "Побољшава јасноћу у мејловима, састанцима и преговорима («Стратегија разговора»).",
+        "en": "Improves clarity across daily messages, meetings, and high-stakes conversations (dialogue strategy)."
+      },
+      "example": "/negotiationpreparation map BATNA, target range, mutual-gain trade-offs, and calm counter-questions",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/decisionassistant"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-AST-001",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.4",
+      "category": {
+        "ro": "Asistență și rezolvare probleme",
+        "sr-Latn": "Lična asistencija i rešavanje problema",
+        "sr-Cyrl": "Лична асистенција и решавање проблема",
+        "en": "Personal Assistance"
+      },
+      "subcategory": {
+        "ro": "Suport zilnic",
+        "sr-Latn": "Svakodnevna podrška",
+        "sr-Cyrl": "Свакодневна подршка",
+        "en": "Daily Support"
+      },
+      "specialization": {
+        "ro": "Asistent personal",
+        "sr-Latn": "Lični asistent",
+        "sr-Cyrl": "Лични асистент",
+        "en": "Personal Assistant"
+      },
+      "command": "/personalassistant",
+      "name": {
+        "ro": "Asistent personal",
+        "sr-Latn": "Lični asistent",
+        "sr-Cyrl": "Лични асистент",
+        "en": "Personal Assistant"
+      },
+      "description": {
+        "ro": "Folosește AI ca partener de gândire prin asistent personal pentru generare de idei, decizii și soluții creative.",
+        "sr-Latn": "Koristi AI kao partnera za razmišljanje kroz «Lični asistent» za generisanje ideja, odluke i kreativna rešenja.",
+        "sr-Cyrl": "Користи AI као партнера за размишљање кроз «Лични асистент» за генерисање идеја, одлуке и креативна решења.",
+        "en": "Uses AI as a structured thinking partner via personal assistant for ideation, decisions, and problem solving."
+      },
+      "purpose": {
+        "ro": "Deblochează gândirea în provocări personale și profesionale (suport zilnic).",
+        "sr-Latn": "Otključava kreativno razmišljanje u ličnim i poslovnim izazovima («Svakodnevna podrška»).",
+        "sr-Cyrl": "Откључава креативно размишљање у личним и пословним изазовима («Свакодневна подршка»).",
+        "en": "Unblocks complex personal and professional challenges with structured creativity (daily support)."
+      },
+      "example": "/personalassistant organize packing list, reminders, and travel documents for a 4-day conference",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/dailyplanning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-AST-002",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.4",
+      "category": {
+        "ro": "Asistență și rezolvare probleme",
+        "sr-Latn": "Lična asistencija i rešavanje problema",
+        "sr-Cyrl": "Лична асистенција и решавање проблема",
+        "en": "Personal Assistance"
+      },
+      "subcategory": {
+        "ro": "Decizie",
+        "sr-Latn": "Odlučivanje",
+        "sr-Cyrl": "Одлучивање",
+        "en": "Decisions"
+      },
+      "specialization": {
+        "ro": "Asistent de decizie",
+        "sr-Latn": "Asistent za odlučivanje",
+        "sr-Cyrl": "Асистент за одлучивање",
+        "en": "Decision Assistant"
+      },
+      "command": "/decisionassistant",
+      "name": {
+        "ro": "Asistent de decizie",
+        "sr-Latn": "Asistent za odlučivanje",
+        "sr-Cyrl": "Асистент за одлучивање",
+        "en": "Decision Assistant"
+      },
+      "description": {
+        "ro": "Folosește AI ca partener de gândire prin asistent de decizie pentru generare de idei, decizii și soluții creative.",
+        "sr-Latn": "Koristi AI kao partnera za razmišljanje kroz «Asistent za odlučivanje» za generisanje ideja, odluke i kreativna rešenja.",
+        "sr-Cyrl": "Користи AI као партнера за размишљање кроз «Асистент за одлучивање» за генерисање идеја, одлуке и креативна решења.",
+        "en": "Uses AI as a structured thinking partner via decision assistant for ideation, decisions, and problem solving."
+      },
+      "purpose": {
+        "ro": "Deblochează gândirea în provocări personale și profesionale (decizie).",
+        "sr-Latn": "Otključava kreativno razmišljanje u ličnim i poslovnim izazovima («Odlučivanje»).",
+        "sr-Cyrl": "Откључава креативно размишљање у личним и пословним изазовима («Одлучивање»).",
+        "en": "Unblocks complex personal and professional challenges with structured creativity (decisions)."
+      },
+      "example": "/decisionassistant weigh pros, cons, second-order effects, and reversibility of two career offers",
+      "parameters": [
+        "/table",
+        "/comparison"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/decisionmatrix"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-AST-003",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.4",
+      "category": {
+        "ro": "Asistență și rezolvare probleme",
+        "sr-Latn": "Lična asistencija i rešavanje problema",
+        "sr-Cyrl": "Лична асистенција и решавање проблема",
+        "en": "Personal Assistance"
+      },
+      "subcategory": {
+        "ro": "Creativitate",
+        "sr-Latn": "Kreativnost",
+        "sr-Cyrl": "Креативност",
+        "en": "Creativity"
+      },
+      "specialization": {
+        "ro": "Brainstorming",
+        "sr-Latn": "Brejnstorming (Brainstorming)",
+        "sr-Cyrl": "Брејнсторминг (Браинсторминг)",
+        "en": "Brainstorming"
+      },
+      "command": "/brainstorming",
+      "name": {
+        "ro": "Brainstorming",
+        "sr-Latn": "Brejnstorming (Brainstorming)",
+        "sr-Cyrl": "Брејнсторминг (Браинсторминг)",
+        "en": "Brainstorming"
+      },
+      "description": {
+        "ro": "Folosește AI ca partener de gândire prin brainstorming pentru generare de idei, decizii și soluții creative.",
+        "sr-Latn": "Koristi AI kao partnera za razmišljanje kroz «Brejnstorming (Brainstorming)» za generisanje ideja, odluke i kreativna rešenja.",
+        "sr-Cyrl": "Користи AI као партнера за размишљање кроз «Брејнсторминг (Браинсторминг)» за генерисање идеја, одлуке и креативна решења.",
+        "en": "Uses AI as a structured thinking partner via brainstorming for ideation, decisions, and problem solving."
+      },
+      "purpose": {
+        "ro": "Deblochează gândirea în provocări personale și profesionale (creativitate).",
+        "sr-Latn": "Otključava kreativno razmišljanje u ličnim i poslovnim izazovima («Kreativnost»).",
+        "sr-Cyrl": "Откључава креативно размишљање у личним и пословним изазовима («Креативност»).",
+        "en": "Unblocks complex personal and professional challenges with structured creativity (creativity)."
+      },
+      "example": "/brainstorming generate 15 diverse workshop themes ranging from practical to unconventional",
+      "parameters": [
+        "/numberedlist",
+        "/creative"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/ideageneration"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-AST-004",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.4",
+      "category": {
+        "ro": "Asistență și rezolvare probleme",
+        "sr-Latn": "Lična asistencija i rešavanje problema",
+        "sr-Cyrl": "Лична асистенција и решавање проблема",
+        "en": "Personal Assistance"
+      },
+      "subcategory": {
+        "ro": "Creativitate",
+        "sr-Latn": "Kreativnost",
+        "sr-Cyrl": "Креативност",
+        "en": "Creativity"
+      },
+      "specialization": {
+        "ro": "Generare idei",
+        "sr-Latn": "Generisanje ideja",
+        "sr-Cyrl": "Генерисање идеја",
+        "en": "Idea Generation"
+      },
+      "command": "/ideageneration",
+      "name": {
+        "ro": "Generare idei",
+        "sr-Latn": "Generisanje ideja",
+        "sr-Cyrl": "Генерисање идеја",
+        "en": "Idea Generation"
+      },
+      "description": {
+        "ro": "Folosește AI ca partener de gândire prin generare idei pentru generare de idei, decizii și soluții creative.",
+        "sr-Latn": "Koristi AI kao partnera za razmišljanje kroz «Generisanje ideja» za generisanje ideja, odluke i kreativna rešenja.",
+        "sr-Cyrl": "Користи AI као партнера за размишљање кроз «Генерисање идеја» за генерисање идеја, одлуке и креативна решења.",
+        "en": "Uses AI as a structured thinking partner via idea generation for ideation, decisions, and problem solving."
+      },
+      "purpose": {
+        "ro": "Deblochează gândirea în provocări personale și profesionale (creativitate).",
+        "sr-Latn": "Otključava kreativno razmišljanje u ličnim i poslovnim izazovima («Kreativnost»).",
+        "sr-Cyrl": "Откључава креативно размишљање у личним и пословним изазовима («Креативност»).",
+        "en": "Unblocks complex personal and professional challenges with structured creativity (creativity)."
+      },
+      "example": "/ideageneration propose 10 micro-tool ideas buildable as single-file HTML apps for freeHTML.dev",
+      "parameters": [
+        "/numberedlist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/brainstorming"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PRD-AST-005",
+      "domain_id": "17",
+      "domain_code": "PRD",
+      "domain": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "domain_group": "domain",
+      "category_id": "17.4",
+      "category": {
+        "ro": "Asistență și rezolvare probleme",
+        "sr-Latn": "Lična asistencija i rešavanje problema",
+        "sr-Cyrl": "Лична асистенција и решавање проблема",
+        "en": "Personal Assistance"
+      },
+      "subcategory": {
+        "ro": "Analiză",
+        "sr-Latn": "Analiza",
+        "sr-Cyrl": "Анализа",
+        "en": "Analysis"
+      },
+      "specialization": {
+        "ro": "Rezolvare structurată probleme",
+        "sr-Latn": "Strukturisano rešavanje problema",
+        "sr-Cyrl": "Структурисано решавање проблема",
+        "en": "Problem Solving"
+      },
+      "command": "/problemsolving",
+      "name": {
+        "ro": "Rezolvare structurată probleme",
+        "sr-Latn": "Strukturisano rešavanje problema",
+        "sr-Cyrl": "Структурисано решавање проблема",
+        "en": "Problem Solving"
+      },
+      "description": {
+        "ro": "Folosește AI ca partener de gândire prin rezolvare structurată probleme pentru generare de idei, decizii și soluții creative.",
+        "sr-Latn": "Koristi AI kao partnera za razmišljanje kroz «Strukturisano rešavanje problema» za generisanje ideja, odluke i kreativna rešenja.",
+        "sr-Cyrl": "Користи AI као партнера за размишљање кроз «Структурисано решавање проблема» за генерисање идеја, одлуке и креативна решења.",
+        "en": "Uses AI as a structured thinking partner via problem solving for ideation, decisions, and problem solving."
+      },
+      "purpose": {
+        "ro": "Deblochează gândirea în provocări personale și profesionale (analiză).",
+        "sr-Latn": "Otključava kreativno razmišljanje u ličnim i poslovnim izazovima («Analiza»).",
+        "sr-Cyrl": "Откључава креативно размишљање у личним и пословним изазовима («Анализа»).",
+        "en": "Unblocks complex personal and professional challenges with structured creativity (analysis)."
+      },
+      "example": "/problemsolving apply 5-Whys root-cause analysis and propose 3 testable low-cost interventions",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/analyze"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,3932 @@
+{
+  "domain": {
+    "num": "28",
+    "code": "CTL",
+    "folder": "28-UNIVERSAL-CONTROLS",
+    "group": "control",
+    "name": {
+      "ro": "Comenzi universale de control",
+      "sr-Latn": "Univerzalne komande kontrole",
+      "sr-Cyrl": "Универзалне команде контроле",
+      "en": "Universal Control Commands"
+    },
+    "default_class": "CUSTOM ALIAS",
+    "default_platforms": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Perplexity",
+      "Cursor"
+    ]
+  },
+  "count": 50,
+  "commands": [
+    {
+      "id": "CTL-DTL-001",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.1",
+      "category": {
+        "ro": "Nivel de detaliu",
+        "sr-Latn": "Nivo detalja",
+        "sr-Cyrl": "Ниво детаља",
+        "en": "Detail Level"
+      },
+      "subcategory": {
+        "ro": "Concizie",
+        "sr-Latn": "Sažetost",
+        "sr-Cyrl": "Сажетост",
+        "en": "Conciseness"
+      },
+      "specialization": {
+        "ro": "Răspuns scurt (Brief)",
+        "sr-Latn": "Kratak odgovor (Brief)",
+        "sr-Cyrl": "Кратак одговор (Brief)",
+        "en": "Brief"
+      },
+      "command": "/brief",
+      "name": {
+        "ro": "Răspuns scurt (Brief)",
+        "sr-Latn": "Kratak odgovor (Brief)",
+        "sr-Cyrl": "Кратак одговор (Brief)",
+        "en": "Brief"
+      },
+      "description": {
+        "ro": "Modificator universal care controlează profunzimea și lungimea răspunsului AI: răspuns scurt (Brief).",
+        "sr-Latn": "Univerzalni modifikator koji kontroliše dubinu i dužinu AI odgovora: «Kratak odgovor (Brief)».",
+        "sr-Cyrl": "Универзални модификатор који контролише дубину и дужину AI одговора: «Кратак одговор (Brief)».",
+        "en": "Universal control modifier setting AI response depth and granularity to brief."
+      },
+      "purpose": {
+        "ro": "Combinabil cu orice comandă din domeniile 01–27 pentru a calibra exact volumul informației (concizie).",
+        "sr-Latn": "Može se kombinovati sa svakom komandom iz domena 01–27 za precizno podešavanje obima odgovora («Sažetost»).",
+        "sr-Cyrl": "Може се комбиновати са сваком командом из домена 01–27 за прецизно подешавање обима одговора («Сажетост»).",
+        "en": "Combines with any command in Domains 01–27 to calibrate exact answer depth (conciseness)."
+      },
+      "example": "/explain /brief quantum entanglement in under 80 words without jargon",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/short"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-DTL-002",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.1",
+      "category": {
+        "ro": "Nivel de detaliu",
+        "sr-Latn": "Nivo detalja",
+        "sr-Cyrl": "Ниво детаља",
+        "en": "Detail Level"
+      },
+      "subcategory": {
+        "ro": "Profunzime",
+        "sr-Latn": "Dubina",
+        "sr-Cyrl": "Дубина",
+        "en": "Depth"
+      },
+      "specialization": {
+        "ro": "Răspuns detaliat",
+        "sr-Latn": "Detaljan odgovor",
+        "sr-Cyrl": "Детаљан одговор",
+        "en": "Detailed"
+      },
+      "command": "/detailed",
+      "name": {
+        "ro": "Răspuns detaliat",
+        "sr-Latn": "Detaljan odgovor",
+        "sr-Cyrl": "Детаљан одговор",
+        "en": "Detailed"
+      },
+      "description": {
+        "ro": "Modificator universal care controlează profunzimea și lungimea răspunsului AI: răspuns detaliat.",
+        "sr-Latn": "Univerzalni modifikator koji kontroliše dubinu i dužinu AI odgovora: «Detaljan odgovor».",
+        "sr-Cyrl": "Универзални модификатор који контролише дубину и дужину AI одговора: «Детаљан одговор».",
+        "en": "Universal control modifier setting AI response depth and granularity to detailed."
+      },
+      "purpose": {
+        "ro": "Combinabil cu orice comandă din domeniile 01–27 pentru a calibra exact volumul informației (profunzime).",
+        "sr-Latn": "Može se kombinovati sa svakom komandom iz domena 01–27 za precizno podešavanje obima odgovora («Dubina»).",
+        "sr-Cyrl": "Може се комбиновати са сваком командом из домена 01–27 за прецизно подешавање обима одговора («Дубина»).",
+        "en": "Combines with any command in Domains 01–27 to calibrate exact answer depth (depth)."
+      },
+      "example": "/dataanalysis /detailed inspect every quarterly KPI driver with supporting breakdowns",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/expandtext"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-DTL-003",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.1",
+      "category": {
+        "ro": "Nivel de detaliu",
+        "sr-Latn": "Nivo detalja",
+        "sr-Cyrl": "Ниво детаља",
+        "en": "Detail Level"
+      },
+      "subcategory": {
+        "ro": "Profunzime",
+        "sr-Latn": "Dubina",
+        "sr-Cyrl": "Дубина",
+        "en": "Depth"
+      },
+      "specialization": {
+        "ro": "Analiză cuprinzătoare",
+        "sr-Latn": "Sveobuhvatna analiza",
+        "sr-Cyrl": "Свеобухватна анализа",
+        "en": "Comprehensive"
+      },
+      "command": "/comprehensive",
+      "name": {
+        "ro": "Analiză cuprinzătoare",
+        "sr-Latn": "Sveobuhvatna analiza",
+        "sr-Cyrl": "Свеобухватна анализа",
+        "en": "Comprehensive"
+      },
+      "description": {
+        "ro": "Modificator universal care controlează profunzimea și lungimea răspunsului AI: analiză cuprinzătoare.",
+        "sr-Latn": "Univerzalni modifikator koji kontroliše dubinu i dužinu AI odgovora: «Sveobuhvatna analiza».",
+        "sr-Cyrl": "Универзални модификатор који контролише дубину и дужину AI одговора: «Свеобухватна анализа».",
+        "en": "Universal control modifier setting AI response depth and granularity to comprehensive."
+      },
+      "purpose": {
+        "ro": "Combinabil cu orice comandă din domeniile 01–27 pentru a calibra exact volumul informației (profunzime).",
+        "sr-Latn": "Može se kombinovati sa svakom komandom iz domena 01–27 za precizno podešavanje obima odgovora («Dubina»).",
+        "sr-Cyrl": "Може се комбиновати са сваком командом из домена 01–27 за прецизно подешавање обима одговора («Дубина»).",
+        "en": "Combines with any command in Domains 01–27 to calibrate exact answer depth (depth)."
+      },
+      "example": "/marketanalysis /comprehensive cover market size, regulation, competitors, risks, and entry plan",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/deepdive"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-DTL-004",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.1",
+      "category": {
+        "ro": "Nivel de detaliu",
+        "sr-Latn": "Nivo detalja",
+        "sr-Cyrl": "Ниво детаља",
+        "en": "Detail Level"
+      },
+      "subcategory": {
+        "ro": "Profunzime",
+        "sr-Latn": "Dubina",
+        "sr-Cyrl": "Дубина",
+        "en": "Depth"
+      },
+      "specialization": {
+        "ro": "Analiză aprofundată (Deep Dive)",
+        "sr-Latn": "Dubinska analiza (Deep Dive)",
+        "sr-Cyrl": "Дубинска анализа (Deep Dive)",
+        "en": "Deep Dive"
+      },
+      "command": "/deepdive",
+      "name": {
+        "ro": "Analiză aprofundată (Deep Dive)",
+        "sr-Latn": "Dubinska analiza (Deep Dive)",
+        "sr-Cyrl": "Дубинска анализа (Deep Dive)",
+        "en": "Deep Dive"
+      },
+      "description": {
+        "ro": "Modificator universal care controlează profunzimea și lungimea răspunsului AI: analiză aprofundată (Deep Dive).",
+        "sr-Latn": "Univerzalni modifikator koji kontroliše dubinu i dužinu AI odgovora: «Dubinska analiza (Deep Dive)».",
+        "sr-Cyrl": "Универзални модификатор који контролише дубину и дужину AI одговора: «Дубинска анализа (Deep Dive)».",
+        "en": "Universal control modifier setting AI response depth and granularity to deep dive."
+      },
+      "purpose": {
+        "ro": "Combinabil cu orice comandă din domeniile 01–27 pentru a calibra exact volumul informației (profunzime).",
+        "sr-Latn": "Može se kombinovati sa svakom komandom iz domena 01–27 za precizno podešavanje obima odgovora («Dubina»).",
+        "sr-Cyrl": "Може се комбиновати са сваком командом из домена 01–27 за прецизно подешавање обима одговора («Дубина»).",
+        "en": "Combines with any command in Domains 01–27 to calibrate exact answer depth (depth)."
+      },
+      "example": "/softwarearchitecture /deepdive examine distributed consensus trade-offs and edge-case failure modes",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/comprehensive"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-DTL-005",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.1",
+      "category": {
+        "ro": "Nivel de detaliu",
+        "sr-Latn": "Nivo detalja",
+        "sr-Cyrl": "Ниво детаља",
+        "en": "Detail Level"
+      },
+      "subcategory": {
+        "ro": "Structură logică",
+        "sr-Latn": "Logička struktura",
+        "sr-Cyrl": "Логичка структура",
+        "en": "Logical Sequence"
+      },
+      "specialization": {
+        "ro": "Explicație pas cu pas",
+        "sr-Latn": "Objašnjenje korak po korak",
+        "sr-Cyrl": "Објашњење корак по корак",
+        "en": "Step by Step"
+      },
+      "command": "/stepbystep",
+      "name": {
+        "ro": "Explicație pas cu pas",
+        "sr-Latn": "Objašnjenje korak po korak",
+        "sr-Cyrl": "Објашњење корак по корак",
+        "en": "Step by Step"
+      },
+      "description": {
+        "ro": "Modificator universal care controlează profunzimea și lungimea răspunsului AI: explicație pas cu pas.",
+        "sr-Latn": "Univerzalni modifikator koji kontroliše dubinu i dužinu AI odgovora: «Objašnjenje korak po korak».",
+        "sr-Cyrl": "Универзални модификатор који контролише дубину и дужину AI одговора: «Објашњење корак по корак».",
+        "en": "Universal control modifier setting AI response depth and granularity to step by step."
+      },
+      "purpose": {
+        "ro": "Combinabil cu orice comandă din domeniile 01–27 pentru a calibra exact volumul informației (structură logică).",
+        "sr-Latn": "Može se kombinovati sa svakom komandom iz domena 01–27 za precizno podešavanje obima odgovora («Logička struktura»).",
+        "sr-Cyrl": "Може се комбиновати са сваком командом из домена 01–27 за прецизно подешавање обима одговора («Логичка структура»).",
+        "en": "Combines with any command in Domains 01–27 to calibrate exact answer depth (logical sequence)."
+      },
+      "example": "/tutorial /stepbystep set up SSH keys and verify GitHub authentication from scratch",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/numberedlist"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-DTL-006",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.1",
+      "category": {
+        "ro": "Nivel de detaliu",
+        "sr-Latn": "Nivo detalja",
+        "sr-Cyrl": "Ниво детаља",
+        "en": "Detail Level"
+      },
+      "subcategory": {
+        "ro": "Sinteză decizională",
+        "sr-Latn": "Sažetak za upravu",
+        "sr-Cyrl": "Сажетак за управу",
+        "en": "Decision Synthesis"
+      },
+      "specialization": {
+        "ro": "Rezumat executiv",
+        "sr-Latn": "Izvršni sažetak",
+        "sr-Cyrl": "Извршни сажетак",
+        "en": "Executive Summary"
+      },
+      "command": "/executivesummary",
+      "name": {
+        "ro": "Rezumat executiv",
+        "sr-Latn": "Izvršni sažetak",
+        "sr-Cyrl": "Извршни сажетак",
+        "en": "Executive Summary"
+      },
+      "description": {
+        "ro": "Modificator universal care controlează profunzimea și lungimea răspunsului AI: rezumat executiv.",
+        "sr-Latn": "Univerzalni modifikator koji kontroliše dubinu i dužinu AI odgovora: «Izvršni sažetak».",
+        "sr-Cyrl": "Универзални модификатор који контролише дубину и дужину AI одговора: «Извршни сажетак».",
+        "en": "Universal control modifier setting AI response depth and granularity to executive summary."
+      },
+      "purpose": {
+        "ro": "Combinabil cu orice comandă din domeniile 01–27 pentru a calibra exact volumul informației (sinteză decizională).",
+        "sr-Latn": "Može se kombinovati sa svakom komandom iz domena 01–27 za precizno podešavanje obima odgovora («Sažetak za upravu»).",
+        "sr-Cyrl": "Може се комбиновати са сваком командом из домена 01–27 за прецизно подешавање обима одговора («Сажетак за управу»).",
+        "en": "Combines with any command in Domains 01–27 to calibrate exact answer depth (decision synthesis)."
+      },
+      "example": "/reportwriting /executivesummary lead with key conclusion, 3 metrics, and immediate recommendation",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/executivebrief",
+        "/summarize"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-TON-001",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.2",
+      "category": {
+        "ro": "Ton și stil de comunicare",
+        "sr-Latn": "Ton i stil komunikacije",
+        "sr-Cyrl": "Тон и стил комуникације",
+        "en": "Tone & Style"
+      },
+      "subcategory": {
+        "ro": "Business",
+        "sr-Latn": "Poslovni",
+        "sr-Cyrl": "Пословни",
+        "en": "Business"
+      },
+      "specialization": {
+        "ro": "Ton profesional",
+        "sr-Latn": "Profesionalan ton",
+        "sr-Cyrl": "Професионалан тон",
+        "en": "Professional Tone"
+      },
+      "command": "/professional",
+      "name": {
+        "ro": "Ton profesional",
+        "sr-Latn": "Profesionalan ton",
+        "sr-Cyrl": "Професионалан тон",
+        "en": "Professional Tone"
+      },
+      "description": {
+        "ro": "Modificator universal care ajustează registrul lingvistic și atitudinea răspunsului la tonul ton profesional.",
+        "sr-Latn": "Univerzalni modifikator koji prilagođava jezički registar i stav odgovora u ton: «Profesionalan ton».",
+        "sr-Cyrl": "Универзални модификатор који прилагођава језички регистар и став одговора у тон: «Професионалан тон».",
+        "en": "Universal modifier adjusting linguistic register and editorial voice to a professional tone tone."
+      },
+      "purpose": {
+        "ro": "Aliniază instantaneu orice text generat cu publicul țintă și contextul comunicării (business).",
+        "sr-Latn": "Trenutno usklađuje svaki generisani tekst sa ciljnom publikom i kontekstom («Poslovni»).",
+        "sr-Cyrl": "Тренутно усклађује сваки генерисани текст са циљном публиком и контекстом («Пословни»).",
+        "en": "Instantly aligns any generated text with the intended audience and communication context (business)."
+      },
+      "example": "/emailwriting /professional request timeline confirmation from enterprise vendor",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/formal"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-TON-002",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.2",
+      "category": {
+        "ro": "Ton și stil de comunicare",
+        "sr-Latn": "Ton i stil komunikacije",
+        "sr-Cyrl": "Тон и стил комуникације",
+        "en": "Tone & Style"
+      },
+      "subcategory": {
+        "ro": "Oficial",
+        "sr-Latn": "Zvanični",
+        "sr-Cyrl": "Званични",
+        "en": "Official"
+      },
+      "specialization": {
+        "ro": "Ton formal",
+        "sr-Latn": "Formalan ton",
+        "sr-Cyrl": "Формалан тон",
+        "en": "Formal Tone"
+      },
+      "command": "/formal",
+      "name": {
+        "ro": "Ton formal",
+        "sr-Latn": "Formalan ton",
+        "sr-Cyrl": "Формалан тон",
+        "en": "Formal Tone"
+      },
+      "description": {
+        "ro": "Modificator universal care ajustează registrul lingvistic și atitudinea răspunsului la tonul ton formal.",
+        "sr-Latn": "Univerzalni modifikator koji prilagođava jezički registar i stav odgovora u ton: «Formalan ton».",
+        "sr-Cyrl": "Универзални модификатор који прилагођава језички регистар и став одговора у тон: «Формалан тон».",
+        "en": "Universal modifier adjusting linguistic register and editorial voice to a formal tone tone."
+      },
+      "purpose": {
+        "ro": "Aliniază instantaneu orice text generat cu publicul țintă și contextul comunicării (oficial).",
+        "sr-Latn": "Trenutno usklađuje svaki generisani tekst sa ciljnom publikom i kontekstom («Zvanični»).",
+        "sr-Cyrl": "Тренутно усклађује сваки генерисани текст са циљном публиком и контекстом («Званични»).",
+        "en": "Instantly aligns any generated text with the intended audience and communication context (official)."
+      },
+      "example": "/businessletter /formal address official institutional committee regarding grant submission",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/professional"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-TON-003",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.2",
+      "category": {
+        "ro": "Ton și stil de comunicare",
+        "sr-Latn": "Ton i stil komunikacije",
+        "sr-Cyrl": "Тон и стил комуникације",
+        "en": "Tone & Style"
+      },
+      "subcategory": {
+        "ro": "Conversațional",
+        "sr-Latn": "Razgovorni",
+        "sr-Cyrl": "Разговорни",
+        "en": "Conversational"
+      },
+      "specialization": {
+        "ro": "Ton relaxat (Casual)",
+        "sr-Latn": "Opušten ton (Casual)",
+        "sr-Cyrl": "Опуштен тон (Цасуал)",
+        "en": "Casual Tone"
+      },
+      "command": "/casual",
+      "name": {
+        "ro": "Ton relaxat (Casual)",
+        "sr-Latn": "Opušten ton (Casual)",
+        "sr-Cyrl": "Опуштен тон (Цасуал)",
+        "en": "Casual Tone"
+      },
+      "description": {
+        "ro": "Modificator universal care ajustează registrul lingvistic și atitudinea răspunsului la tonul ton relaxat (Casual).",
+        "sr-Latn": "Univerzalni modifikator koji prilagođava jezički registar i stav odgovora u ton: «Opušten ton (Casual)».",
+        "sr-Cyrl": "Универзални модификатор који прилагођава језички регистар и став одговора у тон: «Опуштен тон (Цасуал)».",
+        "en": "Universal modifier adjusting linguistic register and editorial voice to a casual tone tone."
+      },
+      "purpose": {
+        "ro": "Aliniază instantaneu orice text generat cu publicul țintă și contextul comunicării (conversațional).",
+        "sr-Latn": "Trenutno usklađuje svaki generisani tekst sa ciljnom publikom i kontekstom («Razgovorni»).",
+        "sr-Cyrl": "Тренутно усклађује сваки генерисани текст са циљном публиком и контекстом («Разговорни»).",
+        "en": "Instantly aligns any generated text with the intended audience and communication context (conversational)."
+      },
+      "example": "/socialmediapost /casual share behind-the-scenes milestone update with our community",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/friendly"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-TON-004",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.2",
+      "category": {
+        "ro": "Ton și stil de comunicare",
+        "sr-Latn": "Ton i stil komunikacije",
+        "sr-Cyrl": "Тон и стил комуникације",
+        "en": "Tone & Style"
+      },
+      "subcategory": {
+        "ro": "Conversațional",
+        "sr-Latn": "Razgovorni",
+        "sr-Cyrl": "Разговорни",
+        "en": "Conversational"
+      },
+      "specialization": {
+        "ro": "Ton prietenos",
+        "sr-Latn": "Prijateljski ton",
+        "sr-Cyrl": "Пријатељски тон",
+        "en": "Friendly Tone"
+      },
+      "command": "/friendly",
+      "name": {
+        "ro": "Ton prietenos",
+        "sr-Latn": "Prijateljski ton",
+        "sr-Cyrl": "Пријатељски тон",
+        "en": "Friendly Tone"
+      },
+      "description": {
+        "ro": "Modificator universal care ajustează registrul lingvistic și atitudinea răspunsului la tonul ton prietenos.",
+        "sr-Latn": "Univerzalni modifikator koji prilagođava jezički registar i stav odgovora u ton: «Prijateljski ton».",
+        "sr-Cyrl": "Универзални модификатор који прилагођава језички регистар и став одговора у тон: «Пријатељски тон».",
+        "en": "Universal modifier adjusting linguistic register and editorial voice to a friendly tone tone."
+      },
+      "purpose": {
+        "ro": "Aliniază instantaneu orice text generat cu publicul țintă și contextul comunicării (conversațional).",
+        "sr-Latn": "Trenutno usklađuje svaki generisani tekst sa ciljnom publikom i kontekstom («Razgovorni»).",
+        "sr-Cyrl": "Тренутно усклађује сваки генерисани текст са циљном публиком и контекстом («Разговорни»).",
+        "en": "Instantly aligns any generated text with the intended audience and communication context (conversational)."
+      },
+      "example": "/customersupport /friendly warmly welcome a new subscriber and offer quick-start tips",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/casual"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-TON-005",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.2",
+      "category": {
+        "ro": "Ton și stil de comunicare",
+        "sr-Latn": "Ton i stil komunikacije",
+        "sr-Cyrl": "Тон и стил комуникације",
+        "en": "Tone & Style"
+      },
+      "subcategory": {
+        "ro": "Științific",
+        "sr-Latn": "Naučni",
+        "sr-Cyrl": "Научни",
+        "en": "Scholarly"
+      },
+      "specialization": {
+        "ro": "Ton academic",
+        "sr-Latn": "Akademski ton",
+        "sr-Cyrl": "Академски тон",
+        "en": "Academic Tone"
+      },
+      "command": "/academic",
+      "name": {
+        "ro": "Ton academic",
+        "sr-Latn": "Akademski ton",
+        "sr-Cyrl": "Академски тон",
+        "en": "Academic Tone"
+      },
+      "description": {
+        "ro": "Modificator universal care ajustează registrul lingvistic și atitudinea răspunsului la tonul ton academic.",
+        "sr-Latn": "Univerzalni modifikator koji prilagođava jezički registar i stav odgovora u ton: «Akademski ton».",
+        "sr-Cyrl": "Универзални модификатор који прилагођава језички регистар и став одговора у тон: «Академски тон».",
+        "en": "Universal modifier adjusting linguistic register and editorial voice to a academic tone tone."
+      },
+      "purpose": {
+        "ro": "Aliniază instantaneu orice text generat cu publicul țintă și contextul comunicării (științific).",
+        "sr-Latn": "Trenutno usklađuje svaki generisani tekst sa ciljnom publikom i kontekstom («Naučni»).",
+        "sr-Cyrl": "Тренутно усклађује сваки генерисани текст са циљном публиком и контекстом («Научни»).",
+        "en": "Instantly aligns any generated text with the intended audience and communication context (scholarly)."
+      },
+      "example": "/literaturereview /academic use objective scholarly register and precise methodological terms",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/academicwriting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-TON-006",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.2",
+      "category": {
+        "ro": "Ton și stil de comunicare",
+        "sr-Latn": "Ton i stil komunikacije",
+        "sr-Cyrl": "Тон и стил комуникације",
+        "en": "Tone & Style"
+      },
+      "subcategory": {
+        "ro": "Inginerie",
+        "sr-Latn": "Inženjerski",
+        "sr-Cyrl": "Инжењерски",
+        "en": "Engineering"
+      },
+      "specialization": {
+        "ro": "Ton tehnic",
+        "sr-Latn": "Tehnički ton",
+        "sr-Cyrl": "Технички тон",
+        "en": "Technical Tone"
+      },
+      "command": "/technical",
+      "name": {
+        "ro": "Ton tehnic",
+        "sr-Latn": "Tehnički ton",
+        "sr-Cyrl": "Технички тон",
+        "en": "Technical Tone"
+      },
+      "description": {
+        "ro": "Modificator universal care ajustează registrul lingvistic și atitudinea răspunsului la tonul ton tehnic.",
+        "sr-Latn": "Univerzalni modifikator koji prilagođava jezički registar i stav odgovora u ton: «Tehnički ton».",
+        "sr-Cyrl": "Универзални модификатор који прилагођава језички регистар и став одговора у тон: «Технички тон».",
+        "en": "Universal modifier adjusting linguistic register and editorial voice to a technical tone tone."
+      },
+      "purpose": {
+        "ro": "Aliniază instantaneu orice text generat cu publicul țintă și contextul comunicării (inginerie).",
+        "sr-Latn": "Trenutno usklađuje svaki generisani tekst sa ciljnom publikom i kontekstom («Inženjerski»).",
+        "sr-Cyrl": "Тренутно усклађује сваки генерисани текст са циљном публиком и контекстом («Инжењерски»).",
+        "en": "Instantly aligns any generated text with the intended audience and communication context (engineering)."
+      },
+      "example": "/documentation /technical focus on exact API contracts, edge cases, and zero fluff",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/technicalwriting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-TON-007",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.2",
+      "category": {
+        "ro": "Ton și stil de comunicare",
+        "sr-Latn": "Ton i stil komunikacije",
+        "sr-Cyrl": "Тон и стил комуникације",
+        "en": "Tone & Style"
+      },
+      "subcategory": {
+        "ro": "Marketing",
+        "sr-Latn": "Marketing",
+        "sr-Cyrl": "Маркетинг",
+        "en": "Marketing"
+      },
+      "specialization": {
+        "ro": "Ton persuasiv",
+        "sr-Latn": "Ubedljiv ton",
+        "sr-Cyrl": "Убедљив тон",
+        "en": "Persuasive Tone"
+      },
+      "command": "/persuasive",
+      "name": {
+        "ro": "Ton persuasiv",
+        "sr-Latn": "Ubedljiv ton",
+        "sr-Cyrl": "Убедљив тон",
+        "en": "Persuasive Tone"
+      },
+      "description": {
+        "ro": "Modificator universal care ajustează registrul lingvistic și atitudinea răspunsului la tonul ton persuasiv.",
+        "sr-Latn": "Univerzalni modifikator koji prilagođava jezički registar i stav odgovora u ton: «Ubedljiv ton».",
+        "sr-Cyrl": "Универзални модификатор који прилагођава језички регистар и став одговора у тон: «Убедљив тон».",
+        "en": "Universal modifier adjusting linguistic register and editorial voice to a persuasive tone tone."
+      },
+      "purpose": {
+        "ro": "Aliniază instantaneu orice text generat cu publicul țintă și contextul comunicării (marketing).",
+        "sr-Latn": "Trenutno usklađuje svaki generisani tekst sa ciljnom publikom i kontekstom («Marketing»).",
+        "sr-Cyrl": "Тренутно усклађује сваки генерисани текст са циљном публиком и контекстом («Маркетинг»).",
+        "en": "Instantly aligns any generated text with the intended audience and communication context (marketing)."
+      },
+      "example": "/landingpage /persuasive emphasize measurable outcomes and clear risk-free trial CTA",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/persuasivewriting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-TON-008",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.2",
+      "category": {
+        "ro": "Ton și stil de comunicare",
+        "sr-Latn": "Ton i stil komunikacije",
+        "sr-Cyrl": "Тон и стил комуникације",
+        "en": "Tone & Style"
+      },
+      "subcategory": {
+        "ro": "Obiectiv",
+        "sr-Latn": "Objektivan",
+        "sr-Cyrl": "Објективан",
+        "en": "Objective"
+      },
+      "specialization": {
+        "ro": "Ton neutru / obiectiv",
+        "sr-Latn": "Neutralan / objektivan ton",
+        "sr-Cyrl": "Неутралан / објективан тон",
+        "en": "Neutral Tone"
+      },
+      "command": "/neutral",
+      "name": {
+        "ro": "Ton neutru / obiectiv",
+        "sr-Latn": "Neutralan / objektivan ton",
+        "sr-Cyrl": "Неутралан / објективан тон",
+        "en": "Neutral Tone"
+      },
+      "description": {
+        "ro": "Modificator universal care ajustează registrul lingvistic și atitudinea răspunsului la tonul ton neutru / obiectiv.",
+        "sr-Latn": "Univerzalni modifikator koji prilagođava jezički registar i stav odgovora u ton: «Neutralan / objektivan ton».",
+        "sr-Cyrl": "Универзални модификатор који прилагођава језички регистар и став одговора у тон: «Неутралан / објективан тон».",
+        "en": "Universal modifier adjusting linguistic register and editorial voice to a neutral tone tone."
+      },
+      "purpose": {
+        "ro": "Aliniază instantaneu orice text generat cu publicul țintă și contextul comunicării (obiectiv).",
+        "sr-Latn": "Trenutno usklađuje svaki generisani tekst sa ciljnom publikom i kontekstom («Objektivan»).",
+        "sr-Cyrl": "Тренутно усклађује сваки генерисани текст са циљном публиком и контекстом («Објективан»).",
+        "en": "Instantly aligns any generated text with the intended audience and communication context (objective)."
+      },
+      "example": "/comparativeresearch /neutral present balanced advantages and limitations of each option without bias",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/evidencebased"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-TON-009",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.2",
+      "category": {
+        "ro": "Ton și stil de comunicare",
+        "sr-Latn": "Ton i stil komunikacije",
+        "sr-Cyrl": "Тон и стил комуникације",
+        "en": "Tone & Style"
+      },
+      "subcategory": {
+        "ro": "Expresiv",
+        "sr-Latn": "Izražajan",
+        "sr-Cyrl": "Изражајан",
+        "en": "Expressive"
+      },
+      "specialization": {
+        "ro": "Ton creativ",
+        "sr-Latn": "Kreativan ton",
+        "sr-Cyrl": "Креативан тон",
+        "en": "Creative Tone"
+      },
+      "command": "/creative",
+      "name": {
+        "ro": "Ton creativ",
+        "sr-Latn": "Kreativan ton",
+        "sr-Cyrl": "Креативан тон",
+        "en": "Creative Tone"
+      },
+      "description": {
+        "ro": "Modificator universal care ajustează registrul lingvistic și atitudinea răspunsului la tonul ton creativ.",
+        "sr-Latn": "Univerzalni modifikator koji prilagođava jezički registar i stav odgovora u ton: «Kreativan ton».",
+        "sr-Cyrl": "Универзални модификатор који прилагођава језички регистар и став одговора у тон: «Креативан тон».",
+        "en": "Universal modifier adjusting linguistic register and editorial voice to a creative tone tone."
+      },
+      "purpose": {
+        "ro": "Aliniază instantaneu orice text generat cu publicul țintă și contextul comunicării (expresiv).",
+        "sr-Latn": "Trenutno usklađuje svaki generisani tekst sa ciljnom publikom i kontekstom («Izražajan»).",
+        "sr-Cyrl": "Тренутно усклађује сваки генерисани текст са циљном публиком и контекстом («Изражајан»).",
+        "en": "Instantly aligns any generated text with the intended audience and communication context (expressive)."
+      },
+      "example": "/storytelling /creative use vivid metaphors and unexpected sensory imagery",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/creativewriting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-TON-010",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.2",
+      "category": {
+        "ro": "Ton și stil de comunicare",
+        "sr-Latn": "Ton i stil komunikacije",
+        "sr-Cyrl": "Тон и стил комуникације",
+        "en": "Tone & Style"
+      },
+      "subcategory": {
+        "ro": "Expresiv",
+        "sr-Latn": "Izražajan",
+        "sr-Cyrl": "Изражајан",
+        "en": "Expressive"
+      },
+      "specialization": {
+        "ro": "Ton umoristic",
+        "sr-Latn": "Duhovit ton",
+        "sr-Cyrl": "Духовит тон",
+        "en": "Humorous Tone"
+      },
+      "command": "/humorous",
+      "name": {
+        "ro": "Ton umoristic",
+        "sr-Latn": "Duhovit ton",
+        "sr-Cyrl": "Духовит тон",
+        "en": "Humorous Tone"
+      },
+      "description": {
+        "ro": "Modificator universal care ajustează registrul lingvistic și atitudinea răspunsului la tonul ton umoristic.",
+        "sr-Latn": "Univerzalni modifikator koji prilagođava jezički registar i stav odgovora u ton: «Duhovit ton».",
+        "sr-Cyrl": "Универзални модификатор који прилагођава језички регистар и став одговора у тон: «Духовит тон».",
+        "en": "Universal modifier adjusting linguistic register and editorial voice to a humorous tone tone."
+      },
+      "purpose": {
+        "ro": "Aliniază instantaneu orice text generat cu publicul țintă și contextul comunicării (expresiv).",
+        "sr-Latn": "Trenutno usklađuje svaki generisani tekst sa ciljnom publikom i kontekstom («Izražajan»).",
+        "sr-Cyrl": "Тренутно усклађује сваки генерисани текст са циљном публиком и контекстом («Изражајан»).",
+        "en": "Instantly aligns any generated text with the intended audience and communication context (expressive)."
+      },
+      "example": "/socialmediapost /humorous write a lighthearted witty post about naming variables in code",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/casual"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-OUT-001",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.3",
+      "category": {
+        "ro": "Formatul rezultatului",
+        "sr-Latn": "Format rezultata",
+        "sr-Cyrl": "Формат резултата",
+        "en": "Output Format"
+      },
+      "subcategory": {
+        "ro": "Liste",
+        "sr-Latn": "Liste",
+        "sr-Cyrl": "Листе",
+        "en": "Lists"
+      },
+      "specialization": {
+        "ro": "Listă cu marcatori",
+        "sr-Latn": "Lista sa tezama (Bullet Points)",
+        "sr-Cyrl": "Листа са тезама (Bullet Points)",
+        "en": "Bullet Points"
+      },
+      "command": "/bulletpoints",
+      "name": {
+        "ro": "Listă cu marcatori",
+        "sr-Latn": "Lista sa tezama (Bullet Points)",
+        "sr-Cyrl": "Листа са тезама (Bullet Points)",
+        "en": "Bullet Points"
+      },
+      "description": {
+        "ro": "Impune structura exactă de prezentare a rezultatului AI sub formă de listă cu marcatori.",
+        "sr-Latn": "Zadaje tačnu strukturu prikaza AI odgovora u obliku: «Lista sa tezama (Bullet Points)».",
+        "sr-Cyrl": "Задаје тачну структуру приказа AI одговора у облику: «Листа са тезама (Bullet Points)».",
+        "en": "Enforces the exact presentation structure of the AI output as bullet points."
+      },
+      "purpose": {
+        "ro": "Elimină proza inutilă și livrează răspunsuri direct utilizabile în tabele, liste sau cod (liste).",
+        "sr-Latn": "Uklanja suvišnu prozu i isporučuje odgovore odmah spremne za tabele, liste ili kod («Liste»).",
+        "sr-Cyrl": "Уклања сувишну прозу и испоручује одговоре одмах спремне за табеле, листе или код («Листе»).",
+        "en": "Eliminates rambling prose and delivers outputs ready to paste into tables, lists, or pipelines (lists)."
+      },
+      "example": "/summarize /bulletpoints summarize the 6 biggest takeaways from this workshop",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/structuredbullets"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-OUT-002",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.3",
+      "category": {
+        "ro": "Formatul rezultatului",
+        "sr-Latn": "Format rezultata",
+        "sr-Cyrl": "Формат резултата",
+        "en": "Output Format"
+      },
+      "subcategory": {
+        "ro": "Liste",
+        "sr-Latn": "Liste",
+        "sr-Cyrl": "Листе",
+        "en": "Lists"
+      },
+      "specialization": {
+        "ro": "Listă numerotată",
+        "sr-Latn": "Numerisana lista",
+        "sr-Cyrl": "Нумерисана листа",
+        "en": "Numbered List"
+      },
+      "command": "/numberedlist",
+      "name": {
+        "ro": "Listă numerotată",
+        "sr-Latn": "Numerisana lista",
+        "sr-Cyrl": "Нумерисана листа",
+        "en": "Numbered List"
+      },
+      "description": {
+        "ro": "Impune structura exactă de prezentare a rezultatului AI sub formă de listă numerotată.",
+        "sr-Latn": "Zadaje tačnu strukturu prikaza AI odgovora u obliku: «Numerisana lista».",
+        "sr-Cyrl": "Задаје тачну структуру приказа AI одговора у облику: «Нумерисана листа».",
+        "en": "Enforces the exact presentation structure of the AI output as numbered list."
+      },
+      "purpose": {
+        "ro": "Elimină proza inutilă și livrează răspunsuri direct utilizabile în tabele, liste sau cod (liste).",
+        "sr-Latn": "Uklanja suvišnu prozu i isporučuje odgovore odmah spremne za tabele, liste ili kod («Liste»).",
+        "sr-Cyrl": "Уклања сувишну прозу и испоручује одговоре одмах спремне за табеле, листе или код («Листе»).",
+        "en": "Eliminates rambling prose and delivers outputs ready to paste into tables, lists, or pipelines (lists)."
+      },
+      "example": "/ideageneration /numberedlist list 10 actionable feature upgrades ranked by user value",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/stepbystep"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-OUT-003",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.3",
+      "category": {
+        "ro": "Formatul rezultatului",
+        "sr-Latn": "Format rezultata",
+        "sr-Cyrl": "Формат резултата",
+        "en": "Output Format"
+      },
+      "subcategory": {
+        "ro": "Tabele",
+        "sr-Latn": "Tabele",
+        "sr-Cyrl": "Табеле",
+        "en": "Tables"
+      },
+      "specialization": {
+        "ro": "Format tabel",
+        "sr-Latn": "Tabelarni format",
+        "sr-Cyrl": "Табеларни формат",
+        "en": "Table Output"
+      },
+      "command": "/table",
+      "name": {
+        "ro": "Format tabel",
+        "sr-Latn": "Tabelarni format",
+        "sr-Cyrl": "Табеларни формат",
+        "en": "Table Output"
+      },
+      "description": {
+        "ro": "Impune structura exactă de prezentare a rezultatului AI sub formă de format tabel.",
+        "sr-Latn": "Zadaje tačnu strukturu prikaza AI odgovora u obliku: «Tabelarni format».",
+        "sr-Cyrl": "Задаје тачну структуру приказа AI одговора у облику: «Табеларни формат».",
+        "en": "Enforces the exact presentation structure of the AI output as table output."
+      },
+      "purpose": {
+        "ro": "Elimină proza inutilă și livrează răspunsuri direct utilizabile în tabele, liste sau cod (tabele).",
+        "sr-Latn": "Uklanja suvišnu prozu i isporučuje odgovore odmah spremne za tabele, liste ili kod («Tabele»).",
+        "sr-Cyrl": "Уклања сувишну прозу и испоручује одговоре одмах спремне за табеле, листе или код («Табеле»).",
+        "en": "Eliminates rambling prose and delivers outputs ready to paste into tables, lists, or pipelines (tables)."
+      },
+      "example": "/compare /table compare Midjourney, Flux, and Stable Diffusion across syntax, speed, and control",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/comparison"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-OUT-004",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.3",
+      "category": {
+        "ro": "Formatul rezultatului",
+        "sr-Latn": "Format rezultata",
+        "sr-Cyrl": "Формат резултата",
+        "en": "Output Format"
+      },
+      "subcategory": {
+        "ro": "Liste",
+        "sr-Latn": "Liste",
+        "sr-Cyrl": "Листе",
+        "en": "Lists"
+      },
+      "specialization": {
+        "ro": "Listă de verificare (Checklist)",
+        "sr-Latn": "Kontrolna lista (Checklist)",
+        "sr-Cyrl": "Контролна листа (Checklist)",
+        "en": "Checklist"
+      },
+      "command": "/checklist",
+      "name": {
+        "ro": "Listă de verificare (Checklist)",
+        "sr-Latn": "Kontrolna lista (Checklist)",
+        "sr-Cyrl": "Контролна листа (Checklist)",
+        "en": "Checklist"
+      },
+      "description": {
+        "ro": "Impune structura exactă de prezentare a rezultatului AI sub formă de listă de verificare (Checklist).",
+        "sr-Latn": "Zadaje tačnu strukturu prikaza AI odgovora u obliku: «Kontrolna lista (Checklist)».",
+        "sr-Cyrl": "Задаје тачну структуру приказа AI одговора у облику: «Контролна листа (Checklist)».",
+        "en": "Enforces the exact presentation structure of the AI output as checklist."
+      },
+      "purpose": {
+        "ro": "Elimină proza inutilă și livrează răspunsuri direct utilizabile în tabele, liste sau cod (liste).",
+        "sr-Latn": "Uklanja suvišnu prozu i isporučuje odgovore odmah spremne za tabele, liste ili kod («Liste»).",
+        "sr-Cyrl": "Уклања сувишну прозу и испоручује одговоре одмах спремне за табеле, листе или код («Листе»).",
+        "en": "Eliminates rambling prose and delivers outputs ready to paste into tables, lists, or pipelines (lists)."
+      },
+      "example": "/deployment /checklist produce a pre-launch QA and security verification checklist",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/taskplanning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-OUT-005",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.3",
+      "category": {
+        "ro": "Formatul rezultatului",
+        "sr-Latn": "Format rezultata",
+        "sr-Cyrl": "Формат резултата",
+        "en": "Output Format"
+      },
+      "subcategory": {
+        "ro": "Date structurate",
+        "sr-Latn": "Strukturisani podaci",
+        "sr-Cyrl": "Структурисани подаци",
+        "en": "Structured Data"
+      },
+      "specialization": {
+        "ro": "Răspuns strict JSON",
+        "sr-Latn": "Strogi JSON izlaz",
+        "sr-Cyrl": "Строги JSON излаз",
+        "en": "JSON Output"
+      },
+      "command": "/jsonoutput",
+      "name": {
+        "ro": "Răspuns strict JSON",
+        "sr-Latn": "Strogi JSON izlaz",
+        "sr-Cyrl": "Строги JSON излаз",
+        "en": "JSON Output"
+      },
+      "description": {
+        "ro": "Impune structura exactă de prezentare a rezultatului AI sub formă de răspuns strict JSON.",
+        "sr-Latn": "Zadaje tačnu strukturu prikaza AI odgovora u obliku: «Strogi JSON izlaz».",
+        "sr-Cyrl": "Задаје тачну структуру приказа AI одговора у облику: «Строги JSON излаз».",
+        "en": "Enforces the exact presentation structure of the AI output as JSON output."
+      },
+      "purpose": {
+        "ro": "Elimină proza inutilă și livrează răspunsuri direct utilizabile în tabele, liste sau cod (date structurate).",
+        "sr-Latn": "Uklanja suvišnu prozu i isporučuje odgovore odmah spremne za tabele, liste ili kod («Strukturisani podaci»).",
+        "sr-Cyrl": "Уклања сувишну прозу и испоручује одговоре одмах спремне за табеле, листе или код («Структурисани подаци»).",
+        "en": "Eliminates rambling prose and delivers outputs ready to paste into tables, lists, or pipelines (structured data)."
+      },
+      "example": "/extractkeypoints /jsonoutput return ONLY valid JSON with keys title, summary, and tags",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/json"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-OUT-006",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.3",
+      "category": {
+        "ro": "Formatul rezultatului",
+        "sr-Latn": "Format rezultata",
+        "sr-Cyrl": "Формат резултата",
+        "en": "Output Format"
+      },
+      "subcategory": {
+        "ro": "Text structurat",
+        "sr-Latn": "Strukturisani tekst",
+        "sr-Cyrl": "Структурисани текст",
+        "en": "Structured Text"
+      },
+      "specialization": {
+        "ro": "Răspuns Markdown curat",
+        "sr-Latn": "Čist Markdown izlaz",
+        "sr-Cyrl": "Чист Markdown излаз",
+        "en": "Markdown Output"
+      },
+      "command": "/markdownoutput",
+      "name": {
+        "ro": "Răspuns Markdown curat",
+        "sr-Latn": "Čist Markdown izlaz",
+        "sr-Cyrl": "Чист Markdown излаз",
+        "en": "Markdown Output"
+      },
+      "description": {
+        "ro": "Impune structura exactă de prezentare a rezultatului AI sub formă de răspuns Markdown curat.",
+        "sr-Latn": "Zadaje tačnu strukturu prikaza AI odgovora u obliku: «Čist Markdown izlaz».",
+        "sr-Cyrl": "Задаје тачну структуру приказа AI одговора у облику: «Чист Markdown излаз».",
+        "en": "Enforces the exact presentation structure of the AI output as Markdown output."
+      },
+      "purpose": {
+        "ro": "Elimină proza inutilă și livrează răspunsuri direct utilizabile în tabele, liste sau cod (text structurat).",
+        "sr-Latn": "Uklanja suvišnu prozu i isporučuje odgovore odmah spremne za tabele, liste ili kod («Strukturisani tekst»).",
+        "sr-Cyrl": "Уклања сувишну прозу и испоручује одговоре одмах спремне за табеле, листе или код («Структурисани текст»).",
+        "en": "Eliminates rambling prose and delivers outputs ready to paste into tables, lists, or pipelines (structured text)."
+      },
+      "example": "/documentation /markdownoutput output ready-to-save README.md with clean headings and tables",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/markdown"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-OUT-007",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.3",
+      "category": {
+        "ro": "Formatul rezultatului",
+        "sr-Latn": "Format rezultata",
+        "sr-Cyrl": "Формат резултата",
+        "en": "Output Format"
+      },
+      "subcategory": {
+        "ro": "Web",
+        "sr-Latn": "Veb",
+        "sr-Cyrl": "Веб",
+        "en": "Web"
+      },
+      "specialization": {
+        "ro": "Răspuns HTML gata de randare",
+        "sr-Latn": "HTML izlaz spreman za prikaz",
+        "sr-Cyrl": "HTML излаз спреман за приказ",
+        "en": "HTML Output"
+      },
+      "command": "/htmloutput",
+      "name": {
+        "ro": "Răspuns HTML gata de randare",
+        "sr-Latn": "HTML izlaz spreman za prikaz",
+        "sr-Cyrl": "HTML излаз спреман за приказ",
+        "en": "HTML Output"
+      },
+      "description": {
+        "ro": "Impune structura exactă de prezentare a rezultatului AI sub formă de răspuns HTML gata de randare.",
+        "sr-Latn": "Zadaje tačnu strukturu prikaza AI odgovora u obliku: «HTML izlaz spreman za prikaz».",
+        "sr-Cyrl": "Задаје тачну структуру приказа AI одговора у облику: «HTML излаз спреман за приказ».",
+        "en": "Enforces the exact presentation structure of the AI output as HTML output."
+      },
+      "purpose": {
+        "ro": "Elimină proza inutilă și livrează răspunsuri direct utilizabile în tabele, liste sau cod (web).",
+        "sr-Latn": "Uklanja suvišnu prozu i isporučuje odgovore odmah spremne za tabele, liste ili kod («Veb»).",
+        "sr-Cyrl": "Уклања сувишну прозу и испоручује одговоре одмах спремне за табеле, листе или код («Веб»).",
+        "en": "Eliminates rambling prose and delivers outputs ready to paste into tables, lists, or pipelines (web)."
+      },
+      "example": "/cards /htmloutput return semantic HTML snippet with inline styles ready for freeHTML.dev",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/html"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-OUT-008",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.3",
+      "category": {
+        "ro": "Formatul rezultatului",
+        "sr-Latn": "Format rezultata",
+        "sr-Cyrl": "Формат резултата",
+        "en": "Output Format"
+      },
+      "subcategory": {
+        "ro": "Documente",
+        "sr-Latn": "Dokumenti",
+        "sr-Cyrl": "Документи",
+        "en": "Documents"
+      },
+      "specialization": {
+        "ro": "Raport structurat",
+        "sr-Latn": "Strukturisani izveštaj",
+        "sr-Cyrl": "Структурисани извештај",
+        "en": "Structured Report"
+      },
+      "command": "/structuredreport",
+      "name": {
+        "ro": "Raport structurat",
+        "sr-Latn": "Strukturisani izveštaj",
+        "sr-Cyrl": "Структурисани извештај",
+        "en": "Structured Report"
+      },
+      "description": {
+        "ro": "Impune structura exactă de prezentare a rezultatului AI sub formă de raport structurat.",
+        "sr-Latn": "Zadaje tačnu strukturu prikaza AI odgovora u obliku: «Strukturisani izveštaj».",
+        "sr-Cyrl": "Задаје тачну структуру приказа AI одговора у облику: «Структурисани извештај».",
+        "en": "Enforces the exact presentation structure of the AI output as structured report."
+      },
+      "purpose": {
+        "ro": "Elimină proza inutilă și livrează răspunsuri direct utilizabile în tabele, liste sau cod (documente).",
+        "sr-Latn": "Uklanja suvišnu prozu i isporučuje odgovore odmah spremne za tabele, liste ili kod («Dokumenti»).",
+        "sr-Cyrl": "Уклања сувишну прозу и испоручује одговоре одмах спремне за табеле, листе или код («Документи»).",
+        "en": "Eliminates rambling prose and delivers outputs ready to paste into tables, lists, or pipelines (documents)."
+      },
+      "example": "/codeaudit /structuredreport organize output into Executive Summary, Findings, Severity, and Fixes",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/professionalreport"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-OUT-009",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.3",
+      "category": {
+        "ro": "Formatul rezultatului",
+        "sr-Latn": "Format rezultata",
+        "sr-Cyrl": "Формат резултата",
+        "en": "Output Format"
+      },
+      "subcategory": {
+        "ro": "Tabele",
+        "sr-Latn": "Tabele",
+        "sr-Cyrl": "Табеле",
+        "en": "Tables"
+      },
+      "specialization": {
+        "ro": "Matrice comparativă",
+        "sr-Latn": "Uporedni prikaz (Comparison)",
+        "sr-Cyrl": "Упоредни приказ (Comparison)",
+        "en": "Comparison Output"
+      },
+      "command": "/comparison",
+      "name": {
+        "ro": "Matrice comparativă",
+        "sr-Latn": "Uporedni prikaz (Comparison)",
+        "sr-Cyrl": "Упоредни приказ (Comparison)",
+        "en": "Comparison Output"
+      },
+      "description": {
+        "ro": "Impune structura exactă de prezentare a rezultatului AI sub formă de matrice comparativă.",
+        "sr-Latn": "Zadaje tačnu strukturu prikaza AI odgovora u obliku: «Uporedni prikaz (Comparison)».",
+        "sr-Cyrl": "Задаје тачну структуру приказа AI одговора у облику: «Упоредни приказ (Comparison)».",
+        "en": "Enforces the exact presentation structure of the AI output as comparison output."
+      },
+      "purpose": {
+        "ro": "Elimină proza inutilă și livrează răspunsuri direct utilizabile în tabele, liste sau cod (tabele).",
+        "sr-Latn": "Uklanja suvišnu prozu i isporučuje odgovore odmah spremne za tabele, liste ili kod («Tabele»).",
+        "sr-Cyrl": "Уклања сувишну прозу и испоручује одговоре одмах спремне за табеле, листе или код («Табеле»).",
+        "en": "Eliminates rambling prose and delivers outputs ready to paste into tables, lists, or pipelines (tables)."
+      },
+      "example": "/comparison evaluate PostgreSQL vs SQLite for local-first desktop and web apps",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/compare",
+        "/table"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-VER-001",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.4",
+      "category": {
+        "ro": "Analiză și verificare",
+        "sr-Latn": "Analiza i provera",
+        "sr-Cyrl": "Анализа и провера",
+        "en": "Analysis & Verification"
+      },
+      "subcategory": {
+        "ro": "Analiză",
+        "sr-Latn": "Analiza",
+        "sr-Cyrl": "Анализа",
+        "en": "Analysis"
+      },
+      "specialization": {
+        "ro": "Analiză critică",
+        "sr-Latn": "Kritička analiza",
+        "sr-Cyrl": "Критичка анализа",
+        "en": "Analyze"
+      },
+      "command": "/analyze",
+      "name": {
+        "ro": "Analiză critică",
+        "sr-Latn": "Kritička analiza",
+        "sr-Cyrl": "Критичка анализа",
+        "en": "Analyze"
+      },
+      "description": {
+        "ro": "Declanșează o operațiune analitică riguroasă de analiză critică asupra textului, codului sau datelor furnizate.",
+        "sr-Latn": "Pokreće temeljnu analitičku proveru tipa «Kritička analiza» nad priloženim tekstom, kodom ili podacima.",
+        "sr-Cyrl": "Покреће темељну аналитичку проверу типа «Критичка анализа» над приложеним текстом, кодом или подацима.",
+        "en": "Triggers a rigorous analyze pass over provided text, code, plans, or datasets."
+      },
+      "purpose": {
+        "ro": "Transformă AI într-un auditor critic pentru acuratețe, logică și lipsa duplicatelor (analiză).",
+        "sr-Latn": "Pretvara AI u kritičkog revizora tačnosti, logike i odsustva duplikata («Analiza»).",
+        "sr-Cyrl": "Претвара AI у критичког ревизора тачности, логике и одсуства дупликата («Анализа»).",
+        "en": "Turns AI into a rigorous quality auditor checking accuracy, logic, and consistency (analysis)."
+      },
+      "example": "/analyze break down the core assumptions, strengths, and blind spots of this product roadmap",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/evaluate"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-VER-002",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.4",
+      "category": {
+        "ro": "Analiză și verificare",
+        "sr-Latn": "Analiza i provera",
+        "sr-Cyrl": "Анализа и провера",
+        "en": "Analysis & Verification"
+      },
+      "subcategory": {
+        "ro": "Comparație",
+        "sr-Latn": "Poređenje",
+        "sr-Cyrl": "Поређење",
+        "en": "Comparison"
+      },
+      "specialization": {
+        "ro": "Comparare",
+        "sr-Latn": "Poređenje (Compare)",
+        "sr-Cyrl": "Поређење (Compare)",
+        "en": "Compare"
+      },
+      "command": "/compare",
+      "name": {
+        "ro": "Comparare",
+        "sr-Latn": "Poređenje (Compare)",
+        "sr-Cyrl": "Поређење (Compare)",
+        "en": "Compare"
+      },
+      "description": {
+        "ro": "Declanșează o operațiune analitică riguroasă de comparare asupra textului, codului sau datelor furnizate.",
+        "sr-Latn": "Pokreće temeljnu analitičku proveru tipa «Poređenje (Compare)» nad priloženim tekstom, kodom ili podacima.",
+        "sr-Cyrl": "Покреће темељну аналитичку проверу типа «Поређење (Compare)» над приложеним текстом, кодом или подацима.",
+        "en": "Triggers a rigorous compare pass over provided text, code, plans, or datasets."
+      },
+      "purpose": {
+        "ro": "Transformă AI într-un auditor critic pentru acuratețe, logică și lipsa duplicatelor (comparație).",
+        "sr-Latn": "Pretvara AI u kritičkog revizora tačnosti, logike i odsustva duplikata («Poređenje»).",
+        "sr-Cyrl": "Претвара AI у критичког ревизора тачности, логике и одсуства дупликата («Поређење»).",
+        "en": "Turns AI into a rigorous quality auditor checking accuracy, logic, and consistency (comparison)."
+      },
+      "example": "/compare compare two command taxonomies highlighting overlaps and structural clarity",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/comparison"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-VER-003",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.4",
+      "category": {
+        "ro": "Analiză și verificare",
+        "sr-Latn": "Analiza i provera",
+        "sr-Cyrl": "Анализа и провера",
+        "en": "Analysis & Verification"
+      },
+      "subcategory": {
+        "ro": "Evaluare",
+        "sr-Latn": "Evaluacija",
+        "sr-Cyrl": "Евалуација",
+        "en": "Evaluation"
+      },
+      "specialization": {
+        "ro": "Evaluare pe criterii",
+        "sr-Latn": "Evaluacija po kriterijumima",
+        "sr-Cyrl": "Евалуација по критеријумима",
+        "en": "Evaluate"
+      },
+      "command": "/evaluate",
+      "name": {
+        "ro": "Evaluare pe criterii",
+        "sr-Latn": "Evaluacija po kriterijumima",
+        "sr-Cyrl": "Евалуација по критеријумима",
+        "en": "Evaluate"
+      },
+      "description": {
+        "ro": "Declanșează o operațiune analitică riguroasă de evaluare pe criterii asupra textului, codului sau datelor furnizate.",
+        "sr-Latn": "Pokreće temeljnu analitičku proveru tipa «Evaluacija po kriterijumima» nad priloženim tekstom, kodom ili podacima.",
+        "sr-Cyrl": "Покреће темељну аналитичку проверу типа «Евалуација по критеријумима» над приложеним текстом, кодом или подацима.",
+        "en": "Triggers a rigorous evaluate pass over provided text, code, plans, or datasets."
+      },
+      "purpose": {
+        "ro": "Transformă AI într-un auditor critic pentru acuratețe, logică și lipsa duplicatelor (evaluare).",
+        "sr-Latn": "Pretvara AI u kritičkog revizora tačnosti, logike i odsustva duplikata («Evaluacija»).",
+        "sr-Cyrl": "Претвара AI у критичког ревизора тачности, логике и одсуства дупликата («Евалуација»).",
+        "en": "Turns AI into a rigorous quality auditor checking accuracy, logic, and consistency (evaluation)."
+      },
+      "example": "/evaluate score this landing page draft from 1–10 on clarity, trust, and conversion appeal",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/critique"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-VER-004",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.4",
+      "category": {
+        "ro": "Analiză și verificare",
+        "sr-Latn": "Analiza i provera",
+        "sr-Cyrl": "Анализа и провера",
+        "en": "Analysis & Verification"
+      },
+      "subcategory": {
+        "ro": "Verificare",
+        "sr-Latn": "Provera",
+        "sr-Cyrl": "Провера",
+        "en": "Verification"
+      },
+      "specialization": {
+        "ro": "Verificare",
+        "sr-Latn": "Verifikacija",
+        "sr-Cyrl": "Верификација",
+        "en": "Verify"
+      },
+      "command": "/verify",
+      "name": {
+        "ro": "Verificare",
+        "sr-Latn": "Verifikacija",
+        "sr-Cyrl": "Верификација",
+        "en": "Verify"
+      },
+      "description": {
+        "ro": "Declanșează o operațiune analitică riguroasă de verificare asupra textului, codului sau datelor furnizate.",
+        "sr-Latn": "Pokreće temeljnu analitičku proveru tipa «Verifikacija» nad priloženim tekstom, kodom ili podacima.",
+        "sr-Cyrl": "Покреће темељну аналитичку проверу типа «Верификација» над приложеним текстом, кодом или подацима.",
+        "en": "Triggers a rigorous verify pass over provided text, code, plans, or datasets."
+      },
+      "purpose": {
+        "ro": "Transformă AI într-un auditor critic pentru acuratețe, logică și lipsa duplicatelor (verificare).",
+        "sr-Latn": "Pretvara AI u kritičkog revizora tačnosti, logike i odsustva duplikata («Provera»).",
+        "sr-Cyrl": "Претвара AI у критичког ревизора тачности, логике и одсуства дупликата («Провера»).",
+        "en": "Turns AI into a rigorous quality auditor checking accuracy, logic, and consistency (verification)."
+      },
+      "example": "/verify check whether every formula and unit conversion in this calculation is mathematically exact",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/factcheck"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-VER-005",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.4",
+      "category": {
+        "ro": "Analiză și verificare",
+        "sr-Latn": "Analiza i provera",
+        "sr-Cyrl": "Анализа и провера",
+        "en": "Analysis & Verification"
+      },
+      "subcategory": {
+        "ro": "Verificare",
+        "sr-Latn": "Provera",
+        "sr-Cyrl": "Провера",
+        "en": "Verification"
+      },
+      "specialization": {
+        "ro": "Verificare fapte (Fact-Check)",
+        "sr-Latn": "Provera činjenica (Fact-Check)",
+        "sr-Cyrl": "Провера чињеница (Fact-Check)",
+        "en": "Fact-Check"
+      },
+      "command": "/factcheck",
+      "name": {
+        "ro": "Verificare fapte (Fact-Check)",
+        "sr-Latn": "Provera činjenica (Fact-Check)",
+        "sr-Cyrl": "Провера чињеница (Fact-Check)",
+        "en": "Fact-Check"
+      },
+      "description": {
+        "ro": "Declanșează o operațiune analitică riguroasă de verificare fapte (Fact-Check) asupra textului, codului sau datelor furnizate.",
+        "sr-Latn": "Pokreće temeljnu analitičku proveru tipa «Provera činjenica (Fact-Check)» nad priloženim tekstom, kodom ili podacima.",
+        "sr-Cyrl": "Покреће темељну аналитичку проверу типа «Провера чињеница (Fact-Check)» над приложеним текстом, кодом или подацима.",
+        "en": "Triggers a rigorous Fact-Check pass over provided text, code, plans, or datasets."
+      },
+      "purpose": {
+        "ro": "Transformă AI într-un auditor critic pentru acuratețe, logică și lipsa duplicatelor (verificare).",
+        "sr-Latn": "Pretvara AI u kritičkog revizora tačnosti, logike i odsustva duplikata («Provera»).",
+        "sr-Cyrl": "Претвара AI у критичког ревизора тачности, логике и одсуства дупликата («Провера»).",
+        "en": "Turns AI into a rigorous quality auditor checking accuracy, logic, and consistency (verification)."
+      },
+      "example": "/factcheck audit every date, statistic, and attribution in this article; mark unverified claims clearly",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/textverification",
+        "/sourceverification",
+        "/hallucinationcheck"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-VER-006",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.4",
+      "category": {
+        "ro": "Analiză și verificare",
+        "sr-Latn": "Analiza i provera",
+        "sr-Cyrl": "Анализа и провера",
+        "en": "Analysis & Verification"
+      },
+      "subcategory": {
+        "ro": "Evaluare",
+        "sr-Latn": "Evaluacija",
+        "sr-Cyrl": "Евалуација",
+        "en": "Evaluation"
+      },
+      "specialization": {
+        "ro": "Critică constructivă",
+        "sr-Latn": "Konstruktivna kritika",
+        "sr-Cyrl": "Конструктивна критика",
+        "en": "Critique"
+      },
+      "command": "/critique",
+      "name": {
+        "ro": "Critică constructivă",
+        "sr-Latn": "Konstruktivna kritika",
+        "sr-Cyrl": "Конструктивна критика",
+        "en": "Critique"
+      },
+      "description": {
+        "ro": "Declanșează o operațiune analitică riguroasă de critică constructivă asupra textului, codului sau datelor furnizate.",
+        "sr-Latn": "Pokreće temeljnu analitičku proveru tipa «Konstruktivna kritika» nad priloženim tekstom, kodom ili podacima.",
+        "sr-Cyrl": "Покреће темељну аналитичку проверу типа «Конструктивна критика» над приложеним текстом, кодом или подацима.",
+        "en": "Triggers a rigorous critique pass over provided text, code, plans, or datasets."
+      },
+      "purpose": {
+        "ro": "Transformă AI într-un auditor critic pentru acuratețe, logică și lipsa duplicatelor (evaluare).",
+        "sr-Latn": "Pretvara AI u kritičkog revizora tačnosti, logike i odsustva duplikata («Evaluacija»).",
+        "sr-Cyrl": "Претвара AI у критичког ревизора тачности, логике и одсуства дупликата («Евалуација»).",
+        "en": "Turns AI into a rigorous quality auditor checking accuracy, logic, and consistency (evaluation)."
+      },
+      "example": "/critique act as a senior editor and give candid, actionable critique to elevate this essay",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/evaluate"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-VER-007",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.4",
+      "category": {
+        "ro": "Analiză și verificare",
+        "sr-Latn": "Analiza i provera",
+        "sr-Cyrl": "Анализа и провера",
+        "en": "Analysis & Verification"
+      },
+      "subcategory": {
+        "ro": "Diagnostic",
+        "sr-Latn": "Dijagnostika",
+        "sr-Cyrl": "Дијагностика",
+        "en": "Diagnostics"
+      },
+      "specialization": {
+        "ro": "Identificare erori",
+        "sr-Latn": "Pronalaženje grešaka",
+        "sr-Cyrl": "Проналажење грешака",
+        "en": "Identify Errors"
+      },
+      "command": "/identifyerrors",
+      "name": {
+        "ro": "Identificare erori",
+        "sr-Latn": "Pronalaženje grešaka",
+        "sr-Cyrl": "Проналажење грешака",
+        "en": "Identify Errors"
+      },
+      "description": {
+        "ro": "Declanșează o operațiune analitică riguroasă de identificare erori asupra textului, codului sau datelor furnizate.",
+        "sr-Latn": "Pokreće temeljnu analitičku proveru tipa «Pronalaženje grešaka» nad priloženim tekstom, kodom ili podacima.",
+        "sr-Cyrl": "Покреће темељну аналитичку проверу типа «Проналажење грешака» над приложеним текстом, кодом или подацима.",
+        "en": "Triggers a rigorous identify errors pass over provided text, code, plans, or datasets."
+      },
+      "purpose": {
+        "ro": "Transformă AI într-un auditor critic pentru acuratețe, logică și lipsa duplicatelor (diagnostic).",
+        "sr-Latn": "Pretvara AI u kritičkog revizora tačnosti, logike i odsustva duplikata («Dijagnostika»).",
+        "sr-Cyrl": "Претвара AI у критичког ревизора тачности, логике и одсуства дупликата («Дијагностика»).",
+        "en": "Turns AI into a rigorous quality auditor checking accuracy, logic, and consistency (diagnostics)."
+      },
+      "example": "/identifyerrors find all broken syntax, naming rule violations, and typos in this command list",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/debug",
+        "/proofread"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-VER-008",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.4",
+      "category": {
+        "ro": "Analiză și verificare",
+        "sr-Latn": "Analiza i provera",
+        "sr-Cyrl": "Анализа и провера",
+        "en": "Analysis & Verification"
+      },
+      "subcategory": {
+        "ro": "Calitate date",
+        "sr-Latn": "Kvalitet podataka",
+        "sr-Cyrl": "Квалитет података",
+        "en": "Data Quality"
+      },
+      "specialization": {
+        "ro": "Detectare duplicate",
+        "sr-Latn": "Pronalaženje duplikata",
+        "sr-Cyrl": "Проналажење дупликата",
+        "en": "Find Duplicates"
+      },
+      "command": "/findduplicates",
+      "name": {
+        "ro": "Detectare duplicate",
+        "sr-Latn": "Pronalaženje duplikata",
+        "sr-Cyrl": "Проналажење дупликата",
+        "en": "Find Duplicates"
+      },
+      "description": {
+        "ro": "Declanșează o operațiune analitică riguroasă de detectare duplicate asupra textului, codului sau datelor furnizate.",
+        "sr-Latn": "Pokreće temeljnu analitičku proveru tipa «Pronalaženje duplikata» nad priloženim tekstom, kodom ili podacima.",
+        "sr-Cyrl": "Покреће темељну аналитичку проверу типа «Проналажење дупликата» над приложеним текстом, кодом или подацима.",
+        "en": "Triggers a rigorous find duplicates pass over provided text, code, plans, or datasets."
+      },
+      "purpose": {
+        "ro": "Transformă AI într-un auditor critic pentru acuratețe, logică și lipsa duplicatelor (calitate date).",
+        "sr-Latn": "Pretvara AI u kritičkog revizora tačnosti, logike i odsustva duplikata («Kvalitet podataka»).",
+        "sr-Cyrl": "Претвара AI у критичког ревизора тачности, логике и одсуства дупликата («Квалитет података»).",
+        "en": "Turns AI into a rigorous quality auditor checking accuracy, logic, and consistency (data quality)."
+      },
+      "example": "/findduplicates scan these 750 catalog commands and list any exact or near-duplicate entries",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/avoidduplicates"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-VER-009",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.4",
+      "category": {
+        "ro": "Analiză și verificare",
+        "sr-Latn": "Analiza i provera",
+        "sr-Cyrl": "Анализа и провера",
+        "en": "Analysis & Verification"
+      },
+      "subcategory": {
+        "ro": "Calitate date",
+        "sr-Latn": "Kvalitet podataka",
+        "sr-Cyrl": "Квалитет података",
+        "en": "Data Quality"
+      },
+      "specialization": {
+        "ro": "Verificare consistență",
+        "sr-Latn": "Provera doslednosti",
+        "sr-Cyrl": "Провера доследности",
+        "en": "Consistency Check"
+      },
+      "command": "/consistencycheck",
+      "name": {
+        "ro": "Verificare consistență",
+        "sr-Latn": "Provera doslednosti",
+        "sr-Cyrl": "Провера доследности",
+        "en": "Consistency Check"
+      },
+      "description": {
+        "ro": "Declanșează o operațiune analitică riguroasă de verificare consistență asupra textului, codului sau datelor furnizate.",
+        "sr-Latn": "Pokreće temeljnu analitičku proveru tipa «Provera doslednosti» nad priloženim tekstom, kodom ili podacima.",
+        "sr-Cyrl": "Покреће темељну аналитичку проверу типа «Провера доследности» над приложеним текстом, кодом или подацима.",
+        "en": "Triggers a rigorous consistency check pass over provided text, code, plans, or datasets."
+      },
+      "purpose": {
+        "ro": "Transformă AI într-un auditor critic pentru acuratețe, logică și lipsa duplicatelor (calitate date).",
+        "sr-Latn": "Pretvara AI u kritičkog revizora tačnosti, logike i odsustva duplikata («Kvalitet podataka»).",
+        "sr-Cyrl": "Претвара AI у критичког ревизора тачности, логике и одсуства дупликата («Квалитет података»).",
+        "en": "Turns AI into a rigorous quality auditor checking accuracy, logic, and consistency (data quality)."
+      },
+      "example": "/consistencycheck verify uniform terminology, Ekavica dialect purity, and ID numbering across all files",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/standardize"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-OPT-001",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.5",
+      "category": {
+        "ro": "Optimizare universală",
+        "sr-Latn": "Univerzalna optimizacija",
+        "sr-Cyrl": "Универзална оптимизација",
+        "en": "Universal Optimization"
+      },
+      "subcategory": {
+        "ro": "Optimizare",
+        "sr-Latn": "Optimizacija",
+        "sr-Cyrl": "Оптимизација",
+        "en": "Optimization"
+      },
+      "specialization": {
+        "ro": "Optimizare generală",
+        "sr-Latn": "Opšta optimizacija",
+        "sr-Cyrl": "Општа оптимизација",
+        "en": "Optimize"
+      },
+      "command": "/optimize",
+      "name": {
+        "ro": "Optimizare generală",
+        "sr-Latn": "Opšta optimizacija",
+        "sr-Cyrl": "Општа оптимизација",
+        "en": "Optimize"
+      },
+      "description": {
+        "ro": "Îmbunătățește iterativ un rezultat existent prin operațiunea de optimizare generală.",
+        "sr-Latn": "Iterativno unapređuje postojeći rezultat pomoću operacije «Opšta optimizacija».",
+        "sr-Cyrl": "Итеративно унапређује постојећи резултат помоћу операције «Општа оптимизација».",
+        "en": "Iteratively upgrades an existing draft, plan, or artifact using optimize."
+      },
+      "purpose": {
+        "ro": "Ideal pentru a rafina prompturi, texte, structuri și procese într-o a doua trecere (optimizare).",
+        "sr-Latn": "Idealno za doterivanje promptova, tekstova, struktura i procesa u drugom prolazu («Optimizacija»).",
+        "sr-Cyrl": "Идеално за дотеривање промптова, текстова, структура и процеса у другом пролазу («Оптимизација»).",
+        "en": "Ideal for refining drafts, structures, and workflows on second-pass iterations (optimization)."
+      },
+      "example": "/optimize make this workflow faster, clearer, and easier to maintain with fewer manual steps",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/improve"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-OPT-002",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.5",
+      "category": {
+        "ro": "Optimizare universală",
+        "sr-Latn": "Univerzalna optimizacija",
+        "sr-Cyrl": "Универзална оптимизација",
+        "en": "Universal Optimization"
+      },
+      "subcategory": {
+        "ro": "Claritate",
+        "sr-Latn": "Jasnoća",
+        "sr-Cyrl": "Јасноћа",
+        "en": "Clarity"
+      },
+      "specialization": {
+        "ro": "Simplificare",
+        "sr-Latn": "Pojednostavljenje",
+        "sr-Cyrl": "Поједностављење",
+        "en": "Simplify"
+      },
+      "command": "/simplify",
+      "name": {
+        "ro": "Simplificare",
+        "sr-Latn": "Pojednostavljenje",
+        "sr-Cyrl": "Поједностављење",
+        "en": "Simplify"
+      },
+      "description": {
+        "ro": "Îmbunătățește iterativ un rezultat existent prin operațiunea de simplificare.",
+        "sr-Latn": "Iterativno unapređuje postojeći rezultat pomoću operacije «Pojednostavljenje».",
+        "sr-Cyrl": "Итеративно унапређује постојећи резултат помоћу операције «Поједностављење».",
+        "en": "Iteratively upgrades an existing draft, plan, or artifact using simplify."
+      },
+      "purpose": {
+        "ro": "Ideal pentru a rafina prompturi, texte, structuri și procese într-o a doua trecere (claritate).",
+        "sr-Latn": "Idealno za doterivanje promptova, tekstova, struktura i procesa u drugom prolazu («Jasnoća»).",
+        "sr-Cyrl": "Идеално за дотеривање промптова, текстова, структура и процеса у другом пролазу («Јасноћа»).",
+        "en": "Ideal for refining drafts, structures, and workflows on second-pass iterations (clarity)."
+      },
+      "example": "/simplify cut unnecessary complexity and explain the core architecture in half the words",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/simplifytext"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-OPT-003",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.5",
+      "category": {
+        "ro": "Optimizare universală",
+        "sr-Latn": "Univerzalna optimizacija",
+        "sr-Cyrl": "Универзална оптимизација",
+        "en": "Universal Optimization"
+      },
+      "subcategory": {
+        "ro": "Rafinare",
+        "sr-Latn": "Unapređenje",
+        "sr-Cyrl": "Унапређење",
+        "en": "Refinement"
+      },
+      "specialization": {
+        "ro": "Îmbunătățire",
+        "sr-Latn": "Poboljšanje",
+        "sr-Cyrl": "Побољшање",
+        "en": "Improve"
+      },
+      "command": "/improve",
+      "name": {
+        "ro": "Îmbunătățire",
+        "sr-Latn": "Poboljšanje",
+        "sr-Cyrl": "Побољшање",
+        "en": "Improve"
+      },
+      "description": {
+        "ro": "Îmbunătățește iterativ un rezultat existent prin operațiunea de îmbunătățire.",
+        "sr-Latn": "Iterativno unapređuje postojeći rezultat pomoću operacije «Poboljšanje».",
+        "sr-Cyrl": "Итеративно унапређује постојећи резултат помоћу операције «Побољшање».",
+        "en": "Iteratively upgrades an existing draft, plan, or artifact using improve."
+      },
+      "purpose": {
+        "ro": "Ideal pentru a rafina prompturi, texte, structuri și procese într-o a doua trecere (rafinare).",
+        "sr-Latn": "Idealno za doterivanje promptova, tekstova, struktura i procesa u drugom prolazu («Unapređenje»).",
+        "sr-Cyrl": "Идеално за дотеривање промптова, текстова, структура и процеса у другом пролазу («Унапређење»).",
+        "en": "Ideal for refining drafts, structures, and workflows on second-pass iterations (refinement)."
+      },
+      "example": "/improve elevate clarity, flow, and persuasiveness of this executive email while keeping it short",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/enhance"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-OPT-004",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.5",
+      "category": {
+        "ro": "Optimizare universală",
+        "sr-Latn": "Univerzalna optimizacija",
+        "sr-Cyrl": "Универзална оптимизација",
+        "en": "Universal Optimization"
+      },
+      "subcategory": {
+        "ro": "Rafinare",
+        "sr-Latn": "Unapređenje",
+        "sr-Cyrl": "Унапређење",
+        "en": "Refinement"
+      },
+      "specialization": {
+        "ro": "Îmbogățire calitate",
+        "sr-Latn": "Obogaćivanje kvaliteta",
+        "sr-Cyrl": "Обогаћивање квалитета",
+        "en": "Enhance"
+      },
+      "command": "/enhance",
+      "name": {
+        "ro": "Îmbogățire calitate",
+        "sr-Latn": "Obogaćivanje kvaliteta",
+        "sr-Cyrl": "Обогаћивање квалитета",
+        "en": "Enhance"
+      },
+      "description": {
+        "ro": "Îmbunătățește iterativ un rezultat existent prin operațiunea de îmbogățire calitate.",
+        "sr-Latn": "Iterativno unapređuje postojeći rezultat pomoću operacije «Obogaćivanje kvaliteta».",
+        "sr-Cyrl": "Итеративно унапређује постојећи резултат помоћу операције «Обогаћивање квалитета».",
+        "en": "Iteratively upgrades an existing draft, plan, or artifact using enhance."
+      },
+      "purpose": {
+        "ro": "Ideal pentru a rafina prompturi, texte, structuri și procese într-o a doua trecere (rafinare).",
+        "sr-Latn": "Idealno za doterivanje promptova, tekstova, struktura i procesa u drugom prolazu («Unapređenje»).",
+        "sr-Cyrl": "Идеално за дотеривање промптова, текстова, структура и процеса у другом пролазу («Унапређење»).",
+        "en": "Ideal for refining drafts, structures, and workflows on second-pass iterations (refinement)."
+      },
+      "example": "/enhance enrich this basic image prompt with specific lighting, lens, and composition cues",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/improve"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-OPT-005",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.5",
+      "category": {
+        "ro": "Optimizare universală",
+        "sr-Latn": "Univerzalna optimizacija",
+        "sr-Cyrl": "Универзална оптимизација",
+        "en": "Universal Optimization"
+      },
+      "subcategory": {
+        "ro": "Rafinare",
+        "sr-Latn": "Unapređenje",
+        "sr-Cyrl": "Унапређење",
+        "en": "Refinement"
+      },
+      "specialization": {
+        "ro": "Rafinare fină",
+        "sr-Latn": "Fino doterivanje",
+        "sr-Cyrl": "Фино дотеривање",
+        "en": "Refine"
+      },
+      "command": "/refine",
+      "name": {
+        "ro": "Rafinare fină",
+        "sr-Latn": "Fino doterivanje",
+        "sr-Cyrl": "Фино дотеривање",
+        "en": "Refine"
+      },
+      "description": {
+        "ro": "Îmbunătățește iterativ un rezultat existent prin operațiunea de rafinare fină.",
+        "sr-Latn": "Iterativno unapređuje postojeći rezultat pomoću operacije «Fino doterivanje».",
+        "sr-Cyrl": "Итеративно унапређује постојећи резултат помоћу операције «Фино дотеривање».",
+        "en": "Iteratively upgrades an existing draft, plan, or artifact using refine."
+      },
+      "purpose": {
+        "ro": "Ideal pentru a rafina prompturi, texte, structuri și procese într-o a doua trecere (rafinare).",
+        "sr-Latn": "Idealno za doterivanje promptova, tekstova, struktura i procesa u drugom prolazu («Unapređenje»).",
+        "sr-Cyrl": "Идеално за дотеривање промптова, текстова, структура и процеса у другом пролазу («Унапређење»).",
+        "en": "Ideal for refining drafts, structures, and workflows on second-pass iterations (refinement)."
+      },
+      "example": "/refine polish phrasing and transitions without altering technical meaning or formatting",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/stylecorrection"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-OPT-006",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.5",
+      "category": {
+        "ro": "Optimizare universală",
+        "sr-Latn": "Univerzalna optimizacija",
+        "sr-Cyrl": "Универзална оптимизација",
+        "en": "Universal Optimization"
+      },
+      "subcategory": {
+        "ro": "Organizare",
+        "sr-Latn": "Organizacija",
+        "sr-Cyrl": "Организација",
+        "en": "Reorganization"
+      },
+      "specialization": {
+        "ro": "Restructurare",
+        "sr-Latn": "Restrukturiranje",
+        "sr-Cyrl": "Реструктурирање",
+        "en": "Restructure"
+      },
+      "command": "/restructure",
+      "name": {
+        "ro": "Restructurare",
+        "sr-Latn": "Restrukturiranje",
+        "sr-Cyrl": "Реструктурирање",
+        "en": "Restructure"
+      },
+      "description": {
+        "ro": "Îmbunătățește iterativ un rezultat existent prin operațiunea de restructurare.",
+        "sr-Latn": "Iterativno unapređuje postojeći rezultat pomoću operacije «Restrukturiranje».",
+        "sr-Cyrl": "Итеративно унапређује постојећи резултат помоћу операције «Реструктурирање».",
+        "en": "Iteratively upgrades an existing draft, plan, or artifact using restructure."
+      },
+      "purpose": {
+        "ro": "Ideal pentru a rafina prompturi, texte, structuri și procese într-o a doua trecere (organizare).",
+        "sr-Latn": "Idealno za doterivanje promptova, tekstova, struktura i procesa u drugom prolazu («Organizacija»).",
+        "sr-Cyrl": "Идеално за дотеривање промптова, текстова, структура и процеса у другом пролазу («Организација»).",
+        "en": "Ideal for refining drafts, structures, and workflows on second-pass iterations (reorganization)."
+      },
+      "example": "/restructure reorganize these scattered notes into logical hierarchical sections with clear summaries",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/outline"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-OPT-007",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.5",
+      "category": {
+        "ro": "Optimizare universală",
+        "sr-Latn": "Univerzalna optimizacija",
+        "sr-Cyrl": "Универзална оптимизација",
+        "en": "Universal Optimization"
+      },
+      "subcategory": {
+        "ro": "Decizie",
+        "sr-Latn": "Odlučivanje",
+        "sr-Cyrl": "Одлучивање",
+        "en": "Prioritization"
+      },
+      "specialization": {
+        "ro": "Prioritizare",
+        "sr-Latn": "Prioritizacija",
+        "sr-Cyrl": "Приоритизација",
+        "en": "Prioritize"
+      },
+      "command": "/prioritize",
+      "name": {
+        "ro": "Prioritizare",
+        "sr-Latn": "Prioritizacija",
+        "sr-Cyrl": "Приоритизација",
+        "en": "Prioritize"
+      },
+      "description": {
+        "ro": "Îmbunătățește iterativ un rezultat existent prin operațiunea de prioritizare.",
+        "sr-Latn": "Iterativno unapređuje postojeći rezultat pomoću operacije «Prioritizacija».",
+        "sr-Cyrl": "Итеративно унапређује постојећи резултат помоћу операције «Приоритизација».",
+        "en": "Iteratively upgrades an existing draft, plan, or artifact using prioritize."
+      },
+      "purpose": {
+        "ro": "Ideal pentru a rafina prompturi, texte, structuri și procese într-o a doua trecere (decizie).",
+        "sr-Latn": "Idealno za doterivanje promptova, tekstova, struktura i procesa u drugom prolazu («Odlučivanje»).",
+        "sr-Cyrl": "Идеално за дотеривање промптова, текстова, структура и процеса у другом пролазу («Одлучивање»).",
+        "en": "Ideal for refining drafts, structures, and workflows on second-pass iterations (prioritization)."
+      },
+      "example": "/prioritize rank these 12 backlog features by impact-to-effort ratio and explain the top 3",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/taskprioritization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-OPT-008",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.5",
+      "category": {
+        "ro": "Optimizare universală",
+        "sr-Latn": "Univerzalna optimizacija",
+        "sr-Cyrl": "Универзална оптимизација",
+        "en": "Universal Optimization"
+      },
+      "subcategory": {
+        "ro": "Uniformitate",
+        "sr-Latn": "Ujednačavanje",
+        "sr-Cyrl": "Уједначавање",
+        "en": "Standardization"
+      },
+      "specialization": {
+        "ro": "Standardizare",
+        "sr-Latn": "Standardizacija",
+        "sr-Cyrl": "Стандардизација",
+        "en": "Standardize"
+      },
+      "command": "/standardize",
+      "name": {
+        "ro": "Standardizare",
+        "sr-Latn": "Standardizacija",
+        "sr-Cyrl": "Стандардизација",
+        "en": "Standardize"
+      },
+      "description": {
+        "ro": "Îmbunătățește iterativ un rezultat existent prin operațiunea de standardizare.",
+        "sr-Latn": "Iterativno unapređuje postojeći rezultat pomoću operacije «Standardizacija».",
+        "sr-Cyrl": "Итеративно унапређује постојећи резултат помоћу операције «Стандардизација».",
+        "en": "Iteratively upgrades an existing draft, plan, or artifact using standardize."
+      },
+      "purpose": {
+        "ro": "Ideal pentru a rafina prompturi, texte, structuri și procese într-o a doua trecere (uniformitate).",
+        "sr-Latn": "Idealno za doterivanje promptova, tekstova, struktura i procesa u drugom prolazu («Ujednačavanje»).",
+        "sr-Cyrl": "Идеално за дотеривање промптова, текстова, структура и процеса у другом пролазу («Уједначавање»).",
+        "en": "Ideal for refining drafts, structures, and workflows on second-pass iterations (standardization)."
+      },
+      "example": "/standardize enforce lowercase /command format, unique IDs, and 15 mandatory fields on every record",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/consistencycheck"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-RST-001",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.6",
+      "category": {
+        "ro": "Restricții și cerințe stricte",
+        "sr-Latn": "Ograničenja i strogi zahtevi",
+        "sr-Cyrl": "Ограничења и строги захтеви",
+        "en": "Constraints & Guardrails"
+      },
+      "subcategory": {
+        "ro": "Rigoare",
+        "sr-Latn": "Preciznost",
+        "sr-Cyrl": "Прецизност",
+        "en": "Rigor"
+      },
+      "specialization": {
+        "ro": "Fără presupuneri",
+        "sr-Latn": "Bez pretpostavki",
+        "sr-Cyrl": "Без претпоставки",
+        "en": "No Assumptions"
+      },
+      "command": "/noassumptions",
+      "name": {
+        "ro": "Fără presupuneri",
+        "sr-Latn": "Bez pretpostavki",
+        "sr-Cyrl": "Без претпоставки",
+        "en": "No Assumptions"
+      },
+      "description": {
+        "ro": "Adaugă o regulă strictă de control în prompt: fără presupuneri, reducând erorile și presupunerile nedorite.",
+        "sr-Latn": "Dodaje strogo pravilo kontrole u prompt: «Bez pretpostavki», smanjujući greške i neželjene pretpostavke.",
+        "sr-Cyrl": "Додаје строго правило контроле у промпт: «Без претпоставки», смањујући грешке и нежељене претпоставке.",
+        "en": "Adds a strict prompt guardrail - no assumptions - preventing unwanted assumptions, fabrication, or drift."
+      },
+      "purpose": {
+        "ro": "Crește masiv fiabilitatea răspunsurilor AI în cercetare, cod și documentație critică (rigoare).",
+        "sr-Latn": "Značajno povećava pouzdanost AI odgovora u istraživanju, kodu i kritičnoj dokumentaciji («Preciznost»).",
+        "sr-Cyrl": "Значајно повећава поузданост AI одговора у истраживању, коду и критичној документацији («Прецизност»).",
+        "en": "Dramatically increases AI reliability in research, engineering, and critical documentation (rigor)."
+      },
+      "example": "/noassumptions state clearly what information is missing instead of guessing unknown requirements",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/askforclarification"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-RST-002",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.6",
+      "category": {
+        "ro": "Restricții și cerințe stricte",
+        "sr-Latn": "Ograničenja i strogi zahtevi",
+        "sr-Cyrl": "Ограничења и строги захтеви",
+        "en": "Constraints & Guardrails"
+      },
+      "subcategory": {
+        "ro": "Acuratețe",
+        "sr-Latn": "Tačnost",
+        "sr-Cyrl": "Тачност",
+        "en": "Accuracy"
+      },
+      "specialization": {
+        "ro": "Fără fapte inventate",
+        "sr-Latn": "Bez izmišljenih činjenica",
+        "sr-Cyrl": "Без измишљених чињеница",
+        "en": "No Invented Facts"
+      },
+      "command": "/noinventedfacts",
+      "name": {
+        "ro": "Fără fapte inventate",
+        "sr-Latn": "Bez izmišljenih činjenica",
+        "sr-Cyrl": "Без измишљених чињеница",
+        "en": "No Invented Facts"
+      },
+      "description": {
+        "ro": "Adaugă o regulă strictă de control în prompt: fără fapte inventate, reducând erorile și presupunerile nedorite.",
+        "sr-Latn": "Dodaje strogo pravilo kontrole u prompt: «Bez izmišljenih činjenica», smanjujući greške i neželjene pretpostavke.",
+        "sr-Cyrl": "Додаје строго правило контроле у промпт: «Без измишљених чињеница», смањујући грешке и нежељене претпоставке.",
+        "en": "Adds a strict prompt guardrail - no invented facts - preventing unwanted assumptions, fabrication, or drift."
+      },
+      "purpose": {
+        "ro": "Crește masiv fiabilitatea răspunsurilor AI în cercetare, cod și documentație critică (acuratețe).",
+        "sr-Latn": "Značajno povećava pouzdanost AI odgovora u istraživanju, kodu i kritičnoj dokumentaciji («Tačnost»).",
+        "sr-Cyrl": "Значајно повећава поузданост AI одговора у истраживању, коду и критичној документацији («Тачност»).",
+        "en": "Dramatically increases AI reliability in research, engineering, and critical documentation (accuracy)."
+      },
+      "example": "/noinventedfacts rely strictly on verified facts and mark anything uncertain as unverified",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/hallucinationcheck",
+        "/factcheck"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-RST-003",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.6",
+      "category": {
+        "ro": "Restricții și cerințe stricte",
+        "sr-Latn": "Ograničenja i strogi zahtevi",
+        "sr-Cyrl": "Ограничења и строги захтеви",
+        "en": "Constraints & Guardrails"
+      },
+      "subcategory": {
+        "ro": "Claritate",
+        "sr-Latn": "Jasnoća",
+        "sr-Cyrl": "Јасноћа",
+        "en": "Clarity"
+      },
+      "specialization": {
+        "ro": "Include exemple concrete",
+        "sr-Latn": "Uključi konkretne primere",
+        "sr-Cyrl": "Укључи конкретне примере",
+        "en": "Use Examples"
+      },
+      "command": "/useexamples",
+      "name": {
+        "ro": "Include exemple concrete",
+        "sr-Latn": "Uključi konkretne primere",
+        "sr-Cyrl": "Укључи конкретне примере",
+        "en": "Use Examples"
+      },
+      "description": {
+        "ro": "Adaugă o regulă strictă de control în prompt: include exemple concrete, reducând erorile și presupunerile nedorite.",
+        "sr-Latn": "Dodaje strogo pravilo kontrole u prompt: «Uključi konkretne primere», smanjujući greške i neželjene pretpostavke.",
+        "sr-Cyrl": "Додаје строго правило контроле у промпт: «Укључи конкретне примере», смањујући грешке и нежељене претпоставке.",
+        "en": "Adds a strict prompt guardrail - use examples - preventing unwanted assumptions, fabrication, or drift."
+      },
+      "purpose": {
+        "ro": "Crește masiv fiabilitatea răspunsurilor AI în cercetare, cod și documentație critică (claritate).",
+        "sr-Latn": "Značajno povećava pouzdanost AI odgovora u istraživanju, kodu i kritičnoj dokumentaciji («Jasnoća»).",
+        "sr-Cyrl": "Значајно повећава поузданост AI одговора у истраживању, коду и критичној документацији («Јасноћа»).",
+        "en": "Dramatically increases AI reliability in research, engineering, and critical documentation (clarity)."
+      },
+      "example": "/useexamples illustrate every abstract concept with at least one practical real-world example",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/explain"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-RST-004",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.6",
+      "category": {
+        "ro": "Restricții și cerințe stricte",
+        "sr-Latn": "Ograničenja i strogi zahtevi",
+        "sr-Cyrl": "Ограничења и строги захтеви",
+        "en": "Constraints & Guardrails"
+      },
+      "subcategory": {
+        "ro": "Acuratețe",
+        "sr-Latn": "Tačnost",
+        "sr-Cyrl": "Тачност",
+        "en": "Accuracy"
+      },
+      "specialization": {
+        "ro": "Citează sursele",
+        "sr-Latn": "Citiraj izvore",
+        "sr-Cyrl": "Цитирај изворе",
+        "en": "Cite Sources"
+      },
+      "command": "/citesources",
+      "name": {
+        "ro": "Citează sursele",
+        "sr-Latn": "Citiraj izvore",
+        "sr-Cyrl": "Цитирај изворе",
+        "en": "Cite Sources"
+      },
+      "description": {
+        "ro": "Adaugă o regulă strictă de control în prompt: citează sursele, reducând erorile și presupunerile nedorite.",
+        "sr-Latn": "Dodaje strogo pravilo kontrole u prompt: «Citiraj izvore», smanjujući greške i neželjene pretpostavke.",
+        "sr-Cyrl": "Додаје строго правило контроле у промпт: «Цитирај изворе», смањујући грешке и нежељене претпоставке.",
+        "en": "Adds a strict prompt guardrail - cite sources - preventing unwanted assumptions, fabrication, or drift."
+      },
+      "purpose": {
+        "ro": "Crește masiv fiabilitatea răspunsurilor AI în cercetare, cod și documentație critică (acuratețe).",
+        "sr-Latn": "Značajno povećava pouzdanost AI odgovora u istraživanju, kodu i kritičnoj dokumentaciji («Tačnost»).",
+        "sr-Cyrl": "Значајно повећава поузданост AI одговора у истраживању, коду и критичној документацији («Тачност»).",
+        "en": "Dramatically increases AI reliability in research, engineering, and critical documentation (accuracy)."
+      },
+      "example": "/citesources attach primary documentation URLs or explicit references to every factual claim",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "cite sources",
+        "/sourceverification"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-RST-005",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.6",
+      "category": {
+        "ro": "Restricții și cerințe stricte",
+        "sr-Latn": "Ograničenja i strogi zahtevi",
+        "sr-Cyrl": "Ограничења и строги захтеви",
+        "en": "Constraints & Guardrails"
+      },
+      "subcategory": {
+        "ro": "Structură",
+        "sr-Latn": "Struktura",
+        "sr-Cyrl": "Структура",
+        "en": "Structure"
+      },
+      "specialization": {
+        "ro": "Păstrează formatul original",
+        "sr-Latn": "Sačuvaj originalni format",
+        "sr-Cyrl": "Сачувај оригинални формат",
+        "en": "Preserve Format"
+      },
+      "command": "/preserveformat",
+      "name": {
+        "ro": "Păstrează formatul original",
+        "sr-Latn": "Sačuvaj originalni format",
+        "sr-Cyrl": "Сачувај оригинални формат",
+        "en": "Preserve Format"
+      },
+      "description": {
+        "ro": "Adaugă o regulă strictă de control în prompt: păstrează formatul original, reducând erorile și presupunerile nedorite.",
+        "sr-Latn": "Dodaje strogo pravilo kontrole u prompt: «Sačuvaj originalni format», smanjujući greške i neželjene pretpostavke.",
+        "sr-Cyrl": "Додаје строго правило контроле у промпт: «Сачувај оригинални формат», смањујући грешке и нежељене претпоставке.",
+        "en": "Adds a strict prompt guardrail - preserve format - preventing unwanted assumptions, fabrication, or drift."
+      },
+      "purpose": {
+        "ro": "Crește masiv fiabilitatea răspunsurilor AI în cercetare, cod și documentație critică (structură).",
+        "sr-Latn": "Značajno povećava pouzdanost AI odgovora u istraživanju, kodu i kritičnoj dokumentaciji («Struktura»).",
+        "sr-Cyrl": "Значајно повећава поузданост AI одговора у истраживању, коду и критичној документацији («Структура»).",
+        "en": "Dramatically increases AI reliability in research, engineering, and critical documentation (structure)."
+      },
+      "example": "/preserveformat translate text while preserving every Markdown heading, table, and /command token",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/documentformatting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-RST-006",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.6",
+      "category": {
+        "ro": "Restricții și cerințe stricte",
+        "sr-Latn": "Ograničenja i strogi zahtevi",
+        "sr-Cyrl": "Ограничења и строги захтеви",
+        "en": "Constraints & Guardrails"
+      },
+      "subcategory": {
+        "ro": "Calitate date",
+        "sr-Latn": "Kvalitet podataka",
+        "sr-Cyrl": "Квалитет података",
+        "en": "Data Quality"
+      },
+      "specialization": {
+        "ro": "Evită duplicatele",
+        "sr-Latn": "Izbegavaj duplikate",
+        "sr-Cyrl": "Избегавај дупликате",
+        "en": "Avoid Duplicates"
+      },
+      "command": "/avoidduplicates",
+      "name": {
+        "ro": "Evită duplicatele",
+        "sr-Latn": "Izbegavaj duplikate",
+        "sr-Cyrl": "Избегавај дупликате",
+        "en": "Avoid Duplicates"
+      },
+      "description": {
+        "ro": "Adaugă o regulă strictă de control în prompt: evită duplicatele, reducând erorile și presupunerile nedorite.",
+        "sr-Latn": "Dodaje strogo pravilo kontrole u prompt: «Izbegavaj duplikate», smanjujući greške i neželjene pretpostavke.",
+        "sr-Cyrl": "Додаје строго правило контроле у промпт: «Избегавај дупликате», смањујући грешке и нежељене претпоставке.",
+        "en": "Adds a strict prompt guardrail - avoid duplicates - preventing unwanted assumptions, fabrication, or drift."
+      },
+      "purpose": {
+        "ro": "Crește masiv fiabilitatea răspunsurilor AI în cercetare, cod și documentație critică (calitate date).",
+        "sr-Latn": "Značajno povećava pouzdanost AI odgovora u istraživanju, kodu i kritičnoj dokumentaciji («Kvalitet podataka»).",
+        "sr-Cyrl": "Значајно повећава поузданост AI одговора у истраживању, коду и критичној документацији («Квалитет података»).",
+        "en": "Dramatically increases AI reliability in research, engineering, and critical documentation (data quality)."
+      },
+      "example": "/avoidduplicates ensure every generated command and ID is 100% unique; merge overlaps into synonyms",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/findduplicates"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-RST-007",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.6",
+      "category": {
+        "ro": "Restricții și cerințe stricte",
+        "sr-Latn": "Ograničenja i strogi zahtevi",
+        "sr-Cyrl": "Ограничења и строги захтеви",
+        "en": "Constraints & Guardrails"
+      },
+      "subcategory": {
+        "ro": "Rigoare",
+        "sr-Latn": "Preciznost",
+        "sr-Cyrl": "Прецизност",
+        "en": "Rigor"
+      },
+      "specialization": {
+        "ro": "Respectă strict instrucțiunile",
+        "sr-Latn": "Strogo prati instrukcije",
+        "sr-Cyrl": "Строго прати инструкције",
+        "en": "Follow Instructions Strictly"
+      },
+      "command": "/followinstructions",
+      "name": {
+        "ro": "Respectă strict instrucțiunile",
+        "sr-Latn": "Strogo prati instrukcije",
+        "sr-Cyrl": "Строго прати инструкције",
+        "en": "Follow Instructions Strictly"
+      },
+      "description": {
+        "ro": "Adaugă o regulă strictă de control în prompt: respectă strict instrucțiunile, reducând erorile și presupunerile nedorite.",
+        "sr-Latn": "Dodaje strogo pravilo kontrole u prompt: «Strogo prati instrukcije», smanjujući greške i neželjene pretpostavke.",
+        "sr-Cyrl": "Додаје строго правило контроле у промпт: «Строго прати инструкције», смањујући грешке и нежељене претпоставке.",
+        "en": "Adds a strict prompt guardrail - follow instructions strictly - preventing unwanted assumptions, fabrication, or drift."
+      },
+      "purpose": {
+        "ro": "Crește masiv fiabilitatea răspunsurilor AI în cercetare, cod și documentație critică (rigoare).",
+        "sr-Latn": "Značajno povećava pouzdanost AI odgovora u istraživanju, kodu i kritičnoj dokumentaciji («Preciznost»).",
+        "sr-Cyrl": "Значајно повећава поузданост AI одговора у истраживању, коду и критичној документацији («Прецизност»).",
+        "en": "Dramatically increases AI reliability in research, engineering, and critical documentation (rigor)."
+      },
+      "example": "/followinstructions adhere strictly to the exact schema, field count, and constraints specified above",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/noassumptions"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "CTL-RST-008",
+      "domain_id": "28",
+      "domain_code": "CTL",
+      "domain": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "domain_group": "control",
+      "category_id": "28.6",
+      "category": {
+        "ro": "Restricții și cerințe stricte",
+        "sr-Latn": "Ograničenja i strogi zahtevi",
+        "sr-Cyrl": "Ограничења и строги захтеви",
+        "en": "Constraints & Guardrails"
+      },
+      "subcategory": {
+        "ro": "Interacțiune",
+        "sr-Latn": "Interakcija",
+        "sr-Cyrl": "Интеракција",
+        "en": "Interaction"
+      },
+      "specialization": {
+        "ro": "Cere clarificări înainte",
+        "sr-Latn": "Traži pojašnjenje unapred",
+        "sr-Cyrl": "Тражи појашњење унапред",
+        "en": "Ask for Clarification"
+      },
+      "command": "/askforclarification",
+      "name": {
+        "ro": "Cere clarificări înainte",
+        "sr-Latn": "Traži pojašnjenje unapred",
+        "sr-Cyrl": "Тражи појашњење унапред",
+        "en": "Ask for Clarification"
+      },
+      "description": {
+        "ro": "Adaugă o regulă strictă de control în prompt: cere clarificări înainte, reducând erorile și presupunerile nedorite.",
+        "sr-Latn": "Dodaje strogo pravilo kontrole u prompt: «Traži pojašnjenje unapred», smanjujući greške i neželjene pretpostavke.",
+        "sr-Cyrl": "Додаје строго правило контроле у промпт: «Тражи појашњење унапред», смањујући грешке и нежељене претпоставке.",
+        "en": "Adds a strict prompt guardrail - ask for clarification - preventing unwanted assumptions, fabrication, or drift."
+      },
+      "purpose": {
+        "ro": "Crește masiv fiabilitatea răspunsurilor AI în cercetare, cod și documentație critică (interacțiune).",
+        "sr-Latn": "Značajno povećava pouzdanost AI odgovora u istraživanju, kodu i kritičnoj dokumentaciji («Interakcija»).",
+        "sr-Cyrl": "Значајно повећава поузданост AI одговора у истраживању, коду и критичној документацији («Интеракција»).",
+        "en": "Dramatically increases AI reliability in research, engineering, and critical documentation (interaction)."
+      },
+      "example": "/askforclarification ask up to 3 focused clarifying questions before generating the final blueprint",
+      "parameters": [],
+      "compatibility_class": "CUSTOM ALIAS",
+      "compatibility_note": {
+        "ro": "Alias personalizat definit în UNIVERSAL AI COMMANDS. În utilizare reală se traduce în constrângeri explicite de prompt.",
+        "sr-Latn": "Prilagođeni alijas definisan u UNIVERSAL AI COMMANDS. U praksi se prevodi u eksplicitna ograničenja prompta.",
+        "sr-Cyrl": "Прилагођени алијас дефинисан у UNIVERSAL AI COMMANDS. У пракси се преводи у експлицитна ограничења промпта.",
+        "en": "Custom alias defined by UNIVERSAL AI COMMANDS. Translates into explicit prompt constraints during real usage."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/noassumptions"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

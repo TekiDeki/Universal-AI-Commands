@@ -1,0 +1,820 @@
+{
+  "category_id": "01.8",
+  "count": 10,
+  "commands": [
+    {
+      "id": "IMG-CMP-001",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.8",
+      "category": {
+        "ro": "Compoziție și perspectivă",
+        "sr-Latn": "Kompozicija i perspektiva",
+        "sr-Cyrl": "Композиција и перспектива",
+        "en": "Composition & Perspective"
+      },
+      "subcategory": {
+        "ro": "Echilibru vizual",
+        "sr-Latn": "Vizuelna ravnoteža",
+        "sr-Cyrl": "Визуелна равнотежа",
+        "en": "Visual Balance"
+      },
+      "specialization": {
+        "ro": "Compoziție simetrică",
+        "sr-Latn": "Simetrična kompozicija",
+        "sr-Cyrl": "Симетрична композиција",
+        "en": "Symmetrical Composition"
+      },
+      "command": "/symmetrical",
+      "name": {
+        "ro": "Compoziție simetrică",
+        "sr-Latn": "Simetrična kompozicija",
+        "sr-Cyrl": "Симетрична композиција",
+        "en": "Symmetrical Composition"
+      },
+      "description": {
+        "ro": "Controlează încadrarea camerei, geometria spațială și punctul de observație folosind tehnica de compoziție simetrică.",
+        "sr-Latn": "Kontroliše kadriranje kamere, prostornu geometriju i ugao posmatranja primenom tehnike «Simetrična kompozicija».",
+        "sr-Cyrl": "Контролише кадрирање камере, просторну геометрију и угао посматрања применом технике «Симетрична композиција».",
+        "en": "Controls camera framing, spatial geometry, and viewer vantage point using symmetrical composition composition."
+      },
+      "purpose": {
+        "ro": "Esențial pentru a ghida privirea privitorului și a obține impact vizual controlat în echilibru vizual.",
+        "sr-Latn": "Ključno za usmeravanje pogleda posmatrača i postizanje kontrolisanog vizuelnog utiska u oblasti «Vizuelna ravnoteža».",
+        "sr-Cyrl": "Кључно за усмеравање погледа посматрача и постизање контролисаног визуелног утиска у области «Визуелна равнотежа».",
+        "en": "Essential for directing viewer focus and achieving intentional visual storytelling in visual balance."
+      },
+      "example": "/symmetrical grand cathedral nave looking down central aisle, mirror-like architectural balance",
+      "parameters": [
+        "/16:9",
+        "/centeredcomposition"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/ruleofthirds"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-CMP-002",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.8",
+      "category": {
+        "ro": "Compoziție și perspectivă",
+        "sr-Latn": "Kompozicija i perspektiva",
+        "sr-Cyrl": "Композиција и перспектива",
+        "en": "Composition & Perspective"
+      },
+      "subcategory": {
+        "ro": "Echilibru vizual",
+        "sr-Latn": "Vizuelna ravnoteža",
+        "sr-Cyrl": "Визуелна равнотежа",
+        "en": "Visual Balance"
+      },
+      "specialization": {
+        "ro": "Regula treimilor",
+        "sr-Latn": "Pravilo trećina",
+        "sr-Cyrl": "Правило трећина",
+        "en": "Rule of Thirds"
+      },
+      "command": "/ruleofthirds",
+      "name": {
+        "ro": "Regula treimilor",
+        "sr-Latn": "Pravilo trećina",
+        "sr-Cyrl": "Правило трећина",
+        "en": "Rule of Thirds"
+      },
+      "description": {
+        "ro": "Controlează încadrarea camerei, geometria spațială și punctul de observație folosind tehnica de regula treimilor.",
+        "sr-Latn": "Kontroliše kadriranje kamere, prostornu geometriju i ugao posmatranja primenom tehnike «Pravilo trećina».",
+        "sr-Cyrl": "Контролише кадрирање камере, просторну геометрију и угао посматрања применом технике «Правило трећина».",
+        "en": "Controls camera framing, spatial geometry, and viewer vantage point using rule of thirds composition."
+      },
+      "purpose": {
+        "ro": "Esențial pentru a ghida privirea privitorului și a obține impact vizual controlat în echilibru vizual.",
+        "sr-Latn": "Ključno za usmeravanje pogleda posmatrača i postizanje kontrolisanog vizuelnog utiska u oblasti «Vizuelna ravnoteža».",
+        "sr-Cyrl": "Кључно за усмеравање погледа посматрача и постизање контролисаног визуелног утиска у области «Визуелна равнотежа».",
+        "en": "Essential for directing viewer focus and achieving intentional visual storytelling in visual balance."
+      },
+      "example": "/ruleofthirds lone sailboat positioned at lower-right intersection against wide horizon sky",
+      "parameters": [
+        "/16:9",
+        "/goldenhour"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/symmetrical"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-CMP-003",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.8",
+      "category": {
+        "ro": "Compoziție și perspectivă",
+        "sr-Latn": "Kompozicija i perspektiva",
+        "sr-Cyrl": "Композиција и перспектива",
+        "en": "Composition & Perspective"
+      },
+      "subcategory": {
+        "ro": "Geometrie spațială",
+        "sr-Latn": "Prostorna geometrija",
+        "sr-Cyrl": "Просторна геометрија",
+        "en": "Spatial Geometry"
+      },
+      "specialization": {
+        "ro": "Perspectivă liniară",
+        "sr-Latn": "Linearna perspektiva",
+        "sr-Cyrl": "Линеарна перспектива",
+        "en": "Linear Perspective"
+      },
+      "command": "/perspective",
+      "name": {
+        "ro": "Perspectivă liniară",
+        "sr-Latn": "Linearna perspektiva",
+        "sr-Cyrl": "Линеарна перспектива",
+        "en": "Linear Perspective"
+      },
+      "description": {
+        "ro": "Controlează încadrarea camerei, geometria spațială și punctul de observație folosind tehnica de perspectivă liniară.",
+        "sr-Latn": "Kontroliše kadriranje kamere, prostornu geometriju i ugao posmatranja primenom tehnike «Linearna perspektiva».",
+        "sr-Cyrl": "Контролише кадрирање камере, просторну геометрију и угао посматрања применом технике «Линеарна перспектива».",
+        "en": "Controls camera framing, spatial geometry, and viewer vantage point using linear perspective composition."
+      },
+      "purpose": {
+        "ro": "Esențial pentru a ghida privirea privitorului și a obține impact vizual controlat în geometrie spațială.",
+        "sr-Latn": "Ključno za usmeravanje pogleda posmatrača i postizanje kontrolisanog vizuelnog utiska u oblasti «Prostorna geometrija».",
+        "sr-Cyrl": "Кључно за усмеравање погледа посматрача и постизање контролисаног визуелног утиска у области «Просторна геометрија».",
+        "en": "Essential for directing viewer focus and achieving intentional visual storytelling in spatial geometry."
+      },
+      "example": "/perspective dramatic one-point perspective down sunlit European arcade with vanishing arches",
+      "parameters": [
+        "/16:9",
+        "/wideangle"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/wideangle"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-CMP-004",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.8",
+      "category": {
+        "ro": "Compoziție și perspectivă",
+        "sr-Latn": "Kompozicija i perspektiva",
+        "sr-Cyrl": "Композиција и перспектива",
+        "en": "Composition & Perspective"
+      },
+      "subcategory": {
+        "ro": "Unghiuri de cameră",
+        "sr-Latn": "Uglovi kamere",
+        "sr-Cyrl": "Углови камере",
+        "en": "Camera Angles"
+      },
+      "specialization": {
+        "ro": "Vedere de sus (Bird's Eye)",
+        "sr-Latn": "Ptičja perspektiva (Bird's Eye)",
+        "sr-Cyrl": "Птичја перспектива (Bird's Eye)",
+        "en": "Bird's-Eye View"
+      },
+      "command": "/birdseyeview",
+      "name": {
+        "ro": "Vedere de sus (Bird's Eye)",
+        "sr-Latn": "Ptičja perspektiva (Bird's Eye)",
+        "sr-Cyrl": "Птичја перспектива (Bird's Eye)",
+        "en": "Bird's-Eye View"
+      },
+      "description": {
+        "ro": "Controlează încadrarea camerei, geometria spațială și punctul de observație folosind tehnica de vedere de sus (Bird's Eye).",
+        "sr-Latn": "Kontroliše kadriranje kamere, prostornu geometriju i ugao posmatranja primenom tehnike «Ptičja perspektiva (Bird's Eye)».",
+        "sr-Cyrl": "Контролише кадрирање камере, просторну геометрију и угао посматрања применом технике «Птичја перспектива (Bird's Eye)».",
+        "en": "Controls camera framing, spatial geometry, and viewer vantage point using Bird's-Eye view composition."
+      },
+      "purpose": {
+        "ro": "Esențial pentru a ghida privirea privitorului și a obține impact vizual controlat în unghiuri de cameră.",
+        "sr-Latn": "Ključno za usmeravanje pogleda posmatrača i postizanje kontrolisanog vizuelnog utiska u oblasti «Uglovi kamere».",
+        "sr-Cyrl": "Кључно за усмеравање погледа посматрача и постизање контролисаног визуелног утиска у области «Углови камере».",
+        "en": "Essential for directing viewer focus and achieving intentional visual storytelling in camera angles."
+      },
+      "example": "/birdseyeview straight-down view of bustling geometric urban plaza with colorful umbrellas",
+      "parameters": [
+        "/1:1",
+        "/sharpfocus"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/birds-eye-view",
+        "/aerialphotography"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-CMP-005",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.8",
+      "category": {
+        "ro": "Compoziție și perspectivă",
+        "sr-Latn": "Kompozicija i perspektiva",
+        "sr-Cyrl": "Композиција и перспектива",
+        "en": "Composition & Perspective"
+      },
+      "subcategory": {
+        "ro": "Unghiuri de cameră",
+        "sr-Latn": "Uglovi kamere",
+        "sr-Cyrl": "Углови камере",
+        "en": "Camera Angles"
+      },
+      "specialization": {
+        "ro": "Vedere de jos (Worm's Eye)",
+        "sr-Latn": "Žablja perspektiva (Worm's Eye)",
+        "sr-Cyrl": "Жабља перспектива (Worm's Eye)",
+        "en": "Worm's-Eye View"
+      },
+      "command": "/wormseyeview",
+      "name": {
+        "ro": "Vedere de jos (Worm's Eye)",
+        "sr-Latn": "Žablja perspektiva (Worm's Eye)",
+        "sr-Cyrl": "Жабља перспектива (Worm's Eye)",
+        "en": "Worm's-Eye View"
+      },
+      "description": {
+        "ro": "Controlează încadrarea camerei, geometria spațială și punctul de observație folosind tehnica de vedere de jos (Worm's Eye).",
+        "sr-Latn": "Kontroliše kadriranje kamere, prostornu geometriju i ugao posmatranja primenom tehnike «Žablja perspektiva (Worm's Eye)».",
+        "sr-Cyrl": "Контролише кадрирање камере, просторну геометрију и угао посматрања применом технике «Жабља перспектива (Worm's Eye)».",
+        "en": "Controls camera framing, spatial geometry, and viewer vantage point using Worm's-Eye view composition."
+      },
+      "purpose": {
+        "ro": "Esențial pentru a ghida privirea privitorului și a obține impact vizual controlat în unghiuri de cameră.",
+        "sr-Latn": "Ključno za usmeravanje pogleda posmatrača i postizanje kontrolisanog vizuelnog utiska u oblasti «Uglovi kamere».",
+        "sr-Cyrl": "Кључно за усмеравање погледа посматрача и постизање контролисаног визуелног утиска у области «Углови камере».",
+        "en": "Essential for directing viewer focus and achieving intentional visual storytelling in camera angles."
+      },
+      "example": "/wormseyeview dramatic upward gaze through towering redwood forest canopy toward sunlit sky",
+      "parameters": [
+        "/9:16",
+        "/wideangle"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/worms-eye-view"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-CMP-006",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.8",
+      "category": {
+        "ro": "Compoziție și perspectivă",
+        "sr-Latn": "Kompozicija i perspektiva",
+        "sr-Cyrl": "Композиција и перспектива",
+        "en": "Composition & Perspective"
+      },
+      "subcategory": {
+        "ro": "Distanță focală",
+        "sr-Latn": "Žižna daljina",
+        "sr-Cyrl": "Жижна даљина",
+        "en": "Focal Length"
+      },
+      "specialization": {
+        "ro": "Unghi larg (Wide Angle)",
+        "sr-Latn": "Širokougaoni kadar (Wide Angle)",
+        "sr-Cyrl": "Широкоугаони кадар (Wide Angle)",
+        "en": "Wide Angle"
+      },
+      "command": "/wideangle",
+      "name": {
+        "ro": "Unghi larg (Wide Angle)",
+        "sr-Latn": "Širokougaoni kadar (Wide Angle)",
+        "sr-Cyrl": "Широкоугаони кадар (Wide Angle)",
+        "en": "Wide Angle"
+      },
+      "description": {
+        "ro": "Controlează încadrarea camerei, geometria spațială și punctul de observație folosind tehnica de unghi larg (Wide Angle).",
+        "sr-Latn": "Kontroliše kadriranje kamere, prostornu geometriju i ugao posmatranja primenom tehnike «Širokougaoni kadar (Wide Angle)».",
+        "sr-Cyrl": "Контролише кадрирање камере, просторну геометрију и угао посматрања применом технике «Широкоугаони кадар (Wide Angle)».",
+        "en": "Controls camera framing, spatial geometry, and viewer vantage point using wide angle composition."
+      },
+      "purpose": {
+        "ro": "Esențial pentru a ghida privirea privitorului și a obține impact vizual controlat în distanță focală.",
+        "sr-Latn": "Ključno za usmeravanje pogleda posmatrača i postizanje kontrolisanog vizuelnog utiska u oblasti «Žižna daljina».",
+        "sr-Cyrl": "Кључно за усмеравање погледа посматрача и постизање контролисаног визуелног утиска у области «Жижна даљина».",
+        "en": "Essential for directing viewer focus and achieving intentional visual storytelling in focal length."
+      },
+      "example": "/wideangle 16mm expansive vista of Icelandic volcanic canyon with dramatic foreground rocks",
+      "parameters": [
+        "/16:9",
+        "/sharpfocus"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/perspective"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-CMP-007",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.8",
+      "category": {
+        "ro": "Compoziție și perspectivă",
+        "sr-Latn": "Kompozicija i perspektiva",
+        "sr-Cyrl": "Композиција и перспектива",
+        "en": "Composition & Perspective"
+      },
+      "subcategory": {
+        "ro": "Încadrare subiect",
+        "sr-Latn": "Kadriranje subjekta",
+        "sr-Cyrl": "Кадрирање субјекта",
+        "en": "Subject Framing"
+      },
+      "specialization": {
+        "ro": "Prim-plan (Close-Up)",
+        "sr-Latn": "Krupni plan (Close-Up)",
+        "sr-Cyrl": "Крупни план (Close-Up)",
+        "en": "Close-Up"
+      },
+      "command": "/closeup",
+      "name": {
+        "ro": "Prim-plan (Close-Up)",
+        "sr-Latn": "Krupni plan (Close-Up)",
+        "sr-Cyrl": "Крупни план (Close-Up)",
+        "en": "Close-Up"
+      },
+      "description": {
+        "ro": "Controlează încadrarea camerei, geometria spațială și punctul de observație folosind tehnica de prim-plan (Close-Up).",
+        "sr-Latn": "Kontroliše kadriranje kamere, prostornu geometriju i ugao posmatranja primenom tehnike «Krupni plan (Close-Up)».",
+        "sr-Cyrl": "Контролише кадрирање камере, просторну геометрију и угао посматрања применом технике «Крупни план (Close-Up)».",
+        "en": "Controls camera framing, spatial geometry, and viewer vantage point using Close-Up composition."
+      },
+      "purpose": {
+        "ro": "Esențial pentru a ghida privirea privitorului și a obține impact vizual controlat în încadrare subiect.",
+        "sr-Latn": "Ključno za usmeravanje pogleda posmatrača i postizanje kontrolisanog vizuelnog utiska u oblasti «Kadriranje subjekta».",
+        "sr-Cyrl": "Кључно за усмеравање погледа посматрача и постизање контролисаног визуелног утиска у области «Кадрирање субјекта».",
+        "en": "Essential for directing viewer focus and achieving intentional visual storytelling in subject framing."
+      },
+      "example": "/closeup violinist's hands bowing aged spruce violin in warm concert hall spotlight",
+      "parameters": [
+        "/4:5",
+        "/bokeh"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/macrocloseup",
+        "/extremecloseup"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-CMP-008",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.8",
+      "category": {
+        "ro": "Compoziție și perspectivă",
+        "sr-Latn": "Kompozicija i perspektiva",
+        "sr-Cyrl": "Композиција и перспектива",
+        "en": "Composition & Perspective"
+      },
+      "subcategory": {
+        "ro": "Încadrare subiect",
+        "sr-Latn": "Kadriranje subjekta",
+        "sr-Cyrl": "Кадрирање субјекта",
+        "en": "Subject Framing"
+      },
+      "specialization": {
+        "ro": "Prim-plan extrem",
+        "sr-Latn": "Ekstremno krupni plan",
+        "sr-Cyrl": "Екстремно крупни план",
+        "en": "Extreme Close-Up"
+      },
+      "command": "/extremecloseup",
+      "name": {
+        "ro": "Prim-plan extrem",
+        "sr-Latn": "Ekstremno krupni plan",
+        "sr-Cyrl": "Екстремно крупни план",
+        "en": "Extreme Close-Up"
+      },
+      "description": {
+        "ro": "Controlează încadrarea camerei, geometria spațială și punctul de observație folosind tehnica de prim-plan extrem.",
+        "sr-Latn": "Kontroliše kadriranje kamere, prostornu geometriju i ugao posmatranja primenom tehnike «Ekstremno krupni plan».",
+        "sr-Cyrl": "Контролише кадрирање камере, просторну геометрију и угао посматрања применом технике «Екстремно крупни план».",
+        "en": "Controls camera framing, spatial geometry, and viewer vantage point using extreme Close-Up composition."
+      },
+      "purpose": {
+        "ro": "Esențial pentru a ghida privirea privitorului și a obține impact vizual controlat în încadrare subiect.",
+        "sr-Latn": "Ključno za usmeravanje pogleda posmatrača i postizanje kontrolisanog vizuelnog utiska u oblasti «Kadriranje subjekta».",
+        "sr-Cyrl": "Кључно за усмеравање погледа посматрача и постизање контролисаног визуелног утиска у области «Кадрирање субјекта».",
+        "en": "Essential for directing viewer focus and achieving intentional visual storytelling in subject framing."
+      },
+      "example": "/extremecloseup luminous human iris reflecting city lights at night, ultra-sharp eyelashes",
+      "parameters": [
+        "/16:9",
+        "/macro",
+        "/sharpfocus"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/closeup",
+        "/macro"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-CMP-009",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.8",
+      "category": {
+        "ro": "Compoziție și perspectivă",
+        "sr-Latn": "Kompozicija i perspektiva",
+        "sr-Cyrl": "Композиција и перспектива",
+        "en": "Composition & Perspective"
+      },
+      "subcategory": {
+        "ro": "Unghiuri de cameră",
+        "sr-Latn": "Uglovi kamere",
+        "sr-Cyrl": "Углови камере",
+        "en": "Camera Angles"
+      },
+      "specialization": {
+        "ro": "Unghi olandez (Dutch Angle)",
+        "sr-Latn": "Holandski ugao (Dutch Angle)",
+        "sr-Cyrl": "Холандски угао (Dutch Angle)",
+        "en": "Dutch Angle"
+      },
+      "command": "/dutchangle",
+      "name": {
+        "ro": "Unghi olandez (Dutch Angle)",
+        "sr-Latn": "Holandski ugao (Dutch Angle)",
+        "sr-Cyrl": "Холандски угао (Dutch Angle)",
+        "en": "Dutch Angle"
+      },
+      "description": {
+        "ro": "Controlează încadrarea camerei, geometria spațială și punctul de observație folosind tehnica de unghi olandez (Dutch Angle).",
+        "sr-Latn": "Kontroliše kadriranje kamere, prostornu geometriju i ugao posmatranja primenom tehnike «Holandski ugao (Dutch Angle)».",
+        "sr-Cyrl": "Контролише кадрирање камере, просторну геометрију и угао посматрања применом технике «Холандски угао (Dutch Angle)».",
+        "en": "Controls camera framing, spatial geometry, and viewer vantage point using Dutch angle composition."
+      },
+      "purpose": {
+        "ro": "Esențial pentru a ghida privirea privitorului și a obține impact vizual controlat în unghiuri de cameră.",
+        "sr-Latn": "Ključno za usmeravanje pogleda posmatrača i postizanje kontrolisanog vizuelnog utiska u oblasti «Uglovi kamere».",
+        "sr-Cyrl": "Кључно за усмеравање погледа посматрача и постизање контролисаног визуелног утиска у области «Углови камере».",
+        "en": "Essential for directing viewer focus and achieving intentional visual storytelling in camera angles."
+      },
+      "example": "/dutchangle tilted noir detective corridor scene creating suspense and dynamic tension",
+      "parameters": [
+        "/16:9",
+        "/dramaticlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/perspective"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-CMP-010",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.8",
+      "category": {
+        "ro": "Compoziție și perspectivă",
+        "sr-Latn": "Kompozicija i perspektiva",
+        "sr-Cyrl": "Композиција и перспектива",
+        "en": "Composition & Perspective"
+      },
+      "subcategory": {
+        "ro": "Geometrie spațială",
+        "sr-Latn": "Prostorna geometrija",
+        "sr-Cyrl": "Просторна геометрија",
+        "en": "Spatial Geometry"
+      },
+      "specialization": {
+        "ro": "Perspectivă izometrică",
+        "sr-Latn": "Izometrijska perspektiva",
+        "sr-Cyrl": "Изометријска перспектива",
+        "en": "Isometric Perspective"
+      },
+      "command": "/isometric",
+      "name": {
+        "ro": "Perspectivă izometrică",
+        "sr-Latn": "Izometrijska perspektiva",
+        "sr-Cyrl": "Изометријска перспектива",
+        "en": "Isometric Perspective"
+      },
+      "description": {
+        "ro": "Controlează încadrarea camerei, geometria spațială și punctul de observație folosind tehnica de perspectivă izometrică.",
+        "sr-Latn": "Kontroliše kadriranje kamere, prostornu geometriju i ugao posmatranja primenom tehnike «Izometrijska perspektiva».",
+        "sr-Cyrl": "Контролише кадрирање камере, просторну геометрију и угао посматрања применом технике «Изометријска перспектива».",
+        "en": "Controls camera framing, spatial geometry, and viewer vantage point using isometric perspective composition."
+      },
+      "purpose": {
+        "ro": "Esențial pentru a ghida privirea privitorului și a obține impact vizual controlat în geometrie spațială.",
+        "sr-Latn": "Ključno za usmeravanje pogleda posmatrača i postizanje kontrolisanog vizuelnog utiska u oblasti «Prostorna geometrija».",
+        "sr-Cyrl": "Кључно за усмеравање погледа посматрача и постизање контролисаног визуелног утиска у области «Просторна геометрија».",
+        "en": "Essential for directing viewer focus and achieving intentional visual storytelling in spatial geometry."
+      },
+      "example": "/isometric clean 30-degree orthographic view of cozy modular home office studio",
+      "parameters": [
+        "/1:1",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/isometricart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

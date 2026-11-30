@@ -1,0 +1,1675 @@
+{
+  "domain": {
+    "num": "27",
+    "code": "DOC",
+    "folder": "27-DOCUMENTS-PRESENTATIONS",
+    "group": "domain",
+    "name": {
+      "ro": "Prezentări și producție documente",
+      "sr-Latn": "Prezentacije i izrada dokumenata",
+      "sr-Cyrl": "Презентације и израда докумената",
+      "en": "AI Presentations & Document Production"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Notion"
+    ]
+  },
+  "count": 21,
+  "commands": [
+    {
+      "id": "DOC-PRS-001",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.1",
+      "category": {
+        "ro": "Prezentări",
+        "sr-Latn": "Prezentacije",
+        "sr-Cyrl": "Презентације",
+        "en": "Presentations"
+      },
+      "subcategory": {
+        "ro": "Slide deck",
+        "sr-Latn": "Slajdovi",
+        "sr-Cyrl": "Слајдови",
+        "en": "Slide Decks"
+      },
+      "specialization": {
+        "ro": "Prezentare generală",
+        "sr-Latn": "Opšta prezentacija",
+        "sr-Cyrl": "Општа презентација",
+        "en": "Presentation"
+      },
+      "command": "/presentation",
+      "name": {
+        "ro": "Prezentare generală",
+        "sr-Latn": "Opšta prezentacija",
+        "sr-Cyrl": "Општа презентација",
+        "en": "Presentation"
+      },
+      "description": {
+        "ro": "Structurează și redactează prezentări vizuale convingătoare prin prezentare generală, echilibrând mesajul pe slide și notele vorbitorului.",
+        "sr-Latn": "Strukturira i priprema ubedljive vizuelne prezentacije pomoću «Opšta prezentacija», usklađujući slajdove i beleške govornika.",
+        "sr-Cyrl": "Структурира и припрема убедљиве визуелне презентације помоћу «Општа презентација», усклађујући слајдове и белешке говорника.",
+        "en": "Structures and scripts persuasive visual decks via presentation, balancing clean slides with speaker notes."
+      },
+      "purpose": {
+        "ro": "Ideal pentru pitch-uri de investiții, conferințe, cursuri și ședințe executive (slide deck).",
+        "sr-Latn": "Idealno za investitorske prezentacije, konferencije, predavanja i sastanke uprave («Slajdovi»).",
+        "sr-Cyrl": "Идеално за инвеститорске презентације, конференције, предавања и састанке управе («Слајдови»).",
+        "en": "Ideal for investor pitches, keynotes, lectures, and executive briefings (slide decks)."
+      },
+      "example": "/presentation structure a crisp 12-slide deck with one clear takeaway headline per slide",
+      "parameters": [
+        "/numberedlist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/presentationcreation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-PRS-002",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.1",
+      "category": {
+        "ro": "Prezentări",
+        "sr-Latn": "Prezentacije",
+        "sr-Cyrl": "Презентације",
+        "en": "Presentations"
+      },
+      "subcategory": {
+        "ro": "Startup & Finanțare",
+        "sr-Latn": "Startap i finansiranje",
+        "sr-Cyrl": "Стартап и финансирање",
+        "en": "Startup & Funding"
+      },
+      "specialization": {
+        "ro": "Pitch Deck investitori",
+        "sr-Latn": "Investitorski Pitch Deck",
+        "sr-Cyrl": "Инвеститорски Pitch Deck",
+        "en": "Pitch Deck"
+      },
+      "command": "/pitchdeck",
+      "name": {
+        "ro": "Pitch Deck investitori",
+        "sr-Latn": "Investitorski Pitch Deck",
+        "sr-Cyrl": "Инвеститорски Pitch Deck",
+        "en": "Pitch Deck"
+      },
+      "description": {
+        "ro": "Structurează și redactează prezentări vizuale convingătoare prin pitch deck investitori, echilibrând mesajul pe slide și notele vorbitorului.",
+        "sr-Latn": "Strukturira i priprema ubedljive vizuelne prezentacije pomoću «Investitorski Pitch Deck», usklađujući slajdove i beleške govornika.",
+        "sr-Cyrl": "Структурира и припрема убедљиве визуелне презентације помоћу «Инвеститорски Pitch Deck», усклађујући слајдове и белешке говорника.",
+        "en": "Structures and scripts persuasive visual decks via pitch deck, balancing clean slides with speaker notes."
+      },
+      "purpose": {
+        "ro": "Ideal pentru pitch-uri de investiții, conferințe, cursuri și ședințe executive (startup & finanțare).",
+        "sr-Latn": "Idealno za investitorske prezentacije, konferencije, predavanja i sastanke uprave («Startap i finansiranje»).",
+        "sr-Cyrl": "Идеално за инвеститорске презентације, конференције, предавања и састанке управе («Стартап и финансирање»).",
+        "en": "Ideal for investor pitches, keynotes, lectures, and executive briefings (startup & funding)."
+      },
+      "example": "/pitchdeck draft a 10-slide investor deck: Problem, Solution, Traction, Market, Model, Team, Ask",
+      "parameters": [
+        "/numberedlist",
+        "/persuasive"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/businessplan"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-PRS-003",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.1",
+      "category": {
+        "ro": "Prezentări",
+        "sr-Latn": "Prezentacije",
+        "sr-Cyrl": "Презентације",
+        "en": "Presentations"
+      },
+      "subcategory": {
+        "ro": "Corporate",
+        "sr-Latn": "Korporativno",
+        "sr-Cyrl": "Корпоративно",
+        "en": "Corporate"
+      },
+      "specialization": {
+        "ro": "Prezentare de afaceri",
+        "sr-Latn": "Poslovna prezentacija",
+        "sr-Cyrl": "Пословна презентација",
+        "en": "Business Presentation"
+      },
+      "command": "/businesspresentation",
+      "name": {
+        "ro": "Prezentare de afaceri",
+        "sr-Latn": "Poslovna prezentacija",
+        "sr-Cyrl": "Пословна презентација",
+        "en": "Business Presentation"
+      },
+      "description": {
+        "ro": "Structurează și redactează prezentări vizuale convingătoare prin prezentare de afaceri, echilibrând mesajul pe slide și notele vorbitorului.",
+        "sr-Latn": "Strukturira i priprema ubedljive vizuelne prezentacije pomoću «Poslovna prezentacija», usklađujući slajdove i beleške govornika.",
+        "sr-Cyrl": "Структурира и припрема убедљиве визуелне презентације помоћу «Пословна презентација», усклађујући слајдове и белешке говорника.",
+        "en": "Structures and scripts persuasive visual decks via business presentation, balancing clean slides with speaker notes."
+      },
+      "purpose": {
+        "ro": "Ideal pentru pitch-uri de investiții, conferințe, cursuri și ședințe executive (corporate).",
+        "sr-Latn": "Idealno za investitorske prezentacije, konferencije, predavanja i sastanke uprave («Korporativno»).",
+        "sr-Cyrl": "Идеално за инвеститорске презентације, конференције, предавања и састанке управе («Корпоративно»).",
+        "en": "Ideal for investor pitches, keynotes, lectures, and executive briefings (corporate)."
+      },
+      "example": "/businesspresentation build quarterly board review slides highlighting KPIs, wins, risks, and Q+1 goals",
+      "parameters": [
+        "/professional"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/reportwriting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-PRS-004",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.1",
+      "category": {
+        "ro": "Prezentări",
+        "sr-Latn": "Prezentacije",
+        "sr-Cyrl": "Презентације",
+        "en": "Presentations"
+      },
+      "subcategory": {
+        "ro": "Educație",
+        "sr-Latn": "Obrazovanje",
+        "sr-Cyrl": "Образовање",
+        "en": "Education"
+      },
+      "specialization": {
+        "ro": "Prezentare educațională",
+        "sr-Latn": "Obrazovna prezentacija",
+        "sr-Cyrl": "Образовна презентација",
+        "en": "Educational Presentation"
+      },
+      "command": "/educationalpresentation",
+      "name": {
+        "ro": "Prezentare educațională",
+        "sr-Latn": "Obrazovna prezentacija",
+        "sr-Cyrl": "Образовна презентација",
+        "en": "Educational Presentation"
+      },
+      "description": {
+        "ro": "Structurează și redactează prezentări vizuale convingătoare prin prezentare educațională, echilibrând mesajul pe slide și notele vorbitorului.",
+        "sr-Latn": "Strukturira i priprema ubedljive vizuelne prezentacije pomoću «Obrazovna prezentacija», usklađujući slajdove i beleške govornika.",
+        "sr-Cyrl": "Структурира и припрема убедљиве визуелне презентације помоћу «Образовна презентација», усклађујући слајдове и белешке говорника.",
+        "en": "Structures and scripts persuasive visual decks via educational presentation, balancing clean slides with speaker notes."
+      },
+      "purpose": {
+        "ro": "Ideal pentru pitch-uri de investiții, conferințe, cursuri și ședințe executive (educație).",
+        "sr-Latn": "Idealno za investitorske prezentacije, konferencije, predavanja i sastanke uprave («Obrazovanje»).",
+        "sr-Cyrl": "Идеално за инвеститорске презентације, конференције, предавања и састанке управе («Образовање»).",
+        "en": "Ideal for investor pitches, keynotes, lectures, and executive briefings (education)."
+      },
+      "example": "/educationalpresentation create a 15-slide visual lecture deck on AI prompt literacy with live exercises",
+      "parameters": [
+        "/forstudents"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/lessonplan"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-PRS-005",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.1",
+      "category": {
+        "ro": "Prezentări",
+        "sr-Latn": "Prezentacije",
+        "sr-Cyrl": "Презентације",
+        "en": "Presentations"
+      },
+      "subcategory": {
+        "ro": "Design vizual",
+        "sr-Latn": "Vizuelni dizajn",
+        "sr-Cyrl": "Визуелни дизајн",
+        "en": "Visual Layout"
+      },
+      "specialization": {
+        "ro": "Design vizual de slide",
+        "sr-Latn": "Vizuelni dizajn slajda",
+        "sr-Cyrl": "Визуелни дизајн слајда",
+        "en": "Slide Design"
+      },
+      "command": "/slidedesign",
+      "name": {
+        "ro": "Design vizual de slide",
+        "sr-Latn": "Vizuelni dizajn slajda",
+        "sr-Cyrl": "Визуелни дизајн слајда",
+        "en": "Slide Design"
+      },
+      "description": {
+        "ro": "Structurează și redactează prezentări vizuale convingătoare prin design vizual de slide, echilibrând mesajul pe slide și notele vorbitorului.",
+        "sr-Latn": "Strukturira i priprema ubedljive vizuelne prezentacije pomoću «Vizuelni dizajn slajda», usklađujući slajdove i beleške govornika.",
+        "sr-Cyrl": "Структурира и припрема убедљиве визуелне презентације помоћу «Визуелни дизајн слајда», усклађујући слајдове и белешке говорника.",
+        "en": "Structures and scripts persuasive visual decks via slide design, balancing clean slides with speaker notes."
+      },
+      "purpose": {
+        "ro": "Ideal pentru pitch-uri de investiții, conferințe, cursuri și ședințe executive (design vizual).",
+        "sr-Latn": "Idealno za investitorske prezentacije, konferencije, predavanja i sastanke uprave («Vizuelni dizajn»).",
+        "sr-Cyrl": "Идеално за инвеститорске презентације, конференције, предавања и састанке управе («Визуелни дизајн»).",
+        "en": "Ideal for investor pitches, keynotes, lectures, and executive briefings (visual layout)."
+      },
+      "example": "/slidedesign redesign text-heavy bullet slide into a clean 3-column comparison visual layout",
+      "parameters": [
+        "/minimalui"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/presentation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-PRS-006",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.1",
+      "category": {
+        "ro": "Prezentări",
+        "sr-Latn": "Prezentacije",
+        "sr-Cyrl": "Презентације",
+        "en": "Presentations"
+      },
+      "subcategory": {
+        "ro": "Livrare prezentare",
+        "sr-Latn": "Izlaganje",
+        "sr-Cyrl": "Излагање",
+        "en": "Delivery"
+      },
+      "specialization": {
+        "ro": "Note de vorbitor (Speaker Notes)",
+        "sr-Latn": "Beleške govornika (Speaker Notes)",
+        "sr-Cyrl": "Белешке говорника (Speaker Notes)",
+        "en": "Speaker Notes"
+      },
+      "command": "/speakernotes",
+      "name": {
+        "ro": "Note de vorbitor (Speaker Notes)",
+        "sr-Latn": "Beleške govornika (Speaker Notes)",
+        "sr-Cyrl": "Белешке говорника (Speaker Notes)",
+        "en": "Speaker Notes"
+      },
+      "description": {
+        "ro": "Structurează și redactează prezentări vizuale convingătoare prin note de vorbitor (Speaker Notes), echilibrând mesajul pe slide și notele vorbitorului.",
+        "sr-Latn": "Strukturira i priprema ubedljive vizuelne prezentacije pomoću «Beleške govornika (Speaker Notes)», usklađujući slajdove i beleške govornika.",
+        "sr-Cyrl": "Структурира и припрема убедљиве визуелне презентације помоћу «Белешке говорника (Speaker Notes)», усклађујући слајдове и белешке говорника.",
+        "en": "Structures and scripts persuasive visual decks via speaker notes, balancing clean slides with speaker notes."
+      },
+      "purpose": {
+        "ro": "Ideal pentru pitch-uri de investiții, conferințe, cursuri și ședințe executive (livrare prezentare).",
+        "sr-Latn": "Idealno za investitorske prezentacije, konferencije, predavanja i sastanke uprave («Izlaganje»).",
+        "sr-Cyrl": "Идеално за инвеститорске презентације, конференције, предавања и састанке управе («Излагање»).",
+        "en": "Ideal for investor pitches, keynotes, lectures, and executive briefings (delivery)."
+      },
+      "example": "/speakernotes write natural 60-second spoken narration and transition cues for each slide",
+      "parameters": [
+        "/casual"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "speakerNotes",
+        "/presentation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-DOC-001",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.2",
+      "category": {
+        "ro": "Producție documente",
+        "sr-Latn": "Izrada dokumenata",
+        "sr-Cyrl": "Израда докумената",
+        "en": "Document Production"
+      },
+      "subcategory": {
+        "ro": "Rapoarte",
+        "sr-Latn": "Izveštaji",
+        "sr-Cyrl": "Извештаји",
+        "en": "Reports"
+      },
+      "specialization": {
+        "ro": "Raport profesional",
+        "sr-Latn": "Profesionalni izveštaj",
+        "sr-Cyrl": "Професионални извештај",
+        "en": "Professional Report"
+      },
+      "command": "/professionalreport",
+      "name": {
+        "ro": "Raport profesional",
+        "sr-Latn": "Profesionalni izveštaj",
+        "sr-Cyrl": "Професионални извештај",
+        "en": "Professional Report"
+      },
+      "description": {
+        "ro": "Redactează publicații și documente lungi bine structurate prin raport profesional, pregătite pentru export profesional.",
+        "sr-Latn": "Izrađuje dobro strukturisane dugačke publikacije i dokumente pomoću «Profesionalni izveštaj», spremne za profesionalni izvoz.",
+        "sr-Cyrl": "Израђује добро структурисане дугачке публикације и документе помоћу «Професионални извештај», спремне за професионални извоз.",
+        "en": "Authors structured long-form publications and formal documents via professional report ready for professional export."
+      },
+      "purpose": {
+        "ro": "Util pentru rapoarte executive, whitepaper-uri, manuale și cărți digitale (rapoarte).",
+        "sr-Latn": "Korisno za stručne izveštaje, whitepaper publikacije, priručnike i e-knjige («Izveštaji»).",
+        "sr-Cyrl": "Корисно за стручне извештаје, wхитепапер публикације, приручнике и е-књиге («Извештаји»).",
+        "en": "Used for formal reports, whitepapers, user manuals, policy docs, and e-books (reports)."
+      },
+      "example": "/professionalreport write an executive-ready annual benchmarking report with methodology and key tables",
+      "parameters": [
+        "/structuredreport",
+        "/docx"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/reportwriting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-DOC-002",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.2",
+      "category": {
+        "ro": "Producție documente",
+        "sr-Latn": "Izrada dokumenata",
+        "sr-Cyrl": "Израда докумената",
+        "en": "Document Production"
+      },
+      "subcategory": {
+        "ro": "Publicații tehnice",
+        "sr-Latn": "Stručne publikacije",
+        "sr-Cyrl": "Стручне публикације",
+        "en": "Thought Leadership"
+      },
+      "specialization": {
+        "ro": "Whitepaper",
+        "sr-Latn": "Stručna publikacija (Whitepaper)",
+        "sr-Cyrl": "Стручна публикација (Whitepaper)",
+        "en": "Whitepaper"
+      },
+      "command": "/whitepaper",
+      "name": {
+        "ro": "Whitepaper",
+        "sr-Latn": "Stručna publikacija (Whitepaper)",
+        "sr-Cyrl": "Стручна публикација (Whitepaper)",
+        "en": "Whitepaper"
+      },
+      "description": {
+        "ro": "Redactează publicații și documente lungi bine structurate prin whitepaper, pregătite pentru export profesional.",
+        "sr-Latn": "Izrađuje dobro strukturisane dugačke publikacije i dokumente pomoću «Stručna publikacija (Whitepaper)», spremne za profesionalni izvoz.",
+        "sr-Cyrl": "Израђује добро структурисане дугачке публикације и документе помоћу «Стручна публикација (Whitepaper)», спремне за професионални извоз.",
+        "en": "Authors structured long-form publications and formal documents via whitepaper ready for professional export."
+      },
+      "purpose": {
+        "ro": "Util pentru rapoarte executive, whitepaper-uri, manuale și cărți digitale (publicații tehnice).",
+        "sr-Latn": "Korisno za stručne izveštaje, whitepaper publikacije, priručnike i e-knjige («Stručne publikacije»).",
+        "sr-Cyrl": "Корисно за стручне извештаје, wхитепапер публикације, приручнике и е-књиге («Стручне публикације»).",
+        "en": "Used for formal reports, whitepapers, user manuals, policy docs, and e-books (thought leadership)."
+      },
+      "example": "/whitepaper draft an authoritative 3,000-word whitepaper on open standards for AI prompt taxonomies",
+      "parameters": [
+        "/comprehensive",
+        "/academic"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/professionalreport"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-DOC-003",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.2",
+      "category": {
+        "ro": "Producție documente",
+        "sr-Latn": "Izrada dokumenata",
+        "sr-Cyrl": "Израда докумената",
+        "en": "Document Production"
+      },
+      "subcategory": {
+        "ro": "Publicații",
+        "sr-Latn": "Publikacije",
+        "sr-Cyrl": "Публикације",
+        "en": "Publishing"
+      },
+      "specialization": {
+        "ro": "Carte digitală (E-Book)",
+        "sr-Latn": "Elektronska knjiga (E-book)",
+        "sr-Cyrl": "Електронска књига (E-book)",
+        "en": "E-Book"
+      },
+      "command": "/ebook",
+      "name": {
+        "ro": "Carte digitală (E-Book)",
+        "sr-Latn": "Elektronska knjiga (E-book)",
+        "sr-Cyrl": "Електронска књига (E-book)",
+        "en": "E-Book"
+      },
+      "description": {
+        "ro": "Redactează publicații și documente lungi bine structurate prin carte digitală (E-Book), pregătite pentru export profesional.",
+        "sr-Latn": "Izrađuje dobro strukturisane dugačke publikacije i dokumente pomoću «Elektronska knjiga (E-book)», spremne za profesionalni izvoz.",
+        "sr-Cyrl": "Израђује добро структурисане дугачке публикације и документе помоћу «Електронска књига (E-book)», спремне за професионални извоз.",
+        "en": "Authors structured long-form publications and formal documents via E-Book ready for professional export."
+      },
+      "purpose": {
+        "ro": "Util pentru rapoarte executive, whitepaper-uri, manuale și cărți digitale (publicații).",
+        "sr-Latn": "Korisno za stručne izveštaje, whitepaper publikacije, priručnike i e-knjige («Publikacije»).",
+        "sr-Cyrl": "Корисно за стручне извештаје, wхитепапер публикације, приручнике и е-књиге («Публикације»).",
+        "en": "Used for formal reports, whitepapers, user manuals, policy docs, and e-books (publishing)."
+      },
+      "example": "/ebook plan chapter structure, callout boxes, checklists, and summary takeaways for a practical e-book",
+      "parameters": [
+        "/withheadings",
+        "/comprehensive"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/outline"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-DOC-004",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.2",
+      "category": {
+        "ro": "Producție documente",
+        "sr-Latn": "Izrada dokumenata",
+        "sr-Cyrl": "Израда докумената",
+        "en": "Document Production"
+      },
+      "subcategory": {
+        "ro": "Documentație",
+        "sr-Latn": "Dokumentacija",
+        "sr-Cyrl": "Документација",
+        "en": "Documentation"
+      },
+      "specialization": {
+        "ro": "Manual de utilizare",
+        "sr-Latn": "Korisničko uputstvo (Manual)",
+        "sr-Cyrl": "Корисничко упутство (Manual)",
+        "en": "User Manual"
+      },
+      "command": "/manual",
+      "name": {
+        "ro": "Manual de utilizare",
+        "sr-Latn": "Korisničko uputstvo (Manual)",
+        "sr-Cyrl": "Корисничко упутство (Manual)",
+        "en": "User Manual"
+      },
+      "description": {
+        "ro": "Redactează publicații și documente lungi bine structurate prin manual de utilizare, pregătite pentru export profesional.",
+        "sr-Latn": "Izrađuje dobro strukturisane dugačke publikacije i dokumente pomoću «Korisničko uputstvo (Manual)», spremne za profesionalni izvoz.",
+        "sr-Cyrl": "Израђује добро структурисане дугачке публикације и документе помоћу «Корисничко упутство (Manual)», спремне за професионални извоз.",
+        "en": "Authors structured long-form publications and formal documents via user manual ready for professional export."
+      },
+      "purpose": {
+        "ro": "Util pentru rapoarte executive, whitepaper-uri, manuale și cărți digitale (documentație).",
+        "sr-Latn": "Korisno za stručne izveštaje, whitepaper publikacije, priručnike i e-knjige («Dokumentacija»).",
+        "sr-Cyrl": "Корисно за стручне извештаје, wхитепапер публикације, приручнике и е-књиге («Документација»).",
+        "en": "Used for formal reports, whitepapers, user manuals, policy docs, and e-books (documentation)."
+      },
+      "example": "/manual create a clear step-by-step operator manual with troubleshooting FAQ and safety notices",
+      "parameters": [
+        "/stepbystep",
+        "/withheadings"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/technicaldocumentation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-DOC-005",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.2",
+      "category": {
+        "ro": "Producție documente",
+        "sr-Latn": "Izrada dokumenata",
+        "sr-Cyrl": "Израда докумената",
+        "en": "Document Production"
+      },
+      "subcategory": {
+        "ro": "Documentație",
+        "sr-Latn": "Dokumentacija",
+        "sr-Cyrl": "Документација",
+        "en": "Documentation"
+      },
+      "specialization": {
+        "ro": "Documentație tehnică",
+        "sr-Latn": "Tehnička dokumentacija",
+        "sr-Cyrl": "Техничка документација",
+        "en": "Technical Documentation"
+      },
+      "command": "/technicaldocumentation",
+      "name": {
+        "ro": "Documentație tehnică",
+        "sr-Latn": "Tehnička dokumentacija",
+        "sr-Cyrl": "Техничка документација",
+        "en": "Technical Documentation"
+      },
+      "description": {
+        "ro": "Redactează publicații și documente lungi bine structurate prin documentație tehnică, pregătite pentru export profesional.",
+        "sr-Latn": "Izrađuje dobro strukturisane dugačke publikacije i dokumente pomoću «Tehnička dokumentacija», spremne za profesionalni izvoz.",
+        "sr-Cyrl": "Израђује добро структурисане дугачке публикације и документе помоћу «Техничка документација», спремне за професионални извоз.",
+        "en": "Authors structured long-form publications and formal documents via technical documentation ready for professional export."
+      },
+      "purpose": {
+        "ro": "Util pentru rapoarte executive, whitepaper-uri, manuale și cărți digitale (documentație).",
+        "sr-Latn": "Korisno za stručne izveštaje, whitepaper publikacije, priručnike i e-knjige («Dokumentacija»).",
+        "sr-Cyrl": "Корисно за стручне извештаје, wхитепапер публикације, приручнике и е-књиге («Документација»).",
+        "en": "Used for formal reports, whitepapers, user manuals, policy docs, and e-books (documentation)."
+      },
+      "example": "/technicaldocumentation write complete API reference, data schema tables, and changelog documentation",
+      "parameters": [
+        "/markdown",
+        "/technical"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/documentation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-DOC-006",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.2",
+      "category": {
+        "ro": "Producție documente",
+        "sr-Latn": "Izrada dokumenata",
+        "sr-Cyrl": "Израда докумената",
+        "en": "Document Production"
+      },
+      "subcategory": {
+        "ro": "Guvernanță",
+        "sr-Latn": "Upravljanje",
+        "sr-Cyrl": "Управљање",
+        "en": "Governance"
+      },
+      "specialization": {
+        "ro": "Document de politică internă",
+        "sr-Latn": "Dokument interne politike",
+        "sr-Cyrl": "Документ интерне политике",
+        "en": "Policy Document"
+      },
+      "command": "/policydocument",
+      "name": {
+        "ro": "Document de politică internă",
+        "sr-Latn": "Dokument interne politike",
+        "sr-Cyrl": "Документ интерне политике",
+        "en": "Policy Document"
+      },
+      "description": {
+        "ro": "Redactează publicații și documente lungi bine structurate prin document de politică internă, pregătite pentru export profesional.",
+        "sr-Latn": "Izrađuje dobro strukturisane dugačke publikacije i dokumente pomoću «Dokument interne politike», spremne za profesionalni izvoz.",
+        "sr-Cyrl": "Израђује добро структурисане дугачке публикације и документе помоћу «Документ интерне политике», спремне за професионални извоз.",
+        "en": "Authors structured long-form publications and formal documents via policy document ready for professional export."
+      },
+      "purpose": {
+        "ro": "Util pentru rapoarte executive, whitepaper-uri, manuale și cărți digitale (guvernanță).",
+        "sr-Latn": "Korisno za stručne izveštaje, whitepaper publikacije, priručnike i e-knjige («Upravljanje»).",
+        "sr-Cyrl": "Корисно за стручне извештаје, wхитепапер публикације, приручнике и е-књиге («Управљање»).",
+        "en": "Used for formal reports, whitepapers, user manuals, policy docs, and e-books (governance)."
+      },
+      "example": "/policydocument draft clear remote-work and data-handling policy with scope, rules, and review cycle",
+      "parameters": [
+        "/formal",
+        "/withheadings"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/policyreview"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-FMT-001",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.3",
+      "category": {
+        "ro": "Formate și conversii fișiere",
+        "sr-Latn": "Formati i konverzije fajlova",
+        "sr-Cyrl": "Формати и конверзије фајлова",
+        "en": "File Formats & Conversions"
+      },
+      "subcategory": {
+        "ro": "Text structurat",
+        "sr-Latn": "Strukturisani tekst",
+        "sr-Cyrl": "Структурисани текст",
+        "en": "Structured Text"
+      },
+      "specialization": {
+        "ro": "Format Markdown (.md)",
+        "sr-Latn": "Markdown format (.md)",
+        "sr-Cyrl": "Markdown формат (.мд)",
+        "en": "Markdown"
+      },
+      "command": "/markdown",
+      "name": {
+        "ro": "Format Markdown (.md)",
+        "sr-Latn": "Markdown format (.md)",
+        "sr-Cyrl": "Markdown формат (.мд)",
+        "en": "Markdown"
+      },
+      "description": {
+        "ro": "Generează sau convertește conținutul direct în formatul standardizat format Markdown (.md), valid din punct de vedere sintactic.",
+        "sr-Latn": "Generiše ili konvertuje sadržaj direktno u standardizovani i sintaksno ispravan format «Markdown format (.md)».",
+        "sr-Cyrl": "Генерише или конвертује садржај директно у стандардизовани и синтаксно исправан формат «Markdown формат (.мд)».",
+        "en": "Generates or converts structured content directly into valid, standards-compliant Markdown format."
+      },
+      "purpose": {
+        "ro": "Asigură interoperabilitate imediată între documente, baze de date și aplicații web (text structurat).",
+        "sr-Latn": "Obezbeđuje trenutnu interoperabilnost između dokumenata, baza podataka i veb aplikacija («Strukturisani tekst»).",
+        "sr-Cyrl": "Обезбеђује тренутну интероперабилност између докумената, база података и веб апликација («Структурисани текст»).",
+        "en": "Ensures clean interoperability across documents, spreadsheets, APIs, and web apps (structured text)."
+      },
+      "example": "/markdown format entire catalog documentation using clean GFM headings, tables, and fenced code blocks",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/markdownoutput"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-FMT-002",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.3",
+      "category": {
+        "ro": "Formate și conversii fișiere",
+        "sr-Latn": "Formati i konverzije fajlova",
+        "sr-Cyrl": "Формати и конверзије фајлова",
+        "en": "File Formats & Conversions"
+      },
+      "subcategory": {
+        "ro": "Web",
+        "sr-Latn": "Veb",
+        "sr-Cyrl": "Веб",
+        "en": "Web"
+      },
+      "specialization": {
+        "ro": "Format HTML (.html)",
+        "sr-Latn": "HTML format (.html)",
+        "sr-Cyrl": "HTML формат (.хтмл)",
+        "en": "HTML"
+      },
+      "command": "/html",
+      "name": {
+        "ro": "Format HTML (.html)",
+        "sr-Latn": "HTML format (.html)",
+        "sr-Cyrl": "HTML формат (.хтмл)",
+        "en": "HTML"
+      },
+      "description": {
+        "ro": "Generează sau convertește conținutul direct în formatul standardizat format HTML (.html), valid din punct de vedere sintactic.",
+        "sr-Latn": "Generiše ili konvertuje sadržaj direktno u standardizovani i sintaksno ispravan format «HTML format (.html)».",
+        "sr-Cyrl": "Генерише или конвертује садржај директно у стандардизовани и синтаксно исправан формат «HTML формат (.хтмл)».",
+        "en": "Generates or converts structured content directly into valid, standards-compliant HTML format."
+      },
+      "purpose": {
+        "ro": "Asigură interoperabilitate imediată între documente, baze de date și aplicații web (web).",
+        "sr-Latn": "Obezbeđuje trenutnu interoperabilnost između dokumenata, baza podataka i veb aplikacija («Veb»).",
+        "sr-Cyrl": "Обезбеђује тренутну интероперабилност између докумената, база података и веб апликација («Веб»).",
+        "en": "Ensures clean interoperability across documents, spreadsheets, APIs, and web apps (web)."
+      },
+      "example": "/html export clean semantic standalone HTML5 page with inline CSS ready for freeHTML.dev",
+      "parameters": [
+        "/singlefilehtml"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/htmloutput"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-FMT-003",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.3",
+      "category": {
+        "ro": "Formate și conversii fișiere",
+        "sr-Latn": "Formati i konverzije fajlova",
+        "sr-Cyrl": "Формати и конверзије фајлова",
+        "en": "File Formats & Conversions"
+      },
+      "subcategory": {
+        "ro": "Document tipăribil",
+        "sr-Latn": "Dokument za štampu",
+        "sr-Cyrl": "Документ за штампу",
+        "en": "Printable Document"
+      },
+      "specialization": {
+        "ro": "Format PDF (.pdf)",
+        "sr-Latn": "PDF format (.pdf)",
+        "sr-Cyrl": "PDF формат (.пдф)",
+        "en": "PDF"
+      },
+      "command": "/pdf",
+      "name": {
+        "ro": "Format PDF (.pdf)",
+        "sr-Latn": "PDF format (.pdf)",
+        "sr-Cyrl": "PDF формат (.пдф)",
+        "en": "PDF"
+      },
+      "description": {
+        "ro": "Generează sau convertește conținutul direct în formatul standardizat format PDF (.pdf), valid din punct de vedere sintactic.",
+        "sr-Latn": "Generiše ili konvertuje sadržaj direktno u standardizovani i sintaksno ispravan format «PDF format (.pdf)».",
+        "sr-Cyrl": "Генерише или конвертује садржај директно у стандардизовани и синтаксно исправан формат «PDF формат (.пдф)».",
+        "en": "Generates or converts structured content directly into valid, standards-compliant PDF format."
+      },
+      "purpose": {
+        "ro": "Asigură interoperabilitate imediată între documente, baze de date și aplicații web (document tipăribil).",
+        "sr-Latn": "Obezbeđuje trenutnu interoperabilnost između dokumenata, baza podataka i veb aplikacija («Dokument za štampu»).",
+        "sr-Cyrl": "Обезбеђује тренутну интероперабилност између докумената, база података и веб апликација («Документ за штампу»).",
+        "en": "Ensures clean interoperability across documents, spreadsheets, APIs, and web apps (printable document)."
+      },
+      "example": "/pdf structure print-ready A4 layout with clean page breaks, headers, and readable typography for PDF",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/professionalreport"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-FMT-004",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.3",
+      "category": {
+        "ro": "Formate și conversii fișiere",
+        "sr-Latn": "Formati i konverzije fajlova",
+        "sr-Cyrl": "Формати и конверзије фајлова",
+        "en": "File Formats & Conversions"
+      },
+      "subcategory": {
+        "ro": "Office",
+        "sr-Latn": "Kancelarijski formati",
+        "sr-Cyrl": "Канцеларијски формати",
+        "en": "Office Suite"
+      },
+      "specialization": {
+        "ro": "Format Word (.docx)",
+        "sr-Latn": "Word format (.docx)",
+        "sr-Cyrl": "Wорд формат (.доцx)",
+        "en": "DOCX (Word)"
+      },
+      "command": "/docx",
+      "name": {
+        "ro": "Format Word (.docx)",
+        "sr-Latn": "Word format (.docx)",
+        "sr-Cyrl": "Wорд формат (.доцx)",
+        "en": "DOCX (Word)"
+      },
+      "description": {
+        "ro": "Generează sau convertește conținutul direct în formatul standardizat format Word (.docx), valid din punct de vedere sintactic.",
+        "sr-Latn": "Generiše ili konvertuje sadržaj direktno u standardizovani i sintaksno ispravan format «Word format (.docx)».",
+        "sr-Cyrl": "Генерише или конвертује садржај директно у стандардизовани и синтаксно исправан формат «Wорд формат (.доцx)».",
+        "en": "Generates or converts structured content directly into valid, standards-compliant DOCX (Word) format."
+      },
+      "purpose": {
+        "ro": "Asigură interoperabilitate imediată între documente, baze de date și aplicații web (office).",
+        "sr-Latn": "Obezbeđuje trenutnu interoperabilnost između dokumenata, baza podataka i veb aplikacija («Kancelarijski formati»).",
+        "sr-Cyrl": "Обезбеђује тренутну интероперабилност између докумената, база података и веб апликација («Канцеларијски формати»).",
+        "en": "Ensures clean interoperability across documents, spreadsheets, APIs, and web apps (office suite)."
+      },
+      "example": "/docx prepare modern OOXML Word document structure with styled heading levels and summary tables",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/documentcreation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-FMT-005",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.3",
+      "category": {
+        "ro": "Formate și conversii fișiere",
+        "sr-Latn": "Formati i konverzije fajlova",
+        "sr-Cyrl": "Формати и конверзије фајлова",
+        "en": "File Formats & Conversions"
+      },
+      "subcategory": {
+        "ro": "Office",
+        "sr-Latn": "Kancelarijski formati",
+        "sr-Cyrl": "Канцеларијски формати",
+        "en": "Office Suite"
+      },
+      "specialization": {
+        "ro": "Format Excel (.xlsx)",
+        "sr-Latn": "Excel format (.xlsx)",
+        "sr-Cyrl": "Еxцел формат (.xлсx)",
+        "en": "XLSX (Excel)"
+      },
+      "command": "/xlsx",
+      "name": {
+        "ro": "Format Excel (.xlsx)",
+        "sr-Latn": "Excel format (.xlsx)",
+        "sr-Cyrl": "Еxцел формат (.xлсx)",
+        "en": "XLSX (Excel)"
+      },
+      "description": {
+        "ro": "Generează sau convertește conținutul direct în formatul standardizat format Excel (.xlsx), valid din punct de vedere sintactic.",
+        "sr-Latn": "Generiše ili konvertuje sadržaj direktno u standardizovani i sintaksno ispravan format «Excel format (.xlsx)».",
+        "sr-Cyrl": "Генерише или конвертује садржај директно у стандардизовани и синтаксно исправан формат «Еxцел формат (.xлсx)».",
+        "en": "Generates or converts structured content directly into valid, standards-compliant XLSX (Excel) format."
+      },
+      "purpose": {
+        "ro": "Asigură interoperabilitate imediată între documente, baze de date și aplicații web (office).",
+        "sr-Latn": "Obezbeđuje trenutnu interoperabilnost između dokumenata, baza podataka i veb aplikacija («Kancelarijski formati»).",
+        "sr-Cyrl": "Обезбеђује тренутну интероперабилност између докумената, база података и веб апликација («Канцеларијски формати»).",
+        "en": "Ensures clean interoperability across documents, spreadsheets, APIs, and web apps (office suite)."
+      },
+      "example": "/xlsx organize multi-sheet workbook with raw data tab, dynamic formulas, and executive summary sheet",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/spreadsheetanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-FMT-006",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.3",
+      "category": {
+        "ro": "Formate și conversii fișiere",
+        "sr-Latn": "Formati i konverzije fajlova",
+        "sr-Cyrl": "Формати и конверзије фајлова",
+        "en": "File Formats & Conversions"
+      },
+      "subcategory": {
+        "ro": "Date tabulare",
+        "sr-Latn": "Tabelarni podaci",
+        "sr-Cyrl": "Табеларни подаци",
+        "en": "Tabular Data"
+      },
+      "specialization": {
+        "ro": "Format CSV (.csv)",
+        "sr-Latn": "CSV format (.csv)",
+        "sr-Cyrl": "CSV формат (.цсв)",
+        "en": "CSV"
+      },
+      "command": "/csv",
+      "name": {
+        "ro": "Format CSV (.csv)",
+        "sr-Latn": "CSV format (.csv)",
+        "sr-Cyrl": "CSV формат (.цсв)",
+        "en": "CSV"
+      },
+      "description": {
+        "ro": "Generează sau convertește conținutul direct în formatul standardizat format CSV (.csv), valid din punct de vedere sintactic.",
+        "sr-Latn": "Generiše ili konvertuje sadržaj direktno u standardizovani i sintaksno ispravan format «CSV format (.csv)».",
+        "sr-Cyrl": "Генерише или конвертује садржај директно у стандардизовани и синтаксно исправан формат «CSV формат (.цсв)».",
+        "en": "Generates or converts structured content directly into valid, standards-compliant CSV format."
+      },
+      "purpose": {
+        "ro": "Asigură interoperabilitate imediată între documente, baze de date și aplicații web (date tabulare).",
+        "sr-Latn": "Obezbeđuje trenutnu interoperabilnost između dokumenata, baza podataka i veb aplikacija («Tabelarni podaci»).",
+        "sr-Cyrl": "Обезбеђује тренутну интероперабилност између докумената, база података и веб апликација («Табеларни подаци»).",
+        "en": "Ensures clean interoperability across documents, spreadsheets, APIs, and web apps (tabular data)."
+      },
+      "example": "/csv export UTF-8 comma-separated dataset with properly quoted fields and canonical header row",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/xlsx"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-FMT-007",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.3",
+      "category": {
+        "ro": "Formate și conversii fișiere",
+        "sr-Latn": "Formati i konverzije fajlova",
+        "sr-Cyrl": "Формати и конверзије фајлова",
+        "en": "File Formats & Conversions"
+      },
+      "subcategory": {
+        "ro": "Date structurate",
+        "sr-Latn": "Strukturisani podaci",
+        "sr-Cyrl": "Структурисани подаци",
+        "en": "Structured Data"
+      },
+      "specialization": {
+        "ro": "Format JSON (.json)",
+        "sr-Latn": "JSON format (.json)",
+        "sr-Cyrl": "JSON формат (.јсон)",
+        "en": "JSON"
+      },
+      "command": "/json",
+      "name": {
+        "ro": "Format JSON (.json)",
+        "sr-Latn": "JSON format (.json)",
+        "sr-Cyrl": "JSON формат (.јсон)",
+        "en": "JSON"
+      },
+      "description": {
+        "ro": "Generează sau convertește conținutul direct în formatul standardizat format JSON (.json), valid din punct de vedere sintactic.",
+        "sr-Latn": "Generiše ili konvertuje sadržaj direktno u standardizovani i sintaksno ispravan format «JSON format (.json)».",
+        "sr-Cyrl": "Генерише или конвертује садржај директно у стандардизовани и синтаксно исправан формат «JSON формат (.јсон)».",
+        "en": "Generates or converts structured content directly into valid, standards-compliant JSON format."
+      },
+      "purpose": {
+        "ro": "Asigură interoperabilitate imediată între documente, baze de date și aplicații web (date structurate).",
+        "sr-Latn": "Obezbeđuje trenutnu interoperabilnost između dokumenata, baza podataka i veb aplikacija («Strukturisani podaci»).",
+        "sr-Cyrl": "Обезбеђује тренутну интероперабилност између докумената, база података и веб апликација («Структурисани подаци»).",
+        "en": "Ensures clean interoperability across documents, spreadsheets, APIs, and web apps (structured data)."
+      },
+      "example": "/json output strictly valid RFC 8259 JSON matching the 15-field UNIVERSAL AI COMMANDS schema",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/jsonoutput"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-FMT-008",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.3",
+      "category": {
+        "ro": "Formate și conversii fișiere",
+        "sr-Latn": "Formati i konverzije fajlova",
+        "sr-Cyrl": "Формати и конверзије фајлова",
+        "en": "File Formats & Conversions"
+      },
+      "subcategory": {
+        "ro": "Date structurate",
+        "sr-Latn": "Strukturisani podaci",
+        "sr-Cyrl": "Структурисани подаци",
+        "en": "Structured Data"
+      },
+      "specialization": {
+        "ro": "Format XML (.xml)",
+        "sr-Latn": "XML format (.xml)",
+        "sr-Cyrl": "XML формат (.xмл)",
+        "en": "XML"
+      },
+      "command": "/xml",
+      "name": {
+        "ro": "Format XML (.xml)",
+        "sr-Latn": "XML format (.xml)",
+        "sr-Cyrl": "XML формат (.xмл)",
+        "en": "XML"
+      },
+      "description": {
+        "ro": "Generează sau convertește conținutul direct în formatul standardizat format XML (.xml), valid din punct de vedere sintactic.",
+        "sr-Latn": "Generiše ili konvertuje sadržaj direktno u standardizovani i sintaksno ispravan format «XML format (.xml)».",
+        "sr-Cyrl": "Генерише или конвертује садржај директно у стандардизовани и синтаксно исправан формат «XML формат (.xмл)».",
+        "en": "Generates or converts structured content directly into valid, standards-compliant XML format."
+      },
+      "purpose": {
+        "ro": "Asigură interoperabilitate imediată între documente, baze de date și aplicații web (date structurate).",
+        "sr-Latn": "Obezbeđuje trenutnu interoperabilnost između dokumenata, baza podataka i veb aplikacija («Strukturisani podaci»).",
+        "sr-Cyrl": "Обезбеђује тренутну интероперабилност између докумената, база података и веб апликација («Структурисани подаци»).",
+        "en": "Ensures clean interoperability across documents, spreadsheets, APIs, and web apps (structured data)."
+      },
+      "example": "/xml convert nested catalog records into well-formed UTF-8 XML with attributes and CDATA where needed",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/json"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DOC-FMT-009",
+      "domain_id": "27",
+      "domain_code": "DOC",
+      "domain": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "domain_group": "domain",
+      "category_id": "27.3",
+      "category": {
+        "ro": "Formate și conversii fișiere",
+        "sr-Latn": "Formati i konverzije fajlova",
+        "sr-Cyrl": "Формати и конверзије фајлова",
+        "en": "File Formats & Conversions"
+      },
+      "subcategory": {
+        "ro": "Configurații",
+        "sr-Latn": "Konfiguracije",
+        "sr-Cyrl": "Конфигурације",
+        "en": "Configuration"
+      },
+      "specialization": {
+        "ro": "Format YAML (.yaml)",
+        "sr-Latn": "YAML format (.yaml)",
+        "sr-Cyrl": "YAML формат (.yамл)",
+        "en": "YAML"
+      },
+      "command": "/yaml",
+      "name": {
+        "ro": "Format YAML (.yaml)",
+        "sr-Latn": "YAML format (.yaml)",
+        "sr-Cyrl": "YAML формат (.yамл)",
+        "en": "YAML"
+      },
+      "description": {
+        "ro": "Generează sau convertește conținutul direct în formatul standardizat format YAML (.yaml), valid din punct de vedere sintactic.",
+        "sr-Latn": "Generiše ili konvertuje sadržaj direktno u standardizovani i sintaksno ispravan format «YAML format (.yaml)».",
+        "sr-Cyrl": "Генерише или конвертује садржај директно у стандардизовани и синтаксно исправан формат «YAML формат (.yамл)».",
+        "en": "Generates or converts structured content directly into valid, standards-compliant YAML format."
+      },
+      "purpose": {
+        "ro": "Asigură interoperabilitate imediată între documente, baze de date și aplicații web (configurații).",
+        "sr-Latn": "Obezbeđuje trenutnu interoperabilnost između dokumenata, baza podataka i veb aplikacija («Konfiguracije»).",
+        "sr-Cyrl": "Обезбеђује тренутну интероперабилност између докумената, база података и веб апликација («Конфигурације»).",
+        "en": "Ensures clean interoperability across documents, spreadsheets, APIs, and web apps (configuration)."
+      },
+      "example": "/yaml format clean 2-space indented YAML configuration file suitable for CI/CD and Kubernetes",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/json"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

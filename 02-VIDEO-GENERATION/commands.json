@@ -1,0 +1,3623 @@
+{
+  "domain": {
+    "num": "02",
+    "code": "VID",
+    "folder": "02-VIDEO-GENERATION",
+    "group": "domain",
+    "name": {
+      "ro": "Generare video AI",
+      "sr-Latn": "Generisanje AI videa",
+      "sr-Cyrl": "Генерисање AI видеа",
+      "en": "AI Video Generation"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "Runway",
+      "Sora",
+      "Kling",
+      "Veo"
+    ]
+  },
+  "count": 45,
+  "commands": [
+    {
+      "id": "VID-VST-001",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.1",
+      "category": {
+        "ro": "Stiluri video",
+        "sr-Latn": "Video stilovi",
+        "sr-Cyrl": "Видео стилови",
+        "en": "Video Styles"
+      },
+      "subcategory": {
+        "ro": "Film și narațiune",
+        "sr-Latn": "Film i naracija",
+        "sr-Cyrl": "Филм и нарација",
+        "en": "Film & Narrative"
+      },
+      "specialization": {
+        "ro": "Video cinematografic",
+        "sr-Latn": "Kinematografski video",
+        "sr-Cyrl": "Кинематографски видео",
+        "en": "Cinematic Video"
+      },
+      "command": "/cinematicvideo",
+      "name": {
+        "ro": "Video cinematografic",
+        "sr-Latn": "Kinematografski video",
+        "sr-Cyrl": "Кинематографски видео",
+        "en": "Cinematic Video"
+      },
+      "description": {
+        "ro": "Direcționează generarea video în stil video cinematografic, stabilind estetica imaginii, ritmul vizual și atmosfera cinematografică.",
+        "sr-Latn": "Usmerava generisanje videa u stilu «Kinematografski video», određujući estetiku slike, vizuelni ritam i filmsku atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање видеа у стилу «Кинематографски видео», одређујући естетику слике, визуелни ритам и филмску атмосферу.",
+        "en": "Directs AI video generation in cinematic video style, defining visual aesthetics, pacing, and cinematic mood."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru clipuri promoționale, filme scurte, conținut social și producții AI din film și narațiune.",
+        "sr-Latn": "Koristi se za promotivne klipove, kratke filmove, društvene mreže i AI produkcije u oblasti «Film i naracija».",
+        "sr-Cyrl": "Користи се за промотивне клипове, кратке филмове, друштвене мреже и AI продукције у области «Филм и нарација».",
+        "en": "Used for commercials, short films, social content, and AI video productions in film & narrative."
+      },
+      "example": "/cinematicvideo lone traveler walking across misty Scottish ridge at dawn, 24fps anamorphic film look",
+      "parameters": [
+        "/10seconds",
+        "/24fps",
+        "/horizontalvideo"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/dollyin"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-VST-002",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.1",
+      "category": {
+        "ro": "Stiluri video",
+        "sr-Latn": "Video stilovi",
+        "sr-Cyrl": "Видео стилови",
+        "en": "Video Styles"
+      },
+      "subcategory": {
+        "ro": "Non-ficțiune",
+        "sr-Latn": "Dokumentarno",
+        "sr-Cyrl": "Документарно",
+        "en": "Non-Fiction"
+      },
+      "specialization": {
+        "ro": "Stil documentar",
+        "sr-Latn": "Dokumentarni stil",
+        "sr-Cyrl": "Документарни стил",
+        "en": "Documentary Style"
+      },
+      "command": "/documentary",
+      "name": {
+        "ro": "Stil documentar",
+        "sr-Latn": "Dokumentarni stil",
+        "sr-Cyrl": "Документарни стил",
+        "en": "Documentary Style"
+      },
+      "description": {
+        "ro": "Direcționează generarea video în stil stil documentar, stabilind estetica imaginii, ritmul vizual și atmosfera cinematografică.",
+        "sr-Latn": "Usmerava generisanje videa u stilu «Dokumentarni stil», određujući estetiku slike, vizuelni ritam i filmsku atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање видеа у стилу «Документарни стил», одређујући естетику слике, визуелни ритам и филмску атмосферу.",
+        "en": "Directs AI video generation in documentary style style, defining visual aesthetics, pacing, and cinematic mood."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru clipuri promoționale, filme scurte, conținut social și producții AI din non-ficțiune.",
+        "sr-Latn": "Koristi se za promotivne klipove, kratke filmove, društvene mreže i AI produkcije u oblasti «Dokumentarno».",
+        "sr-Cyrl": "Користи се за промотивне клипове, кратке филмове, друштвене мреже и AI продукције у области «Документарно».",
+        "en": "Used for commercials, short films, social content, and AI video productions in Non-Fiction."
+      },
+      "example": "/documentary artisan glassblower shaping molten amber vase in authentic workshop lighting",
+      "parameters": [
+        "/10seconds",
+        "/handheld"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/cinematicvideo"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-VST-003",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.1",
+      "category": {
+        "ro": "Stiluri video",
+        "sr-Latn": "Video stilovi",
+        "sr-Cyrl": "Видео стилови",
+        "en": "Video Styles"
+      },
+      "subcategory": {
+        "ro": "Publicitate",
+        "sr-Latn": "Oglašavanje",
+        "sr-Cyrl": "Оглашавање",
+        "en": "Advertising"
+      },
+      "specialization": {
+        "ro": "Video comercial",
+        "sr-Latn": "Komercijalni video",
+        "sr-Cyrl": "Комерцијални видео",
+        "en": "Commercial Video"
+      },
+      "command": "/commercialvideo",
+      "name": {
+        "ro": "Video comercial",
+        "sr-Latn": "Komercijalni video",
+        "sr-Cyrl": "Комерцијални видео",
+        "en": "Commercial Video"
+      },
+      "description": {
+        "ro": "Direcționează generarea video în stil video comercial, stabilind estetica imaginii, ritmul vizual și atmosfera cinematografică.",
+        "sr-Latn": "Usmerava generisanje videa u stilu «Komercijalni video», određujući estetiku slike, vizuelni ritam i filmsku atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање видеа у стилу «Комерцијални видео», одређујући естетику слике, визуелни ритам и филмску атмосферу.",
+        "en": "Directs AI video generation in commercial video style, defining visual aesthetics, pacing, and cinematic mood."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru clipuri promoționale, filme scurte, conținut social și producții AI din publicitate.",
+        "sr-Latn": "Koristi se za promotivne klipove, kratke filmove, društvene mreže i AI produkcije u oblasti «Oglašavanje».",
+        "sr-Cyrl": "Користи се за промотивне клипове, кратке филмове, друштвене мреже и AI продукције у области «Оглашавање».",
+        "en": "Used for commercials, short films, social content, and AI video productions in advertising."
+      },
+      "example": "/commercialvideo glossy electric sedan gliding through twilight coastal highway, crisp reflections",
+      "parameters": [
+        "/10seconds",
+        "/30fps",
+        "/smoothmotion"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/productphotography"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-VST-004",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.1",
+      "category": {
+        "ro": "Stiluri video",
+        "sr-Latn": "Video stilovi",
+        "sr-Cyrl": "Видео стилови",
+        "en": "Video Styles"
+      },
+      "subcategory": {
+        "ro": "Divertisment",
+        "sr-Latn": "Zabava",
+        "sr-Cyrl": "Забава",
+        "en": "Entertainment"
+      },
+      "specialization": {
+        "ro": "Videoclip muzical",
+        "sr-Latn": "Muzički spot",
+        "sr-Cyrl": "Музички спот",
+        "en": "Music Video"
+      },
+      "command": "/musicvideo",
+      "name": {
+        "ro": "Videoclip muzical",
+        "sr-Latn": "Muzički spot",
+        "sr-Cyrl": "Музички спот",
+        "en": "Music Video"
+      },
+      "description": {
+        "ro": "Direcționează generarea video în stil videoclip muzical, stabilind estetica imaginii, ritmul vizual și atmosfera cinematografică.",
+        "sr-Latn": "Usmerava generisanje videa u stilu «Muzički spot», određujući estetiku slike, vizuelni ritam i filmsku atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање видеа у стилу «Музички спот», одређујући естетику слике, визуелни ритам и филмску атмосферу.",
+        "en": "Directs AI video generation in music video style, defining visual aesthetics, pacing, and cinematic mood."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru clipuri promoționale, filme scurte, conținut social și producții AI din divertisment.",
+        "sr-Latn": "Koristi se za promotivne klipove, kratke filmove, društvene mreže i AI produkcije u oblasti «Zabava».",
+        "sr-Cyrl": "Користи се за промотивне клипове, кратке филмове, друштвене мреже и AI продукције у области «Забава».",
+        "en": "Used for commercials, short films, social content, and AI video productions in entertainment."
+      },
+      "example": "/musicvideo energetic neon performance montage synced to electronic synth beat, dynamic cuts",
+      "parameters": [
+        "/10seconds",
+        "/dynamicmotion"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/neonlighting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-VST-005",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.1",
+      "category": {
+        "ro": "Stiluri video",
+        "sr-Latn": "Video stilovi",
+        "sr-Cyrl": "Видео стилови",
+        "en": "Video Styles"
+      },
+      "subcategory": {
+        "ro": "Animație",
+        "sr-Latn": "Animacija",
+        "sr-Cyrl": "Анимација",
+        "en": "Animation"
+      },
+      "specialization": {
+        "ro": "Video animat",
+        "sr-Latn": "Animirani video",
+        "sr-Cyrl": "Анимирани видео",
+        "en": "Animation"
+      },
+      "command": "/animation",
+      "name": {
+        "ro": "Video animat",
+        "sr-Latn": "Animirani video",
+        "sr-Cyrl": "Анимирани видео",
+        "en": "Animation"
+      },
+      "description": {
+        "ro": "Direcționează generarea video în stil video animat, stabilind estetica imaginii, ritmul vizual și atmosfera cinematografică.",
+        "sr-Latn": "Usmerava generisanje videa u stilu «Animirani video», određujući estetiku slike, vizuelni ritam i filmsku atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање видеа у стилу «Анимирани видео», одређујући естетику слике, визуелни ритам и филмску атмосферу.",
+        "en": "Directs AI video generation in animation style, defining visual aesthetics, pacing, and cinematic mood."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru clipuri promoționale, filme scurte, conținut social și producții AI din animație.",
+        "sr-Latn": "Koristi se za promotivne klipove, kratke filmove, društvene mreže i AI produkcije u oblasti «Animacija».",
+        "sr-Cyrl": "Користи се за промотивне клипове, кратке филмове, друштвене мреже и AI продукције у области «Анимација».",
+        "en": "Used for commercials, short films, social content, and AI video productions in animation."
+      },
+      "example": "/animation whimsical paper-craft paper boat sailing through glowing starry river",
+      "parameters": [
+        "/10seconds",
+        "/24fps"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/2danimation",
+        "/3danimation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-VST-006",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.1",
+      "category": {
+        "ro": "Stiluri video",
+        "sr-Latn": "Video stilovi",
+        "sr-Cyrl": "Видео стилови",
+        "en": "Video Styles"
+      },
+      "subcategory": {
+        "ro": "Realism extrem",
+        "sr-Latn": "Ekstremni realizam",
+        "sr-Cyrl": "Екстремни реализам",
+        "en": "Ultra-Realism"
+      },
+      "specialization": {
+        "ro": "Video hiperrealist",
+        "sr-Latn": "Hiperrealistični video",
+        "sr-Cyrl": "Хиперреалистични видео",
+        "en": "Hyperrealistic Video"
+      },
+      "command": "/hyperrealisticvideo",
+      "name": {
+        "ro": "Video hiperrealist",
+        "sr-Latn": "Hiperrealistični video",
+        "sr-Cyrl": "Хиперреалистични видео",
+        "en": "Hyperrealistic Video"
+      },
+      "description": {
+        "ro": "Direcționează generarea video în stil video hiperrealist, stabilind estetica imaginii, ritmul vizual și atmosfera cinematografică.",
+        "sr-Latn": "Usmerava generisanje videa u stilu «Hiperrealistični video», određujući estetiku slike, vizuelni ritam i filmsku atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање видеа у стилу «Хиперреалистични видео», одређујући естетику слике, визуелни ритам и филмску атмосферу.",
+        "en": "Directs AI video generation in hyperrealistic video style, defining visual aesthetics, pacing, and cinematic mood."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru clipuri promoționale, filme scurte, conținut social și producții AI din realism extrem.",
+        "sr-Latn": "Koristi se za promotivne klipove, kratke filmove, društvene mreže i AI produkcije u oblasti «Ekstremni realizam».",
+        "sr-Cyrl": "Користи се за промотивне клипове, кратке филмове, друштвене мреже и AI продукције у области «Екстремни реализам».",
+        "en": "Used for commercials, short films, social content, and AI video productions in Ultra-Realism."
+      },
+      "example": "/hyperrealisticvideo ocean wave curling in crystal clarity under bright midday sun, realistic spray",
+      "parameters": [
+        "/5seconds",
+        "/60fps"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/hyperrealistic"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-VST-007",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.1",
+      "category": {
+        "ro": "Stiluri video",
+        "sr-Latn": "Video stilovi",
+        "sr-Cyrl": "Видео стилови",
+        "en": "Video Styles"
+      },
+      "subcategory": {
+        "ro": "Stil analogic",
+        "sr-Latn": "Analogni stil",
+        "sr-Cyrl": "Аналогни стил",
+        "en": "Analog Look"
+      },
+      "specialization": {
+        "ro": "Film vintage",
+        "sr-Latn": "Vintidž filmski snimak",
+        "sr-Cyrl": "Винтиџ филмски снимак",
+        "en": "Vintage Film"
+      },
+      "command": "/vintagefilm",
+      "name": {
+        "ro": "Film vintage",
+        "sr-Latn": "Vintidž filmski snimak",
+        "sr-Cyrl": "Винтиџ филмски снимак",
+        "en": "Vintage Film"
+      },
+      "description": {
+        "ro": "Direcționează generarea video în stil film vintage, stabilind estetica imaginii, ritmul vizual și atmosfera cinematografică.",
+        "sr-Latn": "Usmerava generisanje videa u stilu «Vintidž filmski snimak», određujući estetiku slike, vizuelni ritam i filmsku atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање видеа у стилу «Винтиџ филмски снимак», одређујући естетику слике, визуелни ритам и филмску атмосферу.",
+        "en": "Directs AI video generation in vintage film style, defining visual aesthetics, pacing, and cinematic mood."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru clipuri promoționale, filme scurte, conținut social și producții AI din stil analogic.",
+        "sr-Latn": "Koristi se za promotivne klipove, kratke filmove, društvene mreže i AI produkcije u oblasti «Analogni stil».",
+        "sr-Cyrl": "Користи се за промотивне клипове, кратке филмове, друштвене мреже и AI продукције у области «Аналогни стил».",
+        "en": "Used for commercials, short films, social content, and AI video productions in analog look."
+      },
+      "example": "/vintagefilm 1970s Super 8 home movie of sunlit Mediterranean summer piazza, warm flickers",
+      "parameters": [
+        "/10seconds",
+        "/24fps",
+        "/videofilmgrain"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/35mmfilm"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-CAM-001",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.2",
+      "category": {
+        "ro": "Mișcarea camerei",
+        "sr-Latn": "Pokreti kamere",
+        "sr-Cyrl": "Покрети камере",
+        "en": "Camera Movement"
+      },
+      "subcategory": {
+        "ro": "Rotație cameră",
+        "sr-Latn": "Rotacija kamere",
+        "sr-Cyrl": "Ротација камере",
+        "en": "Camera Rotation"
+      },
+      "specialization": {
+        "ro": "Panoramare orizontală (Pan)",
+        "sr-Latn": "Horizontalni pan kamere",
+        "sr-Cyrl": "Хоризонтални пан камере",
+        "en": "Camera Pan"
+      },
+      "command": "/camerapan",
+      "name": {
+        "ro": "Panoramare orizontală (Pan)",
+        "sr-Latn": "Horizontalni pan kamere",
+        "sr-Cyrl": "Хоризонтални пан камере",
+        "en": "Camera Pan"
+      },
+      "description": {
+        "ro": "Specifică traiectoria de cameră de tip panoramare orizontală (Pan) pentru a controla ritmul spațial și dezvăluirea scenei video.",
+        "sr-Latn": "Određuje putanju kamere tipa «Horizontalni pan kamere» radi kontrole prostornog ritma i otkrivanja video scene.",
+        "sr-Cyrl": "Одређује путању камере типа «Хоризонтални пан камере» ради контроле просторног ритма и откривања видео сцене.",
+        "en": "Specifies a camera pan camera trajectory to control spatial pacing and scene reveal in AI video."
+      },
+      "purpose": {
+        "ro": "Oferă regie precisă și coerență vizuală în generatoarele video AI (rotație cameră).",
+        "sr-Latn": "Pruža preciznu režiju i vizuelnu doslednost u AI video generatorima («Rotacija kamere»).",
+        "sr-Cyrl": "Пружа прецизну режију и визуелну доследност у AI видео генераторима («Ротација камере»).",
+        "en": "Provides precise cinematography and visual continuity in AI video generators (camera rotation)."
+      },
+      "example": "/camerapan slow horizontal pan left-to-right across panoramic alpine valley at sunrise",
+      "parameters": [
+        "/10seconds",
+        "/smoothmotion"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/cameratilt"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-CAM-002",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.2",
+      "category": {
+        "ro": "Mișcarea camerei",
+        "sr-Latn": "Pokreti kamere",
+        "sr-Cyrl": "Покрети камере",
+        "en": "Camera Movement"
+      },
+      "subcategory": {
+        "ro": "Rotație cameră",
+        "sr-Latn": "Rotacija kamere",
+        "sr-Cyrl": "Ротација камере",
+        "en": "Camera Rotation"
+      },
+      "specialization": {
+        "ro": "Înclinare verticală (Tilt)",
+        "sr-Latn": "Vertikalni tilt kamere",
+        "sr-Cyrl": "Вертикални тилт камере",
+        "en": "Camera Tilt"
+      },
+      "command": "/cameratilt",
+      "name": {
+        "ro": "Înclinare verticală (Tilt)",
+        "sr-Latn": "Vertikalni tilt kamere",
+        "sr-Cyrl": "Вертикални тилт камере",
+        "en": "Camera Tilt"
+      },
+      "description": {
+        "ro": "Specifică traiectoria de cameră de tip înclinare verticală (Tilt) pentru a controla ritmul spațial și dezvăluirea scenei video.",
+        "sr-Latn": "Određuje putanju kamere tipa «Vertikalni tilt kamere» radi kontrole prostornog ritma i otkrivanja video scene.",
+        "sr-Cyrl": "Одређује путању камере типа «Вертикални тилт камере» ради контроле просторног ритма и откривања видео сцене.",
+        "en": "Specifies a camera tilt camera trajectory to control spatial pacing and scene reveal in AI video."
+      },
+      "purpose": {
+        "ro": "Oferă regie precisă și coerență vizuală în generatoarele video AI (rotație cameră).",
+        "sr-Latn": "Pruža preciznu režiju i vizuelnu doslednost u AI video generatorima («Rotacija kamere»).",
+        "sr-Cyrl": "Пружа прецизну режију и визуелну доследност у AI видео генераторима («Ротација камере»).",
+        "en": "Provides precise cinematography and visual continuity in AI video generators (camera rotation)."
+      },
+      "example": "/cameratilt smooth upward tilt from cobblestone street to Gothic cathedral spire",
+      "parameters": [
+        "/5seconds",
+        "/smoothmotion"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/camerapan"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-CAM-003",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.2",
+      "category": {
+        "ro": "Mișcarea camerei",
+        "sr-Latn": "Pokreti kamere",
+        "sr-Cyrl": "Покрети камере",
+        "en": "Camera Movement"
+      },
+      "subcategory": {
+        "ro": "Translație cameră",
+        "sr-Latn": "Translacija kamere",
+        "sr-Cyrl": "Транслација камере",
+        "en": "Camera Translation"
+      },
+      "specialization": {
+        "ro": "Apropiere Dolly In",
+        "sr-Latn": "Približavanje Dolly In",
+        "sr-Cyrl": "Приближавање Dolly In",
+        "en": "Dolly In"
+      },
+      "command": "/dollyin",
+      "name": {
+        "ro": "Apropiere Dolly In",
+        "sr-Latn": "Približavanje Dolly In",
+        "sr-Cyrl": "Приближавање Dolly In",
+        "en": "Dolly In"
+      },
+      "description": {
+        "ro": "Specifică traiectoria de cameră de tip apropiere dolly in pentru a controla ritmul spațial și dezvăluirea scenei video.",
+        "sr-Latn": "Određuje putanju kamere tipa «Približavanje Dolly In» radi kontrole prostornog ritma i otkrivanja video scene.",
+        "sr-Cyrl": "Одређује путању камере типа «Приближавање Dolly In» ради контроле просторног ритма и откривања видео сцене.",
+        "en": "Specifies a dolly in camera trajectory to control spatial pacing and scene reveal in AI video."
+      },
+      "purpose": {
+        "ro": "Oferă regie precisă și coerență vizuală în generatoarele video AI (translație cameră).",
+        "sr-Latn": "Pruža preciznu režiju i vizuelnu doslednost u AI video generatorima («Translacija kamere»).",
+        "sr-Cyrl": "Пружа прецизну режију и визуелну доследност у AI видео генераторима («Транслација камере»).",
+        "en": "Provides precise cinematography and visual continuity in AI video generators (camera translation)."
+      },
+      "example": "/dollyin steady forward dolly toward antique compass resting on wooden maritime chart",
+      "parameters": [
+        "/5seconds",
+        "/smoothmotion"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/zoomin"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-CAM-004",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.2",
+      "category": {
+        "ro": "Mișcarea camerei",
+        "sr-Latn": "Pokreti kamere",
+        "sr-Cyrl": "Покрети камере",
+        "en": "Camera Movement"
+      },
+      "subcategory": {
+        "ro": "Translație cameră",
+        "sr-Latn": "Translacija kamere",
+        "sr-Cyrl": "Транслација камере",
+        "en": "Camera Translation"
+      },
+      "specialization": {
+        "ro": "Depărtare Dolly Out",
+        "sr-Latn": "Udaljavanje Dolly Out",
+        "sr-Cyrl": "Удаљавање Dolly Out",
+        "en": "Dolly Out"
+      },
+      "command": "/dollyout",
+      "name": {
+        "ro": "Depărtare Dolly Out",
+        "sr-Latn": "Udaljavanje Dolly Out",
+        "sr-Cyrl": "Удаљавање Dolly Out",
+        "en": "Dolly Out"
+      },
+      "description": {
+        "ro": "Specifică traiectoria de cameră de tip depărtare dolly out pentru a controla ritmul spațial și dezvăluirea scenei video.",
+        "sr-Latn": "Određuje putanju kamere tipa «Udaljavanje Dolly Out» radi kontrole prostornog ritma i otkrivanja video scene.",
+        "sr-Cyrl": "Одређује путању камере типа «Удаљавање Dolly Out» ради контроле просторног ритма и откривања видео сцене.",
+        "en": "Specifies a dolly out camera trajectory to control spatial pacing and scene reveal in AI video."
+      },
+      "purpose": {
+        "ro": "Oferă regie precisă și coerență vizuală în generatoarele video AI (translație cameră).",
+        "sr-Latn": "Pruža preciznu režiju i vizuelnu doslednost u AI video generatorima («Translacija kamere»).",
+        "sr-Cyrl": "Пружа прецизну режију и визуелну доследност у AI видео генераторима («Транслација камере»).",
+        "en": "Provides precise cinematography and visual continuity in AI video generators (camera translation)."
+      },
+      "example": "/dollyout slow pull-back revealing solitary violinist inside vast empty opera house",
+      "parameters": [
+        "/10seconds",
+        "/smoothmotion"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/zoomout"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-CAM-005",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.2",
+      "category": {
+        "ro": "Mișcarea camerei",
+        "sr-Latn": "Pokreti kamere",
+        "sr-Cyrl": "Покрети камере",
+        "en": "Camera Movement"
+      },
+      "subcategory": {
+        "ro": "Urmărire dinamică",
+        "sr-Latn": "Dinamičko praćenje",
+        "sr-Cyrl": "Динамичко праћење",
+        "en": "Dynamic Follow"
+      },
+      "specialization": {
+        "ro": "Cadru de urmărire (Tracking)",
+        "sr-Latn": "Prateći kadar (Tracking)",
+        "sr-Cyrl": "Пратећи кадар (Tracking)",
+        "en": "Tracking Shot"
+      },
+      "command": "/trackingshot",
+      "name": {
+        "ro": "Cadru de urmărire (Tracking)",
+        "sr-Latn": "Prateći kadar (Tracking)",
+        "sr-Cyrl": "Пратећи кадар (Tracking)",
+        "en": "Tracking Shot"
+      },
+      "description": {
+        "ro": "Specifică traiectoria de cameră de tip cadru de urmărire (Tracking) pentru a controla ritmul spațial și dezvăluirea scenei video.",
+        "sr-Latn": "Određuje putanju kamere tipa «Prateći kadar (Tracking)» radi kontrole prostornog ritma i otkrivanja video scene.",
+        "sr-Cyrl": "Одређује путању камере типа «Пратећи кадар (Tracking)» ради контроле просторног ритма и откривања видео сцене.",
+        "en": "Specifies a tracking shot camera trajectory to control spatial pacing and scene reveal in AI video."
+      },
+      "purpose": {
+        "ro": "Oferă regie precisă și coerență vizuală în generatoarele video AI (urmărire dinamică).",
+        "sr-Latn": "Pruža preciznu režiju i vizuelnu doslednost u AI video generatorima («Dinamičko praćenje»).",
+        "sr-Cyrl": "Пружа прецизну режију и визуелну доследност у AI видео генераторима («Динамичко праћење»).",
+        "en": "Provides precise cinematography and visual continuity in AI video generators (dynamic follow)."
+      },
+      "example": "/trackingshot lateral tracking shot following cyclist riding along sunlit autumn boulevard",
+      "parameters": [
+        "/10seconds",
+        "/smoothmotion"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/steadicam"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-CAM-006",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.2",
+      "category": {
+        "ro": "Mișcarea camerei",
+        "sr-Latn": "Pokreti kamere",
+        "sr-Cyrl": "Покрети камере",
+        "en": "Camera Movement"
+      },
+      "subcategory": {
+        "ro": "Elevație",
+        "sr-Latn": "Podizanje kamere",
+        "sr-Cyrl": "Подизање камере",
+        "en": "Vertical Elevation"
+      },
+      "specialization": {
+        "ro": "Cadru cu macara (Crane)",
+        "sr-Latn": "Kran kadar (Crane Shot)",
+        "sr-Cyrl": "Кран кадар (Crane Shot)",
+        "en": "Crane Shot"
+      },
+      "command": "/craneshot",
+      "name": {
+        "ro": "Cadru cu macara (Crane)",
+        "sr-Latn": "Kran kadar (Crane Shot)",
+        "sr-Cyrl": "Кран кадар (Crane Shot)",
+        "en": "Crane Shot"
+      },
+      "description": {
+        "ro": "Specifică traiectoria de cameră de tip cadru cu macara (Crane) pentru a controla ritmul spațial și dezvăluirea scenei video.",
+        "sr-Latn": "Određuje putanju kamere tipa «Kran kadar (Crane Shot)» radi kontrole prostornog ritma i otkrivanja video scene.",
+        "sr-Cyrl": "Одређује путању камере типа «Кран кадар (Crane Shot)» ради контроле просторног ритма и откривања видео сцене.",
+        "en": "Specifies a crane shot camera trajectory to control spatial pacing and scene reveal in AI video."
+      },
+      "purpose": {
+        "ro": "Oferă regie precisă și coerență vizuală în generatoarele video AI (elevație).",
+        "sr-Latn": "Pruža preciznu režiju i vizuelnu doslednost u AI video generatorima («Podizanje kamere»).",
+        "sr-Cyrl": "Пружа прецизну режију и визуелну доследност у AI видео генераторима («Подизање камере»).",
+        "en": "Provides precise cinematography and visual continuity in AI video generators (vertical elevation)."
+      },
+      "example": "/craneshot sweeping upward crane reveal rising above bustling medieval market square",
+      "parameters": [
+        "/10seconds",
+        "/24fps"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/droneshot"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-CAM-007",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.2",
+      "category": {
+        "ro": "Mișcarea camerei",
+        "sr-Latn": "Pokreti kamere",
+        "sr-Cyrl": "Покрети камере",
+        "en": "Camera Movement"
+      },
+      "subcategory": {
+        "ro": "Mișcare circulară",
+        "sr-Latn": "Kružni pokret",
+        "sr-Cyrl": "Кружни покрет",
+        "en": "Circular Motion"
+      },
+      "specialization": {
+        "ro": "Cadru orbital (Orbit)",
+        "sr-Latn": "Orbitalni kadar (Orbit)",
+        "sr-Cyrl": "Орбитални кадар (Orbit)",
+        "en": "Orbit Shot"
+      },
+      "command": "/orbitshot",
+      "name": {
+        "ro": "Cadru orbital (Orbit)",
+        "sr-Latn": "Orbitalni kadar (Orbit)",
+        "sr-Cyrl": "Орбитални кадар (Orbit)",
+        "en": "Orbit Shot"
+      },
+      "description": {
+        "ro": "Specifică traiectoria de cameră de tip cadru orbital (Orbit) pentru a controla ritmul spațial și dezvăluirea scenei video.",
+        "sr-Latn": "Određuje putanju kamere tipa «Orbitalni kadar (Orbit)» radi kontrole prostornog ritma i otkrivanja video scene.",
+        "sr-Cyrl": "Одређује путању камере типа «Орбитални кадар (Orbit)» ради контроле просторног ритма и откривања видео сцене.",
+        "en": "Specifies a orbit shot camera trajectory to control spatial pacing and scene reveal in AI video."
+      },
+      "purpose": {
+        "ro": "Oferă regie precisă și coerență vizuală în generatoarele video AI (mișcare circulară).",
+        "sr-Latn": "Pruža preciznu režiju i vizuelnu doslednost u AI video generatorima («Kružni pokret»).",
+        "sr-Cyrl": "Пружа прецизну режију и визуелну доследност у AI видео генераторима («Кружни покрет»).",
+        "en": "Provides precise cinematography and visual continuity in AI video generators (circular motion)."
+      },
+      "example": "/orbitshot 180-degree smooth orbit around sculpted marble statue in sunlit museum hall",
+      "parameters": [
+        "/10seconds",
+        "/smoothmotion"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/trackingshot"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-CAM-008",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.2",
+      "category": {
+        "ro": "Mișcarea camerei",
+        "sr-Latn": "Pokreti kamere",
+        "sr-Cyrl": "Покрети камере",
+        "en": "Camera Movement"
+      },
+      "subcategory": {
+        "ro": "Stil organic",
+        "sr-Latn": "Organski pokret",
+        "sr-Cyrl": "Органски покрет",
+        "en": "Organic Feel"
+      },
+      "specialization": {
+        "ro": "Cameră din mână (Handheld)",
+        "sr-Latn": "Kamera iz ruke (Handheld)",
+        "sr-Cyrl": "Камера из руке (Handheld)",
+        "en": "Handheld Camera"
+      },
+      "command": "/handheld",
+      "name": {
+        "ro": "Cameră din mână (Handheld)",
+        "sr-Latn": "Kamera iz ruke (Handheld)",
+        "sr-Cyrl": "Камера из руке (Handheld)",
+        "en": "Handheld Camera"
+      },
+      "description": {
+        "ro": "Specifică traiectoria de cameră de tip cameră din mână (Handheld) pentru a controla ritmul spațial și dezvăluirea scenei video.",
+        "sr-Latn": "Određuje putanju kamere tipa «Kamera iz ruke (Handheld)» radi kontrole prostornog ritma i otkrivanja video scene.",
+        "sr-Cyrl": "Одређује путању камере типа «Камера из руке (Handheld)» ради контроле просторног ритма и откривања видео сцене.",
+        "en": "Specifies a handheld camera camera trajectory to control spatial pacing and scene reveal in AI video."
+      },
+      "purpose": {
+        "ro": "Oferă regie precisă și coerență vizuală în generatoarele video AI (stil organic).",
+        "sr-Latn": "Pruža preciznu režiju i vizuelnu doslednost u AI video generatorima («Organski pokret»).",
+        "sr-Cyrl": "Пружа прецизну режију и визуелну доследност у AI видео генераторима («Органски покрет»).",
+        "en": "Provides precise cinematography and visual continuity in AI video generators (organic feel)."
+      },
+      "example": "/handheld natural subtle handheld motion walking through lively evening street food market",
+      "parameters": [
+        "/10seconds",
+        "/documentary"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/steadicam"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-CAM-009",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.2",
+      "category": {
+        "ro": "Mișcarea camerei",
+        "sr-Latn": "Pokreti kamere",
+        "sr-Cyrl": "Покрети камере",
+        "en": "Camera Movement"
+      },
+      "subcategory": {
+        "ro": "Mișcare fluidă",
+        "sr-Latn": "Fluidan pokret",
+        "sr-Cyrl": "Флуидан покрет",
+        "en": "Fluid Motion"
+      },
+      "specialization": {
+        "ro": "Steadicam stabilizat",
+        "sr-Latn": "Stabilizovani Steadicam",
+        "sr-Cyrl": "Стабилизовани Steadicam",
+        "en": "Steadicam"
+      },
+      "command": "/steadicam",
+      "name": {
+        "ro": "Steadicam stabilizat",
+        "sr-Latn": "Stabilizovani Steadicam",
+        "sr-Cyrl": "Стабилизовани Steadicam",
+        "en": "Steadicam"
+      },
+      "description": {
+        "ro": "Specifică traiectoria de cameră de tip Steadicam stabilizat pentru a controla ritmul spațial și dezvăluirea scenei video.",
+        "sr-Latn": "Određuje putanju kamere tipa «Stabilizovani Steadicam» radi kontrole prostornog ritma i otkrivanja video scene.",
+        "sr-Cyrl": "Одређује путању камере типа «Стабилизовани Steadicam» ради контроле просторног ритма и откривања видео сцене.",
+        "en": "Specifies a Steadicam camera trajectory to control spatial pacing and scene reveal in AI video."
+      },
+      "purpose": {
+        "ro": "Oferă regie precisă și coerență vizuală în generatoarele video AI (mișcare fluidă).",
+        "sr-Latn": "Pruža preciznu režiju i vizuelnu doslednost u AI video generatorima («Fluidan pokret»).",
+        "sr-Cyrl": "Пружа прецизну режију и визуелну доследност у AI видео генераторима («Флуидан покрет»).",
+        "en": "Provides precise cinematography and visual continuity in AI video generators (fluid motion)."
+      },
+      "example": "/steadicam continuous gliding shot following chef through bustling restaurant kitchen",
+      "parameters": [
+        "/10seconds",
+        "/smoothmotion"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/trackingshot"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-CAM-010",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.2",
+      "category": {
+        "ro": "Mișcarea camerei",
+        "sr-Latn": "Pokreti kamere",
+        "sr-Cyrl": "Покрети камере",
+        "en": "Camera Movement"
+      },
+      "subcategory": {
+        "ro": "Aerian",
+        "sr-Latn": "Iz vazduha",
+        "sr-Cyrl": "Из ваздуха",
+        "en": "Aerial Motion"
+      },
+      "specialization": {
+        "ro": "Cadru cu drona",
+        "sr-Latn": "Snimak dronom",
+        "sr-Cyrl": "Снимак дроном",
+        "en": "Drone Shot"
+      },
+      "command": "/droneshot",
+      "name": {
+        "ro": "Cadru cu drona",
+        "sr-Latn": "Snimak dronom",
+        "sr-Cyrl": "Снимак дроном",
+        "en": "Drone Shot"
+      },
+      "description": {
+        "ro": "Specifică traiectoria de cameră de tip cadru cu drona pentru a controla ritmul spațial și dezvăluirea scenei video.",
+        "sr-Latn": "Određuje putanju kamere tipa «Snimak dronom» radi kontrole prostornog ritma i otkrivanja video scene.",
+        "sr-Cyrl": "Одређује путању камере типа «Снимак дроном» ради контроле просторног ритма и откривања видео сцене.",
+        "en": "Specifies a drone shot camera trajectory to control spatial pacing and scene reveal in AI video."
+      },
+      "purpose": {
+        "ro": "Oferă regie precisă și coerență vizuală în generatoarele video AI (aerian).",
+        "sr-Latn": "Pruža preciznu režiju i vizuelnu doslednost u AI video generatorima («Iz vazduha»).",
+        "sr-Cyrl": "Пружа прецизну режију и визуелну доследност у AI видео генераторима («Из ваздуха»).",
+        "en": "Provides precise cinematography and visual continuity in AI video generators (aerial motion)."
+      },
+      "example": "/droneshot sweeping aerial glide over dramatic fjord cliffs and turquoise sea below",
+      "parameters": [
+        "/10seconds",
+        "/60fps"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/dronephotography",
+        "/craneshot"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-CAM-011",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.2",
+      "category": {
+        "ro": "Mișcarea camerei",
+        "sr-Latn": "Pokreti kamere",
+        "sr-Cyrl": "Покрети камере",
+        "en": "Camera Movement"
+      },
+      "subcategory": {
+        "ro": "Optică zoom",
+        "sr-Latn": "Optički zum",
+        "sr-Cyrl": "Оптички зум",
+        "en": "Optical Zoom"
+      },
+      "specialization": {
+        "ro": "Zoom In",
+        "sr-Latn": "Zumiranje (Zoom In)",
+        "sr-Cyrl": "Зумирање (Zoom In)",
+        "en": "Zoom In"
+      },
+      "command": "/zoomin",
+      "name": {
+        "ro": "Zoom In",
+        "sr-Latn": "Zumiranje (Zoom In)",
+        "sr-Cyrl": "Зумирање (Zoom In)",
+        "en": "Zoom In"
+      },
+      "description": {
+        "ro": "Specifică traiectoria de cameră de tip zoom in pentru a controla ritmul spațial și dezvăluirea scenei video.",
+        "sr-Latn": "Određuje putanju kamere tipa «Zumiranje (Zoom In)» radi kontrole prostornog ritma i otkrivanja video scene.",
+        "sr-Cyrl": "Одређује путању камере типа «Зумирање (Zoom In)» ради контроле просторног ритма и откривања видео сцене.",
+        "en": "Specifies a zoom in camera trajectory to control spatial pacing and scene reveal in AI video."
+      },
+      "purpose": {
+        "ro": "Oferă regie precisă și coerență vizuală în generatoarele video AI (optică zoom).",
+        "sr-Latn": "Pruža preciznu režiju i vizuelnu doslednost u AI video generatorima («Optički zum»).",
+        "sr-Cyrl": "Пружа прецизну режију и визуелну доследност у AI видео генераторима («Оптички зум»).",
+        "en": "Provides precise cinematography and visual continuity in AI video generators (optical zoom)."
+      },
+      "example": "/zoomin gradual optical zoom onto steaming espresso crema in ceramic demitasse",
+      "parameters": [
+        "/5seconds",
+        "/smoothmotion"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/dollyin"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-CAM-012",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.2",
+      "category": {
+        "ro": "Mișcarea camerei",
+        "sr-Latn": "Pokreti kamere",
+        "sr-Cyrl": "Покрети камере",
+        "en": "Camera Movement"
+      },
+      "subcategory": {
+        "ro": "Optică zoom",
+        "sr-Latn": "Optički zum",
+        "sr-Cyrl": "Оптички зум",
+        "en": "Optical Zoom"
+      },
+      "specialization": {
+        "ro": "Zoom Out",
+        "sr-Latn": "Odzumiranje (Zoom Out)",
+        "sr-Cyrl": "Одзумирање (Zoom Out)",
+        "en": "Zoom Out"
+      },
+      "command": "/zoomout",
+      "name": {
+        "ro": "Zoom Out",
+        "sr-Latn": "Odzumiranje (Zoom Out)",
+        "sr-Cyrl": "Одзумирање (Zoom Out)",
+        "en": "Zoom Out"
+      },
+      "description": {
+        "ro": "Specifică traiectoria de cameră de tip zoom out pentru a controla ritmul spațial și dezvăluirea scenei video.",
+        "sr-Latn": "Određuje putanju kamere tipa «Odzumiranje (Zoom Out)» radi kontrole prostornog ritma i otkrivanja video scene.",
+        "sr-Cyrl": "Одређује путању камере типа «Одзумирање (Zoom Out)» ради контроле просторног ритма и откривања видео сцене.",
+        "en": "Specifies a zoom out camera trajectory to control spatial pacing and scene reveal in AI video."
+      },
+      "purpose": {
+        "ro": "Oferă regie precisă și coerență vizuală în generatoarele video AI (optică zoom).",
+        "sr-Latn": "Pruža preciznu režiju i vizuelnu doslednost u AI video generatorima («Optički zum»).",
+        "sr-Cyrl": "Пружа прецизну режију и визуелну доследност у AI видео генераторима («Оптички зум»).",
+        "en": "Provides precise cinematography and visual continuity in AI video generators (optical zoom)."
+      },
+      "example": "/zoomout smooth zoom out from glowing campfire to starry desert night sky",
+      "parameters": [
+        "/10seconds",
+        "/smoothmotion"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/dollyout"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-CAM-013",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.2",
+      "category": {
+        "ro": "Mișcarea camerei",
+        "sr-Latn": "Pokreti kamere",
+        "sr-Cyrl": "Покрети камере",
+        "en": "Camera Movement"
+      },
+      "subcategory": {
+        "ro": "Tehnică avansată",
+        "sr-Latn": "Napredna tehnika",
+        "sr-Cyrl": "Напредна техника",
+        "en": "Advanced Technique"
+      },
+      "specialization": {
+        "ro": "Dolly Zoom (Efect Vertigo)",
+        "sr-Latn": "Dolly Zoom (Vertigo efekat)",
+        "sr-Cyrl": "Dolly Zoom (Vertigo ефекат)",
+        "en": "Dolly Zoom"
+      },
+      "command": "/dollyzoom",
+      "name": {
+        "ro": "Dolly Zoom (Efect Vertigo)",
+        "sr-Latn": "Dolly Zoom (Vertigo efekat)",
+        "sr-Cyrl": "Dolly Zoom (Vertigo ефекат)",
+        "en": "Dolly Zoom"
+      },
+      "description": {
+        "ro": "Specifică traiectoria de cameră de tip dolly zoom (Efect Vertigo) pentru a controla ritmul spațial și dezvăluirea scenei video.",
+        "sr-Latn": "Određuje putanju kamere tipa «Dolly Zoom (Vertigo efekat)» radi kontrole prostornog ritma i otkrivanja video scene.",
+        "sr-Cyrl": "Одређује путању камере типа «Dolly Zoom (Vertigo ефекат)» ради контроле просторног ритма и откривања видео сцене.",
+        "en": "Specifies a dolly zoom camera trajectory to control spatial pacing and scene reveal in AI video."
+      },
+      "purpose": {
+        "ro": "Oferă regie precisă și coerență vizuală în generatoarele video AI (tehnică avansată).",
+        "sr-Latn": "Pruža preciznu režiju i vizuelnu doslednost u AI video generatorima («Napredna tehnika»).",
+        "sr-Cyrl": "Пружа прецизну режију и визуелну доследност у AI видео генераторима («Напредна техника»).",
+        "en": "Provides precise cinematography and visual continuity in AI video generators (advanced technique)."
+      },
+      "example": "/dollyzoom dramatic Hitchcock vertigo effect on protagonist standing on misty bridge",
+      "parameters": [
+        "/5seconds",
+        "/24fps"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/dollyin",
+        "/zoomout"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-TMP-001",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.3",
+      "category": {
+        "ro": "Viteză și temporalitate",
+        "sr-Latn": "Brzina i vremenski tok",
+        "sr-Cyrl": "Брзина и временски ток",
+        "en": "Speed & Temporality"
+      },
+      "subcategory": {
+        "ro": "Încetinire",
+        "sr-Latn": "Usporavanje",
+        "sr-Cyrl": "Успоравање",
+        "en": "Deceleration"
+      },
+      "specialization": {
+        "ro": "Mișcare lentă (Slow Motion)",
+        "sr-Latn": "Usporeni snimak (Slow Motion)",
+        "sr-Cyrl": "Успорени снимак (Slow Motion)",
+        "en": "Slow Motion"
+      },
+      "command": "/slowmotion",
+      "name": {
+        "ro": "Mișcare lentă (Slow Motion)",
+        "sr-Latn": "Usporeni snimak (Slow Motion)",
+        "sr-Cyrl": "Успорени снимак (Slow Motion)",
+        "en": "Slow Motion"
+      },
+      "description": {
+        "ro": "Manipulează percepția timpului și viteza cadrelor prin tehnica video mișcare lentă (Slow Motion).",
+        "sr-Latn": "Manipuliše percepcijom vremena i brzinom kadrova pomoću video tehnike «Usporeni snimak (Slow Motion)».",
+        "sr-Cyrl": "Манипулише перцепцијом времена и брзином кадрова помоћу видео технике «Успорени снимак (Slow Motion)».",
+        "en": "Manipulates perceived time and frame rhythm using the slow motion video technique."
+      },
+      "purpose": {
+        "ro": "Ideal pentru tranziții vizuale spectaculoase, demonstrații de mișcare și bucle continue (încetinire).",
+        "sr-Latn": "Idealno za upečatljive vizuelne efekte, prikaze pokreta i beskonačne petlje («Usporavanje»).",
+        "sr-Cyrl": "Идеално за упечатљиве визуелне ефекте, приказе покрета и бесконачне петље («Успоравање»).",
+        "en": "Ideal for dramatic motion highlights, time compression, and seamless visual loops (deceleration)."
+      },
+      "example": "/slowmotion golden autumn leaves drifting gently across sunlit forest stream",
+      "parameters": [
+        "/5seconds",
+        "/60fps"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/superslowmotion"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-TMP-002",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.3",
+      "category": {
+        "ro": "Viteză și temporalitate",
+        "sr-Latn": "Brzina i vremenski tok",
+        "sr-Cyrl": "Брзина и временски ток",
+        "en": "Speed & Temporality"
+      },
+      "subcategory": {
+        "ro": "Încetinire",
+        "sr-Latn": "Usporavanje",
+        "sr-Cyrl": "Успоравање",
+        "en": "Deceleration"
+      },
+      "specialization": {
+        "ro": "Mișcare ultra-lentă",
+        "sr-Latn": "Super usporeni snimak",
+        "sr-Cyrl": "Супер успорени снимак",
+        "en": "Super Slow Motion"
+      },
+      "command": "/superslowmotion",
+      "name": {
+        "ro": "Mișcare ultra-lentă",
+        "sr-Latn": "Super usporeni snimak",
+        "sr-Cyrl": "Супер успорени снимак",
+        "en": "Super Slow Motion"
+      },
+      "description": {
+        "ro": "Manipulează percepția timpului și viteza cadrelor prin tehnica video mișcare ultra-lentă.",
+        "sr-Latn": "Manipuliše percepcijom vremena i brzinom kadrova pomoću video tehnike «Super usporeni snimak».",
+        "sr-Cyrl": "Манипулише перцепцијом времена и брзином кадрова помоћу видео технике «Супер успорени снимак».",
+        "en": "Manipulates perceived time and frame rhythm using the super slow motion video technique."
+      },
+      "purpose": {
+        "ro": "Ideal pentru tranziții vizuale spectaculoase, demonstrații de mișcare și bucle continue (încetinire).",
+        "sr-Latn": "Idealno za upečatljive vizuelne efekte, prikaze pokreta i beskonačne petlje («Usporavanje»).",
+        "sr-Cyrl": "Идеално за упечатљиве визуелне ефекте, приказе покрета и бесконачне петље («Успоравање»).",
+        "en": "Ideal for dramatic motion highlights, time compression, and seamless visual loops (deceleration)."
+      },
+      "example": "/superslowmotion water droplet impacting calm surface, suspended crystal crown splash",
+      "parameters": [
+        "/5seconds",
+        "/60fps"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/slowmotion"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-TMP-003",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.3",
+      "category": {
+        "ro": "Viteză și temporalitate",
+        "sr-Latn": "Brzina i vremenski tok",
+        "sr-Cyrl": "Брзина и временски ток",
+        "en": "Speed & Temporality"
+      },
+      "subcategory": {
+        "ro": "Accelerare",
+        "sr-Latn": "Ubrzavanje",
+        "sr-Cyrl": "Убрзавање",
+        "en": "Acceleration"
+      },
+      "specialization": {
+        "ro": "Mișcare accelerată",
+        "sr-Latn": "Ubrzani snimak",
+        "sr-Cyrl": "Убрзани снимак",
+        "en": "Fast Motion"
+      },
+      "command": "/fastmotion",
+      "name": {
+        "ro": "Mișcare accelerată",
+        "sr-Latn": "Ubrzani snimak",
+        "sr-Cyrl": "Убрзани снимак",
+        "en": "Fast Motion"
+      },
+      "description": {
+        "ro": "Manipulează percepția timpului și viteza cadrelor prin tehnica video mișcare accelerată.",
+        "sr-Latn": "Manipuliše percepcijom vremena i brzinom kadrova pomoću video tehnike «Ubrzani snimak».",
+        "sr-Cyrl": "Манипулише перцепцијом времена и брзином кадрова помоћу видео технике «Убрзани снимак».",
+        "en": "Manipulates perceived time and frame rhythm using the fast motion video technique."
+      },
+      "purpose": {
+        "ro": "Ideal pentru tranziții vizuale spectaculoase, demonstrații de mișcare și bucle continue (accelerare).",
+        "sr-Latn": "Idealno za upečatljive vizuelne efekte, prikaze pokreta i beskonačne petlje («Ubrzavanje»).",
+        "sr-Cyrl": "Идеално за упечатљиве визуелне ефекте, приказе покрета и бесконачне петље («Убрзавање»).",
+        "en": "Ideal for dramatic motion highlights, time compression, and seamless visual loops (acceleration)."
+      },
+      "example": "/fastmotion rapid sped-up rush hour commuters crossing urban intersection",
+      "parameters": [
+        "/5seconds",
+        "/30fps"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/timelapse"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-TMP-004",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.3",
+      "category": {
+        "ro": "Viteză și temporalitate",
+        "sr-Latn": "Brzina i vremenski tok",
+        "sr-Cyrl": "Брзина и временски ток",
+        "en": "Speed & Temporality"
+      },
+      "subcategory": {
+        "ro": "Compresie temporală",
+        "sr-Latn": "Vremenska kompresija",
+        "sr-Cyrl": "Временска компресија",
+        "en": "Time Compression"
+      },
+      "specialization": {
+        "ro": "Timelapse",
+        "sr-Latn": "Timelapse",
+        "sr-Cyrl": "Timelapse",
+        "en": "Timelapse"
+      },
+      "command": "/timelapse",
+      "name": {
+        "ro": "Timelapse",
+        "sr-Latn": "Timelapse",
+        "sr-Cyrl": "Timelapse",
+        "en": "Timelapse"
+      },
+      "description": {
+        "ro": "Manipulează percepția timpului și viteza cadrelor prin tehnica video timelapse.",
+        "sr-Latn": "Manipuliše percepcijom vremena i brzinom kadrova pomoću video tehnike «Timelapse».",
+        "sr-Cyrl": "Манипулише перцепцијом времена и брзином кадрова помоћу видео технике «Timelapse».",
+        "en": "Manipulates perceived time and frame rhythm using the timelapse video technique."
+      },
+      "purpose": {
+        "ro": "Ideal pentru tranziții vizuale spectaculoase, demonstrații de mișcare și bucle continue (compresie temporală).",
+        "sr-Latn": "Idealno za upečatljive vizuelne efekte, prikaze pokreta i beskonačne petlje («Vremenska kompresija»).",
+        "sr-Cyrl": "Идеално за упечатљиве визуелне ефекте, приказе покрета и бесконачне петље («Временска компресија»).",
+        "en": "Ideal for dramatic motion highlights, time compression, and seamless visual loops (time compression)."
+      },
+      "example": "/timelapse day-to-night city skyline transition as clouds race and tower lights flicker on",
+      "parameters": [
+        "/10seconds",
+        "/horizontalvideo"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/hyperlapse"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-TMP-005",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.3",
+      "category": {
+        "ro": "Viteză și temporalitate",
+        "sr-Latn": "Brzina i vremenski tok",
+        "sr-Cyrl": "Брзина и временски ток",
+        "en": "Speed & Temporality"
+      },
+      "subcategory": {
+        "ro": "Compresie temporală",
+        "sr-Latn": "Vremenska kompresija",
+        "sr-Cyrl": "Временска компресија",
+        "en": "Time Compression"
+      },
+      "specialization": {
+        "ro": "Hyperlapse",
+        "sr-Latn": "Hyperlapse",
+        "sr-Cyrl": "Hyperlapse",
+        "en": "Hyperlapse"
+      },
+      "command": "/hyperlapse",
+      "name": {
+        "ro": "Hyperlapse",
+        "sr-Latn": "Hyperlapse",
+        "sr-Cyrl": "Hyperlapse",
+        "en": "Hyperlapse"
+      },
+      "description": {
+        "ro": "Manipulează percepția timpului și viteza cadrelor prin tehnica video hyperlapse.",
+        "sr-Latn": "Manipuliše percepcijom vremena i brzinom kadrova pomoću video tehnike «Hyperlapse».",
+        "sr-Cyrl": "Манипулише перцепцијом времена и брзином кадрова помоћу видео технике «Hyperlapse».",
+        "en": "Manipulates perceived time and frame rhythm using the hyperlapse video technique."
+      },
+      "purpose": {
+        "ro": "Ideal pentru tranziții vizuale spectaculoase, demonstrații de mișcare și bucle continue (compresie temporală).",
+        "sr-Latn": "Idealno za upečatljive vizuelne efekte, prikaze pokreta i beskonačne petlje («Vremenska kompresija»).",
+        "sr-Cyrl": "Идеално за упечатљиве визуелне ефекте, приказе покрета и бесконачне петље («Временска компресија»).",
+        "en": "Ideal for dramatic motion highlights, time compression, and seamless visual loops (time compression)."
+      },
+      "example": "/hyperlapse forward moving street hyperlapse down glowing city boulevard at night",
+      "parameters": [
+        "/10seconds",
+        "/dynamicmotion"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/timelapse"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-TMP-006",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.3",
+      "category": {
+        "ro": "Viteză și temporalitate",
+        "sr-Latn": "Brzina i vremenski tok",
+        "sr-Cyrl": "Брзина и временски ток",
+        "en": "Speed & Temporality"
+      },
+      "subcategory": {
+        "ro": "Cadru cu cadru",
+        "sr-Latn": "Kadar po kadar",
+        "sr-Cyrl": "Кадар по кадар",
+        "en": "Frame-by-Frame"
+      },
+      "specialization": {
+        "ro": "Stop Motion",
+        "sr-Latn": "Stop Motion animacija",
+        "sr-Cyrl": "Stop Motion анимација",
+        "en": "Stop Motion"
+      },
+      "command": "/stopmotion",
+      "name": {
+        "ro": "Stop Motion",
+        "sr-Latn": "Stop Motion animacija",
+        "sr-Cyrl": "Stop Motion анимација",
+        "en": "Stop Motion"
+      },
+      "description": {
+        "ro": "Manipulează percepția timpului și viteza cadrelor prin tehnica video stop motion.",
+        "sr-Latn": "Manipuliše percepcijom vremena i brzinom kadrova pomoću video tehnike «Stop Motion animacija».",
+        "sr-Cyrl": "Манипулише перцепцијом времена и брзином кадрова помоћу видео технике «Stop Motion анимација».",
+        "en": "Manipulates perceived time and frame rhythm using the stop motion video technique."
+      },
+      "purpose": {
+        "ro": "Ideal pentru tranziții vizuale spectaculoase, demonstrații de mișcare și bucle continue (cadru cu cadru).",
+        "sr-Latn": "Idealno za upečatljive vizuelne efekte, prikaze pokreta i beskonačne petlje («Kadar po kadar»).",
+        "sr-Cyrl": "Идеално за упечатљиве визуелне ефекте, приказе покрета и бесконачне петље («Кадар по кадар»).",
+        "en": "Ideal for dramatic motion highlights, time compression, and seamless visual loops (Frame-by-Frame)."
+      },
+      "example": "/stopmotion charming handcrafted clay fox assembling miniature wooden cabin, tactile lighting",
+      "parameters": [
+        "/10seconds",
+        "/24fps"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/animation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-TMP-007",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.3",
+      "category": {
+        "ro": "Viteză și temporalitate",
+        "sr-Latn": "Brzina i vremenski tok",
+        "sr-Cyrl": "Брзина и временски ток",
+        "en": "Speed & Temporality"
+      },
+      "subcategory": {
+        "ro": "Ciclu continuu",
+        "sr-Latn": "Neprekidni ciklus",
+        "sr-Cyrl": "Непрекидни циклус",
+        "en": "Continuous Loop"
+      },
+      "specialization": {
+        "ro": "Buclă continuă (Seamless Loop)",
+        "sr-Latn": "Besprekorna petlja (Seamless Loop)",
+        "sr-Cyrl": "Беспрекорна петља (Сеамлесс Лооп)",
+        "en": "Seamless Loop"
+      },
+      "command": "/seamlessloop",
+      "name": {
+        "ro": "Buclă continuă (Seamless Loop)",
+        "sr-Latn": "Besprekorna petlja (Seamless Loop)",
+        "sr-Cyrl": "Беспрекорна петља (Сеамлесс Лооп)",
+        "en": "Seamless Loop"
+      },
+      "description": {
+        "ro": "Manipulează percepția timpului și viteza cadrelor prin tehnica video buclă continuă (Seamless Loop).",
+        "sr-Latn": "Manipuliše percepcijom vremena i brzinom kadrova pomoću video tehnike «Besprekorna petlja (Seamless Loop)».",
+        "sr-Cyrl": "Манипулише перцепцијом времена и брзином кадрова помоћу видео технике «Беспрекорна петља (Сеамлесс Лооп)».",
+        "en": "Manipulates perceived time and frame rhythm using the seamless loop video technique."
+      },
+      "purpose": {
+        "ro": "Ideal pentru tranziții vizuale spectaculoase, demonstrații de mișcare și bucle continue (ciclu continuu).",
+        "sr-Latn": "Idealno za upečatljive vizuelne efekte, prikaze pokreta i beskonačne petlje («Neprekidni ciklus»).",
+        "sr-Cyrl": "Идеално за упечатљиве визуелне ефекте, приказе покрета и бесконачне петље («Непрекидни циклус»).",
+        "en": "Ideal for dramatic motion highlights, time compression, and seamless visual loops (continuous loop)."
+      },
+      "example": "/seamlessloop calm geometric ocean waves endlessly rippling under soft pastel sky",
+      "parameters": [
+        "/5seconds",
+        "/squarevideo"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/motiongraphics"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-TMP-008",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.3",
+      "category": {
+        "ro": "Viteză și temporalitate",
+        "sr-Latn": "Brzina i vremenski tok",
+        "sr-Cyrl": "Брзина и временски ток",
+        "en": "Speed & Temporality"
+      },
+      "subcategory": {
+        "ro": "Inversare timp",
+        "sr-Latn": "Obrnuto vreme",
+        "sr-Cyrl": "Обрнуто време",
+        "en": "Time Reversal"
+      },
+      "specialization": {
+        "ro": "Mișcare inversată",
+        "sr-Latn": "Obrnuti tok pokreta",
+        "sr-Cyrl": "Обрнути ток покрета",
+        "en": "Reverse Motion"
+      },
+      "command": "/reversemotion",
+      "name": {
+        "ro": "Mișcare inversată",
+        "sr-Latn": "Obrnuti tok pokreta",
+        "sr-Cyrl": "Обрнути ток покрета",
+        "en": "Reverse Motion"
+      },
+      "description": {
+        "ro": "Manipulează percepția timpului și viteza cadrelor prin tehnica video mișcare inversată.",
+        "sr-Latn": "Manipuliše percepcijom vremena i brzinom kadrova pomoću video tehnike «Obrnuti tok pokreta».",
+        "sr-Cyrl": "Манипулише перцепцијом времена и брзином кадрова помоћу видео технике «Обрнути ток покрета».",
+        "en": "Manipulates perceived time and frame rhythm using the reverse motion video technique."
+      },
+      "purpose": {
+        "ro": "Ideal pentru tranziții vizuale spectaculoase, demonstrații de mișcare și bucle continue (inversare timp).",
+        "sr-Latn": "Idealno za upečatljive vizuelne efekte, prikaze pokreta i beskonačne petlje («Obrnuto vreme»).",
+        "sr-Cyrl": "Идеално за упечатљиве визуелне ефекте, приказе покрета и бесконачне петље («Обрнуто време»).",
+        "en": "Ideal for dramatic motion highlights, time compression, and seamless visual loops (time reversal)."
+      },
+      "example": "/reversemotion shattered porcelain teacup magically reassembling in mid-air",
+      "parameters": [
+        "/5seconds",
+        "/24fps"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/slowmotion"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-ANM-001",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.4",
+      "category": {
+        "ro": "Animație",
+        "sr-Latn": "Animacija",
+        "sr-Cyrl": "Анимација",
+        "en": "Animation"
+      },
+      "subcategory": {
+        "ro": "Animație clasică",
+        "sr-Latn": "Klasična animacija",
+        "sr-Cyrl": "Класична анимација",
+        "en": "Classic Animation"
+      },
+      "specialization": {
+        "ro": "Animație 2D",
+        "sr-Latn": "2D animacija",
+        "sr-Cyrl": "2D анимација",
+        "en": "2D Animation"
+      },
+      "command": "/2danimation",
+      "name": {
+        "ro": "Animație 2D",
+        "sr-Latn": "2D animacija",
+        "sr-Cyrl": "2D анимација",
+        "en": "2D Animation"
+      },
+      "description": {
+        "ro": "Generează conținut animat în format animație 2D, definind stilul grafic, mișcarea și ritmul vizual.",
+        "sr-Latn": "Generiše animirani sadržaj u formatu «2D animacija», definišući grafički stil, pokret i vizuelni ritam.",
+        "sr-Cyrl": "Генерише анимирани садржај у формату «2D анимација», дефинишући графички стил, покрет и визуелни ритам.",
+        "en": "Generates animated motion content in 2D animation format, specifying graphic style and kinetic pacing."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru clipuri explicative, branding dinamic, jocuri și narațiuni vizuale (animație clasică).",
+        "sr-Latn": "Preporučeno za edukativne klipove, dinamički brending, igre i vizuelne priče («Klasična animacija»).",
+        "sr-Cyrl": "Препоручено за едукативне клипове, динамички брендинг, игре и визуелне приче («Класична анимација»).",
+        "en": "Recommended for explainer videos, dynamic branding, games, and animated storytelling (classic animation)."
+      },
+      "example": "/2danimation hand-drawn cel animation of cheerful bicycle courier riding through sunny town",
+      "parameters": [
+        "/10seconds",
+        "/24fps"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/animation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-ANM-002",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.4",
+      "category": {
+        "ro": "Animație",
+        "sr-Latn": "Animacija",
+        "sr-Cyrl": "Анимација",
+        "en": "Animation"
+      },
+      "subcategory": {
+        "ro": "Animație tridimensională",
+        "sr-Latn": "Trodimenzionalna animacija",
+        "sr-Cyrl": "Тродимензионална анимација",
+        "en": "3D Motion"
+      },
+      "specialization": {
+        "ro": "Animație 3D",
+        "sr-Latn": "3D animacija",
+        "sr-Cyrl": "3D анимација",
+        "en": "3D Animation"
+      },
+      "command": "/3danimation",
+      "name": {
+        "ro": "Animație 3D",
+        "sr-Latn": "3D animacija",
+        "sr-Cyrl": "3D анимација",
+        "en": "3D Animation"
+      },
+      "description": {
+        "ro": "Generează conținut animat în format animație 3D, definind stilul grafic, mișcarea și ritmul vizual.",
+        "sr-Latn": "Generiše animirani sadržaj u formatu «3D animacija», definišući grafički stil, pokret i vizuelni ritam.",
+        "sr-Cyrl": "Генерише анимирани садржај у формату «3D анимација», дефинишући графички стил, покрет и визуелни ритам.",
+        "en": "Generates animated motion content in 3D animation format, specifying graphic style and kinetic pacing."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru clipuri explicative, branding dinamic, jocuri și narațiuni vizuale (animație tridimensională).",
+        "sr-Latn": "Preporučeno za edukativne klipove, dinamički brending, igre i vizuelne priče («Trodimenzionalna animacija»).",
+        "sr-Cyrl": "Препоручено за едукативне клипове, динамички брендинг, игре и визуелне приче («Тродимензионална анимација»).",
+        "en": "Recommended for explainer videos, dynamic branding, games, and animated storytelling (3D motion)."
+      },
+      "example": "/3danimation Pixar-inspired friendly small robot tending potted glowing sprout",
+      "parameters": [
+        "/10seconds",
+        "/30fps",
+        "/consistentcharacter"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/3drender"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-ANM-003",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.4",
+      "category": {
+        "ro": "Animație",
+        "sr-Latn": "Animacija",
+        "sr-Cyrl": "Анимација",
+        "en": "Animation"
+      },
+      "subcategory": {
+        "ro": "Personaje",
+        "sr-Latn": "Likovi",
+        "sr-Cyrl": "Ликови",
+        "en": "Characters"
+      },
+      "specialization": {
+        "ro": "Animație de personaje",
+        "sr-Latn": "Animacija likova",
+        "sr-Cyrl": "Анимација ликова",
+        "en": "Character Animation"
+      },
+      "command": "/characteranimation",
+      "name": {
+        "ro": "Animație de personaje",
+        "sr-Latn": "Animacija likova",
+        "sr-Cyrl": "Анимација ликова",
+        "en": "Character Animation"
+      },
+      "description": {
+        "ro": "Generează conținut animat în format animație de personaje, definind stilul grafic, mișcarea și ritmul vizual.",
+        "sr-Latn": "Generiše animirani sadržaj u formatu «Animacija likova», definišući grafički stil, pokret i vizuelni ritam.",
+        "sr-Cyrl": "Генерише анимирани садржај у формату «Анимација ликова», дефинишући графички стил, покрет и визуелни ритам.",
+        "en": "Generates animated motion content in character animation format, specifying graphic style and kinetic pacing."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru clipuri explicative, branding dinamic, jocuri și narațiuni vizuale (personaje).",
+        "sr-Latn": "Preporučeno za edukativne klipove, dinamički brending, igre i vizuelne priče («Likovi»).",
+        "sr-Cyrl": "Препоручено за едукативне клипове, динамички брендинг, игре и визуелне приче («Ликови»).",
+        "en": "Recommended for explainer videos, dynamic branding, games, and animated storytelling (characters)."
+      },
+      "example": "/characteranimation expressive stylized explorer consulting glowing holographic map",
+      "parameters": [
+        "/5seconds",
+        "/consistentcharacter"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/characterart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-ANM-004",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.4",
+      "category": {
+        "ro": "Animație",
+        "sr-Latn": "Animacija",
+        "sr-Cyrl": "Анимација",
+        "en": "Animation"
+      },
+      "subcategory": {
+        "ro": "Grafică dinamică",
+        "sr-Latn": "Dinamička grafika",
+        "sr-Cyrl": "Динамичка графика",
+        "en": "Dynamic Graphics"
+      },
+      "specialization": {
+        "ro": "Motion Graphics",
+        "sr-Latn": "Motion Graphics",
+        "sr-Cyrl": "Motion Graphics",
+        "en": "Motion Graphics"
+      },
+      "command": "/motiongraphics",
+      "name": {
+        "ro": "Motion Graphics",
+        "sr-Latn": "Motion Graphics",
+        "sr-Cyrl": "Motion Graphics",
+        "en": "Motion Graphics"
+      },
+      "description": {
+        "ro": "Generează conținut animat în format motion graphics, definind stilul grafic, mișcarea și ritmul vizual.",
+        "sr-Latn": "Generiše animirani sadržaj u formatu «Motion Graphics», definišući grafički stil, pokret i vizuelni ritam.",
+        "sr-Cyrl": "Генерише анимирани садржај у формату «Motion Graphics», дефинишући графички стил, покрет и визуелни ритам.",
+        "en": "Generates animated motion content in motion graphics format, specifying graphic style and kinetic pacing."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru clipuri explicative, branding dinamic, jocuri și narațiuni vizuale (grafică dinamică).",
+        "sr-Latn": "Preporučeno za edukativne klipove, dinamički brending, igre i vizuelne priče («Dinamička grafika»).",
+        "sr-Cyrl": "Препоручено за едукативне клипове, динамички брендинг, игре и визуелне приче («Динамичка графика»).",
+        "en": "Recommended for explainer videos, dynamic branding, games, and animated storytelling (dynamic graphics)."
+      },
+      "example": "/motiongraphics sleek minimalist fintech dashboard cards unfolding with crisp easing curves",
+      "parameters": [
+        "/10seconds",
+        "/60fps"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/kinetictypography"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-ANM-005",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.4",
+      "category": {
+        "ro": "Animație",
+        "sr-Latn": "Animacija",
+        "sr-Cyrl": "Анимација",
+        "en": "Animation"
+      },
+      "subcategory": {
+        "ro": "Grafică dinamică",
+        "sr-Latn": "Dinamička grafika",
+        "sr-Cyrl": "Динамичка графика",
+        "en": "Dynamic Graphics"
+      },
+      "specialization": {
+        "ro": "Tipografie cinetică",
+        "sr-Latn": "Kinetička tipografija",
+        "sr-Cyrl": "Кинетичка типографија",
+        "en": "Kinetic Typography"
+      },
+      "command": "/kinetictypography",
+      "name": {
+        "ro": "Tipografie cinetică",
+        "sr-Latn": "Kinetička tipografija",
+        "sr-Cyrl": "Кинетичка типографија",
+        "en": "Kinetic Typography"
+      },
+      "description": {
+        "ro": "Generează conținut animat în format tipografie cinetică, definind stilul grafic, mișcarea și ritmul vizual.",
+        "sr-Latn": "Generiše animirani sadržaj u formatu «Kinetička tipografija», definišući grafički stil, pokret i vizuelni ritam.",
+        "sr-Cyrl": "Генерише анимирани садржај у формату «Кинетичка типографија», дефинишући графички стил, покрет и визуелни ритам.",
+        "en": "Generates animated motion content in kinetic typography format, specifying graphic style and kinetic pacing."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru clipuri explicative, branding dinamic, jocuri și narațiuni vizuale (grafică dinamică).",
+        "sr-Latn": "Preporučeno za edukativne klipove, dinamički brending, igre i vizuelne priče («Dinamička grafika»).",
+        "sr-Cyrl": "Препоручено за едукативне клипове, динамички брендинг, игре и визуелне приче («Динамичка графика»).",
+        "en": "Recommended for explainer videos, dynamic branding, games, and animated storytelling (dynamic graphics)."
+      },
+      "example": "/kinetictypography bold Swiss sans-serif headlines sliding and snapping rhythmically to upbeat tempo",
+      "parameters": [
+        "/10seconds",
+        "/60fps"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/kinetictype"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-ANM-006",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.4",
+      "category": {
+        "ro": "Animație",
+        "sr-Latn": "Animacija",
+        "sr-Cyrl": "Анимација",
+        "en": "Animation"
+      },
+      "subcategory": {
+        "ro": "Tranziții creative",
+        "sr-Latn": "Kreativni prelazi",
+        "sr-Cyrl": "Креативни прелази",
+        "en": "Creative Transitions"
+      },
+      "specialization": {
+        "ro": "Transformare fluidă (Morphing)",
+        "sr-Latn": "Fluidna transformacija (Morphing)",
+        "sr-Cyrl": "Флуидна трансформација (Морпхинг)",
+        "en": "Morphing"
+      },
+      "command": "/morphing",
+      "name": {
+        "ro": "Transformare fluidă (Morphing)",
+        "sr-Latn": "Fluidna transformacija (Morphing)",
+        "sr-Cyrl": "Флуидна трансформација (Морпхинг)",
+        "en": "Morphing"
+      },
+      "description": {
+        "ro": "Generează conținut animat în format transformare fluidă (Morphing), definind stilul grafic, mișcarea și ritmul vizual.",
+        "sr-Latn": "Generiše animirani sadržaj u formatu «Fluidna transformacija (Morphing)», definišući grafički stil, pokret i vizuelni ritam.",
+        "sr-Cyrl": "Генерише анимирани садржај у формату «Флуидна трансформација (Морпхинг)», дефинишући графички стил, покрет и визуелни ритам.",
+        "en": "Generates animated motion content in morphing format, specifying graphic style and kinetic pacing."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru clipuri explicative, branding dinamic, jocuri și narațiuni vizuale (tranziții creative).",
+        "sr-Latn": "Preporučeno za edukativne klipove, dinamički brending, igre i vizuelne priče («Kreativni prelazi»).",
+        "sr-Cyrl": "Препоручено за едукативне клипове, динамички брендинг, игре и визуелне приче («Креативни прелази»).",
+        "en": "Recommended for explainer videos, dynamic branding, games, and animated storytelling (creative transitions)."
+      },
+      "example": "/morphing liquid gold sculpture smoothly morphing from classical violin into soaring bird",
+      "parameters": [
+        "/5seconds",
+        "/smoothmotion"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/scenetransition"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-ANM-007",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.4",
+      "category": {
+        "ro": "Animație",
+        "sr-Latn": "Animacija",
+        "sr-Cyrl": "Анимација",
+        "en": "Animation"
+      },
+      "subcategory": {
+        "ro": "Simulare vizuală",
+        "sr-Latn": "Vizuelna simulacija",
+        "sr-Cyrl": "Визуелна симулација",
+        "en": "Visual Simulation"
+      },
+      "specialization": {
+        "ro": "Animație cu particule",
+        "sr-Latn": "Animacija čestica",
+        "sr-Cyrl": "Анимација честица",
+        "en": "Particle Animation"
+      },
+      "command": "/particleanimation",
+      "name": {
+        "ro": "Animație cu particule",
+        "sr-Latn": "Animacija čestica",
+        "sr-Cyrl": "Анимација честица",
+        "en": "Particle Animation"
+      },
+      "description": {
+        "ro": "Generează conținut animat în format animație cu particule, definind stilul grafic, mișcarea și ritmul vizual.",
+        "sr-Latn": "Generiše animirani sadržaj u formatu «Animacija čestica», definišući grafički stil, pokret i vizuelni ritam.",
+        "sr-Cyrl": "Генерише анимирани садржај у формату «Анимација честица», дефинишући графички стил, покрет и визуелни ритам.",
+        "en": "Generates animated motion content in particle animation format, specifying graphic style and kinetic pacing."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru clipuri explicative, branding dinamic, jocuri și narațiuni vizuale (simulare vizuală).",
+        "sr-Latn": "Preporučeno za edukativne klipove, dinamički brending, igre i vizuelne priče («Vizuelna simulacija»).",
+        "sr-Cyrl": "Препоручено за едукативне клипове, динамички брендинг, игре и визуелне приче («Визуелна симулација»).",
+        "en": "Recommended for explainer videos, dynamic branding, games, and animated storytelling (visual simulation)."
+      },
+      "example": "/particleanimation thousands of luminous sapphire data particles swirling into floating globe",
+      "parameters": [
+        "/10seconds",
+        "/60fps"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/motiongraphics"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-ANM-008",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.4",
+      "category": {
+        "ro": "Animație",
+        "sr-Latn": "Animacija",
+        "sr-Cyrl": "Анимација",
+        "en": "Animation"
+      },
+      "subcategory": {
+        "ro": "Educație și produs",
+        "sr-Latn": "Edukacija i proizvod",
+        "sr-Cyrl": "Едукација и производ",
+        "en": "Education & Product"
+      },
+      "specialization": {
+        "ro": "Animație explicativă",
+        "sr-Latn": "Edukativna animacija (Explainer)",
+        "sr-Cyrl": "Едукативна анимација (Еxплаинер)",
+        "en": "Explainer Animation"
+      },
+      "command": "/explaineranimation",
+      "name": {
+        "ro": "Animație explicativă",
+        "sr-Latn": "Edukativna animacija (Explainer)",
+        "sr-Cyrl": "Едукативна анимација (Еxплаинер)",
+        "en": "Explainer Animation"
+      },
+      "description": {
+        "ro": "Generează conținut animat în format animație explicativă, definind stilul grafic, mișcarea și ritmul vizual.",
+        "sr-Latn": "Generiše animirani sadržaj u formatu «Edukativna animacija (Explainer)», definišući grafički stil, pokret i vizuelni ritam.",
+        "sr-Cyrl": "Генерише анимирани садржај у формату «Едукативна анимација (Еxплаинер)», дефинишући графички стил, покрет и визуелни ритам.",
+        "en": "Generates animated motion content in explainer animation format, specifying graphic style and kinetic pacing."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru clipuri explicative, branding dinamic, jocuri și narațiuni vizuale (educație și produs).",
+        "sr-Latn": "Preporučeno za edukativne klipove, dinamički brending, igre i vizuelne priče («Edukacija i proizvod»).",
+        "sr-Cyrl": "Препоручено за едукативне клипове, динамички брендинг, игре и визуелне приче («Едукација и производ»).",
+        "en": "Recommended for explainer videos, dynamic branding, games, and animated storytelling (education & product)."
+      },
+      "example": "/explaineranimation clean flat-vector animated walkthrough showing how solar microgrids work",
+      "parameters": [
+        "/30seconds",
+        "/horizontalvideo"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/motiongraphics"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-PST-001",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.5",
+      "category": {
+        "ro": "Montaj și postproducție",
+        "sr-Latn": "Montaža i postprodukcija",
+        "sr-Cyrl": "Монтажа и постпродукција",
+        "en": "Editing & Post-Production"
+      },
+      "subcategory": {
+        "ro": "Culoare",
+        "sr-Latn": "Boja",
+        "sr-Cyrl": "Боја",
+        "en": "Color"
+      },
+      "specialization": {
+        "ro": "Gradare cromatică (Color Grading)",
+        "sr-Latn": "Kolor grejding (Color Grading)",
+        "sr-Cyrl": "Колор грејдинг (Color Grading)",
+        "en": "Color Grading"
+      },
+      "command": "/colorgrading",
+      "name": {
+        "ro": "Gradare cromatică (Color Grading)",
+        "sr-Latn": "Kolor grejding (Color Grading)",
+        "sr-Cyrl": "Колор грејдинг (Color Grading)",
+        "en": "Color Grading"
+      },
+      "description": {
+        "ro": "Aplică operațiunea de postproducție video gradare cromatică (Color Grading) pentru finisare cromatică, tranziții sau îmbunătățire tehnică.",
+        "sr-Latn": "Primenjuje postprodukcijsku video obradu «Kolor grejding (Color Grading)» za korekciju boja, prelaze ili tehničko unapređenje.",
+        "sr-Cyrl": "Примењује постпродукцијску видео обраду «Колор грејдинг (Color Grading)» за корекцију боја, прелазе или техничко унапређење.",
+        "en": "Applies the color grading video post-production process for color finish, transitions, or technical enhancement."
+      },
+      "purpose": {
+        "ro": "Utilizat în etapa de finisare profesională a clipurilor AI și reale (culoare).",
+        "sr-Latn": "Koristi se u fazi profesionalne završne obrade AI i snimljenih video materijala («Boja»).",
+        "sr-Cyrl": "Користи се у фази професионалне завршне обраде AI и снимљених видео материјала («Боја»).",
+        "en": "Used during professional finishing of AI-generated and live-action footage (color)."
+      },
+      "example": "/colorgrading teal-and-amber cinematic film grade with rich shadow roll-off",
+      "parameters": [
+        "/horizontalvideo"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/colorcorrection"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-PST-002",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.5",
+      "category": {
+        "ro": "Montaj și postproducție",
+        "sr-Latn": "Montaža i postprodukcija",
+        "sr-Cyrl": "Монтажа и постпродукција",
+        "en": "Editing & Post-Production"
+      },
+      "subcategory": {
+        "ro": "Culoare",
+        "sr-Latn": "Boja",
+        "sr-Cyrl": "Боја",
+        "en": "Color"
+      },
+      "specialization": {
+        "ro": "Corecție cromatică",
+        "sr-Latn": "Korekcija boja",
+        "sr-Cyrl": "Корекција боја",
+        "en": "Color Correction"
+      },
+      "command": "/colorcorrection",
+      "name": {
+        "ro": "Corecție cromatică",
+        "sr-Latn": "Korekcija boja",
+        "sr-Cyrl": "Корекција боја",
+        "en": "Color Correction"
+      },
+      "description": {
+        "ro": "Aplică operațiunea de postproducție video corecție cromatică pentru finisare cromatică, tranziții sau îmbunătățire tehnică.",
+        "sr-Latn": "Primenjuje postprodukcijsku video obradu «Korekcija boja» za korekciju boja, prelaze ili tehničko unapređenje.",
+        "sr-Cyrl": "Примењује постпродукцијску видео обраду «Корекција боја» за корекцију боја, прелазе или техничко унапређење.",
+        "en": "Applies the color correction video post-production process for color finish, transitions, or technical enhancement."
+      },
+      "purpose": {
+        "ro": "Utilizat în etapa de finisare profesională a clipurilor AI și reale (culoare).",
+        "sr-Latn": "Koristi se u fazi profesionalne završne obrade AI i snimljenih video materijala («Boja»).",
+        "sr-Cyrl": "Користи се у фази професионалне завршне обраде AI и снимљених видео материјала («Боја»).",
+        "en": "Used during professional finishing of AI-generated and live-action footage (color)."
+      },
+      "example": "/colorcorrection neutralize mixed fluorescent indoor cast and restore accurate skin tones",
+      "parameters": [
+        "/horizontalvideo"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/colorgrading"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-PST-003",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.5",
+      "category": {
+        "ro": "Montaj și postproducție",
+        "sr-Latn": "Montaža i postprodukcija",
+        "sr-Cyrl": "Монтажа и постпродукција",
+        "en": "Editing & Post-Production"
+      },
+      "subcategory": {
+        "ro": "Montaj",
+        "sr-Latn": "Montaža",
+        "sr-Cyrl": "Монтажа",
+        "en": "Editing"
+      },
+      "specialization": {
+        "ro": "Tranziție de scenă",
+        "sr-Latn": "Prelaz između scena",
+        "sr-Cyrl": "Прелаз између сцена",
+        "en": "Scene Transition"
+      },
+      "command": "/scenetransition",
+      "name": {
+        "ro": "Tranziție de scenă",
+        "sr-Latn": "Prelaz između scena",
+        "sr-Cyrl": "Прелаз између сцена",
+        "en": "Scene Transition"
+      },
+      "description": {
+        "ro": "Aplică operațiunea de postproducție video tranziție de scenă pentru finisare cromatică, tranziții sau îmbunătățire tehnică.",
+        "sr-Latn": "Primenjuje postprodukcijsku video obradu «Prelaz između scena» za korekciju boja, prelaze ili tehničko unapređenje.",
+        "sr-Cyrl": "Примењује постпродукцијску видео обраду «Прелаз између сцена» за корекцију боја, прелазе или техничко унапређење.",
+        "en": "Applies the scene transition video post-production process for color finish, transitions, or technical enhancement."
+      },
+      "purpose": {
+        "ro": "Utilizat în etapa de finisare profesională a clipurilor AI și reale (montaj).",
+        "sr-Latn": "Koristi se u fazi profesionalne završne obrade AI i snimljenih video materijala («Montaža»).",
+        "sr-Cyrl": "Користи се у фази професионалне завршне обраде AI и снимљених видео материјала («Монтажа»).",
+        "en": "Used during professional finishing of AI-generated and live-action footage (editing)."
+      },
+      "example": "/scenetransition smooth whip-pan transition from sunlit mountain trail to cozy cabin fireplace",
+      "parameters": [
+        "/5seconds"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/matchcut",
+        "/crossfade"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-PST-004",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.5",
+      "category": {
+        "ro": "Montaj și postproducție",
+        "sr-Latn": "Montaža i postprodukcija",
+        "sr-Cyrl": "Монтажа и постпродукција",
+        "en": "Editing & Post-Production"
+      },
+      "subcategory": {
+        "ro": "Montaj",
+        "sr-Latn": "Montaža",
+        "sr-Cyrl": "Монтажа",
+        "en": "Editing"
+      },
+      "specialization": {
+        "ro": "Tăietură potrivită (Match Cut)",
+        "sr-Latn": "Match Cut prelaz",
+        "sr-Cyrl": "Match Cut прелаз",
+        "en": "Match Cut"
+      },
+      "command": "/matchcut",
+      "name": {
+        "ro": "Tăietură potrivită (Match Cut)",
+        "sr-Latn": "Match Cut prelaz",
+        "sr-Cyrl": "Match Cut прелаз",
+        "en": "Match Cut"
+      },
+      "description": {
+        "ro": "Aplică operațiunea de postproducție video tăietură potrivită (Match Cut) pentru finisare cromatică, tranziții sau îmbunătățire tehnică.",
+        "sr-Latn": "Primenjuje postprodukcijsku video obradu «Match Cut prelaz» za korekciju boja, prelaze ili tehničko unapređenje.",
+        "sr-Cyrl": "Примењује постпродукцијску видео обраду «Match Cut прелаз» за корекцију боја, прелазе или техничко унапређење.",
+        "en": "Applies the match cut video post-production process for color finish, transitions, or technical enhancement."
+      },
+      "purpose": {
+        "ro": "Utilizat în etapa de finisare profesională a clipurilor AI și reale (montaj).",
+        "sr-Latn": "Koristi se u fazi profesionalne završne obrade AI i snimljenih video materijala («Montaža»).",
+        "sr-Cyrl": "Користи се у фази професионалне завршне обраде AI и снимљених видео материјала («Монтажа»).",
+        "en": "Used during professional finishing of AI-generated and live-action footage (editing)."
+      },
+      "example": "/matchcut circular spinning vinyl record seamlessly matching cut to glowing full moon",
+      "parameters": [
+        "/5seconds"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/scenetransition"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-PST-005",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.5",
+      "category": {
+        "ro": "Montaj și postproducție",
+        "sr-Latn": "Montaža i postprodukcija",
+        "sr-Cyrl": "Монтажа и постпродукција",
+        "en": "Editing & Post-Production"
+      },
+      "subcategory": {
+        "ro": "Montaj",
+        "sr-Latn": "Montaža",
+        "sr-Cyrl": "Монтажа",
+        "en": "Editing"
+      },
+      "specialization": {
+        "ro": "Tăietură bruscă (Jump Cut)",
+        "sr-Latn": "Jump Cut rez",
+        "sr-Cyrl": "Jump Cut рез",
+        "en": "Jump Cut"
+      },
+      "command": "/jumpcut",
+      "name": {
+        "ro": "Tăietură bruscă (Jump Cut)",
+        "sr-Latn": "Jump Cut rez",
+        "sr-Cyrl": "Jump Cut рез",
+        "en": "Jump Cut"
+      },
+      "description": {
+        "ro": "Aplică operațiunea de postproducție video tăietură bruscă (Jump Cut) pentru finisare cromatică, tranziții sau îmbunătățire tehnică.",
+        "sr-Latn": "Primenjuje postprodukcijsku video obradu «Jump Cut rez» za korekciju boja, prelaze ili tehničko unapređenje.",
+        "sr-Cyrl": "Примењује постпродукцијску видео обраду «Jump Cut рез» за корекцију боја, прелазе или техничко унапређење.",
+        "en": "Applies the jump cut video post-production process for color finish, transitions, or technical enhancement."
+      },
+      "purpose": {
+        "ro": "Utilizat în etapa de finisare profesională a clipurilor AI și reale (montaj).",
+        "sr-Latn": "Koristi se u fazi profesionalne završne obrade AI i snimljenih video materijala («Montaža»).",
+        "sr-Cyrl": "Користи се у фази професионалне завршне обраде AI и снимљених видео материјала («Монтажа»).",
+        "en": "Used during professional finishing of AI-generated and live-action footage (editing)."
+      },
+      "example": "/jumpcut energetic rapid jump-cut montage of artist sketching, painting, and framing canvas",
+      "parameters": [
+        "/10seconds"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/scenetransition"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-PST-006",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.5",
+      "category": {
+        "ro": "Montaj și postproducție",
+        "sr-Latn": "Montaža i postprodukcija",
+        "sr-Cyrl": "Монтажа и постпродукција",
+        "en": "Editing & Post-Production"
+      },
+      "subcategory": {
+        "ro": "Montaj",
+        "sr-Latn": "Montaža",
+        "sr-Cyrl": "Монтажа",
+        "en": "Editing"
+      },
+      "specialization": {
+        "ro": "Tranziție Crossfade",
+        "sr-Latn": "Crossfade prelaz",
+        "sr-Cyrl": "Crossfade прелаз",
+        "en": "Crossfade"
+      },
+      "command": "/crossfade",
+      "name": {
+        "ro": "Tranziție Crossfade",
+        "sr-Latn": "Crossfade prelaz",
+        "sr-Cyrl": "Crossfade прелаз",
+        "en": "Crossfade"
+      },
+      "description": {
+        "ro": "Aplică operațiunea de postproducție video tranziție crossfade pentru finisare cromatică, tranziții sau îmbunătățire tehnică.",
+        "sr-Latn": "Primenjuje postprodukcijsku video obradu «Crossfade prelaz» za korekciju boja, prelaze ili tehničko unapređenje.",
+        "sr-Cyrl": "Примењује постпродукцијску видео обраду «Crossfade прелаз» за корекцију боја, прелазе или техничко унапређење.",
+        "en": "Applies the crossfade video post-production process for color finish, transitions, or technical enhancement."
+      },
+      "purpose": {
+        "ro": "Utilizat în etapa de finisare profesională a clipurilor AI și reale (montaj).",
+        "sr-Latn": "Koristi se u fazi profesionalne završne obrade AI i snimljenih video materijala («Montaža»).",
+        "sr-Cyrl": "Користи се у фази професионалне завршне обраде AI и снимљених видео материјала («Монтажа»).",
+        "en": "Used during professional finishing of AI-generated and live-action footage (editing)."
+      },
+      "example": "/crossfade gentle atmospheric dissolve transitioning winter snow forest into blooming spring",
+      "parameters": [
+        "/5seconds"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/scenetransition"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-PST-007",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.5",
+      "category": {
+        "ro": "Montaj și postproducție",
+        "sr-Latn": "Montaža i postprodukcija",
+        "sr-Cyrl": "Монтажа и постпродукција",
+        "en": "Editing & Post-Production"
+      },
+      "subcategory": {
+        "ro": "Textură video",
+        "sr-Latn": "Video tekstura",
+        "sr-Cyrl": "Видео текстура",
+        "en": "Video Texture"
+      },
+      "specialization": {
+        "ro": "Granulație analogică video",
+        "sr-Latn": "Filmsko zrno za video",
+        "sr-Cyrl": "Филмско зрно за видео",
+        "en": "Video Film Grain"
+      },
+      "command": "/videofilmgrain",
+      "name": {
+        "ro": "Granulație analogică video",
+        "sr-Latn": "Filmsko zrno za video",
+        "sr-Cyrl": "Филмско зрно за видео",
+        "en": "Video Film Grain"
+      },
+      "description": {
+        "ro": "Aplică operațiunea de postproducție video granulație analogică video pentru finisare cromatică, tranziții sau îmbunătățire tehnică.",
+        "sr-Latn": "Primenjuje postprodukcijsku video obradu «Filmsko zrno za video» za korekciju boja, prelaze ili tehničko unapređenje.",
+        "sr-Cyrl": "Примењује постпродукцијску видео обраду «Филмско зрно за видео» за корекцију боја, прелазе или техничко унапређење.",
+        "en": "Applies the video film grain video post-production process for color finish, transitions, or technical enhancement."
+      },
+      "purpose": {
+        "ro": "Utilizat în etapa de finisare profesională a clipurilor AI și reale (textură video).",
+        "sr-Latn": "Koristi se u fazi profesionalne završne obrade AI i snimljenih video materijala («Video tekstura»).",
+        "sr-Cyrl": "Користи се у фази професионалне завршне обраде AI и снимљених видео материјала («Видео текстура»).",
+        "en": "Used during professional finishing of AI-generated and live-action footage (video texture)."
+      },
+      "example": "/videofilmgrain subtle 35mm Kodak Vision3 organic grain overlay for digital cinema footage",
+      "parameters": [
+        "/24fps"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/filmgrain"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-PST-008",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.5",
+      "category": {
+        "ro": "Montaj și postproducție",
+        "sr-Latn": "Montaža i postprodukcija",
+        "sr-Cyrl": "Монтажа и постпродукција",
+        "en": "Editing & Post-Production"
+      },
+      "subcategory": {
+        "ro": "Îmbunătățire tehnică",
+        "sr-Latn": "Tehničko unapređenje",
+        "sr-Cyrl": "Техничко унапређење",
+        "en": "Technical Enhancement"
+      },
+      "specialization": {
+        "ro": "Stabilizare video",
+        "sr-Latn": "Stabilizacija videa",
+        "sr-Cyrl": "Стабилизација видеа",
+        "en": "Video Stabilization"
+      },
+      "command": "/videostabilization",
+      "name": {
+        "ro": "Stabilizare video",
+        "sr-Latn": "Stabilizacija videa",
+        "sr-Cyrl": "Стабилизација видеа",
+        "en": "Video Stabilization"
+      },
+      "description": {
+        "ro": "Aplică operațiunea de postproducție video stabilizare video pentru finisare cromatică, tranziții sau îmbunătățire tehnică.",
+        "sr-Latn": "Primenjuje postprodukcijsku video obradu «Stabilizacija videa» za korekciju boja, prelaze ili tehničko unapređenje.",
+        "sr-Cyrl": "Примењује постпродукцијску видео обраду «Стабилизација видеа» за корекцију боја, прелазе или техничко унапређење.",
+        "en": "Applies the video stabilization video post-production process for color finish, transitions, or technical enhancement."
+      },
+      "purpose": {
+        "ro": "Utilizat în etapa de finisare profesională a clipurilor AI și reale (îmbunătățire tehnică).",
+        "sr-Latn": "Koristi se u fazi profesionalne završne obrade AI i snimljenih video materijala («Tehničko unapređenje»).",
+        "sr-Cyrl": "Користи се у фази професионалне завршне обраде AI и снимљених видео материјала («Техничко унапређење»).",
+        "en": "Used during professional finishing of AI-generated and live-action footage (technical enhancement)."
+      },
+      "example": "/videostabilization remove jitter from walking handheld footage while preserving natural horizon",
+      "parameters": [
+        "/smoothmotion"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/steadicam"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "VID-PST-009",
+      "domain_id": "02",
+      "domain_code": "VID",
+      "domain": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "02.5",
+      "category": {
+        "ro": "Montaj și postproducție",
+        "sr-Latn": "Montaža i postprodukcija",
+        "sr-Cyrl": "Монтажа и постпродукција",
+        "en": "Editing & Post-Production"
+      },
+      "subcategory": {
+        "ro": "Îmbunătățire tehnică",
+        "sr-Latn": "Tehničko unapređenje",
+        "sr-Cyrl": "Техничко унапређење",
+        "en": "Technical Enhancement"
+      },
+      "specialization": {
+        "ro": "Upscaling video",
+        "sr-Latn": "Povećanje rezolucije videa (Upscaling)",
+        "sr-Cyrl": "Повећање резолуције видеа (Упсцалинг)",
+        "en": "Video Upscaling"
+      },
+      "command": "/videoupscaling",
+      "name": {
+        "ro": "Upscaling video",
+        "sr-Latn": "Povećanje rezolucije videa (Upscaling)",
+        "sr-Cyrl": "Повећање резолуције видеа (Упсцалинг)",
+        "en": "Video Upscaling"
+      },
+      "description": {
+        "ro": "Aplică operațiunea de postproducție video upscaling video pentru finisare cromatică, tranziții sau îmbunătățire tehnică.",
+        "sr-Latn": "Primenjuje postprodukcijsku video obradu «Povećanje rezolucije videa (Upscaling)» za korekciju boja, prelaze ili tehničko unapređenje.",
+        "sr-Cyrl": "Примењује постпродукцијску видео обраду «Повећање резолуције видеа (Упсцалинг)» за корекцију боја, прелазе или техничко унапређење.",
+        "en": "Applies the video upscaling video post-production process for color finish, transitions, or technical enhancement."
+      },
+      "purpose": {
+        "ro": "Utilizat în etapa de finisare profesională a clipurilor AI și reale (îmbunătățire tehnică).",
+        "sr-Latn": "Koristi se u fazi profesionalne završne obrade AI i snimljenih video materijala («Tehničko unapređenje»).",
+        "sr-Cyrl": "Користи се у фази професионалне завршне обраде AI и снимљених видео материјала («Техничко унапређење»).",
+        "en": "Used during professional finishing of AI-generated and live-action footage (technical enhancement)."
+      },
+      "example": "/videoupscaling upscale 720p archival clip to crisp 4K while preserving natural textures",
+      "parameters": [
+        "/4k"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ],
+      "synonyms": [
+        "/highresolution"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

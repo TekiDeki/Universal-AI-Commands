@@ -1,0 +1,816 @@
+{
+  "category_id": "01.10",
+  "count": 10,
+  "commands": [
+    {
+      "id": "IMG-VFX-001",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.10",
+      "category": {
+        "ro": "Efecte vizuale",
+        "sr-Latn": "Vizuelni efekti",
+        "sr-Cyrl": "Визуелни ефекти",
+        "en": "Visual Effects"
+      },
+      "subcategory": {
+        "ro": "Optică și focalizare",
+        "sr-Latn": "Optika i fokus",
+        "sr-Cyrl": "Оптика и фокус",
+        "en": "Optics & Focus"
+      },
+      "specialization": {
+        "ro": "Efect Bokeh",
+        "sr-Latn": "Bokeh efekat",
+        "sr-Cyrl": "Bokeh ефекат",
+        "en": "Bokeh"
+      },
+      "command": "/bokeh",
+      "name": {
+        "ro": "Efect Bokeh",
+        "sr-Latn": "Bokeh efekat",
+        "sr-Cyrl": "Bokeh ефекат",
+        "en": "Bokeh"
+      },
+      "description": {
+        "ro": "Adaugă efectul optic sau stilistic de efect Bokeh pentru a spori realismul lentilei, dinamismul sau atmosfera creativă.",
+        "sr-Latn": "Dodaje optički ili stilski efekat «Bokeh efekat» radi pojačanja realizma objektiva, dinamike ili kreativne atmosfere.",
+        "sr-Cyrl": "Додаје оптички или стилски ефекат «Bokeh ефекат» ради појачања реализма објектива, динамике или креативне атмосфере.",
+        "en": "Applies the optical or stylistic Bokeh effect to enhance lens realism, motion energy, or creative mood."
+      },
+      "purpose": {
+        "ro": "Ideal ca strat final de finisare vizuală în fotografie AI, postere și cadre cinematografice (optică și focalizare).",
+        "sr-Latn": "Idealno kao završni sloj vizuelne obrade u AI fotografiji, posterima i filmskim kadrovima («Optika i fokus»).",
+        "sr-Cyrl": "Идеално као завршни слој визуелне обраде у AI фотографији, постерима и филмским кадровима («Оптика и фокус»).",
+        "en": "Ideal as a finishing visual layer for AI photography, key art, and cinematic stills (optics & focus)."
+      },
+      "example": "/bokeh holiday café terrace at dusk with creamy circular golden background light orbs",
+      "parameters": [
+        "/4:5",
+        "/depthoffield"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/depthoffield"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-VFX-002",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.10",
+      "category": {
+        "ro": "Efecte vizuale",
+        "sr-Latn": "Vizuelni efekti",
+        "sr-Cyrl": "Визуелни ефекти",
+        "en": "Visual Effects"
+      },
+      "subcategory": {
+        "ro": "Mișcare",
+        "sr-Latn": "Pokret",
+        "sr-Cyrl": "Покрет",
+        "en": "Motion"
+      },
+      "specialization": {
+        "ro": "Neclaritate de mișcare (Motion Blur)",
+        "sr-Latn": "Zamućenje pokreta (Motion Blur)",
+        "sr-Cyrl": "Замућење покрета (Мотион Блур)",
+        "en": "Motion Blur"
+      },
+      "command": "/motionblur",
+      "name": {
+        "ro": "Neclaritate de mișcare (Motion Blur)",
+        "sr-Latn": "Zamućenje pokreta (Motion Blur)",
+        "sr-Cyrl": "Замућење покрета (Мотион Блур)",
+        "en": "Motion Blur"
+      },
+      "description": {
+        "ro": "Adaugă efectul optic sau stilistic de neclaritate de mișcare (Motion Blur) pentru a spori realismul lentilei, dinamismul sau atmosfera creativă.",
+        "sr-Latn": "Dodaje optički ili stilski efekat «Zamućenje pokreta (Motion Blur)» radi pojačanja realizma objektiva, dinamike ili kreativne atmosfere.",
+        "sr-Cyrl": "Додаје оптички или стилски ефекат «Замућење покрета (Мотион Блур)» ради појачања реализма објектива, динамике или креативне атмосфере.",
+        "en": "Applies the optical or stylistic motion blur effect to enhance lens realism, motion energy, or creative mood."
+      },
+      "purpose": {
+        "ro": "Ideal ca strat final de finisare vizuală în fotografie AI, postere și cadre cinematografice (mișcare).",
+        "sr-Latn": "Idealno kao završni sloj vizuelne obrade u AI fotografiji, posterima i filmskim kadrovima («Pokret»).",
+        "sr-Cyrl": "Идеално као завршни слој визуелне обраде у AI фотографији, постерима и филмским кадровима («Покрет»).",
+        "en": "Ideal as a finishing visual layer for AI photography, key art, and cinematic stills (motion)."
+      },
+      "example": "/motionblur high-speed commuter train streaking past sharp stationary platform passenger",
+      "parameters": [
+        "/16:9",
+        "/dynamicmotion"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/longexposure"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-VFX-003",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.10",
+      "category": {
+        "ro": "Efecte vizuale",
+        "sr-Latn": "Vizuelni efekti",
+        "sr-Cyrl": "Визуелни ефекти",
+        "en": "Visual Effects"
+      },
+      "subcategory": {
+        "ro": "Efecte digitale",
+        "sr-Latn": "Digitalni efekti",
+        "sr-Cyrl": "Дигитални ефекти",
+        "en": "Digital Effects"
+      },
+      "specialization": {
+        "ro": "Efect Glitch",
+        "sr-Latn": "Glitch efekat",
+        "sr-Cyrl": "Глитцх ефекат",
+        "en": "Glitch Effect"
+      },
+      "command": "/glitch",
+      "name": {
+        "ro": "Efect Glitch",
+        "sr-Latn": "Glitch efekat",
+        "sr-Cyrl": "Глитцх ефекат",
+        "en": "Glitch Effect"
+      },
+      "description": {
+        "ro": "Adaugă efectul optic sau stilistic de efect glitch pentru a spori realismul lentilei, dinamismul sau atmosfera creativă.",
+        "sr-Latn": "Dodaje optički ili stilski efekat «Glitch efekat» radi pojačanja realizma objektiva, dinamike ili kreativne atmosfere.",
+        "sr-Cyrl": "Додаје оптички или стилски ефекат «Глитцх ефекат» ради појачања реализма објектива, динамике или креативне атмосфере.",
+        "en": "Applies the optical or stylistic glitch effect effect to enhance lens realism, motion energy, or creative mood."
+      },
+      "purpose": {
+        "ro": "Ideal ca strat final de finisare vizuală în fotografie AI, postere și cadre cinematografice (efecte digitale).",
+        "sr-Latn": "Idealno kao završni sloj vizuelne obrade u AI fotografiji, posterima i filmskim kadrovima («Digitalni efekti»).",
+        "sr-Cyrl": "Идеално као завршни слој визуелне обраде у AI фотографији, постерима и филмским кадровима («Дигитални ефекти»).",
+        "en": "Ideal as a finishing visual layer for AI photography, key art, and cinematic stills (digital effects)."
+      },
+      "example": "/glitch cyberpunk portrait with subtle RGB pixel displacement and digital scanlines",
+      "parameters": [
+        "/1:1",
+        "/chromaticaberration"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/chromaticaberration"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-VFX-004",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.10",
+      "category": {
+        "ro": "Efecte vizuale",
+        "sr-Latn": "Vizuelni efekti",
+        "sr-Cyrl": "Визуелни ефекти",
+        "en": "Visual Effects"
+      },
+      "subcategory": {
+        "ro": "Optică vintage",
+        "sr-Latn": "Vintage optika",
+        "sr-Cyrl": "Vintage оптика",
+        "en": "Vintage Optics"
+      },
+      "specialization": {
+        "ro": "Aberație cromatică",
+        "sr-Latn": "Hromatska aberacija",
+        "sr-Cyrl": "Хроматска аберација",
+        "en": "Chromatic Aberration"
+      },
+      "command": "/chromaticaberration",
+      "name": {
+        "ro": "Aberație cromatică",
+        "sr-Latn": "Hromatska aberacija",
+        "sr-Cyrl": "Хроматска аберација",
+        "en": "Chromatic Aberration"
+      },
+      "description": {
+        "ro": "Adaugă efectul optic sau stilistic de aberație cromatică pentru a spori realismul lentilei, dinamismul sau atmosfera creativă.",
+        "sr-Latn": "Dodaje optički ili stilski efekat «Hromatska aberacija» radi pojačanja realizma objektiva, dinamike ili kreativne atmosfere.",
+        "sr-Cyrl": "Додаје оптички или стилски ефекат «Хроматска аберација» ради појачања реализма објектива, динамике или креативне атмосфере.",
+        "en": "Applies the optical or stylistic chromatic aberration effect to enhance lens realism, motion energy, or creative mood."
+      },
+      "purpose": {
+        "ro": "Ideal ca strat final de finisare vizuală în fotografie AI, postere și cadre cinematografice (optică vintage).",
+        "sr-Latn": "Idealno kao završni sloj vizuelne obrade u AI fotografiji, posterima i filmskim kadrovima («Vintage optika»).",
+        "sr-Cyrl": "Идеално као завршни слој визуелне обраде у AI фотографији, постерима и филмским кадровима («Vintage оптика»).",
+        "en": "Ideal as a finishing visual layer for AI photography, key art, and cinematic stills (vintage optics)."
+      },
+      "example": "/chromaticaberration vintage anamorphic sci-fi still with subtle cyan-red edge fringing",
+      "parameters": [
+        "/16:9",
+        "/lensflare"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/glitch"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-VFX-005",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.10",
+      "category": {
+        "ro": "Efecte vizuale",
+        "sr-Latn": "Vizuelni efekti",
+        "sr-Cyrl": "Визуелни ефекти",
+        "en": "Visual Effects"
+      },
+      "subcategory": {
+        "ro": "Textură analogică",
+        "sr-Latn": "Analogna tekstura",
+        "sr-Cyrl": "Аналогна текстура",
+        "en": "Analog Texture"
+      },
+      "specialization": {
+        "ro": "Granulație de film",
+        "sr-Latn": "Zrno filma (Film Grain)",
+        "sr-Cyrl": "Зрно филма (Филм Граин)",
+        "en": "Film Grain"
+      },
+      "command": "/filmgrain",
+      "name": {
+        "ro": "Granulație de film",
+        "sr-Latn": "Zrno filma (Film Grain)",
+        "sr-Cyrl": "Зрно филма (Филм Граин)",
+        "en": "Film Grain"
+      },
+      "description": {
+        "ro": "Adaugă efectul optic sau stilistic de granulație de film pentru a spori realismul lentilei, dinamismul sau atmosfera creativă.",
+        "sr-Latn": "Dodaje optički ili stilski efekat «Zrno filma (Film Grain)» radi pojačanja realizma objektiva, dinamike ili kreativne atmosfere.",
+        "sr-Cyrl": "Додаје оптички или стилски ефекат «Зрно филма (Филм Граин)» ради појачања реализма објектива, динамике или креативне атмосфере.",
+        "en": "Applies the optical or stylistic film grain effect to enhance lens realism, motion energy, or creative mood."
+      },
+      "purpose": {
+        "ro": "Ideal ca strat final de finisare vizuală în fotografie AI, postere și cadre cinematografice (textură analogică).",
+        "sr-Latn": "Idealno kao završni sloj vizuelne obrade u AI fotografiji, posterima i filmskim kadrovima («Analogna tekstura»).",
+        "sr-Cyrl": "Идеално као завршни слој визуелне обраде у AI фотографији, постерима и филмским кадровима («Аналогна текстура»).",
+        "en": "Ideal as a finishing visual layer for AI photography, key art, and cinematic stills (analog texture)."
+      },
+      "example": "/filmgrain documentary street scene with authentic organic 400 ISO analog grain",
+      "parameters": [
+        "/3:2",
+        "/35mmfilm"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/videofilmgrain"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-VFX-006",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.10",
+      "category": {
+        "ro": "Efecte vizuale",
+        "sr-Latn": "Vizuelni efekti",
+        "sr-Cyrl": "Визуелни ефекти",
+        "en": "Visual Effects"
+      },
+      "subcategory": {
+        "ro": "Optică și lumină",
+        "sr-Latn": "Optika i svetlo",
+        "sr-Cyrl": "Оптика и светло",
+        "en": "Optics & Light"
+      },
+      "specialization": {
+        "ro": "Reflexie optică (Lens Flare)",
+        "sr-Latn": "Odsjaj objektiva (Lens Flare)",
+        "sr-Cyrl": "Одсјај објектива (Ленс Фларе)",
+        "en": "Lens Flare"
+      },
+      "command": "/lensflare",
+      "name": {
+        "ro": "Reflexie optică (Lens Flare)",
+        "sr-Latn": "Odsjaj objektiva (Lens Flare)",
+        "sr-Cyrl": "Одсјај објектива (Ленс Фларе)",
+        "en": "Lens Flare"
+      },
+      "description": {
+        "ro": "Adaugă efectul optic sau stilistic de reflexie optică (Lens Flare) pentru a spori realismul lentilei, dinamismul sau atmosfera creativă.",
+        "sr-Latn": "Dodaje optički ili stilski efekat «Odsjaj objektiva (Lens Flare)» radi pojačanja realizma objektiva, dinamike ili kreativne atmosfere.",
+        "sr-Cyrl": "Додаје оптички или стилски ефекат «Одсјај објектива (Ленс Фларе)» ради појачања реализма објектива, динамике или креативне атмосфере.",
+        "en": "Applies the optical or stylistic lens flare effect to enhance lens realism, motion energy, or creative mood."
+      },
+      "purpose": {
+        "ro": "Ideal ca strat final de finisare vizuală în fotografie AI, postere și cadre cinematografice (optică și lumină).",
+        "sr-Latn": "Idealno kao završni sloj vizuelne obrade u AI fotografiji, posterima i filmskim kadrovima («Optika i svetlo»).",
+        "sr-Cyrl": "Идеално као завршни слој визуелне обраде у AI фотографији, постерима и филмским кадровима («Оптика и светло»).",
+        "en": "Ideal as a finishing visual layer for AI photography, key art, and cinematic stills (optics & light)."
+      },
+      "example": "/lensflare subtle horizontal anamorphic flare across sunrise mountain summit",
+      "parameters": [
+        "/16:9",
+        "/goldenhour"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/bloom"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-VFX-007",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.10",
+      "category": {
+        "ro": "Efecte vizuale",
+        "sr-Latn": "Vizuelni efekti",
+        "sr-Cyrl": "Визуелни ефекти",
+        "en": "Visual Effects"
+      },
+      "subcategory": {
+        "ro": "Efecte artistice",
+        "sr-Latn": "Umetnički efekti",
+        "sr-Cyrl": "Уметнички ефекти",
+        "en": "Artistic Effects"
+      },
+      "specialization": {
+        "ro": "Expunere dublă",
+        "sr-Latn": "Dvostruka ekspozicija",
+        "sr-Cyrl": "Двострука експозиција",
+        "en": "Double Exposure"
+      },
+      "command": "/doubleexposure",
+      "name": {
+        "ro": "Expunere dublă",
+        "sr-Latn": "Dvostruka ekspozicija",
+        "sr-Cyrl": "Двострука експозиција",
+        "en": "Double Exposure"
+      },
+      "description": {
+        "ro": "Adaugă efectul optic sau stilistic de expunere dublă pentru a spori realismul lentilei, dinamismul sau atmosfera creativă.",
+        "sr-Latn": "Dodaje optički ili stilski efekat «Dvostruka ekspozicija» radi pojačanja realizma objektiva, dinamike ili kreativne atmosfere.",
+        "sr-Cyrl": "Додаје оптички или стилски ефекат «Двострука експозиција» ради појачања реализма објектива, динамике или креативне атмосфере.",
+        "en": "Applies the optical or stylistic double exposure effect to enhance lens realism, motion energy, or creative mood."
+      },
+      "purpose": {
+        "ro": "Ideal ca strat final de finisare vizuală în fotografie AI, postere și cadre cinematografice (efecte artistice).",
+        "sr-Latn": "Idealno kao završni sloj vizuelne obrade u AI fotografiji, posterima i filmskim kadrovima («Umetnički efekti»).",
+        "sr-Cyrl": "Идеално као завршни слој визуелне обраде у AI фотографији, постерима и филмским кадровима («Уметнички ефекти»).",
+        "en": "Ideal as a finishing visual layer for AI photography, key art, and cinematic stills (artistic effects)."
+      },
+      "example": "/doubleexposure side profile silhouette seamlessly blended with misty pine forest mountains",
+      "parameters": [
+        "/4:5",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/surrealism"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-VFX-008",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.10",
+      "category": {
+        "ro": "Efecte vizuale",
+        "sr-Latn": "Vizuelni efekti",
+        "sr-Cyrl": "Визуелни ефекти",
+        "en": "Visual Effects"
+      },
+      "subcategory": {
+        "ro": "Optică și lumină",
+        "sr-Latn": "Optika i svetlo",
+        "sr-Cyrl": "Оптика и светло",
+        "en": "Optics & Light"
+      },
+      "specialization": {
+        "ro": "Strălucire difuză (Bloom)",
+        "sr-Latn": "Svetlosni sjaj (Bloom)",
+        "sr-Cyrl": "Светлосни сјај (Блоом)",
+        "en": "Bloom Glow"
+      },
+      "command": "/bloom",
+      "name": {
+        "ro": "Strălucire difuză (Bloom)",
+        "sr-Latn": "Svetlosni sjaj (Bloom)",
+        "sr-Cyrl": "Светлосни сјај (Блоом)",
+        "en": "Bloom Glow"
+      },
+      "description": {
+        "ro": "Adaugă efectul optic sau stilistic de strălucire difuză (Bloom) pentru a spori realismul lentilei, dinamismul sau atmosfera creativă.",
+        "sr-Latn": "Dodaje optički ili stilski efekat «Svetlosni sjaj (Bloom)» radi pojačanja realizma objektiva, dinamike ili kreativne atmosfere.",
+        "sr-Cyrl": "Додаје оптички или стилски ефекат «Светлосни сјај (Блоом)» ради појачања реализма објектива, динамике или креативне атмосфере.",
+        "en": "Applies the optical or stylistic bloom glow effect to enhance lens realism, motion energy, or creative mood."
+      },
+      "purpose": {
+        "ro": "Ideal ca strat final de finisare vizuală în fotografie AI, postere și cadre cinematografice (optică și lumină).",
+        "sr-Latn": "Idealno kao završni sloj vizuelne obrade u AI fotografiji, posterima i filmskim kadrovima («Optika i svetlo»).",
+        "sr-Cyrl": "Идеално као завршни слој визуелне обраде у AI фотографији, постерима и филмским кадровима («Оптика и светло»).",
+        "en": "Ideal as a finishing visual layer for AI photography, key art, and cinematic stills (optics & light)."
+      },
+      "example": "/bloom dreamy soft halation around glowing paper lanterns at evening river festival",
+      "parameters": [
+        "/16:9",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/lensflare"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-VFX-009",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.10",
+      "category": {
+        "ro": "Efecte vizuale",
+        "sr-Latn": "Vizuelni efekti",
+        "sr-Cyrl": "Визуелни ефекти",
+        "en": "Visual Effects"
+      },
+      "subcategory": {
+        "ro": "Optică și focalizare",
+        "sr-Latn": "Optika i fokus",
+        "sr-Cyrl": "Оптика и фокус",
+        "en": "Optics & Focus"
+      },
+      "specialization": {
+        "ro": "Adâncime de câmp",
+        "sr-Latn": "Dubinska oštrina (Depth of Field)",
+        "sr-Cyrl": "Дубинска оштрина (Дептх оф Фиелд)",
+        "en": "Depth of Field"
+      },
+      "command": "/depthoffield",
+      "name": {
+        "ro": "Adâncime de câmp",
+        "sr-Latn": "Dubinska oštrina (Depth of Field)",
+        "sr-Cyrl": "Дубинска оштрина (Дептх оф Фиелд)",
+        "en": "Depth of Field"
+      },
+      "description": {
+        "ro": "Adaugă efectul optic sau stilistic de adâncime de câmp pentru a spori realismul lentilei, dinamismul sau atmosfera creativă.",
+        "sr-Latn": "Dodaje optički ili stilski efekat «Dubinska oštrina (Depth of Field)» radi pojačanja realizma objektiva, dinamike ili kreativne atmosfere.",
+        "sr-Cyrl": "Додаје оптички или стилски ефекат «Дубинска оштрина (Дептх оф Фиелд)» ради појачања реализма објектива, динамике или креативне атмосфере.",
+        "en": "Applies the optical or stylistic depth of field effect to enhance lens realism, motion energy, or creative mood."
+      },
+      "purpose": {
+        "ro": "Ideal ca strat final de finisare vizuală în fotografie AI, postere și cadre cinematografice (optică și focalizare).",
+        "sr-Latn": "Idealno kao završni sloj vizuelne obrade u AI fotografiji, posterima i filmskim kadrovima («Optika i fokus»).",
+        "sr-Cyrl": "Идеално као завршни слој визуелне обраде у AI фотографији, постерима и филмским кадровима («Оптика и фокус»).",
+        "en": "Ideal as a finishing visual layer for AI photography, key art, and cinematic stills (optics & focus)."
+      },
+      "example": "/depthoffield sharp focus on foreground espresso cup with softly blurred Parisian street behind",
+      "parameters": [
+        "/3:2",
+        "/bokeh"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/bokeh"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-VFX-010",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.10",
+      "category": {
+        "ro": "Efecte vizuale",
+        "sr-Latn": "Vizuelni efekti",
+        "sr-Cyrl": "Визуелни ефекти",
+        "en": "Visual Effects"
+      },
+      "subcategory": {
+        "ro": "Mișcare și timp",
+        "sr-Latn": "Pokret i vreme",
+        "sr-Cyrl": "Покрет и време",
+        "en": "Motion & Time"
+      },
+      "specialization": {
+        "ro": "Expunere lungă",
+        "sr-Latn": "Duga ekspozicija",
+        "sr-Cyrl": "Дуга експозиција",
+        "en": "Long Exposure"
+      },
+      "command": "/longexposure",
+      "name": {
+        "ro": "Expunere lungă",
+        "sr-Latn": "Duga ekspozicija",
+        "sr-Cyrl": "Дуга експозиција",
+        "en": "Long Exposure"
+      },
+      "description": {
+        "ro": "Adaugă efectul optic sau stilistic de expunere lungă pentru a spori realismul lentilei, dinamismul sau atmosfera creativă.",
+        "sr-Latn": "Dodaje optički ili stilski efekat «Duga ekspozicija» radi pojačanja realizma objektiva, dinamike ili kreativne atmosfere.",
+        "sr-Cyrl": "Додаје оптички или стилски ефекат «Дуга експозиција» ради појачања реализма објектива, динамике или креативне атмосфере.",
+        "en": "Applies the optical or stylistic long exposure effect to enhance lens realism, motion energy, or creative mood."
+      },
+      "purpose": {
+        "ro": "Ideal ca strat final de finisare vizuală în fotografie AI, postere și cadre cinematografice (mișcare și timp).",
+        "sr-Latn": "Idealno kao završni sloj vizuelne obrade u AI fotografiji, posterima i filmskim kadrovima («Pokret i vreme»).",
+        "sr-Cyrl": "Идеално као завршни слој визуелне обраде у AI фотографији, постерима и филмским кадровима («Покрет и време»).",
+        "en": "Ideal as a finishing visual layer for AI photography, key art, and cinematic stills (motion & time)."
+      },
+      "example": "/longexposure silky waterfall cascading over dark mossy boulders with crisp surrounding rocks",
+      "parameters": [
+        "/16:9",
+        "/bluehour"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/motionblur"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

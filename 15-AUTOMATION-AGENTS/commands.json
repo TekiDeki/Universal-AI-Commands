@@ -1,0 +1,1925 @@
+{
+  "domain": {
+    "num": "15",
+    "code": "AGT",
+    "folder": "15-AUTOMATION-AGENTS",
+    "group": "domain",
+    "name": {
+      "ro": "Automatizare și agenți AI",
+      "sr-Latn": "Automatizacija i AI agenti",
+      "sr-Cyrl": "Аутоматизација и AI агенти",
+      "en": "AI Automation & Agents"
+    },
+    "default_class": "WORKFLOW ACTION",
+    "default_platforms": [
+      "Claude",
+      "ChatGPT",
+      "Cursor",
+      "Gemini"
+    ]
+  },
+  "count": 24,
+  "commands": [
+    {
+      "id": "AGT-AUT-001",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.1",
+      "category": {
+        "ro": "Automatizare",
+        "sr-Latn": "Automatizacija",
+        "sr-Cyrl": "Аутоматизација",
+        "en": "Automation"
+      },
+      "subcategory": {
+        "ro": "Fluxuri automate",
+        "sr-Latn": "Automatski tokovi",
+        "sr-Cyrl": "Аутоматски токови",
+        "en": "Automated Flows"
+      },
+      "specialization": {
+        "ro": "Automatizare generală",
+        "sr-Latn": "Opšta automatizacija",
+        "sr-Cyrl": "Општа аутоматизација",
+        "en": "Automation"
+      },
+      "command": "/automation",
+      "name": {
+        "ro": "Automatizare generală",
+        "sr-Latn": "Opšta automatizacija",
+        "sr-Cyrl": "Општа аутоматизација",
+        "en": "Automation"
+      },
+      "description": {
+        "ro": "Execută sau proiectează fluxuri autonome de automatizare generală pentru eliminarea sarcinilor repetitive și integrare fiabilă.",
+        "sr-Latn": "Izvršava ili projektuje autonomne tokove za «Opšta automatizacija» radi uklanjanja ponavljajućih zadataka i pouzdane integracije.",
+        "sr-Cyrl": "Извршава или пројектује аутономне токове за «Општа аутоматизација» ради уклањања понављајућих задатака и поуздане интеграције.",
+        "en": "Designs or executes autonomous automation pipelines to eliminate repetitive work reliably."
+      },
+      "purpose": {
+        "ro": "Scalează productivitatea operațională prin execuție programată și fără erori manuale (fluxuri automate).",
+        "sr-Latn": "Povećava operativnu produktivnost kroz zakazano izvršavanje bez ručnih grešaka («Automatski tokovi»).",
+        "sr-Cyrl": "Повећава оперативну продуктивност кроз заказано извршавање без ручних грешака («Аутоматски токови»).",
+        "en": "Scales operational throughput with scheduled, error-free automated execution (automated flows)."
+      },
+      "example": "/automation identify the top 5 repetitive weekly reporting tasks and design automation blueprints",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/workflowautomation",
+        "/devopsautomation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-AUT-002",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.1",
+      "category": {
+        "ro": "Automatizare",
+        "sr-Latn": "Automatizacija",
+        "sr-Cyrl": "Аутоматизација",
+        "en": "Automation"
+      },
+      "subcategory": {
+        "ro": "Fluxuri automate",
+        "sr-Latn": "Automatski tokovi",
+        "sr-Cyrl": "Аутоматски токови",
+        "en": "Automated Flows"
+      },
+      "specialization": {
+        "ro": "Automatizare fluxuri de lucru",
+        "sr-Latn": "Automatizacija radnih tokova",
+        "sr-Cyrl": "Аутоматизација радних токова",
+        "en": "Workflow Automation"
+      },
+      "command": "/workflowautomation",
+      "name": {
+        "ro": "Automatizare fluxuri de lucru",
+        "sr-Latn": "Automatizacija radnih tokova",
+        "sr-Cyrl": "Аутоматизација радних токова",
+        "en": "Workflow Automation"
+      },
+      "description": {
+        "ro": "Execută sau proiectează fluxuri autonome de automatizare fluxuri de lucru pentru eliminarea sarcinilor repetitive și integrare fiabilă.",
+        "sr-Latn": "Izvršava ili projektuje autonomne tokove za «Automatizacija radnih tokova» radi uklanjanja ponavljajućih zadataka i pouzdane integracije.",
+        "sr-Cyrl": "Извршава или пројектује аутономне токове за «Аутоматизација радних токова» ради уклањања понављајућих задатака и поуздане интеграције.",
+        "en": "Designs or executes autonomous workflow automation pipelines to eliminate repetitive work reliably."
+      },
+      "purpose": {
+        "ro": "Scalează productivitatea operațională prin execuție programată și fără erori manuale (fluxuri automate).",
+        "sr-Latn": "Povećava operativnu produktivnost kroz zakazano izvršavanje bez ručnih grešaka («Automatski tokovi»).",
+        "sr-Cyrl": "Повећава оперативну продуктивност кроз заказано извршавање без ручних грешака («Аутоматски токови»).",
+        "en": "Scales operational throughput with scheduled, error-free automated execution (automated flows)."
+      },
+      "example": "/workflowautomation connect incoming web form submissions to CRM enrichment and Slack notification",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/apiworkflow"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-AUT-003",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.1",
+      "category": {
+        "ro": "Automatizare",
+        "sr-Latn": "Automatizacija",
+        "sr-Cyrl": "Аутоматизација",
+        "en": "Automation"
+      },
+      "subcategory": {
+        "ro": "Operațiuni",
+        "sr-Latn": "Operacije",
+        "sr-Cyrl": "Операције",
+        "en": "Operations"
+      },
+      "specialization": {
+        "ro": "Automatizare sarcini",
+        "sr-Latn": "Automatizacija zadataka",
+        "sr-Cyrl": "Аутоматизација задатака",
+        "en": "Task Automation"
+      },
+      "command": "/taskautomation",
+      "name": {
+        "ro": "Automatizare sarcini",
+        "sr-Latn": "Automatizacija zadataka",
+        "sr-Cyrl": "Аутоматизација задатака",
+        "en": "Task Automation"
+      },
+      "description": {
+        "ro": "Execută sau proiectează fluxuri autonome de automatizare sarcini pentru eliminarea sarcinilor repetitive și integrare fiabilă.",
+        "sr-Latn": "Izvršava ili projektuje autonomne tokove za «Automatizacija zadataka» radi uklanjanja ponavljajućih zadataka i pouzdane integracije.",
+        "sr-Cyrl": "Извршава или пројектује аутономне токове за «Аутоматизација задатака» ради уклањања понављајућих задатака и поуздане интеграције.",
+        "en": "Designs or executes autonomous task automation pipelines to eliminate repetitive work reliably."
+      },
+      "purpose": {
+        "ro": "Scalează productivitatea operațională prin execuție programată și fără erori manuale (operațiuni).",
+        "sr-Latn": "Povećava operativnu produktivnost kroz zakazano izvršavanje bez ručnih grešaka («Operacije»).",
+        "sr-Cyrl": "Повећава оперативну продуктивност кроз заказано извршавање без ручних грешака («Операције»).",
+        "en": "Scales operational throughput with scheduled, error-free automated execution (operations)."
+      },
+      "example": "/taskautomation script automatic weekly invoice PDF naming, archiving, and summary ledger update",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/fileautomation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-AUT-004",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.1",
+      "category": {
+        "ro": "Automatizare",
+        "sr-Latn": "Automatizacija",
+        "sr-Cyrl": "Аутоматизација",
+        "en": "Automation"
+      },
+      "subcategory": {
+        "ro": "Web & UI",
+        "sr-Latn": "Veb i UI",
+        "sr-Cyrl": "Веб и UI",
+        "en": "Web & UI"
+      },
+      "specialization": {
+        "ro": "Automatizare browser",
+        "sr-Latn": "Automatizacija pregledača",
+        "sr-Cyrl": "Аутоматизација прегледача",
+        "en": "Browser Automation"
+      },
+      "command": "/browserautomation",
+      "name": {
+        "ro": "Automatizare browser",
+        "sr-Latn": "Automatizacija pregledača",
+        "sr-Cyrl": "Аутоматизација прегледача",
+        "en": "Browser Automation"
+      },
+      "description": {
+        "ro": "Execută sau proiectează fluxuri autonome de automatizare browser pentru eliminarea sarcinilor repetitive și integrare fiabilă.",
+        "sr-Latn": "Izvršava ili projektuje autonomne tokove za «Automatizacija pregledača» radi uklanjanja ponavljajućih zadataka i pouzdane integracije.",
+        "sr-Cyrl": "Извршава или пројектује аутономне токове за «Аутоматизација прегледача» ради уклањања понављајућих задатака и поуздане интеграције.",
+        "en": "Designs or executes autonomous browser automation pipelines to eliminate repetitive work reliably."
+      },
+      "purpose": {
+        "ro": "Scalează productivitatea operațională prin execuție programată și fără erori manuale (web & UI).",
+        "sr-Latn": "Povećava operativnu produktivnost kroz zakazano izvršavanje bez ručnih grešaka («Veb i UI»).",
+        "sr-Cyrl": "Повећава оперативну продуктивност кроз заказано извршавање без ручних грешака («Веб и UI»).",
+        "en": "Scales operational throughput with scheduled, error-free automated execution (web & UI)."
+      },
+      "example": "/browserautomation write Playwright test verifying login, search filtering, and CSV download",
+      "parameters": [
+        "/javascript",
+        "/tested"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/integrationtest"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-AUT-005",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.1",
+      "category": {
+        "ro": "Automatizare",
+        "sr-Latn": "Automatizacija",
+        "sr-Cyrl": "Аутоматизација",
+        "en": "Automation"
+      },
+      "subcategory": {
+        "ro": "Sistem fișiere",
+        "sr-Latn": "Sistem fajlova",
+        "sr-Cyrl": "Систем фајлова",
+        "en": "File System"
+      },
+      "specialization": {
+        "ro": "Automatizare fișiere",
+        "sr-Latn": "Automatizacija fajlova",
+        "sr-Cyrl": "Аутоматизација фајлова",
+        "en": "File Automation"
+      },
+      "command": "/fileautomation",
+      "name": {
+        "ro": "Automatizare fișiere",
+        "sr-Latn": "Automatizacija fajlova",
+        "sr-Cyrl": "Аутоматизација фајлова",
+        "en": "File Automation"
+      },
+      "description": {
+        "ro": "Execută sau proiectează fluxuri autonome de automatizare fișiere pentru eliminarea sarcinilor repetitive și integrare fiabilă.",
+        "sr-Latn": "Izvršava ili projektuje autonomne tokove za «Automatizacija fajlova» radi uklanjanja ponavljajućih zadataka i pouzdane integracije.",
+        "sr-Cyrl": "Извршава или пројектује аутономне токове за «Аутоматизација фајлова» ради уклањања понављајућих задатака и поуздане интеграције.",
+        "en": "Designs or executes autonomous file automation pipelines to eliminate repetitive work reliably."
+      },
+      "purpose": {
+        "ro": "Scalează productivitatea operațională prin execuție programată și fără erori manuale (sistem fișiere).",
+        "sr-Latn": "Povećava operativnu produktivnost kroz zakazano izvršavanje bez ručnih grešaka («Sistem fajlova»).",
+        "sr-Cyrl": "Повећава оперативну продуктивност кроз заказано извршавање без ручних грешака («Систем фајлова»).",
+        "en": "Scales operational throughput with scheduled, error-free automated execution (file system)."
+      },
+      "example": "/fileautomation batch-validate, rename, and organize 500 JSON catalog files by domain code",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/taskautomation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-AUT-006",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.1",
+      "category": {
+        "ro": "Automatizare",
+        "sr-Latn": "Automatizacija",
+        "sr-Cyrl": "Аутоматизација",
+        "en": "Automation"
+      },
+      "subcategory": {
+        "ro": "Programare temporală",
+        "sr-Latn": "Vremensko zakazivanje",
+        "sr-Cyrl": "Временско заказивање",
+        "en": "Scheduling"
+      },
+      "specialization": {
+        "ro": "Sarcini programate (Cron)",
+        "sr-Latn": "Zakazani zadaci (Cron)",
+        "sr-Cyrl": "Заказани задаци (Црон)",
+        "en": "Scheduled Tasks"
+      },
+      "command": "/scheduledtasks",
+      "name": {
+        "ro": "Sarcini programate (Cron)",
+        "sr-Latn": "Zakazani zadaci (Cron)",
+        "sr-Cyrl": "Заказани задаци (Црон)",
+        "en": "Scheduled Tasks"
+      },
+      "description": {
+        "ro": "Execută sau proiectează fluxuri autonome de sarcini programate (Cron) pentru eliminarea sarcinilor repetitive și integrare fiabilă.",
+        "sr-Latn": "Izvršava ili projektuje autonomne tokove za «Zakazani zadaci (Cron)» radi uklanjanja ponavljajućih zadataka i pouzdane integracije.",
+        "sr-Cyrl": "Извршава или пројектује аутономне токове за «Заказани задаци (Црон)» ради уклањања понављајућих задатака и поуздане интеграције.",
+        "en": "Designs or executes autonomous scheduled tasks pipelines to eliminate repetitive work reliably."
+      },
+      "purpose": {
+        "ro": "Scalează productivitatea operațională prin execuție programată și fără erori manuale (programare temporală).",
+        "sr-Latn": "Povećava operativnu produktivnost kroz zakazano izvršavanje bez ručnih grešaka («Vremensko zakazivanje»).",
+        "sr-Cyrl": "Повећава оперативну продуктивност кроз заказано извршавање без ручних грешака («Временско заказивање»).",
+        "en": "Scales operational throughput with scheduled, error-free automated execution (scheduling)."
+      },
+      "example": "/scheduledtasks configure resilient cron schedule with idempotent locking and failure alerts",
+      "parameters": [
+        "/bash"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/eventtrigger"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-AGN-001",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.2",
+      "category": {
+        "ro": "Agenți AI",
+        "sr-Latn": "AI agenti",
+        "sr-Cyrl": "AI агенти",
+        "en": "AI Agents"
+      },
+      "subcategory": {
+        "ro": "Arhitectură agent",
+        "sr-Latn": "Arhitektura agenta",
+        "sr-Cyrl": "Архитектура агента",
+        "en": "Agent Architecture"
+      },
+      "specialization": {
+        "ro": "Agent AI autonom",
+        "sr-Latn": "Autonomni AI agent",
+        "sr-Cyrl": "Аутономни AI агент",
+        "en": "AI Agent"
+      },
+      "command": "/aiagent",
+      "name": {
+        "ro": "Agent AI autonom",
+        "sr-Latn": "Autonomni AI agent",
+        "sr-Cyrl": "Аутономни AI агент",
+        "en": "AI Agent"
+      },
+      "description": {
+        "ro": "Definește rolul, obiectivele și bucla de decizie pentru un agent AI autonom capabil să planifice și să utilizeze instrumente.",
+        "sr-Latn": "Definiše ulogu, ciljeve i petlju odlučivanja za «Autonomni AI agent» sposoban da planira i koristi alate.",
+        "sr-Cyrl": "Дефинише улогу, циљеве и петљу одлучивања за «Аутономни AI агент» способан да планира и користи алате.",
+        "en": "Defines role, goals, and execution loop for an autonomous AI agent capable of planning and tool use."
+      },
+      "purpose": {
+        "ro": "Permite rezolvarea sarcinilor complexe multi-etapă cu supraveghere controlată (arhitectură agent).",
+        "sr-Latn": "Omogućava rešavanje složenih višefaznih zadataka uz kontrolisani nadzor («Arhitektura agenta»).",
+        "sr-Cyrl": "Омогућава решавање сложених вишефазних задатака уз контролисани надзор («Архитектура агента»).",
+        "en": "Enables solving complex multi-step problems under structured guardrails (agent architecture)."
+      },
+      "example": "/aiagent design system prompt, tool schema, memory policy, and stop conditions for a support agent",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/assistantagent"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-AGN-002",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.2",
+      "category": {
+        "ro": "Agenți AI",
+        "sr-Latn": "AI agenti",
+        "sr-Cyrl": "AI агенти",
+        "en": "AI Agents"
+      },
+      "subcategory": {
+        "ro": "Colaborare agenți",
+        "sr-Latn": "Saradnja agenata",
+        "sr-Cyrl": "Сарадња агената",
+        "en": "Agent Collaboration"
+      },
+      "specialization": {
+        "ro": "Sistem Multi-Agent",
+        "sr-Latn": "Multi-agent sistem",
+        "sr-Cyrl": "Мулти-агент систем",
+        "en": "Multi-Agent System"
+      },
+      "command": "/multiagent",
+      "name": {
+        "ro": "Sistem Multi-Agent",
+        "sr-Latn": "Multi-agent sistem",
+        "sr-Cyrl": "Мулти-агент систем",
+        "en": "Multi-Agent System"
+      },
+      "description": {
+        "ro": "Definește rolul, obiectivele și bucla de decizie pentru un sistem Multi-Agent capabil să planifice și să utilizeze instrumente.",
+        "sr-Latn": "Definiše ulogu, ciljeve i petlju odlučivanja za «Multi-agent sistem» sposoban da planira i koristi alate.",
+        "sr-Cyrl": "Дефинише улогу, циљеве и петљу одлучивања за «Мулти-агент систем» способан да планира и користи алате.",
+        "en": "Defines role, goals, and execution loop for an autonomous Multi-Agent system capable of planning and tool use."
+      },
+      "purpose": {
+        "ro": "Permite rezolvarea sarcinilor complexe multi-etapă cu supraveghere controlată (colaborare agenți).",
+        "sr-Latn": "Omogućava rešavanje složenih višefaznih zadataka uz kontrolisani nadzor («Saradnja agenata»).",
+        "sr-Cyrl": "Омогућава решавање сложених вишефазних задатака уз контролисани надзор («Сарадња агената»).",
+        "en": "Enables solving complex multi-step problems under structured guardrails (agent collaboration)."
+      },
+      "example": "/multiagent coordinate researcher, writer, and fact-checker agents with explicit handoff JSON",
+      "parameters": [
+        "/json"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/agentorchestration"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-AGN-003",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.2",
+      "category": {
+        "ro": "Agenți AI",
+        "sr-Latn": "AI agenti",
+        "sr-Cyrl": "AI агенти",
+        "en": "AI Agents"
+      },
+      "subcategory": {
+        "ro": "Agenți specializați",
+        "sr-Latn": "Specijalizovani agenti",
+        "sr-Cyrl": "Специјализовани агенти",
+        "en": "Specialized Agents"
+      },
+      "specialization": {
+        "ro": "Agent de cercetare",
+        "sr-Latn": "Istraživački agent",
+        "sr-Cyrl": "Истраживачки агент",
+        "en": "Research Agent"
+      },
+      "command": "/researchagent",
+      "name": {
+        "ro": "Agent de cercetare",
+        "sr-Latn": "Istraživački agent",
+        "sr-Cyrl": "Истраживачки агент",
+        "en": "Research Agent"
+      },
+      "description": {
+        "ro": "Definește rolul, obiectivele și bucla de decizie pentru un agent de cercetare capabil să planifice și să utilizeze instrumente.",
+        "sr-Latn": "Definiše ulogu, ciljeve i petlju odlučivanja za «Istraživački agent» sposoban da planira i koristi alate.",
+        "sr-Cyrl": "Дефинише улогу, циљеве и петљу одлучивања за «Истраживачки агент» способан да планира и користи алате.",
+        "en": "Defines role, goals, and execution loop for an autonomous research agent capable of planning and tool use."
+      },
+      "purpose": {
+        "ro": "Permite rezolvarea sarcinilor complexe multi-etapă cu supraveghere controlată (agenți specializați).",
+        "sr-Latn": "Omogućava rešavanje složenih višefaznih zadataka uz kontrolisani nadzor («Specijalizovani agenti»).",
+        "sr-Cyrl": "Омогућава решавање сложених вишефазних задатака уз контролисани надзор («Специјализовани агенти»).",
+        "en": "Enables solving complex multi-step problems under structured guardrails (specialized agents)."
+      },
+      "example": "/researchagent specify iterative search, source verification, and citation synthesis loop",
+      "parameters": [
+        "/citesources"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/research"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-AGN-004",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.2",
+      "category": {
+        "ro": "Agenți AI",
+        "sr-Latn": "AI agenti",
+        "sr-Cyrl": "AI агенти",
+        "en": "AI Agents"
+      },
+      "subcategory": {
+        "ro": "Agenți specializați",
+        "sr-Latn": "Specijalizovani agenti",
+        "sr-Cyrl": "Специјализовани агенти",
+        "en": "Specialized Agents"
+      },
+      "specialization": {
+        "ro": "Agent de programare",
+        "sr-Latn": "Agent za programiranje",
+        "sr-Cyrl": "Агент за програмирање",
+        "en": "Coding Agent"
+      },
+      "command": "/codingagent",
+      "name": {
+        "ro": "Agent de programare",
+        "sr-Latn": "Agent za programiranje",
+        "sr-Cyrl": "Агент за програмирање",
+        "en": "Coding Agent"
+      },
+      "description": {
+        "ro": "Definește rolul, obiectivele și bucla de decizie pentru un agent de programare capabil să planifice și să utilizeze instrumente.",
+        "sr-Latn": "Definiše ulogu, ciljeve i petlju odlučivanja za «Agent za programiranje» sposoban da planira i koristi alate.",
+        "sr-Cyrl": "Дефинише улогу, циљеве и петљу одлучивања за «Агент за програмирање» способан да планира и користи алате.",
+        "en": "Defines role, goals, and execution loop for an autonomous coding agent capable of planning and tool use."
+      },
+      "purpose": {
+        "ro": "Permite rezolvarea sarcinilor complexe multi-etapă cu supraveghere controlată (agenți specializați).",
+        "sr-Latn": "Omogućava rešavanje složenih višefaznih zadataka uz kontrolisani nadzor («Specijalizovani agenti»).",
+        "sr-Cyrl": "Омогућава решавање сложених вишефазних задатака уз контролисани надзор («Специјализовани агенти»).",
+        "en": "Enables solving complex multi-step problems under structured guardrails (specialized agents)."
+      },
+      "example": "/codingagent configure plan-edit-test-fix loop with sandboxed unit-test verification before commit",
+      "parameters": [
+        "/tested"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/debug"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-AGN-005",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.2",
+      "category": {
+        "ro": "Agenți AI",
+        "sr-Latn": "AI agenti",
+        "sr-Cyrl": "AI агенти",
+        "en": "AI Agents"
+      },
+      "subcategory": {
+        "ro": "Agenți specializați",
+        "sr-Latn": "Specijalizovani agenti",
+        "sr-Cyrl": "Специјализовани агенти",
+        "en": "Specialized Agents"
+      },
+      "specialization": {
+        "ro": "Agent asistent",
+        "sr-Latn": "Asistentski agent",
+        "sr-Cyrl": "Асистентски агент",
+        "en": "Assistant Agent"
+      },
+      "command": "/assistantagent",
+      "name": {
+        "ro": "Agent asistent",
+        "sr-Latn": "Asistentski agent",
+        "sr-Cyrl": "Асистентски агент",
+        "en": "Assistant Agent"
+      },
+      "description": {
+        "ro": "Definește rolul, obiectivele și bucla de decizie pentru un agent asistent capabil să planifice și să utilizeze instrumente.",
+        "sr-Latn": "Definiše ulogu, ciljeve i petlju odlučivanja za «Asistentski agent» sposoban da planira i koristi alate.",
+        "sr-Cyrl": "Дефинише улогу, циљеве и петљу одлучивања за «Асистентски агент» способан да планира и користи алате.",
+        "en": "Defines role, goals, and execution loop for an autonomous assistant agent capable of planning and tool use."
+      },
+      "purpose": {
+        "ro": "Permite rezolvarea sarcinilor complexe multi-etapă cu supraveghere controlată (agenți specializați).",
+        "sr-Latn": "Omogućava rešavanje složenih višefaznih zadataka uz kontrolisani nadzor («Specijalizovani agenti»).",
+        "sr-Cyrl": "Омогућава решавање сложених вишефазних задатака уз контролисани надзор («Специјализовани агенти»).",
+        "en": "Enables solving complex multi-step problems under structured guardrails (specialized agents)."
+      },
+      "example": "/assistantagent build triage assistant that drafts replies, extracts action items, and asks approval",
+      "parameters": [
+        "/humanapproval"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/personalassistant"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-AGN-006",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.2",
+      "category": {
+        "ro": "Agenți AI",
+        "sr-Latn": "AI agenti",
+        "sr-Cyrl": "AI агенти",
+        "en": "AI Agents"
+      },
+      "subcategory": {
+        "ro": "Planificare",
+        "sr-Latn": "Planiranje",
+        "sr-Cyrl": "Планирање",
+        "en": "Planning"
+      },
+      "specialization": {
+        "ro": "Agent de planificare",
+        "sr-Latn": "Agent za planiranje",
+        "sr-Cyrl": "Агент за планирање",
+        "en": "Planner Agent"
+      },
+      "command": "/planneragent",
+      "name": {
+        "ro": "Agent de planificare",
+        "sr-Latn": "Agent za planiranje",
+        "sr-Cyrl": "Агент за планирање",
+        "en": "Planner Agent"
+      },
+      "description": {
+        "ro": "Definește rolul, obiectivele și bucla de decizie pentru un agent de planificare capabil să planifice și să utilizeze instrumente.",
+        "sr-Latn": "Definiše ulogu, ciljeve i petlju odlučivanja za «Agent za planiranje» sposoban da planira i koristi alate.",
+        "sr-Cyrl": "Дефинише улогу, циљеве и петљу одлучивања за «Агент за планирање» способан да планира и користи алате.",
+        "en": "Defines role, goals, and execution loop for an autonomous planner agent capable of planning and tool use."
+      },
+      "purpose": {
+        "ro": "Permite rezolvarea sarcinilor complexe multi-etapă cu supraveghere controlată (planificare).",
+        "sr-Latn": "Omogućava rešavanje složenih višefaznih zadataka uz kontrolisani nadzor («Planiranje»).",
+        "sr-Cyrl": "Омогућава решавање сложених вишефазних задатака уз контролисани надзор («Планирање»).",
+        "en": "Enables solving complex multi-step problems under structured guardrails (planning)."
+      },
+      "example": "/planneragent break ambiguous goal into dependency graph of verifiable subtasks",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/agentorchestration"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-AGN-007",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.2",
+      "category": {
+        "ro": "Agenți AI",
+        "sr-Latn": "AI agenti",
+        "sr-Cyrl": "AI агенти",
+        "en": "AI Agents"
+      },
+      "subcategory": {
+        "ro": "Coordonare",
+        "sr-Latn": "Koordinacija",
+        "sr-Cyrl": "Координација",
+        "en": "Coordination"
+      },
+      "specialization": {
+        "ro": "Orchestrare agenți AI",
+        "sr-Latn": "Orkestracija AI agenata",
+        "sr-Cyrl": "Оркестрација AI агената",
+        "en": "Agent Orchestration"
+      },
+      "command": "/agentorchestration",
+      "name": {
+        "ro": "Orchestrare agenți AI",
+        "sr-Latn": "Orkestracija AI agenata",
+        "sr-Cyrl": "Оркестрација AI агената",
+        "en": "Agent Orchestration"
+      },
+      "description": {
+        "ro": "Definește rolul, obiectivele și bucla de decizie pentru un orchestrare agenți AI capabil să planifice și să utilizeze instrumente.",
+        "sr-Latn": "Definiše ulogu, ciljeve i petlju odlučivanja za «Orkestracija AI agenata» sposoban da planira i koristi alate.",
+        "sr-Cyrl": "Дефинише улогу, циљеве и петљу одлучивања за «Оркестрација AI агената» способан да планира и користи алате.",
+        "en": "Defines role, goals, and execution loop for an autonomous agent orchestration capable of planning and tool use."
+      },
+      "purpose": {
+        "ro": "Permite rezolvarea sarcinilor complexe multi-etapă cu supraveghere controlată (coordonare).",
+        "sr-Latn": "Omogućava rešavanje složenih višefaznih zadataka uz kontrolisani nadzor («Koordinacija»).",
+        "sr-Cyrl": "Омогућава решавање сложених вишефазних задатака уз контролисани надзор («Координација»).",
+        "en": "Enables solving complex multi-step problems under structured guardrails (coordination)."
+      },
+      "example": "/agentorchestration design router-worker state machine with retries, timeouts, and shared memory",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/orchestration",
+        "/multiagent"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-INT-001",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.3",
+      "category": {
+        "ro": "Instrumente și integrare",
+        "sr-Latn": "Alati i integracija",
+        "sr-Cyrl": "Алати и интеграција",
+        "en": "Tools & Integration"
+      },
+      "subcategory": {
+        "ro": "Funcții AI",
+        "sr-Latn": "AI funkcije",
+        "sr-Cyrl": "AI функције",
+        "en": "AI Functions"
+      },
+      "specialization": {
+        "ro": "Apelare instrumente (Tool Calling)",
+        "sr-Latn": "Pozivanje alata (Tool Calling)",
+        "sr-Cyrl": "Позивање алата (Tool Calling)",
+        "en": "Tool Calling"
+      },
+      "command": "/toolcalling",
+      "name": {
+        "ro": "Apelare instrumente (Tool Calling)",
+        "sr-Latn": "Pozivanje alata (Tool Calling)",
+        "sr-Cyrl": "Позивање алата (Tool Calling)",
+        "en": "Tool Calling"
+      },
+      "description": {
+        "ro": "Conectează modelele AI cu sisteme externe prin apelare instrumente (Tool Calling) pentru schimb sigur și structurat de date.",
+        "sr-Latn": "Povezuje AI modele sa spoljnim sistemima pomoću «Pozivanje alata (Tool Calling)» za bezbednu i strukturisanu razmenu podataka.",
+        "sr-Cyrl": "Повезује AI моделе са спољним системима помоћу «Позивање алата (Tool Calling)» за безбедну и структурисану размену података.",
+        "en": "Connects AI models with external applications via tool calling for secure, structured data exchange."
+      },
+      "purpose": {
+        "ro": "Transformă asistenții conversaționali în sisteme integrate capabile de acțiune reală (funcții AI).",
+        "sr-Latn": "Pretvara konverzacione asistente u integrisane sisteme sposobne za stvarne akcije («AI funkcije»).",
+        "sr-Cyrl": "Претвара конверзационе асистенте у интегрисане системе способне за стварне акције («AI функције»).",
+        "en": "Turns conversational AI into integrated systems capable of real-world actions (AI functions)."
+      },
+      "example": "/toolcalling write strict JSON Schema function definitions for inventory lookup and order status",
+      "parameters": [
+        "/json"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/apiworkflow"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-INT-002",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.3",
+      "category": {
+        "ro": "Instrumente și integrare",
+        "sr-Latn": "Alati i integracija",
+        "sr-Cyrl": "Алати и интеграција",
+        "en": "Tools & Integration"
+      },
+      "subcategory": {
+        "ro": "Integrări",
+        "sr-Latn": "Integracije",
+        "sr-Cyrl": "Интеграције",
+        "en": "Integrations"
+      },
+      "specialization": {
+        "ro": "Flux de lucru API",
+        "sr-Latn": "API radni tok",
+        "sr-Cyrl": "API радни ток",
+        "en": "API Workflow"
+      },
+      "command": "/apiworkflow",
+      "name": {
+        "ro": "Flux de lucru API",
+        "sr-Latn": "API radni tok",
+        "sr-Cyrl": "API радни ток",
+        "en": "API Workflow"
+      },
+      "description": {
+        "ro": "Conectează modelele AI cu sisteme externe prin Flux de lucru API pentru schimb sigur și structurat de date.",
+        "sr-Latn": "Povezuje AI modele sa spoljnim sistemima pomoću «API radni tok» za bezbednu i strukturisanu razmenu podataka.",
+        "sr-Cyrl": "Повезује AI моделе са спољним системима помоћу «API радни ток» за безбедну и структурисану размену података.",
+        "en": "Connects AI models with external applications via API workflow for secure, structured data exchange."
+      },
+      "purpose": {
+        "ro": "Transformă asistenții conversaționali în sisteme integrate capabile de acțiune reală (integrări).",
+        "sr-Latn": "Pretvara konverzacione asistente u integrisane sisteme sposobne za stvarne akcije («Integracije»).",
+        "sr-Cyrl": "Претвара конверзационе асистенте у интегрисане системе способне за стварне акције («Интеграције»).",
+        "en": "Turns conversational AI into integrated systems capable of real-world actions (integrations)."
+      },
+      "example": "/apiworkflow chain webhook ingest, LLM extraction, validation, and REST POST with idempotency key",
+      "parameters": [
+        "/json",
+        "/securebydesign"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/apiintegration"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-INT-003",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.3",
+      "category": {
+        "ro": "Instrumente și integrare",
+        "sr-Latn": "Alati i integracija",
+        "sr-Cyrl": "Алати и интеграција",
+        "en": "Tools & Integration"
+      },
+      "subcategory": {
+        "ro": "Evenimente",
+        "sr-Latn": "Događaji",
+        "sr-Cyrl": "Догађаји",
+        "en": "Events"
+      },
+      "specialization": {
+        "ro": "Webhook",
+        "sr-Latn": "Webhook okidač",
+        "sr-Cyrl": "Webhook окидач",
+        "en": "Webhook"
+      },
+      "command": "/webhook",
+      "name": {
+        "ro": "Webhook",
+        "sr-Latn": "Webhook okidač",
+        "sr-Cyrl": "Webhook окидач",
+        "en": "Webhook"
+      },
+      "description": {
+        "ro": "Conectează modelele AI cu sisteme externe prin webhook pentru schimb sigur și structurat de date.",
+        "sr-Latn": "Povezuje AI modele sa spoljnim sistemima pomoću «Webhook okidač» za bezbednu i strukturisanu razmenu podataka.",
+        "sr-Cyrl": "Повезује AI моделе са спољним системима помоћу «Webhook окидач» за безбедну и структурисану размену података.",
+        "en": "Connects AI models with external applications via webhook for secure, structured data exchange."
+      },
+      "purpose": {
+        "ro": "Transformă asistenții conversaționali în sisteme integrate capabile de acțiune reală (evenimente).",
+        "sr-Latn": "Pretvara konverzacione asistente u integrisane sisteme sposobne za stvarne akcije («Događaji»).",
+        "sr-Cyrl": "Претвара конверзационе асистенте у интегрисане системе способне за стварне акције («Догађаји»).",
+        "en": "Turns conversational AI into integrated systems capable of real-world actions (events)."
+      },
+      "example": "/webhook design HMAC-signed webhook receiver verifying payload authenticity and queuing async jobs",
+      "parameters": [
+        "/securebydesign"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/eventtrigger"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-INT-004",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.3",
+      "category": {
+        "ro": "Instrumente și integrare",
+        "sr-Latn": "Alati i integracija",
+        "sr-Cyrl": "Алати и интеграција",
+        "en": "Tools & Integration"
+      },
+      "subcategory": {
+        "ro": "Date",
+        "sr-Latn": "Podaci",
+        "sr-Cyrl": "Подаци",
+        "en": "Data"
+      },
+      "specialization": {
+        "ro": "Integrare date",
+        "sr-Latn": "Integracija podataka",
+        "sr-Cyrl": "Интеграција података",
+        "en": "Data Integration"
+      },
+      "command": "/dataintegration",
+      "name": {
+        "ro": "Integrare date",
+        "sr-Latn": "Integracija podataka",
+        "sr-Cyrl": "Интеграција података",
+        "en": "Data Integration"
+      },
+      "description": {
+        "ro": "Conectează modelele AI cu sisteme externe prin integrare date pentru schimb sigur și structurat de date.",
+        "sr-Latn": "Povezuje AI modele sa spoljnim sistemima pomoću «Integracija podataka» za bezbednu i strukturisanu razmenu podataka.",
+        "sr-Cyrl": "Повезује AI моделе са спољним системима помоћу «Интеграција података» за безбедну и структурисану размену података.",
+        "en": "Connects AI models with external applications via data integration for secure, structured data exchange."
+      },
+      "purpose": {
+        "ro": "Transformă asistenții conversaționali în sisteme integrate capabile de acțiune reală (date).",
+        "sr-Latn": "Pretvara konverzacione asistente u integrisane sisteme sposobne za stvarne akcije («Podaci»).",
+        "sr-Cyrl": "Претвара конверзационе асистенте у интегрисане системе способне за стварне акције («Подаци»).",
+        "en": "Turns conversational AI into integrated systems capable of real-world actions (data)."
+      },
+      "example": "/dataintegration synchronize customer catalog schema between e-commerce store and analytics warehouse",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/datatransformation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-INT-005",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.3",
+      "category": {
+        "ro": "Instrumente și integrare",
+        "sr-Latn": "Alati i integracija",
+        "sr-Cyrl": "Алати и интеграција",
+        "en": "Tools & Integration"
+      },
+      "subcategory": {
+        "ro": "Integrări",
+        "sr-Latn": "Integracije",
+        "sr-Cyrl": "Интеграције",
+        "en": "Integrations"
+      },
+      "specialization": {
+        "ro": "Conector aplicații",
+        "sr-Latn": "Konektor aplikacija",
+        "sr-Cyrl": "Конектор апликација",
+        "en": "App Connector"
+      },
+      "command": "/connector",
+      "name": {
+        "ro": "Conector aplicații",
+        "sr-Latn": "Konektor aplikacija",
+        "sr-Cyrl": "Конектор апликација",
+        "en": "App Connector"
+      },
+      "description": {
+        "ro": "Conectează modelele AI cu sisteme externe prin conector aplicații pentru schimb sigur și structurat de date.",
+        "sr-Latn": "Povezuje AI modele sa spoljnim sistemima pomoću «Konektor aplikacija» za bezbednu i strukturisanu razmenu podataka.",
+        "sr-Cyrl": "Повезује AI моделе са спољним системима помоћу «Конектор апликација» за безбедну и структурисану размену података.",
+        "en": "Connects AI models with external applications via app connector for secure, structured data exchange."
+      },
+      "purpose": {
+        "ro": "Transformă asistenții conversaționali în sisteme integrate capabile de acțiune reală (integrări).",
+        "sr-Latn": "Pretvara konverzacione asistente u integrisane sisteme sposobne za stvarne akcije («Integracije»).",
+        "sr-Cyrl": "Претвара конверзационе асистенте у интегрисане системе способне за стварне акције («Интеграције»).",
+        "en": "Turns conversational AI into integrated systems capable of real-world actions (integrations)."
+      },
+      "example": "/connector specify OAuth scopes, rate limits, and pagination logic for a Google Drive connector",
+      "parameters": [
+        "/securebydesign"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/apiintegration"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-INT-006",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.3",
+      "category": {
+        "ro": "Instrumente și integrare",
+        "sr-Latn": "Alati i integracija",
+        "sr-Cyrl": "Алати и интеграција",
+        "en": "Tools & Integration"
+      },
+      "subcategory": {
+        "ro": "Evenimente",
+        "sr-Latn": "Događaji",
+        "sr-Cyrl": "Догађаји",
+        "en": "Events"
+      },
+      "specialization": {
+        "ro": "Declanșator de evenimente",
+        "sr-Latn": "Okidač događaja (Event Trigger)",
+        "sr-Cyrl": "Окидач догађаја (Event Trigger)",
+        "en": "Event Trigger"
+      },
+      "command": "/eventtrigger",
+      "name": {
+        "ro": "Declanșator de evenimente",
+        "sr-Latn": "Okidač događaja (Event Trigger)",
+        "sr-Cyrl": "Окидач догађаја (Event Trigger)",
+        "en": "Event Trigger"
+      },
+      "description": {
+        "ro": "Conectează modelele AI cu sisteme externe prin declanșator de evenimente pentru schimb sigur și structurat de date.",
+        "sr-Latn": "Povezuje AI modele sa spoljnim sistemima pomoću «Okidač događaja (Event Trigger)» za bezbednu i strukturisanu razmenu podataka.",
+        "sr-Cyrl": "Повезује AI моделе са спољним системима помоћу «Окидач догађаја (Event Trigger)» за безбедну и структурисану размену података.",
+        "en": "Connects AI models with external applications via event trigger for secure, structured data exchange."
+      },
+      "purpose": {
+        "ro": "Transformă asistenții conversaționali în sisteme integrate capabile de acțiune reală (evenimente).",
+        "sr-Latn": "Pretvara konverzacione asistente u integrisane sisteme sposobne za stvarne akcije («Događaji»).",
+        "sr-Cyrl": "Претвара конверзационе асистенте у интегрисане системе способне за стварне акције («Догађаји»).",
+        "en": "Turns conversational AI into integrated systems capable of real-world actions (events)."
+      },
+      "example": "/eventtrigger trigger automated summary pipeline whenever a new meeting recording lands in folder",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/webhook",
+        "/scheduledtasks"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-MON-001",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.4",
+      "category": {
+        "ro": "Control și monitorizare agenți",
+        "sr-Latn": "Kontrola i nadzor agenata",
+        "sr-Cyrl": "Контрола и надзор агената",
+        "en": "Agent Control & Monitoring"
+      },
+      "subcategory": {
+        "ro": "Observabilitate",
+        "sr-Latn": "Nadzor",
+        "sr-Cyrl": "Надзор",
+        "en": "Observability"
+      },
+      "specialization": {
+        "ro": "Monitorizare agenți",
+        "sr-Latn": "Nadzor AI agenata",
+        "sr-Cyrl": "Надзор AI агената",
+        "en": "Agent Monitoring"
+      },
+      "command": "/agentmonitoring",
+      "name": {
+        "ro": "Monitorizare agenți",
+        "sr-Latn": "Nadzor AI agenata",
+        "sr-Cyrl": "Надзор AI агената",
+        "en": "Agent Monitoring"
+      },
+      "description": {
+        "ro": "Asigură fiabilitatea, trasabilitatea și siguranța execuției autonome prin monitorizare agenți.",
+        "sr-Latn": "Obezbeđuje pouzdanost, sledljivost i bezbednost autonomnog izvršavanja kroz «Nadzor AI agenata».",
+        "sr-Cyrl": "Обезбеђује поузданост, следљивост и безбедност аутономног извршавања кроз «Надзор AI агената».",
+        "en": "Ensures reliability, traceability, and operational safety of autonomous AI runs via agent monitoring."
+      },
+      "purpose": {
+        "ro": "Previne erorile costisitoare și garantează control uman în sistemele de producție (observabilitate).",
+        "sr-Latn": "Sprečava skupe greške i garantuje ljudski nadzor u produkcionim sistemima («Nadzor»).",
+        "sr-Cyrl": "Спречава скупе грешке и гарантује људски надзор у продукционим системима («Надзор»).",
+        "en": "Prevents costly failures and enforces human governance in production agent deployments (observability)."
+      },
+      "example": "/agentmonitoring track token cost, tool error rate, step count, and task completion latency",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/monitoring"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-MON-002",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.4",
+      "category": {
+        "ro": "Control și monitorizare agenți",
+        "sr-Latn": "Kontrola i nadzor agenata",
+        "sr-Cyrl": "Контрола и надзор агената",
+        "en": "Agent Control & Monitoring"
+      },
+      "subcategory": {
+        "ro": "Observabilitate",
+        "sr-Latn": "Nadzor",
+        "sr-Cyrl": "Надзор",
+        "en": "Observability"
+      },
+      "specialization": {
+        "ro": "Trasare execuție (Trace)",
+        "sr-Latn": "Praćenje izvršavanja (Trace)",
+        "sr-Cyrl": "Праћење извршавања (Траце)",
+        "en": "Execution Trace"
+      },
+      "command": "/executiontrace",
+      "name": {
+        "ro": "Trasare execuție (Trace)",
+        "sr-Latn": "Praćenje izvršavanja (Trace)",
+        "sr-Cyrl": "Праћење извршавања (Траце)",
+        "en": "Execution Trace"
+      },
+      "description": {
+        "ro": "Asigură fiabilitatea, trasabilitatea și siguranța execuției autonome prin trasare execuție (Trace).",
+        "sr-Latn": "Obezbeđuje pouzdanost, sledljivost i bezbednost autonomnog izvršavanja kroz «Praćenje izvršavanja (Trace)».",
+        "sr-Cyrl": "Обезбеђује поузданост, следљивост и безбедност аутономног извршавања кроз «Праћење извршавања (Траце)».",
+        "en": "Ensures reliability, traceability, and operational safety of autonomous AI runs via execution trace."
+      },
+      "purpose": {
+        "ro": "Previne erorile costisitoare și garantează control uman în sistemele de producție (observabilitate).",
+        "sr-Latn": "Sprečava skupe greške i garantuje ljudski nadzor u produkcionim sistemima («Nadzor»).",
+        "sr-Cyrl": "Спречава скупе грешке и гарантује људски надзор у продукционим системима («Надзор»).",
+        "en": "Prevents costly failures and enforces human governance in production agent deployments (observability)."
+      },
+      "example": "/executiontrace log structured step-by-step spans showing inputs, tool calls, and model decisions",
+      "parameters": [
+        "/json"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/logging"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-MON-003",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.4",
+      "category": {
+        "ro": "Control și monitorizare agenți",
+        "sr-Latn": "Kontrola i nadzor agenata",
+        "sr-Cyrl": "Контрола и надзор агената",
+        "en": "Agent Control & Monitoring"
+      },
+      "subcategory": {
+        "ro": "Reziliență",
+        "sr-Latn": "Otpornost",
+        "sr-Cyrl": "Отпорност",
+        "en": "Resilience"
+      },
+      "specialization": {
+        "ro": "Gestionare erori flux",
+        "sr-Latn": "Obrada grešaka toka",
+        "sr-Cyrl": "Обрада грешака тока",
+        "en": "Error Handling"
+      },
+      "command": "/errorhandling",
+      "name": {
+        "ro": "Gestionare erori flux",
+        "sr-Latn": "Obrada grešaka toka",
+        "sr-Cyrl": "Обрада грешака тока",
+        "en": "Error Handling"
+      },
+      "description": {
+        "ro": "Asigură fiabilitatea, trasabilitatea și siguranța execuției autonome prin gestionare erori flux.",
+        "sr-Latn": "Obezbeđuje pouzdanost, sledljivost i bezbednost autonomnog izvršavanja kroz «Obrada grešaka toka».",
+        "sr-Cyrl": "Обезбеђује поузданост, следљивост и безбедност аутономног извршавања кроз «Обрада грешака тока».",
+        "en": "Ensures reliability, traceability, and operational safety of autonomous AI runs via error handling."
+      },
+      "purpose": {
+        "ro": "Previne erorile costisitoare și garantează control uman în sistemele de producție (reziliență).",
+        "sr-Latn": "Sprečava skupe greške i garantuje ljudski nadzor u produkcionim sistemima («Otpornost»).",
+        "sr-Cyrl": "Спречава скупе грешке и гарантује људски надзор у продукционим системима («Отпорност»).",
+        "en": "Prevents costly failures and enforces human governance in production agent deployments (resilience)."
+      },
+      "example": "/errorhandling define exponential backoff retries, circuit breaker, and graceful fallback output",
+      "parameters": [
+        "/cleanarchitecture"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/workflowvalidation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-MON-004",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.4",
+      "category": {
+        "ro": "Control și monitorizare agenți",
+        "sr-Latn": "Kontrola i nadzor agenata",
+        "sr-Cyrl": "Контрола и надзор агената",
+        "en": "Agent Control & Monitoring"
+      },
+      "subcategory": {
+        "ro": "Guvernanță",
+        "sr-Latn": "Upravljanje",
+        "sr-Cyrl": "Управљање",
+        "en": "Governance"
+      },
+      "specialization": {
+        "ro": "Aprobare umană (Human-in-the-Loop)",
+        "sr-Latn": "Ljudsko odobrenje (Human-in-the-Loop)",
+        "sr-Cyrl": "Људско одобрење (Human-in-the-Loop)",
+        "en": "Human Approval Gate"
+      },
+      "command": "/humanapproval",
+      "name": {
+        "ro": "Aprobare umană (Human-in-the-Loop)",
+        "sr-Latn": "Ljudsko odobrenje (Human-in-the-Loop)",
+        "sr-Cyrl": "Људско одобрење (Human-in-the-Loop)",
+        "en": "Human Approval Gate"
+      },
+      "description": {
+        "ro": "Asigură fiabilitatea, trasabilitatea și siguranța execuției autonome prin aprobare umană (Human-in-the-Loop).",
+        "sr-Latn": "Obezbeđuje pouzdanost, sledljivost i bezbednost autonomnog izvršavanja kroz «Ljudsko odobrenje (Human-in-the-Loop)».",
+        "sr-Cyrl": "Обезбеђује поузданост, следљивост и безбедност аутономног извршавања кроз «Људско одобрење (Human-in-the-Loop)».",
+        "en": "Ensures reliability, traceability, and operational safety of autonomous AI runs via human approval gate."
+      },
+      "purpose": {
+        "ro": "Previne erorile costisitoare și garantează control uman în sistemele de producție (guvernanță).",
+        "sr-Latn": "Sprečava skupe greške i garantuje ljudski nadzor u produkcionim sistemima («Upravljanje»).",
+        "sr-Cyrl": "Спречава скупе грешке и гарантује људски надзор у продукционим системима («Управљање»).",
+        "en": "Prevents costly failures and enforces human governance in production agent deployments (governance)."
+      },
+      "example": "/humanapproval pause workflow and require explicit human confirmation before sending external emails",
+      "parameters": [
+        "/securebydesign"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/humanoversight"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGT-MON-005",
+      "domain_id": "15",
+      "domain_code": "AGT",
+      "domain": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "domain_group": "domain",
+      "category_id": "15.4",
+      "category": {
+        "ro": "Control și monitorizare agenți",
+        "sr-Latn": "Kontrola i nadzor agenata",
+        "sr-Cyrl": "Контрола и надзор агената",
+        "en": "Agent Control & Monitoring"
+      },
+      "subcategory": {
+        "ro": "Testare",
+        "sr-Latn": "Testiranje",
+        "sr-Cyrl": "Тестирање",
+        "en": "Testing"
+      },
+      "specialization": {
+        "ro": "Validare flux automat",
+        "sr-Latn": "Validacija radnog toka",
+        "sr-Cyrl": "Валидација радног тока",
+        "en": "Workflow Validation"
+      },
+      "command": "/workflowvalidation",
+      "name": {
+        "ro": "Validare flux automat",
+        "sr-Latn": "Validacija radnog toka",
+        "sr-Cyrl": "Валидација радног тока",
+        "en": "Workflow Validation"
+      },
+      "description": {
+        "ro": "Asigură fiabilitatea, trasabilitatea și siguranța execuției autonome prin validare flux automat.",
+        "sr-Latn": "Obezbeđuje pouzdanost, sledljivost i bezbednost autonomnog izvršavanja kroz «Validacija radnog toka».",
+        "sr-Cyrl": "Обезбеђује поузданост, следљивост и безбедност аутономног извршавања кроз «Валидација радног тока».",
+        "en": "Ensures reliability, traceability, and operational safety of autonomous AI runs via workflow validation."
+      },
+      "purpose": {
+        "ro": "Previne erorile costisitoare și garantează control uman în sistemele de producție (testare).",
+        "sr-Latn": "Sprečava skupe greške i garantuje ljudski nadzor u produkcionim sistemima («Testiranje»).",
+        "sr-Cyrl": "Спречава скупе грешке и гарантује људски надзор у продукционим системима («Тестирање»).",
+        "en": "Prevents costly failures and enforces human governance in production agent deployments (testing)."
+      },
+      "example": "/workflowvalidation build automated golden-dataset regression tests validating agent end-to-end outputs",
+      "parameters": [
+        "/tested"
+      ],
+      "compatibility_class": "WORKFLOW ACTION",
+      "compatibility_note": {
+        "ro": "Acțiune de flux de lucru / agent AI. Necesită orchestrator, tool-calling sau sistem de automatizare compatibil.",
+        "sr-Latn": "Akcija radnog toka / AI agenta. Zahteva orkestrator, pozivanje alata ili kompatibilan sistem automatizacije.",
+        "sr-Cyrl": "Акција радног тока / AI агента. Захтева оркестратор, позивање алата или компатибилан систем аутоматизације.",
+        "en": "Workflow or AI agent action. Requires a compatible agent framework, tool-calling interface, or automation runner."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/outputvalidation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

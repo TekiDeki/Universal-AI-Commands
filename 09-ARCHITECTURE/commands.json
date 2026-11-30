@@ -1,0 +1,2053 @@
+{
+  "domain": {
+    "num": "09",
+    "code": "ARC",
+    "folder": "09-ARCHITECTURE",
+    "group": "domain",
+    "name": {
+      "ro": "Arhitectură și design interior",
+      "sr-Latn": "Arhitektura i dizajn enterijera",
+      "sr-Cyrl": "Архитектура и дизајн ентеријера",
+      "en": "AI Architecture & Interior Design"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "Midjourney",
+      "Flux",
+      "Stable Diffusion",
+      "ChatGPT",
+      "Claude"
+    ]
+  },
+  "count": 25,
+  "commands": [
+    {
+      "id": "ARC-ARC-001",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.1",
+      "category": {
+        "ro": "Arhitectură",
+        "sr-Latn": "Arhitektura",
+        "sr-Cyrl": "Архитектура",
+        "en": "Architecture"
+      },
+      "subcategory": {
+        "ro": "Proiectare",
+        "sr-Latn": "Projektovanje",
+        "sr-Cyrl": "Пројектовање",
+        "en": "Design"
+      },
+      "specialization": {
+        "ro": "Arhitectură generală",
+        "sr-Latn": "Opšta arhitektura",
+        "sr-Cyrl": "Општа архитектура",
+        "en": "Architecture"
+      },
+      "command": "/architecture",
+      "name": {
+        "ro": "Arhitectură generală",
+        "sr-Latn": "Opšta arhitektura",
+        "sr-Cyrl": "Општа архитектура",
+        "en": "Architecture"
+      },
+      "description": {
+        "ro": "Concepe și vizualizează structuri în stil de arhitectură generală, evidențiind volumetria, materialele și integrarea în sit.",
+        "sr-Latn": "Osmišljava i vizuelizuje objekte u stilu «Opšta arhitektura», ističući volumen, materijale i uklapanje u okruženje.",
+        "sr-Cyrl": "Осмишљава и визуелизује објекте у стилу «Општа архитектура», истичући волумен, материјале и уклапање у окружење.",
+        "en": "Conceptualizes and visualizes architecture structures highlighting massing, materiality, and site integration."
+      },
+      "purpose": {
+        "ro": "Ideal pentru studii de concept arhitectural, concursuri și prezentări de proiect (proiectare).",
+        "sr-Latn": "Idealno za konceptualne arhitektonske studije, konkurse i prezentacije projekata («Projektovanje»).",
+        "sr-Cyrl": "Идеално за концептуалне архитектонске студије, конкурсе и презентације пројеката («Пројектовање»).",
+        "en": "Ideal for architectural concept studies, competitions, and client presentations (design)."
+      },
+      "example": "/architecture contemporary lakeside cultural pavilion built from cross-laminated timber and glass",
+      "parameters": [
+        "/16:9",
+        "/goldenhour"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/architecturalrender"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-ARC-002",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.1",
+      "category": {
+        "ro": "Arhitectură",
+        "sr-Latn": "Arhitektura",
+        "sr-Cyrl": "Архитектура",
+        "en": "Architecture"
+      },
+      "subcategory": {
+        "ro": "Stiluri arhitecturale",
+        "sr-Latn": "Arhitektonski stilovi",
+        "sr-Cyrl": "Архитектонски стилови",
+        "en": "Architectural Styles"
+      },
+      "specialization": {
+        "ro": "Arhitectură modernă",
+        "sr-Latn": "Moderna arhitektura",
+        "sr-Cyrl": "Модерна архитектура",
+        "en": "Modern Architecture"
+      },
+      "command": "/modernarchitecture",
+      "name": {
+        "ro": "Arhitectură modernă",
+        "sr-Latn": "Moderna arhitektura",
+        "sr-Cyrl": "Модерна архитектура",
+        "en": "Modern Architecture"
+      },
+      "description": {
+        "ro": "Concepe și vizualizează structuri în stil de arhitectură modernă, evidențiind volumetria, materialele și integrarea în sit.",
+        "sr-Latn": "Osmišljava i vizuelizuje objekte u stilu «Moderna arhitektura», ističući volumen, materijale i uklapanje u okruženje.",
+        "sr-Cyrl": "Осмишљава и визуелизује објекте у стилу «Модерна архитектура», истичући волумен, материјале и уклапање у окружење.",
+        "en": "Conceptualizes and visualizes modern architecture structures highlighting massing, materiality, and site integration."
+      },
+      "purpose": {
+        "ro": "Ideal pentru studii de concept arhitectural, concursuri și prezentări de proiect (stiluri arhitecturale).",
+        "sr-Latn": "Idealno za konceptualne arhitektonske studije, konkurse i prezentacije projekata («Arhitektonski stilovi»).",
+        "sr-Cyrl": "Идеално за концептуалне архитектонске студије, конкурсе и презентације пројеката («Архитектонски стилови»).",
+        "en": "Ideal for architectural concept studies, competitions, and client presentations (architectural styles)."
+      },
+      "example": "/modernarchitecture cantilevered minimalist hillside villa with floor-to-ceiling glazing and infinity pool",
+      "parameters": [
+        "/16:9",
+        "/bluehour"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/minimalistinterior"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-ARC-003",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.1",
+      "category": {
+        "ro": "Arhitectură",
+        "sr-Latn": "Arhitektura",
+        "sr-Cyrl": "Архитектура",
+        "en": "Architecture"
+      },
+      "subcategory": {
+        "ro": "Stiluri arhitecturale",
+        "sr-Latn": "Arhitektonski stilovi",
+        "sr-Cyrl": "Архитектонски стилови",
+        "en": "Architectural Styles"
+      },
+      "specialization": {
+        "ro": "Arhitectură clasică",
+        "sr-Latn": "Klasična arhitektura",
+        "sr-Cyrl": "Класична архитектура",
+        "en": "Classical Architecture"
+      },
+      "command": "/classicalarchitecture",
+      "name": {
+        "ro": "Arhitectură clasică",
+        "sr-Latn": "Klasična arhitektura",
+        "sr-Cyrl": "Класична архитектура",
+        "en": "Classical Architecture"
+      },
+      "description": {
+        "ro": "Concepe și vizualizează structuri în stil de arhitectură clasică, evidențiind volumetria, materialele și integrarea în sit.",
+        "sr-Latn": "Osmišljava i vizuelizuje objekte u stilu «Klasična arhitektura», ističući volumen, materijale i uklapanje u okruženje.",
+        "sr-Cyrl": "Осмишљава и визуелизује објекте у стилу «Класична архитектура», истичући волумен, материјале и уклапање у окружење.",
+        "en": "Conceptualizes and visualizes classical architecture structures highlighting massing, materiality, and site integration."
+      },
+      "purpose": {
+        "ro": "Ideal pentru studii de concept arhitectural, concursuri și prezentări de proiect (stiluri arhitecturale).",
+        "sr-Latn": "Idealno za konceptualne arhitektonske studije, konkurse i prezentacije projekata («Arhitektonski stilovi»).",
+        "sr-Cyrl": "Идеално за концептуалне архитектонске студије, конкурсе и презентације пројеката («Архитектонски стилови»).",
+        "en": "Ideal for architectural concept studies, competitions, and client presentations (architectural styles)."
+      },
+      "example": "/classicalarchitecture neoclassical limestone library facade with fluted Ionic columns and symmetrical steps",
+      "parameters": [
+        "/16:9",
+        "/symmetrical"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/architecture"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-ARC-004",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.1",
+      "category": {
+        "ro": "Arhitectură",
+        "sr-Latn": "Arhitektura",
+        "sr-Cyrl": "Архитектура",
+        "en": "Architecture"
+      },
+      "subcategory": {
+        "ro": "Stiluri arhitecturale",
+        "sr-Latn": "Arhitektonski stilovi",
+        "sr-Cyrl": "Архитектонски стилови",
+        "en": "Architectural Styles"
+      },
+      "specialization": {
+        "ro": "Arhitectură brutalistă",
+        "sr-Latn": "Brutalistička arhitektura",
+        "sr-Cyrl": "Бруталистичка архитектура",
+        "en": "Brutalist Architecture"
+      },
+      "command": "/brutalistarchitecture",
+      "name": {
+        "ro": "Arhitectură brutalistă",
+        "sr-Latn": "Brutalistička arhitektura",
+        "sr-Cyrl": "Бруталистичка архитектура",
+        "en": "Brutalist Architecture"
+      },
+      "description": {
+        "ro": "Concepe și vizualizează structuri în stil de arhitectură brutalistă, evidențiind volumetria, materialele și integrarea în sit.",
+        "sr-Latn": "Osmišljava i vizuelizuje objekte u stilu «Brutalistička arhitektura», ističući volumen, materijale i uklapanje u okruženje.",
+        "sr-Cyrl": "Осмишљава и визуелизује објекте у стилу «Бруталистичка архитектура», истичући волумен, материјале и уклапање у окружење.",
+        "en": "Conceptualizes and visualizes brutalist architecture structures highlighting massing, materiality, and site integration."
+      },
+      "purpose": {
+        "ro": "Ideal pentru studii de concept arhitectural, concursuri și prezentări de proiect (stiluri arhitecturale).",
+        "sr-Latn": "Idealno za konceptualne arhitektonske studije, konkurse i prezentacije projekata («Arhitektonski stilovi»).",
+        "sr-Cyrl": "Идеално за концептуалне архитектонске студије, конкурсе и презентације пројеката («Архитектонски стилови»).",
+        "en": "Ideal for architectural concept studies, competitions, and client presentations (architectural styles)."
+      },
+      "example": "/brutalistarchitecture monumental raw geometric concrete museum bathed in dramatic angled sunlight",
+      "parameters": [
+        "/16:9",
+        "/concretetexture",
+        "/hardlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/architecture"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-ARC-005",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.1",
+      "category": {
+        "ro": "Arhitectură",
+        "sr-Latn": "Arhitektura",
+        "sr-Cyrl": "Архитектура",
+        "en": "Architecture"
+      },
+      "subcategory": {
+        "ro": "Arhitectură avansată",
+        "sr-Latn": "Napredna arhitektura",
+        "sr-Cyrl": "Напредна архитектура",
+        "en": "Advanced Architecture"
+      },
+      "specialization": {
+        "ro": "Arhitectură parametrică",
+        "sr-Latn": "Parametarska arhitektura",
+        "sr-Cyrl": "Параметарска архитектура",
+        "en": "Parametric Architecture"
+      },
+      "command": "/parametricarchitecture",
+      "name": {
+        "ro": "Arhitectură parametrică",
+        "sr-Latn": "Parametarska arhitektura",
+        "sr-Cyrl": "Параметарска архитектура",
+        "en": "Parametric Architecture"
+      },
+      "description": {
+        "ro": "Concepe și vizualizează structuri în stil de arhitectură parametrică, evidențiind volumetria, materialele și integrarea în sit.",
+        "sr-Latn": "Osmišljava i vizuelizuje objekte u stilu «Parametarska arhitektura», ističući volumen, materijale i uklapanje u okruženje.",
+        "sr-Cyrl": "Осмишљава и визуелизује објекте у стилу «Параметарска архитектура», истичући волумен, материјале и уклапање у окружење.",
+        "en": "Conceptualizes and visualizes parametric architecture structures highlighting massing, materiality, and site integration."
+      },
+      "purpose": {
+        "ro": "Ideal pentru studii de concept arhitectural, concursuri și prezentări de proiect (arhitectură avansată).",
+        "sr-Latn": "Idealno za konceptualne arhitektonske studije, konkurse i prezentacije projekata («Napredna arhitektura»).",
+        "sr-Cyrl": "Идеално за концептуалне архитектонске студије, конкурсе и презентације пројеката («Напредна архитектура»).",
+        "en": "Ideal for architectural concept studies, competitions, and client presentations (advanced architecture)."
+      },
+      "example": "/parametricarchitecture flowing organically curved white concrete concert hall inspired by waves",
+      "parameters": [
+        "/16:9",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/futuristicarchitecture"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-ARC-006",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.1",
+      "category": {
+        "ro": "Arhitectură",
+        "sr-Latn": "Arhitektura",
+        "sr-Cyrl": "Архитектура",
+        "en": "Architecture"
+      },
+      "subcategory": {
+        "ro": "Eco-arhitectură",
+        "sr-Latn": "Eko-arhitektura",
+        "sr-Cyrl": "Еко-архитектура",
+        "en": "Eco-Architecture"
+      },
+      "specialization": {
+        "ro": "Arhitectură sustenabilă",
+        "sr-Latn": "Održiva arhitektura",
+        "sr-Cyrl": "Одржива архитектура",
+        "en": "Sustainable Architecture"
+      },
+      "command": "/sustainablearchitecture",
+      "name": {
+        "ro": "Arhitectură sustenabilă",
+        "sr-Latn": "Održiva arhitektura",
+        "sr-Cyrl": "Одржива архитектура",
+        "en": "Sustainable Architecture"
+      },
+      "description": {
+        "ro": "Concepe și vizualizează structuri în stil de arhitectură sustenabilă, evidențiind volumetria, materialele și integrarea în sit.",
+        "sr-Latn": "Osmišljava i vizuelizuje objekte u stilu «Održiva arhitektura», ističući volumen, materijale i uklapanje u okruženje.",
+        "sr-Cyrl": "Осмишљава и визуелизује објекте у стилу «Одржива архитектура», истичући волумен, материјале и уклапање у окружење.",
+        "en": "Conceptualizes and visualizes sustainable architecture structures highlighting massing, materiality, and site integration."
+      },
+      "purpose": {
+        "ro": "Ideal pentru studii de concept arhitectural, concursuri și prezentări de proiect (eco-arhitectură).",
+        "sr-Latn": "Idealno za konceptualne arhitektonske studije, konkurse i prezentacije projekata («Eko-arhitektura»).",
+        "sr-Cyrl": "Идеално за концептуалне архитектонске студије, конкурсе и презентације пројеката («Еко-архитектура»).",
+        "en": "Ideal for architectural concept studies, competitions, and client presentations (Eco-Architecture)."
+      },
+      "example": "/sustainablearchitecture net-zero passive timber apartment building with living green facades and solar roof",
+      "parameters": [
+        "/16:9",
+        "/goldenhour"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/solarpunk"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-ARC-007",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.1",
+      "category": {
+        "ro": "Arhitectură",
+        "sr-Latn": "Arhitektura",
+        "sr-Cyrl": "Архитектура",
+        "en": "Architecture"
+      },
+      "subcategory": {
+        "ro": "Arhitectură avansată",
+        "sr-Latn": "Napredna arhitektura",
+        "sr-Cyrl": "Напредна архитектура",
+        "en": "Advanced Architecture"
+      },
+      "specialization": {
+        "ro": "Arhitectură futuristă",
+        "sr-Latn": "Futuristička arhitektura",
+        "sr-Cyrl": "Футуристичка архитектура",
+        "en": "Futuristic Architecture"
+      },
+      "command": "/futuristicarchitecture",
+      "name": {
+        "ro": "Arhitectură futuristă",
+        "sr-Latn": "Futuristička arhitektura",
+        "sr-Cyrl": "Футуристичка архитектура",
+        "en": "Futuristic Architecture"
+      },
+      "description": {
+        "ro": "Concepe și vizualizează structuri în stil de arhitectură futuristă, evidențiind volumetria, materialele și integrarea în sit.",
+        "sr-Latn": "Osmišljava i vizuelizuje objekte u stilu «Futuristička arhitektura», ističući volumen, materijale i uklapanje u okruženje.",
+        "sr-Cyrl": "Осмишљава и визуелизује објекте у стилу «Футуристичка архитектура», истичући волумен, материјале и уклапање у окружење.",
+        "en": "Conceptualizes and visualizes futuristic architecture structures highlighting massing, materiality, and site integration."
+      },
+      "purpose": {
+        "ro": "Ideal pentru studii de concept arhitectural, concursuri și prezentări de proiect (arhitectură avansată).",
+        "sr-Latn": "Idealno za konceptualne arhitektonske studije, konkurse i prezentacije projekata («Napredna arhitektura»).",
+        "sr-Cyrl": "Идеално за концептуалне архитектонске студије, конкурсе и презентације пројеката («Напредна архитектура»).",
+        "en": "Ideal for architectural concept studies, competitions, and client presentations (advanced architecture)."
+      },
+      "example": "/futuristicarchitecture next-generation biophilic transit hub with sweeping glass canopy and suspended gardens",
+      "parameters": [
+        "/16:9",
+        "/8k"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/scifiarchitecture",
+        "/parametricarchitecture"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-INT-001",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.2",
+      "category": {
+        "ro": "Design interior",
+        "sr-Latn": "Dizajn enterijera",
+        "sr-Cyrl": "Дизајн ентеријера",
+        "en": "Interior Design"
+      },
+      "subcategory": {
+        "ro": "Amenajare",
+        "sr-Latn": "Uređenje",
+        "sr-Cyrl": "Уређење",
+        "en": "Spaces"
+      },
+      "specialization": {
+        "ro": "Design interior general",
+        "sr-Latn": "Opšti dizajn enterijera",
+        "sr-Cyrl": "Општи дизајн ентеријера",
+        "en": "Interior Design"
+      },
+      "command": "/interiordesign",
+      "name": {
+        "ro": "Design interior general",
+        "sr-Latn": "Opšti dizajn enterijera",
+        "sr-Cyrl": "Општи дизајн ентеријера",
+        "en": "Interior Design"
+      },
+      "description": {
+        "ro": "Amenajează spații interioare în stil design interior general, armonizând mobilierul, materialele, culorile și iluminatul ambiental.",
+        "sr-Latn": "Uređuje unutrašnje prostore u stilu «Opšti dizajn enterijera», usklađujući nameštaj, materijale, boje i ambijentalno osvetljenje.",
+        "sr-Cyrl": "Уређује унутрашње просторе у стилу «Општи дизајн ентеријера», усклађујући намештај, материјале, боје и амбијентално осветљење.",
+        "en": "Designs interior spaces in interior design style, harmonizing furniture, materials, color palette, and ambient lighting."
+      },
+      "purpose": {
+        "ro": "Util pentru renovări, concepte rezidențiale/HoReCa și moodboard-uri (amenajare).",
+        "sr-Latn": "Korisno za renoviranja, stambene i ugostiteljske koncepte i moodboard table («Uređenje»).",
+        "sr-Cyrl": "Корисно за реновирања, стамбене и угоститељске концепте и моодбоард табле («Уређење»).",
+        "en": "Used for renovations, residential/hospitality concepts, and client moodboards (spaces)."
+      },
+      "example": "/interiordesign sunlit open-plan living room with natural oak floors, linen sofa, and curated art",
+      "parameters": [
+        "/16:9",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/interiorrender"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-INT-002",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.2",
+      "category": {
+        "ro": "Design interior",
+        "sr-Latn": "Dizajn enterijera",
+        "sr-Cyrl": "Дизајн ентеријера",
+        "en": "Interior Design"
+      },
+      "subcategory": {
+        "ro": "Stiluri interioare",
+        "sr-Latn": "Stilovi enterijera",
+        "sr-Cyrl": "Стилови ентеријера",
+        "en": "Interior Styles"
+      },
+      "specialization": {
+        "ro": "Interior minimalist",
+        "sr-Latn": "Minimalistički enterijer",
+        "sr-Cyrl": "Минималистички ентеријер",
+        "en": "Minimalist Interior"
+      },
+      "command": "/minimalistinterior",
+      "name": {
+        "ro": "Interior minimalist",
+        "sr-Latn": "Minimalistički enterijer",
+        "sr-Cyrl": "Минималистички ентеријер",
+        "en": "Minimalist Interior"
+      },
+      "description": {
+        "ro": "Amenajează spații interioare în stil interior minimalist, armonizând mobilierul, materialele, culorile și iluminatul ambiental.",
+        "sr-Latn": "Uređuje unutrašnje prostore u stilu «Minimalistički enterijer», usklađujući nameštaj, materijale, boje i ambijentalno osvetljenje.",
+        "sr-Cyrl": "Уређује унутрашње просторе у стилу «Минималистички ентеријер», усклађујући намештај, материјале, боје и амбијентално осветљење.",
+        "en": "Designs interior spaces in minimalist interior style, harmonizing furniture, materials, color palette, and ambient lighting."
+      },
+      "purpose": {
+        "ro": "Util pentru renovări, concepte rezidențiale/HoReCa și moodboard-uri (stiluri interioare).",
+        "sr-Latn": "Korisno za renoviranja, stambene i ugostiteljske koncepte i moodboard table («Stilovi enterijera»).",
+        "sr-Cyrl": "Корисно за реновирања, стамбене и угоститељске концепте и моодбоард табле («Стилови ентеријера»).",
+        "en": "Used for renovations, residential/hospitality concepts, and client moodboards (interior styles)."
+      },
+      "example": "/minimalistinterior serene monochrome loft with hidden cabinetry, limestone fireplace, and calm daylight",
+      "parameters": [
+        "/16:9",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/japandi"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-INT-003",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.2",
+      "category": {
+        "ro": "Design interior",
+        "sr-Latn": "Dizajn enterijera",
+        "sr-Cyrl": "Дизајн ентеријера",
+        "en": "Interior Design"
+      },
+      "subcategory": {
+        "ro": "Stiluri interioare",
+        "sr-Latn": "Stilovi enterijera",
+        "sr-Cyrl": "Стилови ентеријера",
+        "en": "Interior Styles"
+      },
+      "specialization": {
+        "ro": "Interior scandinav",
+        "sr-Latn": "Skandinavski enterijer",
+        "sr-Cyrl": "Скандинавски ентеријер",
+        "en": "Scandinavian Interior"
+      },
+      "command": "/scandinavianinterior",
+      "name": {
+        "ro": "Interior scandinav",
+        "sr-Latn": "Skandinavski enterijer",
+        "sr-Cyrl": "Скандинавски ентеријер",
+        "en": "Scandinavian Interior"
+      },
+      "description": {
+        "ro": "Amenajează spații interioare în stil interior scandinav, armonizând mobilierul, materialele, culorile și iluminatul ambiental.",
+        "sr-Latn": "Uređuje unutrašnje prostore u stilu «Skandinavski enterijer», usklađujući nameštaj, materijale, boje i ambijentalno osvetljenje.",
+        "sr-Cyrl": "Уређује унутрашње просторе у стилу «Скандинавски ентеријер», усклађујући намештај, материјале, боје и амбијентално осветљење.",
+        "en": "Designs interior spaces in scandinavian interior style, harmonizing furniture, materials, color palette, and ambient lighting."
+      },
+      "purpose": {
+        "ro": "Util pentru renovări, concepte rezidențiale/HoReCa și moodboard-uri (stiluri interioare).",
+        "sr-Latn": "Korisno za renoviranja, stambene i ugostiteljske koncepte i moodboard table («Stilovi enterijera»).",
+        "sr-Cyrl": "Корисно за реновирања, стамбене и угоститељске концепте и моодбоард табле («Стилови ентеријера»).",
+        "en": "Used for renovations, residential/hospitality concepts, and client moodboards (interior styles)."
+      },
+      "example": "/scandinavianinterior bright Nordic apartment with birch wood furniture, wool throws, and indoor plants",
+      "parameters": [
+        "/16:9",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/japandi"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-INT-004",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.2",
+      "category": {
+        "ro": "Design interior",
+        "sr-Latn": "Dizajn enterijera",
+        "sr-Cyrl": "Дизајн ентеријера",
+        "en": "Interior Design"
+      },
+      "subcategory": {
+        "ro": "Stiluri interioare",
+        "sr-Latn": "Stilovi enterijera",
+        "sr-Cyrl": "Стилови ентеријера",
+        "en": "Interior Styles"
+      },
+      "specialization": {
+        "ro": "Interior industrial",
+        "sr-Latn": "Industrijski enterijer",
+        "sr-Cyrl": "Индустријски ентеријер",
+        "en": "Industrial Interior"
+      },
+      "command": "/industrialinterior",
+      "name": {
+        "ro": "Interior industrial",
+        "sr-Latn": "Industrijski enterijer",
+        "sr-Cyrl": "Индустријски ентеријер",
+        "en": "Industrial Interior"
+      },
+      "description": {
+        "ro": "Amenajează spații interioare în stil interior industrial, armonizând mobilierul, materialele, culorile și iluminatul ambiental.",
+        "sr-Latn": "Uređuje unutrašnje prostore u stilu «Industrijski enterijer», usklađujući nameštaj, materijale, boje i ambijentalno osvetljenje.",
+        "sr-Cyrl": "Уређује унутрашње просторе у стилу «Индустријски ентеријер», усклађујући намештај, материјале, боје и амбијентално осветљење.",
+        "en": "Designs interior spaces in industrial interior style, harmonizing furniture, materials, color palette, and ambient lighting."
+      },
+      "purpose": {
+        "ro": "Util pentru renovări, concepte rezidențiale/HoReCa și moodboard-uri (stiluri interioare).",
+        "sr-Latn": "Korisno za renoviranja, stambene i ugostiteljske koncepte i moodboard table («Stilovi enterijera»).",
+        "sr-Cyrl": "Корисно за реновирања, стамбене и угоститељске концепте и моодбоард табле («Стилови ентеријера»).",
+        "en": "Used for renovations, residential/hospitality concepts, and client moodboards (interior styles)."
+      },
+      "example": "/industrialinterior converted brick warehouse loft with black steel beams and warm Edison pendants",
+      "parameters": [
+        "/16:9",
+        "/warm"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/concretetexture"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-INT-005",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.2",
+      "category": {
+        "ro": "Design interior",
+        "sr-Latn": "Dizajn enterijera",
+        "sr-Cyrl": "Дизајн ентеријера",
+        "en": "Interior Design"
+      },
+      "subcategory": {
+        "ro": "Stiluri interioare",
+        "sr-Latn": "Stilovi enterijera",
+        "sr-Cyrl": "Стилови ентеријера",
+        "en": "Interior Styles"
+      },
+      "specialization": {
+        "ro": "Interior de lux",
+        "sr-Latn": "Luksuzni enterijer",
+        "sr-Cyrl": "Луксузни ентеријер",
+        "en": "Luxury Interior"
+      },
+      "command": "/luxuryinterior",
+      "name": {
+        "ro": "Interior de lux",
+        "sr-Latn": "Luksuzni enterijer",
+        "sr-Cyrl": "Луксузни ентеријер",
+        "en": "Luxury Interior"
+      },
+      "description": {
+        "ro": "Amenajează spații interioare în stil interior de lux, armonizând mobilierul, materialele, culorile și iluminatul ambiental.",
+        "sr-Latn": "Uređuje unutrašnje prostore u stilu «Luksuzni enterijer», usklađujući nameštaj, materijale, boje i ambijentalno osvetljenje.",
+        "sr-Cyrl": "Уређује унутрашње просторе у стилу «Луксузни ентеријер», усклађујући намештај, материјале, боје и амбијентално осветљење.",
+        "en": "Designs interior spaces in luxury interior style, harmonizing furniture, materials, color palette, and ambient lighting."
+      },
+      "purpose": {
+        "ro": "Util pentru renovări, concepte rezidențiale/HoReCa și moodboard-uri (stiluri interioare).",
+        "sr-Latn": "Korisno za renoviranja, stambene i ugostiteljske koncepte i moodboard table («Stilovi enterijera»).",
+        "sr-Cyrl": "Корисно за реновирања, стамбене и угоститељске концепте и моодбоард табле («Стилови ентеријера»).",
+        "en": "Used for renovations, residential/hospitality concepts, and client moodboards (interior styles)."
+      },
+      "example": "/luxuryinterior bespoke penthouse salon featuring bookmatched Calacatta marble, brass accents, and velvet",
+      "parameters": [
+        "/16:9",
+        "/8k"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/interiordesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-INT-006",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.2",
+      "category": {
+        "ro": "Design interior",
+        "sr-Latn": "Dizajn enterijera",
+        "sr-Cyrl": "Дизајн ентеријера",
+        "en": "Interior Design"
+      },
+      "subcategory": {
+        "ro": "Stiluri interioare",
+        "sr-Latn": "Stilovi enterijera",
+        "sr-Cyrl": "Стилови ентеријера",
+        "en": "Interior Styles"
+      },
+      "specialization": {
+        "ro": "Interior Boho",
+        "sr-Latn": "Boho enterijer",
+        "sr-Cyrl": "Boho ентеријер",
+        "en": "Boho Interior"
+      },
+      "command": "/bohointerior",
+      "name": {
+        "ro": "Interior Boho",
+        "sr-Latn": "Boho enterijer",
+        "sr-Cyrl": "Boho ентеријер",
+        "en": "Boho Interior"
+      },
+      "description": {
+        "ro": "Amenajează spații interioare în stil interior Boho, armonizând mobilierul, materialele, culorile și iluminatul ambiental.",
+        "sr-Latn": "Uređuje unutrašnje prostore u stilu «Boho enterijer», usklađujući nameštaj, materijale, boje i ambijentalno osvetljenje.",
+        "sr-Cyrl": "Уређује унутрашње просторе у стилу «Boho ентеријер», усклађујући намештај, материјале, боје и амбијентално осветљење.",
+        "en": "Designs interior spaces in Boho interior style, harmonizing furniture, materials, color palette, and ambient lighting."
+      },
+      "purpose": {
+        "ro": "Util pentru renovări, concepte rezidențiale/HoReCa și moodboard-uri (stiluri interioare).",
+        "sr-Latn": "Korisno za renoviranja, stambene i ugostiteljske koncepte i moodboard table («Stilovi enterijera»).",
+        "sr-Cyrl": "Корисно за реновирања, стамбене и угоститељске концепте и моодбоард табле («Стилови ентеријера»).",
+        "en": "Used for renovations, residential/hospitality concepts, and client moodboards (interior styles)."
+      },
+      "example": "/bohointerior warm eclectic sunlit terrace lounge with rattan chairs, woven rugs, and terracotta planters",
+      "parameters": [
+        "/4:5",
+        "/goldenhour"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/interiordesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-INT-007",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.2",
+      "category": {
+        "ro": "Design interior",
+        "sr-Latn": "Dizajn enterijera",
+        "sr-Cyrl": "Дизајн ентеријера",
+        "en": "Interior Design"
+      },
+      "subcategory": {
+        "ro": "Stiluri interioare",
+        "sr-Latn": "Stilovi enterijera",
+        "sr-Cyrl": "Стилови ентеријера",
+        "en": "Interior Styles"
+      },
+      "specialization": {
+        "ro": "Stil Japandi",
+        "sr-Latn": "Japandi stil",
+        "sr-Cyrl": "Japandi стил",
+        "en": "Japandi Interior"
+      },
+      "command": "/japandi",
+      "name": {
+        "ro": "Stil Japandi",
+        "sr-Latn": "Japandi stil",
+        "sr-Cyrl": "Japandi стил",
+        "en": "Japandi Interior"
+      },
+      "description": {
+        "ro": "Amenajează spații interioare în stil stil Japandi, armonizând mobilierul, materialele, culorile și iluminatul ambiental.",
+        "sr-Latn": "Uređuje unutrašnje prostore u stilu «Japandi stil», usklađujući nameštaj, materijale, boje i ambijentalno osvetljenje.",
+        "sr-Cyrl": "Уређује унутрашње просторе у стилу «Japandi стил», усклађујући намештај, материјале, боје и амбијентално осветљење.",
+        "en": "Designs interior spaces in Japandi interior style, harmonizing furniture, materials, color palette, and ambient lighting."
+      },
+      "purpose": {
+        "ro": "Util pentru renovări, concepte rezidențiale/HoReCa și moodboard-uri (stiluri interioare).",
+        "sr-Latn": "Korisno za renoviranja, stambene i ugostiteljske koncepte i moodboard table («Stilovi enterijera»).",
+        "sr-Cyrl": "Корисно за реновирања, стамбене и угоститељске концепте и моодбоард табле («Стилови ентеријера»).",
+        "en": "Used for renovations, residential/hospitality concepts, and client moodboards (interior styles)."
+      },
+      "example": "/japandi tranquil Japanese-Scandinavian bedroom with low oak platform bed, shoji light, and ceramics",
+      "parameters": [
+        "/16:9",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/scandinavianinterior",
+        "/minimalistinterior"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-PLN-001",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.3",
+      "category": {
+        "ro": "Planificare arhitecturală",
+        "sr-Latn": "Arhitektonsko planiranje",
+        "sr-Cyrl": "Архитектонско планирање",
+        "en": "Architectural Planning"
+      },
+      "subcategory": {
+        "ro": "Planuri 2D",
+        "sr-Latn": "2D planovi",
+        "sr-Cyrl": "2D планови",
+        "en": "2D Plans"
+      },
+      "specialization": {
+        "ro": "Plan de etaj (Floor Plan)",
+        "sr-Latn": "Osnova sprata (Floor Plan)",
+        "sr-Cyrl": "Основа спрата (Floor Plan)",
+        "en": "Floor Plan"
+      },
+      "command": "/floorplan",
+      "name": {
+        "ro": "Plan de etaj (Floor Plan)",
+        "sr-Latn": "Osnova sprata (Floor Plan)",
+        "sr-Cyrl": "Основа спрата (Floor Plan)",
+        "en": "Floor Plan"
+      },
+      "description": {
+        "ro": "Elaborează documentație grafică și spațială de tip plan de etaj (Floor Plan) pentru organizarea funcțională a clădirilor și terenurilor.",
+        "sr-Latn": "Izrađuje grafičku i prostornu dokumentaciju tipa «Osnova sprata (Floor Plan)» za funkcionalnu organizaciju objekata i parcela.",
+        "sr-Cyrl": "Израђује графичку и просторну документацију типа «Основа спрата (Floor Plan)» за функционалну организацију објеката и парцела.",
+        "en": "Develops floor plan spatial diagrams and architectural layouts for functional building and site organization."
+      },
+      "purpose": {
+        "ro": "Util în faza de proiectare preliminară, zonificare și comunicare tehnică (planuri 2D).",
+        "sr-Latn": "Korisno u fazi idejnog rešenja, zoniranja i tehničke komunikacije («2D planovi»).",
+        "sr-Cyrl": "Корисно у фази идејног решења, зонирања и техничке комуникације («2D планови»).",
+        "en": "Used during schematic design, zoning studies, and technical spatial communication (2D plans)."
+      },
+      "example": "/floorplan clean architectural 2D floor plan of an 85 sqm two-bedroom apartment with furniture layout",
+      "parameters": [
+        "/1:1",
+        "/whitebackground"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/spaceplanning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-PLN-002",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.3",
+      "category": {
+        "ro": "Planificare arhitecturală",
+        "sr-Latn": "Arhitektonsko planiranje",
+        "sr-Cyrl": "Архитектонско планирање",
+        "en": "Architectural Planning"
+      },
+      "subcategory": {
+        "ro": "Urbanism și sit",
+        "sr-Latn": "Urbanizam i parcela",
+        "sr-Cyrl": "Урбанизам и парцела",
+        "en": "Site & Urban"
+      },
+      "specialization": {
+        "ro": "Plan de situație (Site Plan)",
+        "sr-Latn": "Situacioni plan (Site Plan)",
+        "sr-Cyrl": "Ситуациони план (Site Plan)",
+        "en": "Site Plan"
+      },
+      "command": "/siteplan",
+      "name": {
+        "ro": "Plan de situație (Site Plan)",
+        "sr-Latn": "Situacioni plan (Site Plan)",
+        "sr-Cyrl": "Ситуациони план (Site Plan)",
+        "en": "Site Plan"
+      },
+      "description": {
+        "ro": "Elaborează documentație grafică și spațială de tip plan de situație (Site Plan) pentru organizarea funcțională a clădirilor și terenurilor.",
+        "sr-Latn": "Izrađuje grafičku i prostornu dokumentaciju tipa «Situacioni plan (Site Plan)» za funkcionalnu organizaciju objekata i parcela.",
+        "sr-Cyrl": "Израђује графичку и просторну документацију типа «Ситуациони план (Site Plan)» за функционалну организацију објеката и парцела.",
+        "en": "Develops site plan spatial diagrams and architectural layouts for functional building and site organization."
+      },
+      "purpose": {
+        "ro": "Util în faza de proiectare preliminară, zonificare și comunicare tehnică (urbanism și sit).",
+        "sr-Latn": "Korisno u fazi idejnog rešenja, zoniranja i tehničke komunikacije («Urbanizam i parcela»).",
+        "sr-Cyrl": "Корисно у фази идејног решења, зонирања и техничке комуникације («Урбанизам и парцела»).",
+        "en": "Used during schematic design, zoning studies, and technical spatial communication (site & urban)."
+      },
+      "example": "/siteplan top-down architectural site plan showing house footprint, garden paths, and solar orientation",
+      "parameters": [
+        "/1:1",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/landscapeplanning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-PLN-003",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.3",
+      "category": {
+        "ro": "Planificare arhitecturală",
+        "sr-Latn": "Arhitektonsko planiranje",
+        "sr-Cyrl": "Архитектонско планирање",
+        "en": "Architectural Planning"
+      },
+      "subcategory": {
+        "ro": "Planșe tehnice",
+        "sr-Latn": "Tehnički crteži",
+        "sr-Cyrl": "Технички цртежи",
+        "en": "Technical Plates"
+      },
+      "specialization": {
+        "ro": "Desen de fațadă (Elevation)",
+        "sr-Latn": "Crtež fasade (Elevation)",
+        "sr-Cyrl": "Цртеж фасаде (Елеватион)",
+        "en": "Elevation Drawing"
+      },
+      "command": "/elevationdrawing",
+      "name": {
+        "ro": "Desen de fațadă (Elevation)",
+        "sr-Latn": "Crtež fasade (Elevation)",
+        "sr-Cyrl": "Цртеж фасаде (Елеватион)",
+        "en": "Elevation Drawing"
+      },
+      "description": {
+        "ro": "Elaborează documentație grafică și spațială de tip desen de fațadă (Elevation) pentru organizarea funcțională a clădirilor și terenurilor.",
+        "sr-Latn": "Izrađuje grafičku i prostornu dokumentaciju tipa «Crtež fasade (Elevation)» za funkcionalnu organizaciju objekata i parcela.",
+        "sr-Cyrl": "Израђује графичку и просторну документацију типа «Цртеж фасаде (Елеватион)» за функционалну организацију објеката и парцела.",
+        "en": "Develops elevation drawing spatial diagrams and architectural layouts for functional building and site organization."
+      },
+      "purpose": {
+        "ro": "Util în faza de proiectare preliminară, zonificare și comunicare tehnică (planșe tehnice).",
+        "sr-Latn": "Korisno u fazi idejnog rešenja, zoniranja i tehničke komunikacije («Tehnički crteži»).",
+        "sr-Cyrl": "Корисно у фази идејног решења, зонирања и техничке комуникације («Технички цртежи»).",
+        "en": "Used during schematic design, zoning studies, and technical spatial communication (technical plates)."
+      },
+      "example": "/elevationdrawing orthographic front elevation of timber mountain chalet with clean scale proportions",
+      "parameters": [
+        "/16:9",
+        "/technicaldrawing"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/sectiondrawing"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-PLN-004",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.3",
+      "category": {
+        "ro": "Planificare arhitecturală",
+        "sr-Latn": "Arhitektonsko planiranje",
+        "sr-Cyrl": "Архитектонско планирање",
+        "en": "Architectural Planning"
+      },
+      "subcategory": {
+        "ro": "Planșe tehnice",
+        "sr-Latn": "Tehnički crteži",
+        "sr-Cyrl": "Технички цртежи",
+        "en": "Technical Plates"
+      },
+      "specialization": {
+        "ro": "Desen de secțiune",
+        "sr-Latn": "Presek objekta (Section)",
+        "sr-Cyrl": "Пресек објекта (Сецтион)",
+        "en": "Section Drawing"
+      },
+      "command": "/sectiondrawing",
+      "name": {
+        "ro": "Desen de secțiune",
+        "sr-Latn": "Presek objekta (Section)",
+        "sr-Cyrl": "Пресек објекта (Сецтион)",
+        "en": "Section Drawing"
+      },
+      "description": {
+        "ro": "Elaborează documentație grafică și spațială de tip desen de secțiune pentru organizarea funcțională a clădirilor și terenurilor.",
+        "sr-Latn": "Izrađuje grafičku i prostornu dokumentaciju tipa «Presek objekta (Section)» za funkcionalnu organizaciju objekata i parcela.",
+        "sr-Cyrl": "Израђује графичку и просторну документацију типа «Пресек објекта (Сецтион)» за функционалну организацију објеката и парцела.",
+        "en": "Develops section drawing spatial diagrams and architectural layouts for functional building and site organization."
+      },
+      "purpose": {
+        "ro": "Util în faza de proiectare preliminară, zonificare și comunicare tehnică (planșe tehnice).",
+        "sr-Latn": "Korisno u fazi idejnog rešenja, zoniranja i tehničke komunikacije («Tehnički crteži»).",
+        "sr-Cyrl": "Корисно у фази идејног решења, зонирања и техничке комуникације («Технички цртежи»).",
+        "en": "Used during schematic design, zoning studies, and technical spatial communication (technical plates)."
+      },
+      "example": "/sectiondrawing architectural cross-section revealing double-height atrium, staircase, and roof structure",
+      "parameters": [
+        "/16:9",
+        "/technicaldrawing"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/elevationdrawing"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-PLN-005",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.3",
+      "category": {
+        "ro": "Planificare arhitecturală",
+        "sr-Latn": "Arhitektonsko planiranje",
+        "sr-Cyrl": "Архитектонско планирање",
+        "en": "Architectural Planning"
+      },
+      "subcategory": {
+        "ro": "Funcționalitate",
+        "sr-Latn": "Funkcionalnost",
+        "sr-Cyrl": "Функционалност",
+        "en": "Functionality"
+      },
+      "specialization": {
+        "ro": "Planificare spațială",
+        "sr-Latn": "Prostorno planiranje",
+        "sr-Cyrl": "Просторно планирање",
+        "en": "Space Planning"
+      },
+      "command": "/spaceplanning",
+      "name": {
+        "ro": "Planificare spațială",
+        "sr-Latn": "Prostorno planiranje",
+        "sr-Cyrl": "Просторно планирање",
+        "en": "Space Planning"
+      },
+      "description": {
+        "ro": "Elaborează documentație grafică și spațială de tip planificare spațială pentru organizarea funcțională a clădirilor și terenurilor.",
+        "sr-Latn": "Izrađuje grafičku i prostornu dokumentaciju tipa «Prostorno planiranje» za funkcionalnu organizaciju objekata i parcela.",
+        "sr-Cyrl": "Израђује графичку и просторну документацију типа «Просторно планирање» за функционалну организацију објеката и парцела.",
+        "en": "Develops space planning spatial diagrams and architectural layouts for functional building and site organization."
+      },
+      "purpose": {
+        "ro": "Util în faza de proiectare preliminară, zonificare și comunicare tehnică (funcționalitate).",
+        "sr-Latn": "Korisno u fazi idejnog rešenja, zoniranja i tehničke komunikacije («Funkcionalnost»).",
+        "sr-Cyrl": "Корисно у фази идејног решења, зонирања и техничке комуникације («Функционалност»).",
+        "en": "Used during schematic design, zoning studies, and technical spatial communication (functionality)."
+      },
+      "example": "/spaceplanning optimize circulation paths and acoustic zones for a 40-seat hybrid coworking studio",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/floorplan"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-PLN-006",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.3",
+      "category": {
+        "ro": "Planificare arhitecturală",
+        "sr-Latn": "Arhitektonsko planiranje",
+        "sr-Cyrl": "Архитектонско планирање",
+        "en": "Architectural Planning"
+      },
+      "subcategory": {
+        "ro": "Exterior",
+        "sr-Latn": "Eksterijer",
+        "sr-Cyrl": "Екстеријер",
+        "en": "Outdoors"
+      },
+      "specialization": {
+        "ro": "Planificare peisagistică",
+        "sr-Latn": "Pejzažno planiranje",
+        "sr-Cyrl": "Пејзажно планирање",
+        "en": "Landscape Planning"
+      },
+      "command": "/landscapeplanning",
+      "name": {
+        "ro": "Planificare peisagistică",
+        "sr-Latn": "Pejzažno planiranje",
+        "sr-Cyrl": "Пејзажно планирање",
+        "en": "Landscape Planning"
+      },
+      "description": {
+        "ro": "Elaborează documentație grafică și spațială de tip planificare peisagistică pentru organizarea funcțională a clădirilor și terenurilor.",
+        "sr-Latn": "Izrađuje grafičku i prostornu dokumentaciju tipa «Pejzažno planiranje» za funkcionalnu organizaciju objekata i parcela.",
+        "sr-Cyrl": "Израђује графичку и просторну документацију типа «Пејзажно планирање» за функционалну организацију објеката и парцела.",
+        "en": "Develops landscape planning spatial diagrams and architectural layouts for functional building and site organization."
+      },
+      "purpose": {
+        "ro": "Util în faza de proiectare preliminară, zonificare și comunicare tehnică (exterior).",
+        "sr-Latn": "Korisno u fazi idejnog rešenja, zoniranja i tehničke komunikacije («Eksterijer»).",
+        "sr-Cyrl": "Корисно у фази идејног решења, зонирања и техничке комуникације («Екстеријер»).",
+        "en": "Used during schematic design, zoning studies, and technical spatial communication (outdoors)."
+      },
+      "example": "/landscapeplanning drought-tolerant Mediterranean courtyard garden layout with shaded pergola",
+      "parameters": [
+        "/16:9"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/siteplan"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-VIS-001",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.4",
+      "category": {
+        "ro": "Vizualizare arhitecturală",
+        "sr-Latn": "Arhitektonska vizuelizacija",
+        "sr-Cyrl": "Архитектонска визуелизација",
+        "en": "Architectural Visualization"
+      },
+      "subcategory": {
+        "ro": "Randări clădiri",
+        "sr-Latn": "Renderi objekata",
+        "sr-Cyrl": "Рендери објеката",
+        "en": "Building Renders"
+      },
+      "specialization": {
+        "ro": "Randare arhitecturală",
+        "sr-Latn": "Arhitektonski render",
+        "sr-Cyrl": "Архитектонски рендер",
+        "en": "Architectural Render"
+      },
+      "command": "/architecturalrender",
+      "name": {
+        "ro": "Randare arhitecturală",
+        "sr-Latn": "Arhitektonski render",
+        "sr-Cyrl": "Архитектонски рендер",
+        "en": "Architectural Render"
+      },
+      "description": {
+        "ro": "Produce prezentări fotorealiste și colecții vizuale de tip randare arhitecturală pentru clienți și dezvoltatori imobiliari.",
+        "sr-Latn": "Stvara fotorealistične prezentacije i vizuelne prikaze tipa «Arhitektonski render» za klijente i investitore.",
+        "sr-Cyrl": "Ствара фотореалистичне презентације и визуелне приказе типа «Архитектонски рендер» за клијенте и инвеститоре.",
+        "en": "Produces photorealistic architectural render visuals and presentation boards for clients and real-estate stakeholders."
+      },
+      "purpose": {
+        "ro": "Transformă schițele și planurile în imagini convingătoare înainte de construcție (randări clădiri).",
+        "sr-Latn": "Pretvara skice i planove u uverljive vizuale pre same izgradnje («Renderi objekata»).",
+        "sr-Cyrl": "Претвара скице и планове у уверљиве визуале пре саме изградње («Рендери објеката»).",
+        "en": "Transforms plans and concepts into persuasive visuals prior to construction (building renders)."
+      },
+      "example": "/architecturalrender twilight exterior render of boutique glass hotel glowing warmly against blue sky",
+      "parameters": [
+        "/16:9",
+        "/bluehour",
+        "/8k"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/exteriorrender"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-VIS-002",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.4",
+      "category": {
+        "ro": "Vizualizare arhitecturală",
+        "sr-Latn": "Arhitektonska vizuelizacija",
+        "sr-Cyrl": "Архитектонска визуелизација",
+        "en": "Architectural Visualization"
+      },
+      "subcategory": {
+        "ro": "Randări interior",
+        "sr-Latn": "Renderi enterijera",
+        "sr-Cyrl": "Рендери ентеријера",
+        "en": "Interior Renders"
+      },
+      "specialization": {
+        "ro": "Randare de interior",
+        "sr-Latn": "Render enterijera",
+        "sr-Cyrl": "Рендер ентеријера",
+        "en": "Interior Render"
+      },
+      "command": "/interiorrender",
+      "name": {
+        "ro": "Randare de interior",
+        "sr-Latn": "Render enterijera",
+        "sr-Cyrl": "Рендер ентеријера",
+        "en": "Interior Render"
+      },
+      "description": {
+        "ro": "Produce prezentări fotorealiste și colecții vizuale de tip randare de interior pentru clienți și dezvoltatori imobiliari.",
+        "sr-Latn": "Stvara fotorealistične prezentacije i vizuelne prikaze tipa «Render enterijera» za klijente i investitore.",
+        "sr-Cyrl": "Ствара фотореалистичне презентације и визуелне приказе типа «Рендер ентеријера» за клијенте и инвеститоре.",
+        "en": "Produces photorealistic interior render visuals and presentation boards for clients and real-estate stakeholders."
+      },
+      "purpose": {
+        "ro": "Transformă schițele și planurile în imagini convingătoare înainte de construcție (randări interior).",
+        "sr-Latn": "Pretvara skice i planove u uverljive vizuale pre same izgradnje («Renderi enterijera»).",
+        "sr-Cyrl": "Претвара скице и планове у уверљиве визуале пре саме изградње («Рендери ентеријера»).",
+        "en": "Transforms plans and concepts into persuasive visuals prior to construction (interior renders)."
+      },
+      "example": "/interiorrender photorealistic architectural render of minimalist oak-and-stone kitchen island",
+      "parameters": [
+        "/16:9",
+        "/4k",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/interiordesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-VIS-003",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.4",
+      "category": {
+        "ro": "Vizualizare arhitecturală",
+        "sr-Latn": "Arhitektonska vizuelizacija",
+        "sr-Cyrl": "Архитектонска визуелизација",
+        "en": "Architectural Visualization"
+      },
+      "subcategory": {
+        "ro": "Randări clădiri",
+        "sr-Latn": "Renderi objekata",
+        "sr-Cyrl": "Рендери објеката",
+        "en": "Building Renders"
+      },
+      "specialization": {
+        "ro": "Randare de exterior",
+        "sr-Latn": "Render eksterijera",
+        "sr-Cyrl": "Рендер екстеријера",
+        "en": "Exterior Render"
+      },
+      "command": "/exteriorrender",
+      "name": {
+        "ro": "Randare de exterior",
+        "sr-Latn": "Render eksterijera",
+        "sr-Cyrl": "Рендер екстеријера",
+        "en": "Exterior Render"
+      },
+      "description": {
+        "ro": "Produce prezentări fotorealiste și colecții vizuale de tip randare de exterior pentru clienți și dezvoltatori imobiliari.",
+        "sr-Latn": "Stvara fotorealistične prezentacije i vizuelne prikaze tipa «Render eksterijera» za klijente i investitore.",
+        "sr-Cyrl": "Ствара фотореалистичне презентације и визуелне приказе типа «Рендер екстеријера» за клијенте и инвеститоре.",
+        "en": "Produces photorealistic exterior render visuals and presentation boards for clients and real-estate stakeholders."
+      },
+      "purpose": {
+        "ro": "Transformă schițele și planurile în imagini convingătoare înainte de construcție (randări clădiri).",
+        "sr-Latn": "Pretvara skice i planove u uverljive vizuale pre same izgradnje («Renderi objekata»).",
+        "sr-Cyrl": "Претвара скице и планове у уверљиве визуале пре саме изградње («Рендери објеката»).",
+        "en": "Transforms plans and concepts into persuasive visuals prior to construction (building renders)."
+      },
+      "example": "/exteriorrender crisp daylight exterior render of modern courtyard residence surrounded by pine trees",
+      "parameters": [
+        "/16:9",
+        "/goldenhour"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/architecturalrender"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-VIS-004",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.4",
+      "category": {
+        "ro": "Vizualizare arhitecturală",
+        "sr-Latn": "Arhitektonska vizuelizacija",
+        "sr-Cyrl": "Архитектонска визуелизација",
+        "en": "Architectural Visualization"
+      },
+      "subcategory": {
+        "ro": "Imobiliare",
+        "sr-Latn": "Nekretnine",
+        "sr-Cyrl": "Некретнине",
+        "en": "Real Estate"
+      },
+      "specialization": {
+        "ro": "Amenajare virtuală (Virtual Staging)",
+        "sr-Latn": "Virtuelno opremanje (Virtual Staging)",
+        "sr-Cyrl": "Виртуелно опремање (Virtual Staging)",
+        "en": "Virtual Staging"
+      },
+      "command": "/virtualstaging",
+      "name": {
+        "ro": "Amenajare virtuală (Virtual Staging)",
+        "sr-Latn": "Virtuelno opremanje (Virtual Staging)",
+        "sr-Cyrl": "Виртуелно опремање (Virtual Staging)",
+        "en": "Virtual Staging"
+      },
+      "description": {
+        "ro": "Produce prezentări fotorealiste și colecții vizuale de tip amenajare virtuală (Virtual Staging) pentru clienți și dezvoltatori imobiliari.",
+        "sr-Latn": "Stvara fotorealistične prezentacije i vizuelne prikaze tipa «Virtuelno opremanje (Virtual Staging)» za klijente i investitore.",
+        "sr-Cyrl": "Ствара фотореалистичне презентације и визуелне приказе типа «Виртуелно опремање (Virtual Staging)» за клијенте и инвеститоре.",
+        "en": "Produces photorealistic virtual staging visuals and presentation boards for clients and real-estate stakeholders."
+      },
+      "purpose": {
+        "ro": "Transformă schițele și planurile în imagini convingătoare înainte de construcție (imobiliare).",
+        "sr-Latn": "Pretvara skice i planove u uverljive vizuale pre same izgradnje («Nekretnine»).",
+        "sr-Cyrl": "Претвара скице и планове у уверљиве визуале пре саме изградње («Некретнине»).",
+        "en": "Transforms plans and concepts into persuasive visuals prior to construction (real estate)."
+      },
+      "example": "/virtualstaging furnish empty sunlit hardwood living room with tasteful Scandinavian sofa and rug",
+      "parameters": [
+        "/16:9",
+        "/realisticphoto"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/interiordesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ARC-VIS-005",
+      "domain_id": "09",
+      "domain_code": "ARC",
+      "domain": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "domain_group": "domain",
+      "category_id": "09.4",
+      "category": {
+        "ro": "Vizualizare arhitecturală",
+        "sr-Latn": "Arhitektonska vizuelizacija",
+        "sr-Cyrl": "Архитектонска визуелизација",
+        "en": "Architectural Visualization"
+      },
+      "subcategory": {
+        "ro": "Prezentare concept",
+        "sr-Latn": "Prezentacija koncepta",
+        "sr-Cyrl": "Презентација концепта",
+        "en": "Concept Presentation"
+      },
+      "specialization": {
+        "ro": "Planșă de materiale (Material Board)",
+        "sr-Latn": "Tabla materijala (Material Board)",
+        "sr-Cyrl": "Табла материјала (Material Board)",
+        "en": "Material Board"
+      },
+      "command": "/materialboard",
+      "name": {
+        "ro": "Planșă de materiale (Material Board)",
+        "sr-Latn": "Tabla materijala (Material Board)",
+        "sr-Cyrl": "Табла материјала (Material Board)",
+        "en": "Material Board"
+      },
+      "description": {
+        "ro": "Produce prezentări fotorealiste și colecții vizuale de tip planșă de materiale (Material Board) pentru clienți și dezvoltatori imobiliari.",
+        "sr-Latn": "Stvara fotorealistične prezentacije i vizuelne prikaze tipa «Tabla materijala (Material Board)» za klijente i investitore.",
+        "sr-Cyrl": "Ствара фотореалистичне презентације и визуелне приказе типа «Табла материјала (Material Board)» за клијенте и инвеститоре.",
+        "en": "Produces photorealistic Material board visuals and presentation boards for clients and real-estate stakeholders."
+      },
+      "purpose": {
+        "ro": "Transformă schițele și planurile în imagini convingătoare înainte de construcție (prezentare concept).",
+        "sr-Latn": "Pretvara skice i planove u uverljive vizuale pre same izgradnje («Prezentacija koncepta»).",
+        "sr-Cyrl": "Претвара скице и планове у уверљиве визуале пре саме изградње («Презентација концепта»).",
+        "en": "Transforms plans and concepts into persuasive visuals prior to construction (concept presentation)."
+      },
+      "example": "/materialboard flat-lay architectural moodboard with brushed brass, travertine, oak, and bouclé swatches",
+      "parameters": [
+        "/1:1",
+        "/studiolighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/brandpalette"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,6501 @@
+{
+  "version": "1.1.0",
+  "total_domains": 30,
+  "total_categories": 136,
+  "domains": [
+    {
+      "num": "01",
+      "code": "IMG",
+      "folder": "01-IMAGE-GENERATION",
+      "group": "domain",
+      "name": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ]
+    },
+    {
+      "num": "02",
+      "code": "VID",
+      "folder": "02-VIDEO-GENERATION",
+      "group": "domain",
+      "name": {
+        "ro": "Generare video AI",
+        "sr-Latn": "Generisanje AI videa",
+        "sr-Cyrl": "Генерисање AI видеа",
+        "en": "AI Video Generation"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "Runway",
+        "Sora",
+        "Kling",
+        "Veo"
+      ]
+    },
+    {
+      "num": "03",
+      "code": "TXT",
+      "folder": "03-TEXT-GENERATION",
+      "group": "domain",
+      "name": {
+        "ro": "Generare text AI",
+        "sr-Latn": "Generisanje AI teksta",
+        "sr-Cyrl": "Генерисање AI текста",
+        "en": "AI Text Generation"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ]
+    },
+    {
+      "num": "04",
+      "code": "AUD",
+      "folder": "04-AUDIO-MUSIC",
+      "group": "domain",
+      "name": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "Suno",
+        "Udio",
+        "ElevenLabs",
+        "ChatGPT"
+      ]
+    },
+    {
+      "num": "05",
+      "code": "DEV",
+      "folder": "05-PROGRAMMING",
+      "group": "domain",
+      "name": {
+        "ro": "Programare și dezvoltare AI",
+        "sr-Latn": "AI programiranje i razvoj",
+        "sr-Cyrl": "AI програмирање и развој",
+        "en": "AI Programming & Development"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "GitHub Copilot",
+        "Gemini"
+      ]
+    },
+    {
+      "num": "06",
+      "code": "GRF",
+      "folder": "06-GRAPHIC-DESIGN",
+      "group": "domain",
+      "name": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ]
+    },
+    {
+      "num": "07",
+      "code": "UIX",
+      "folder": "07-UI-UX",
+      "group": "domain",
+      "name": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ]
+    },
+    {
+      "num": "08",
+      "code": "3DS",
+      "folder": "08-3D-SPATIAL-DESIGN",
+      "group": "domain",
+      "name": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ]
+    },
+    {
+      "num": "09",
+      "code": "ARC",
+      "folder": "09-ARCHITECTURE",
+      "group": "domain",
+      "name": {
+        "ro": "Arhitectură și design interior",
+        "sr-Latn": "Arhitektura i dizajn enterijera",
+        "sr-Cyrl": "Архитектура и дизајн ентеријера",
+        "en": "AI Architecture & Interior Design"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "num": "10",
+      "code": "DAT",
+      "folder": "10-DATA-SCIENCE",
+      "group": "domain",
+      "name": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ]
+    },
+    {
+      "num": "11",
+      "code": "RES",
+      "folder": "11-RESEARCH-KNOWLEDGE",
+      "group": "domain",
+      "name": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ]
+    },
+    {
+      "num": "12",
+      "code": "BIZ",
+      "folder": "12-BUSINESS",
+      "group": "domain",
+      "name": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ]
+    },
+    {
+      "num": "13",
+      "code": "MKT",
+      "folder": "13-MARKETING-SEO",
+      "group": "domain",
+      "name": {
+        "ro": "Marketing și SEO",
+        "sr-Latn": "Marketing i SEO",
+        "sr-Cyrl": "Маркетинг и SEO",
+        "en": "AI Marketing & SEO"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ]
+    },
+    {
+      "num": "14",
+      "code": "EDU",
+      "folder": "14-EDUCATION",
+      "group": "domain",
+      "name": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "num": "15",
+      "code": "AGT",
+      "folder": "15-AUTOMATION-AGENTS",
+      "group": "domain",
+      "name": {
+        "ro": "Automatizare și agenți AI",
+        "sr-Latn": "Automatizacija i AI agenti",
+        "sr-Cyrl": "Аутоматизација и AI агенти",
+        "en": "AI Automation & Agents"
+      },
+      "default_class": "WORKFLOW ACTION",
+      "default_platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ]
+    },
+    {
+      "num": "16",
+      "code": "SEC",
+      "folder": "16-CYBERSECURITY",
+      "group": "domain",
+      "name": {
+        "ro": "Securitate cibernetică și confidențialitate",
+        "sr-Latn": "Sajber bezbednost i privatnost",
+        "sr-Cyrl": "Сајбер безбедност и приватност",
+        "en": "AI Cybersecurity & Privacy"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "Claude",
+        "ChatGPT",
+        "Cursor",
+        "Gemini"
+      ]
+    },
+    {
+      "num": "17",
+      "code": "PRD",
+      "folder": "17-PRODUCTIVITY",
+      "group": "domain",
+      "name": {
+        "ro": "Productivitate și asistență personală",
+        "sr-Latn": "Produktivnost i lična asistencija",
+        "sr-Cyrl": "Продуктивност и лична асистенција",
+        "en": "AI Productivity & Personal Assistance"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ]
+    },
+    {
+      "num": "18",
+      "code": "TRN",
+      "folder": "18-TRANSLATION",
+      "group": "domain",
+      "name": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "num": "19",
+      "code": "ECM",
+      "folder": "19-ECOMMERCE",
+      "group": "domain",
+      "name": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "num": "20",
+      "code": "LEG",
+      "folder": "20-LEGAL-COMPLIANCE",
+      "group": "domain",
+      "name": {
+        "ro": "Juridic, conformitate și guvernanță",
+        "sr-Latn": "Pravo, usklađenost i upravljanje",
+        "sr-Cyrl": "Право, усклађеност и управљање",
+        "en": "AI Legal, Compliance & Governance"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "domain_warning": {
+        "ro": "Atenție: Rezultatele din domeniul juridic trebuie verificate de specialiști calificați. Comenzile nu înlocuiesc consultanța juridică.",
+        "sr-Latn": "Upozorenje: Rezultate iz pravne oblasti moraju proveriti kvalifikovani stručnjaci. Komande ne zamenjuju pravni savet.",
+        "sr-Cyrl": "Упозорење: Резултате из правне области морају проверити квалификовани стручњаци. Команде не замењују правни савет.",
+        "en": "Disclaimer: Legal outputs must be reviewed by qualified legal professionals. These commands do not replace formal legal advice."
+      }
+    },
+    {
+      "num": "21",
+      "code": "SCI",
+      "folder": "21-SCIENCE-ENGINEERING",
+      "group": "domain",
+      "name": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ]
+    },
+    {
+      "num": "22",
+      "code": "HLT",
+      "folder": "22-HEALTH-WELLNESS",
+      "group": "domain",
+      "name": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "domain_warning": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      }
+    },
+    {
+      "num": "23",
+      "code": "GAM",
+      "folder": "23-GAMING",
+      "group": "domain",
+      "name": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ]
+    },
+    {
+      "num": "24",
+      "code": "FSH",
+      "folder": "24-FASHION-LIFESTYLE",
+      "group": "domain",
+      "name": {
+        "ro": "Modă, beauty și lifestyle",
+        "sr-Latn": "Moda, lepota i stil života",
+        "sr-Cyrl": "Мода, лепота и стил живота",
+        "en": "AI Fashion, Beauty & Lifestyle"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "ChatGPT"
+      ]
+    },
+    {
+      "num": "25",
+      "code": "TRV",
+      "folder": "25-TRAVEL-GEOGRAPHY",
+      "group": "domain",
+      "name": {
+        "ro": "Călătorii, geografie și cultură",
+        "sr-Latn": "Putovanja, geografija i kultura",
+        "sr-Cyrl": "Путовања, географија и култура",
+        "en": "AI Travel, Geography & Culture"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "ChatGPT",
+        "Claude",
+        "Perplexity",
+        "Gemini"
+      ]
+    },
+    {
+      "num": "26",
+      "code": "AGR",
+      "folder": "26-AGRICULTURE-ENVIRONMENT",
+      "group": "domain",
+      "name": {
+        "ro": "Agricultură, mediu și energie",
+        "sr-Latn": "Poljoprivreda, životna sredina i energija",
+        "sr-Cyrl": "Пољопривреда, животна средина и енергија",
+        "en": "AI Agriculture & Environment"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ]
+    },
+    {
+      "num": "27",
+      "code": "DOC",
+      "folder": "27-DOCUMENTS-PRESENTATIONS",
+      "group": "domain",
+      "name": {
+        "ro": "Prezentări și producție documente",
+        "sr-Latn": "Prezentacije i izrada dokumenata",
+        "sr-Cyrl": "Презентације и израда докумената",
+        "en": "AI Presentations & Document Production"
+      },
+      "default_class": "UNIVERSAL PROMPT",
+      "default_platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ]
+    },
+    {
+      "num": "28",
+      "code": "CTL",
+      "folder": "28-UNIVERSAL-CONTROLS",
+      "group": "control",
+      "name": {
+        "ro": "Comenzi universale de control",
+        "sr-Latn": "Univerzalne komande kontrole",
+        "sr-Cyrl": "Универзалне команде контроле",
+        "en": "Universal Control Commands"
+      },
+      "default_class": "CUSTOM ALIAS",
+      "default_platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity",
+        "Cursor"
+      ]
+    },
+    {
+      "num": "29",
+      "code": "PRM",
+      "folder": "29-PARAMETERS-MODIFIERS",
+      "group": "parameter",
+      "name": {
+        "ro": "Parametri și modificatori",
+        "sr-Latn": "Parametri i modifikatori",
+        "sr-Cyrl": "Параметри и модификатори",
+        "en": "Parameters & Modifiers"
+      },
+      "default_class": "CUSTOM ALIAS",
+      "default_platforms": [
+        "Midjourney",
+        "Flux",
+        "Stable Diffusion",
+        "Runway",
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "num": "30",
+      "code": "PLT",
+      "folder": "30-PLATFORM-SPECIFIC",
+      "group": "platform",
+      "name": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "default_class": "PLATFORM COMMAND",
+      "default_platforms": [
+        "Midjourney",
+        "Stable Diffusion",
+        "ChatGPT",
+        "Claude",
+        "Cursor",
+        "Suno",
+        "Runway",
+        "Perplexity"
+      ],
+      "domain_warning": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      }
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "01.1",
+      "domain_id": "01",
+      "name": {
+        "ro": "Stiluri fotografice",
+        "sr-Latn": "Fotografski stilovi",
+        "sr-Cyrl": "Фотографски стилови",
+        "en": "Photographic Styles"
+      },
+      "subcategories": [
+        {
+          "ro": "Fotografie realistă",
+          "sr-Latn": "Realistična fotografija",
+          "sr-Cyrl": "Реалистична фотографија",
+          "en": "Realistic Photography"
+        },
+        {
+          "ro": "Fotografie profesională",
+          "sr-Latn": "Profesionalna fotografija",
+          "sr-Cyrl": "Професионална фотографија",
+          "en": "Professional Photography"
+        },
+        {
+          "ro": "Portrete",
+          "sr-Latn": "Portreti",
+          "sr-Cyrl": "Портрети",
+          "en": "Portraits"
+        },
+        {
+          "ro": "Macro",
+          "sr-Latn": "Makro",
+          "sr-Cyrl": "Макро",
+          "en": "Macro"
+        },
+        {
+          "ro": "Fotografie de produs",
+          "sr-Latn": "Fotografija proizvoda",
+          "sr-Cyrl": "Фотографија производа",
+          "en": "Product Photography"
+        },
+        {
+          "ro": "Fotografie de natură",
+          "sr-Latn": "Fotografija prirode",
+          "sr-Cyrl": "Фотографија природе",
+          "en": "Nature Photography"
+        },
+        {
+          "ro": "Fotografie de arhitectură",
+          "sr-Latn": "Arhitektonska fotografija",
+          "sr-Cyrl": "Архитектонска фотографија",
+          "en": "Architectural Photography"
+        },
+        {
+          "ro": "Fotografie aeriană",
+          "sr-Latn": "Fotografija iz vazduha",
+          "sr-Cyrl": "Фотографија из ваздуха",
+          "en": "Aerial Photography"
+        },
+        {
+          "ro": "Fotografie analogică",
+          "sr-Latn": "Analogna fotografija",
+          "sr-Cyrl": "Аналогна фотографија",
+          "en": "Analog Photography"
+        },
+        {
+          "ro": "Fotografie alb-negru",
+          "sr-Latn": "Crno-bela fotografija",
+          "sr-Cyrl": "Црно-бела фотографија",
+          "en": "Black & White Photography"
+        }
+      ],
+      "command_count": 22
+    },
+    {
+      "category_id": "01.2",
+      "domain_id": "01",
+      "name": {
+        "ro": "Stiluri artistice",
+        "sr-Latn": "Umetnički stilovi",
+        "sr-Cyrl": "Уметнички стилови",
+        "en": "Artistic Styles"
+      },
+      "subcategories": [
+        {
+          "ro": "Artă tradițională",
+          "sr-Latn": "Tradicionalna umetnost",
+          "sr-Cyrl": "Традиционална уметност",
+          "en": "Traditional Art"
+        },
+        {
+          "ro": "Curente clasice și moderne",
+          "sr-Latn": "Klasični i moderni pravci",
+          "sr-Cyrl": "Класични и модерни правци",
+          "en": "Art Movements"
+        },
+        {
+          "ro": "Curente grafice",
+          "sr-Latn": "Grafički pravci",
+          "sr-Cyrl": "Графички правци",
+          "en": "Graphic Movements"
+        },
+        {
+          "ro": "Curente decorative",
+          "sr-Latn": "Dekorativni pravci",
+          "sr-Cyrl": "Декоративни правци",
+          "en": "Decorative Movements"
+        },
+        {
+          "ro": "Curente istorice",
+          "sr-Latn": "Istorijski pravci",
+          "sr-Cyrl": "Историјски правци",
+          "en": "Historical Movements"
+        },
+        {
+          "ro": "Artă contemporană",
+          "sr-Latn": "Savremena umetnost",
+          "sr-Cyrl": "Савремена уметност",
+          "en": "Contemporary Art"
+        }
+      ],
+      "command_count": 16
+    },
+    {
+      "category_id": "01.3",
+      "domain_id": "01",
+      "name": {
+        "ro": "Desen și ilustrație",
+        "sr-Latn": "Crtež i ilustracija",
+        "sr-Cyrl": "Цртеж и илустрација",
+        "en": "Drawing & Illustration"
+      },
+      "subcategories": [
+        {
+          "ro": "Desen clasic",
+          "sr-Latn": "Klasičan crtež",
+          "sr-Cyrl": "Класичан цртеж",
+          "en": "Traditional Drawing"
+        },
+        {
+          "ro": "Desen tehnic",
+          "sr-Latn": "Tehnički crtež",
+          "sr-Cyrl": "Технички цртеж",
+          "en": "Technical Drafting"
+        },
+        {
+          "ro": "Ilustrație",
+          "sr-Latn": "Ilustracija",
+          "sr-Cyrl": "Илустрација",
+          "en": "Illustration"
+        },
+        {
+          "ro": "Grafică digitală curată",
+          "sr-Latn": "Čista digitalna grafika",
+          "sr-Cyrl": "Чиста дигитална графика",
+          "en": "Clean Digital Graphic"
+        },
+        {
+          "ro": "Desen liniar",
+          "sr-Latn": "Linijski crtež",
+          "sr-Cyrl": "Линијски цртеж",
+          "en": "Line Work"
+        },
+        {
+          "ro": "Gravură și tipar",
+          "sr-Latn": "Gravura i štampa",
+          "sr-Cyrl": "Гравура и штампа",
+          "en": "Printmaking"
+        },
+        {
+          "ro": "Bandă desenată",
+          "sr-Latn": "Strip i animacija",
+          "sr-Cyrl": "Стрип и анимација",
+          "en": "Comics & Sequential Art"
+        }
+      ],
+      "command_count": 14
+    },
+    {
+      "category_id": "01.4",
+      "domain_id": "01",
+      "name": {
+        "ro": "Artă digitală",
+        "sr-Latn": "Digitalna umetnost",
+        "sr-Cyrl": "Дигитална уметност",
+        "en": "Digital Art"
+      },
+      "subcategories": [
+        {
+          "ro": "Pictură digitală",
+          "sr-Latn": "Digitalno slikarstvo",
+          "sr-Cyrl": "Дигитално сликарство",
+          "en": "Digital Painting"
+        },
+        {
+          "ro": "Pre-producție",
+          "sr-Latn": "Predprodukcija",
+          "sr-Cyrl": "Предпродукција",
+          "en": "Pre-Production"
+        },
+        {
+          "ro": "Medii cinematografice",
+          "sr-Latn": "Filmska okruženja",
+          "sr-Cyrl": "Филмска окружења",
+          "en": "Cinematic Environments"
+        },
+        {
+          "ro": "Genuri narative",
+          "sr-Latn": "Narativni žanrovi",
+          "sr-Cyrl": "Наративни жанрови",
+          "en": "Narrative Genres"
+        },
+        {
+          "ro": "Personaje",
+          "sr-Latn": "Likovi",
+          "sr-Cyrl": "Ликови",
+          "en": "Characters"
+        },
+        {
+          "ro": "Medii",
+          "sr-Latn": "Okruženja",
+          "sr-Cyrl": "Окружења",
+          "en": "Environments"
+        },
+        {
+          "ro": "Jocuri video",
+          "sr-Latn": "Video igre",
+          "sr-Cyrl": "Видео игре",
+          "en": "Video Games"
+        },
+        {
+          "ro": "Stiluri geometrice",
+          "sr-Latn": "Geometrijski stilovi",
+          "sr-Cyrl": "Геометријски стилови",
+          "en": "Stylized Digital"
+        }
+      ],
+      "command_count": 12
+    },
+    {
+      "category_id": "01.5",
+      "domain_id": "01",
+      "name": {
+        "ro": "Stiluri istorice și retro",
+        "sr-Latn": "Istorijski i retro stilovi",
+        "sr-Cyrl": "Историјски и ретро стилови",
+        "en": "Historical & Retro Styles"
+      },
+      "subcategories": [
+        {
+          "ro": "Retro general",
+          "sr-Latn": "Opšti retro",
+          "sr-Cyrl": "Општи ретро",
+          "en": "General Retro"
+        },
+        {
+          "ro": "Blueprint și desen tehnic",
+          "sr-Latn": "Blueprint i tehnički crtež",
+          "sr-Cyrl": "Blueprint и технички цртеж",
+          "en": "Blueprint & Technical Drafting"
+        },
+        {
+          "ro": "Epoci istorice",
+          "sr-Latn": "Istorijske epohe",
+          "sr-Cyrl": "Историјске епохе",
+          "en": "Historical Eras"
+        },
+        {
+          "ro": "Modernism secolul XX",
+          "sr-Latn": "Modernizam XX veka",
+          "sr-Cyrl": "Модернизам XX века",
+          "en": "20th-Century Modernism"
+        },
+        {
+          "ro": "Afiș istoric",
+          "sr-Latn": "Istorijski plakat",
+          "sr-Cyrl": "Историјски плакат",
+          "en": "Historical Poster Art"
+        },
+        {
+          "ro": "Futurism istoric",
+          "sr-Latn": "Istorijski futurizam",
+          "sr-Cyrl": "Историјски футуризам",
+          "en": "Retro-Futurism"
+        }
+      ],
+      "command_count": 10
+    },
+    {
+      "category_id": "01.6",
+      "domain_id": "01",
+      "name": {
+        "ro": "Futurism și science fiction",
+        "sr-Latn": "Futurizam i naučna fantastika",
+        "sr-Cyrl": "Футуризам и научна фантастика",
+        "en": "Futurism & Science Fiction"
+      },
+      "subcategories": [
+        {
+          "ro": "Subgenuri Punk",
+          "sr-Latn": "Punk podžanrovi",
+          "sr-Cyrl": "Пунк поджанрови",
+          "en": "Punk Subgenres"
+        },
+        {
+          "ro": "Sci-Fi epic",
+          "sr-Latn": "Epski Sci-Fi",
+          "sr-Cyrl": "Епски Сци-Фи",
+          "en": "Epic Sci-Fi"
+        },
+        {
+          "ro": "Lumi futuriste",
+          "sr-Latn": "Futuristički svetovi",
+          "sr-Cyrl": "Футуристички светови",
+          "en": "Futuristic Worlds"
+        }
+      ],
+      "command_count": 10
+    },
+    {
+      "category_id": "01.7",
+      "domain_id": "01",
+      "name": {
+        "ro": "Materiale și texturi",
+        "sr-Latn": "Materijali i teksture",
+        "sr-Cyrl": "Материјали и текстуре",
+        "en": "Materials & Textures"
+      },
+      "subcategories": [
+        {
+          "ro": "Materiale industriale",
+          "sr-Latn": "Industrijski materijali",
+          "sr-Cyrl": "Индустријски материјали",
+          "en": "Industrial Materials"
+        },
+        {
+          "ro": "Materiale naturale",
+          "sr-Latn": "Prirodni materijali",
+          "sr-Cyrl": "Природни материјали",
+          "en": "Natural Materials"
+        },
+        {
+          "ro": "Materiale transparente",
+          "sr-Latn": "Providni materijali",
+          "sr-Cyrl": "Провидни материјали",
+          "en": "Translucent Materials"
+        },
+        {
+          "ro": "Materiale organice",
+          "sr-Latn": "Organski materijali",
+          "sr-Cyrl": "Органски материјали",
+          "en": "Organic Materials"
+        },
+        {
+          "ro": "Materiale grafice",
+          "sr-Latn": "Grafički materijali",
+          "sr-Cyrl": "Графички материјали",
+          "en": "Graphic Materials"
+        },
+        {
+          "ro": "Materiale îmbătrânite",
+          "sr-Latn": "Ostareli materijali",
+          "sr-Cyrl": "Остарели материјали",
+          "en": "Weathered Materials"
+        }
+      ],
+      "command_count": 10
+    },
+    {
+      "category_id": "01.8",
+      "domain_id": "01",
+      "name": {
+        "ro": "Compoziție și perspectivă",
+        "sr-Latn": "Kompozicija i perspektiva",
+        "sr-Cyrl": "Композиција и перспектива",
+        "en": "Composition & Perspective"
+      },
+      "subcategories": [
+        {
+          "ro": "Echilibru vizual",
+          "sr-Latn": "Vizuelna ravnoteža",
+          "sr-Cyrl": "Визуелна равнотежа",
+          "en": "Visual Balance"
+        },
+        {
+          "ro": "Geometrie spațială",
+          "sr-Latn": "Prostorna geometrija",
+          "sr-Cyrl": "Просторна геометрија",
+          "en": "Spatial Geometry"
+        },
+        {
+          "ro": "Unghiuri de cameră",
+          "sr-Latn": "Uglovi kamere",
+          "sr-Cyrl": "Углови камере",
+          "en": "Camera Angles"
+        },
+        {
+          "ro": "Distanță focală",
+          "sr-Latn": "Žižna daljina",
+          "sr-Cyrl": "Жижна даљина",
+          "en": "Focal Length"
+        },
+        {
+          "ro": "Încadrare subiect",
+          "sr-Latn": "Kadriranje subjekta",
+          "sr-Cyrl": "Кадрирање субјекта",
+          "en": "Subject Framing"
+        }
+      ],
+      "command_count": 10
+    },
+    {
+      "category_id": "01.9",
+      "domain_id": "01",
+      "name": {
+        "ro": "Iluminare",
+        "sr-Latn": "Osvetljenje",
+        "sr-Cyrl": "Осветљење",
+        "en": "Lighting"
+      },
+      "subcategories": [
+        {
+          "ro": "Lumină naturală",
+          "sr-Latn": "Prirodno svetlo",
+          "sr-Cyrl": "Природно светло",
+          "en": "Natural Light"
+        },
+        {
+          "ro": "Lumină artificială",
+          "sr-Latn": "Veštačko svetlo",
+          "sr-Cyrl": "Вештачко светло",
+          "en": "Artificial Light"
+        },
+        {
+          "ro": "Lumină atmosferică",
+          "sr-Latn": "Atmosfersko svetlo",
+          "sr-Cyrl": "Атмосферско светло",
+          "en": "Atmospheric Light"
+        },
+        {
+          "ro": "Lumină direcțională",
+          "sr-Latn": "Usmereno svetlo",
+          "sr-Cyrl": "Усмерено светло",
+          "en": "Directional Light"
+        },
+        {
+          "ro": "Lumină controlată",
+          "sr-Latn": "Kontrolisano svetlo",
+          "sr-Cyrl": "Контролисано светло",
+          "en": "Controlled Light"
+        },
+        {
+          "ro": "Calitatea luminii",
+          "sr-Latn": "Kvalitet svetla",
+          "sr-Cyrl": "Квалитет светла",
+          "en": "Light Quality"
+        },
+        {
+          "ro": "Lumină expresivă",
+          "sr-Latn": "Izražajno svetlo",
+          "sr-Cyrl": "Изражајно светло",
+          "en": "Expressive Light"
+        }
+      ],
+      "command_count": 10
+    },
+    {
+      "category_id": "01.10",
+      "domain_id": "01",
+      "name": {
+        "ro": "Efecte vizuale",
+        "sr-Latn": "Vizuelni efekti",
+        "sr-Cyrl": "Визуелни ефекти",
+        "en": "Visual Effects"
+      },
+      "subcategories": [
+        {
+          "ro": "Optică și focalizare",
+          "sr-Latn": "Optika i fokus",
+          "sr-Cyrl": "Оптика и фокус",
+          "en": "Optics & Focus"
+        },
+        {
+          "ro": "Mișcare",
+          "sr-Latn": "Pokret",
+          "sr-Cyrl": "Покрет",
+          "en": "Motion"
+        },
+        {
+          "ro": "Efecte digitale",
+          "sr-Latn": "Digitalni efekti",
+          "sr-Cyrl": "Дигитални ефекти",
+          "en": "Digital Effects"
+        },
+        {
+          "ro": "Optică vintage",
+          "sr-Latn": "Vintage optika",
+          "sr-Cyrl": "Vintage оптика",
+          "en": "Vintage Optics"
+        },
+        {
+          "ro": "Textură analogică",
+          "sr-Latn": "Analogna tekstura",
+          "sr-Cyrl": "Аналогна текстура",
+          "en": "Analog Texture"
+        },
+        {
+          "ro": "Optică și lumină",
+          "sr-Latn": "Optika i svetlo",
+          "sr-Cyrl": "Оптика и светло",
+          "en": "Optics & Light"
+        },
+        {
+          "ro": "Efecte artistice",
+          "sr-Latn": "Umetnički efekti",
+          "sr-Cyrl": "Уметнички ефекти",
+          "en": "Artistic Effects"
+        },
+        {
+          "ro": "Mișcare și timp",
+          "sr-Latn": "Pokret i vreme",
+          "sr-Cyrl": "Покрет и време",
+          "en": "Motion & Time"
+        }
+      ],
+      "command_count": 10
+    },
+    {
+      "category_id": "02.1",
+      "domain_id": "02",
+      "name": {
+        "ro": "Stiluri video",
+        "sr-Latn": "Video stilovi",
+        "sr-Cyrl": "Видео стилови",
+        "en": "Video Styles"
+      },
+      "subcategories": [
+        {
+          "ro": "Film și narațiune",
+          "sr-Latn": "Film i naracija",
+          "sr-Cyrl": "Филм и нарација",
+          "en": "Film & Narrative"
+        },
+        {
+          "ro": "Non-ficțiune",
+          "sr-Latn": "Dokumentarno",
+          "sr-Cyrl": "Документарно",
+          "en": "Non-Fiction"
+        },
+        {
+          "ro": "Publicitate",
+          "sr-Latn": "Oglašavanje",
+          "sr-Cyrl": "Оглашавање",
+          "en": "Advertising"
+        },
+        {
+          "ro": "Divertisment",
+          "sr-Latn": "Zabava",
+          "sr-Cyrl": "Забава",
+          "en": "Entertainment"
+        },
+        {
+          "ro": "Animație",
+          "sr-Latn": "Animacija",
+          "sr-Cyrl": "Анимација",
+          "en": "Animation"
+        },
+        {
+          "ro": "Realism extrem",
+          "sr-Latn": "Ekstremni realizam",
+          "sr-Cyrl": "Екстремни реализам",
+          "en": "Ultra-Realism"
+        },
+        {
+          "ro": "Stil analogic",
+          "sr-Latn": "Analogni stil",
+          "sr-Cyrl": "Аналогни стил",
+          "en": "Analog Look"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "02.2",
+      "domain_id": "02",
+      "name": {
+        "ro": "Mișcarea camerei",
+        "sr-Latn": "Pokreti kamere",
+        "sr-Cyrl": "Покрети камере",
+        "en": "Camera Movement"
+      },
+      "subcategories": [
+        {
+          "ro": "Rotație cameră",
+          "sr-Latn": "Rotacija kamere",
+          "sr-Cyrl": "Ротација камере",
+          "en": "Camera Rotation"
+        },
+        {
+          "ro": "Translație cameră",
+          "sr-Latn": "Translacija kamere",
+          "sr-Cyrl": "Транслација камере",
+          "en": "Camera Translation"
+        },
+        {
+          "ro": "Urmărire dinamică",
+          "sr-Latn": "Dinamičko praćenje",
+          "sr-Cyrl": "Динамичко праћење",
+          "en": "Dynamic Follow"
+        },
+        {
+          "ro": "Elevație",
+          "sr-Latn": "Podizanje kamere",
+          "sr-Cyrl": "Подизање камере",
+          "en": "Vertical Elevation"
+        },
+        {
+          "ro": "Mișcare circulară",
+          "sr-Latn": "Kružni pokret",
+          "sr-Cyrl": "Кружни покрет",
+          "en": "Circular Motion"
+        },
+        {
+          "ro": "Stil organic",
+          "sr-Latn": "Organski pokret",
+          "sr-Cyrl": "Органски покрет",
+          "en": "Organic Feel"
+        },
+        {
+          "ro": "Mișcare fluidă",
+          "sr-Latn": "Fluidan pokret",
+          "sr-Cyrl": "Флуидан покрет",
+          "en": "Fluid Motion"
+        },
+        {
+          "ro": "Aerian",
+          "sr-Latn": "Iz vazduha",
+          "sr-Cyrl": "Из ваздуха",
+          "en": "Aerial Motion"
+        },
+        {
+          "ro": "Optică zoom",
+          "sr-Latn": "Optički zum",
+          "sr-Cyrl": "Оптички зум",
+          "en": "Optical Zoom"
+        },
+        {
+          "ro": "Tehnică avansată",
+          "sr-Latn": "Napredna tehnika",
+          "sr-Cyrl": "Напредна техника",
+          "en": "Advanced Technique"
+        }
+      ],
+      "command_count": 13
+    },
+    {
+      "category_id": "02.3",
+      "domain_id": "02",
+      "name": {
+        "ro": "Viteză și temporalitate",
+        "sr-Latn": "Brzina i vremenski tok",
+        "sr-Cyrl": "Брзина и временски ток",
+        "en": "Speed & Temporality"
+      },
+      "subcategories": [
+        {
+          "ro": "Încetinire",
+          "sr-Latn": "Usporavanje",
+          "sr-Cyrl": "Успоравање",
+          "en": "Deceleration"
+        },
+        {
+          "ro": "Accelerare",
+          "sr-Latn": "Ubrzavanje",
+          "sr-Cyrl": "Убрзавање",
+          "en": "Acceleration"
+        },
+        {
+          "ro": "Compresie temporală",
+          "sr-Latn": "Vremenska kompresija",
+          "sr-Cyrl": "Временска компресија",
+          "en": "Time Compression"
+        },
+        {
+          "ro": "Cadru cu cadru",
+          "sr-Latn": "Kadar po kadar",
+          "sr-Cyrl": "Кадар по кадар",
+          "en": "Frame-by-Frame"
+        },
+        {
+          "ro": "Ciclu continuu",
+          "sr-Latn": "Neprekidni ciklus",
+          "sr-Cyrl": "Непрекидни циклус",
+          "en": "Continuous Loop"
+        },
+        {
+          "ro": "Inversare timp",
+          "sr-Latn": "Obrnuto vreme",
+          "sr-Cyrl": "Обрнуто време",
+          "en": "Time Reversal"
+        }
+      ],
+      "command_count": 8
+    },
+    {
+      "category_id": "02.4",
+      "domain_id": "02",
+      "name": {
+        "ro": "Animație",
+        "sr-Latn": "Animacija",
+        "sr-Cyrl": "Анимација",
+        "en": "Animation"
+      },
+      "subcategories": [
+        {
+          "ro": "Animație clasică",
+          "sr-Latn": "Klasična animacija",
+          "sr-Cyrl": "Класична анимација",
+          "en": "Classic Animation"
+        },
+        {
+          "ro": "Animație tridimensională",
+          "sr-Latn": "Trodimenzionalna animacija",
+          "sr-Cyrl": "Тродимензионална анимација",
+          "en": "3D Motion"
+        },
+        {
+          "ro": "Personaje",
+          "sr-Latn": "Likovi",
+          "sr-Cyrl": "Ликови",
+          "en": "Characters"
+        },
+        {
+          "ro": "Grafică dinamică",
+          "sr-Latn": "Dinamička grafika",
+          "sr-Cyrl": "Динамичка графика",
+          "en": "Dynamic Graphics"
+        },
+        {
+          "ro": "Tranziții creative",
+          "sr-Latn": "Kreativni prelazi",
+          "sr-Cyrl": "Креативни прелази",
+          "en": "Creative Transitions"
+        },
+        {
+          "ro": "Simulare vizuală",
+          "sr-Latn": "Vizuelna simulacija",
+          "sr-Cyrl": "Визуелна симулација",
+          "en": "Visual Simulation"
+        },
+        {
+          "ro": "Educație și produs",
+          "sr-Latn": "Edukacija i proizvod",
+          "sr-Cyrl": "Едукација и производ",
+          "en": "Education & Product"
+        }
+      ],
+      "command_count": 8
+    },
+    {
+      "category_id": "02.5",
+      "domain_id": "02",
+      "name": {
+        "ro": "Montaj și postproducție",
+        "sr-Latn": "Montaža i postprodukcija",
+        "sr-Cyrl": "Монтажа и постпродукција",
+        "en": "Editing & Post-Production"
+      },
+      "subcategories": [
+        {
+          "ro": "Culoare",
+          "sr-Latn": "Boja",
+          "sr-Cyrl": "Боја",
+          "en": "Color"
+        },
+        {
+          "ro": "Montaj",
+          "sr-Latn": "Montaža",
+          "sr-Cyrl": "Монтажа",
+          "en": "Editing"
+        },
+        {
+          "ro": "Textură video",
+          "sr-Latn": "Video tekstura",
+          "sr-Cyrl": "Видео текстура",
+          "en": "Video Texture"
+        },
+        {
+          "ro": "Îmbunătățire tehnică",
+          "sr-Latn": "Tehničko unapređenje",
+          "sr-Cyrl": "Техничко унапређење",
+          "en": "Technical Enhancement"
+        }
+      ],
+      "command_count": 9
+    },
+    {
+      "category_id": "03.1",
+      "domain_id": "03",
+      "name": {
+        "ro": "Scriere generală",
+        "sr-Latn": "Opšte pisanje",
+        "sr-Cyrl": "Опште писање",
+        "en": "General Writing"
+      },
+      "subcategories": [
+        {
+          "ro": "Stiluri de redactare",
+          "sr-Latn": "Stilovi pisanja",
+          "sr-Cyrl": "Стилови писања",
+          "en": "Writing Styles"
+        },
+        {
+          "ro": "Editare și transformare",
+          "sr-Latn": "Uređivanje i transformacija",
+          "sr-Cyrl": "Уређивање и трансформација",
+          "en": "Editing & Transformation"
+        }
+      ],
+      "command_count": 10
+    },
+    {
+      "category_id": "03.2",
+      "domain_id": "03",
+      "name": {
+        "ro": "Literatură",
+        "sr-Latn": "Književnost",
+        "sr-Cyrl": "Књижевност",
+        "en": "Literature"
+      },
+      "subcategories": [
+        {
+          "ro": "Narațiune",
+          "sr-Latn": "Naracija",
+          "sr-Cyrl": "Нарација",
+          "en": "Narration"
+        },
+        {
+          "ro": "Forme literare",
+          "sr-Latn": "Književne forme",
+          "sr-Cyrl": "Књижевне форме",
+          "en": "Literary Forms"
+        },
+        {
+          "ro": "Genuri",
+          "sr-Latn": "Žanrovi",
+          "sr-Cyrl": "Жанрови",
+          "en": "Genres"
+        },
+        {
+          "ro": "Tehnici narative",
+          "sr-Latn": "Narativne tehnike",
+          "sr-Cyrl": "Наративне технике",
+          "en": "Narrative Craft"
+        }
+      ],
+      "command_count": 12
+    },
+    {
+      "category_id": "03.3",
+      "domain_id": "03",
+      "name": {
+        "ro": "Comunicare profesională",
+        "sr-Latn": "Poslovna komunikacija",
+        "sr-Cyrl": "Пословна комуникација",
+        "en": "Professional Communication"
+      },
+      "subcategories": [
+        {
+          "ro": "Corespondență",
+          "sr-Latn": "Prepiska",
+          "sr-Cyrl": "Преписка",
+          "en": "Correspondence"
+        },
+        {
+          "ro": "Documente comerciale",
+          "sr-Latn": "Komercijalni dokumenti",
+          "sr-Cyrl": "Комерцијални документи",
+          "en": "Commercial Docs"
+        },
+        {
+          "ro": "Raportare",
+          "sr-Latn": "Izveštavanje",
+          "sr-Cyrl": "Извештавање",
+          "en": "Reporting"
+        },
+        {
+          "ro": "Profil și carieră",
+          "sr-Latn": "Profil i karijera",
+          "sr-Cyrl": "Профил и каријера",
+          "en": "Profile & Career"
+        }
+      ],
+      "command_count": 9
+    },
+    {
+      "category_id": "03.4",
+      "domain_id": "03",
+      "name": {
+        "ro": "Marketing și copywriting",
+        "sr-Latn": "Marketing i copywriting",
+        "sr-Cyrl": "Маркетинг и цопywритинг",
+        "en": "Marketing & Copywriting"
+      },
+      "subcategories": [
+        {
+          "ro": "Copywriting",
+          "sr-Latn": "Copywriting",
+          "sr-Cyrl": "Copywriting",
+          "en": "Copywriting"
+        },
+        {
+          "ro": "Conversie",
+          "sr-Latn": "Konverzija",
+          "sr-Cyrl": "Конверзија",
+          "en": "Conversion"
+        },
+        {
+          "ro": "Publicitate",
+          "sr-Latn": "Oglašavanje",
+          "sr-Cyrl": "Оглашавање",
+          "en": "Advertising"
+        },
+        {
+          "ro": "Web conversie",
+          "sr-Latn": "Veb konverzija",
+          "sr-Cyrl": "Веб конверзија",
+          "en": "Web Conversion"
+        },
+        {
+          "ro": "Micro-copy",
+          "sr-Latn": "Mikro-tekst",
+          "sr-Cyrl": "Микро-текст",
+          "en": "Micro-Copy"
+        },
+        {
+          "ro": "Email copy",
+          "sr-Latn": "Imejl copy",
+          "sr-Cyrl": "Имејл цопy",
+          "en": "Email Copy"
+        },
+        {
+          "ro": "Strategie editorială",
+          "sr-Latn": "Uređivačka strategija",
+          "sr-Cyrl": "Уређивачка стратегија",
+          "en": "Editorial Strategy"
+        },
+        {
+          "ro": "Narațiune comercială",
+          "sr-Latn": "Prodajna naracija",
+          "sr-Cyrl": "Продајна нарација",
+          "en": "Narrative Selling"
+        }
+      ],
+      "command_count": 10
+    },
+    {
+      "category_id": "03.5",
+      "domain_id": "03",
+      "name": {
+        "ro": "Rezumare și organizare",
+        "sr-Latn": "Sažimanje i organizacija",
+        "sr-Cyrl": "Сажимање и организација",
+        "en": "Summarizing & Organizing"
+      },
+      "subcategories": [
+        {
+          "ro": "Sinteză",
+          "sr-Latn": "Sinteza",
+          "sr-Cyrl": "Синтеза",
+          "en": "Synthesis"
+        },
+        {
+          "ro": "Organizare",
+          "sr-Latn": "Organizacija",
+          "sr-Cyrl": "Организација",
+          "en": "Organization"
+        },
+        {
+          "ro": "Editare",
+          "sr-Latn": "Uređivanje",
+          "sr-Cyrl": "Уређивање",
+          "en": "Editing"
+        },
+        {
+          "ro": "Verificare",
+          "sr-Latn": "Provera",
+          "sr-Cyrl": "Провера",
+          "en": "Verification"
+        }
+      ],
+      "command_count": 9
+    },
+    {
+      "category_id": "03.6",
+      "domain_id": "03",
+      "name": {
+        "ro": "Traducere și localizare text",
+        "sr-Latn": "Prevod i lokalizacija teksta",
+        "sr-Cyrl": "Превод и локализација текста",
+        "en": "Text Translation & Localization"
+      },
+      "subcategories": [
+        {
+          "ro": "Traducere",
+          "sr-Latn": "Prevođenje",
+          "sr-Cyrl": "Превођење",
+          "en": "Translation"
+        },
+        {
+          "ro": "Localizare",
+          "sr-Latn": "Lokalizacija",
+          "sr-Cyrl": "Локализација",
+          "en": "Localization"
+        },
+        {
+          "ro": "Sisteme de scriere",
+          "sr-Latn": "Pisma",
+          "sr-Cyrl": "Писма",
+          "en": "Scripts"
+        },
+        {
+          "ro": "Multilingv",
+          "sr-Latn": "Višejezičnost",
+          "sr-Cyrl": "Вишејезичност",
+          "en": "Multilingual"
+        },
+        {
+          "ro": "Media și subtitrări",
+          "sr-Latn": "Mediji i titlovi",
+          "sr-Cyrl": "Медији и титлови",
+          "en": "Media & Captions"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "04.1",
+      "domain_id": "04",
+      "name": {
+        "ro": "Generare muzicală",
+        "sr-Latn": "Generisanje muzike",
+        "sr-Cyrl": "Генерисање музике",
+        "en": "Music Generation"
+      },
+      "subcategories": [
+        {
+          "ro": "General",
+          "sr-Latn": "Opšte",
+          "sr-Cyrl": "Опште",
+          "en": "General"
+        },
+        {
+          "ro": "Coloană sonoră",
+          "sr-Latn": "Filmska muzika",
+          "sr-Cyrl": "Филмска музика",
+          "en": "Soundtrack"
+        },
+        {
+          "ro": "Atmosferic",
+          "sr-Latn": "Atmosferska",
+          "sr-Cyrl": "Атмосферска",
+          "en": "Atmospheric"
+        },
+        {
+          "ro": "Clasic",
+          "sr-Latn": "Klasična",
+          "sr-Cyrl": "Класична",
+          "en": "Classical"
+        },
+        {
+          "ro": "Electronic",
+          "sr-Latn": "Elektronska",
+          "sr-Cyrl": "Електронска",
+          "en": "Electronic"
+        },
+        {
+          "ro": "Genuri moderne",
+          "sr-Latn": "Moderni žanrovi",
+          "sr-Cyrl": "Модерни жанрови",
+          "en": "Modern Genres"
+        },
+        {
+          "ro": "Focus și chill",
+          "sr-Latn": "Fokus i opuštanje",
+          "sr-Cyrl": "Фокус и опуштање",
+          "en": "Focus & Chill"
+        }
+      ],
+      "command_count": 16
+    },
+    {
+      "category_id": "04.2",
+      "domain_id": "04",
+      "name": {
+        "ro": "Compoziție muzicală",
+        "sr-Latn": "Muzička kompozicija",
+        "sr-Cyrl": "Музичка композиција",
+        "en": "Music Composition"
+      },
+      "subcategories": [
+        {
+          "ro": "Structură muzicală",
+          "sr-Latn": "Muzička struktura",
+          "sr-Cyrl": "Музичка структура",
+          "en": "Musical Structure"
+        },
+        {
+          "ro": "Aranjament",
+          "sr-Latn": "Aranžiranje",
+          "sr-Cyrl": "Аранжирање",
+          "en": "Arrangement"
+        },
+        {
+          "ro": "Scriere piese",
+          "sr-Latn": "Pisanje pesama",
+          "sr-Cyrl": "Писање песама",
+          "en": "Songcraft"
+        },
+        {
+          "ro": "Notație",
+          "sr-Latn": "Notacija",
+          "sr-Cyrl": "Нотација",
+          "en": "Notation"
+        }
+      ],
+      "command_count": 9
+    },
+    {
+      "category_id": "04.3",
+      "domain_id": "04",
+      "name": {
+        "ro": "Voce și vorbire",
+        "sr-Latn": "Glas i govor",
+        "sr-Cyrl": "Глас и говор",
+        "en": "Voice & Speech"
+      },
+      "subcategories": [
+        {
+          "ro": "Sinteză vocală",
+          "sr-Latn": "Sinteza glasa",
+          "sr-Cyrl": "Синтеза гласа",
+          "en": "Voice Synthesis"
+        },
+        {
+          "ro": "Producție lungă",
+          "sr-Latn": "Duga produkcija",
+          "sr-Cyrl": "Дуга продукција",
+          "en": "Long-Form Audio"
+        },
+        {
+          "ro": "Conversațional",
+          "sr-Latn": "Razgovorni stil",
+          "sr-Cyrl": "Разговорни стил",
+          "en": "Conversational"
+        },
+        {
+          "ro": "Actorie vocală",
+          "sr-Latn": "Glasovna gluma",
+          "sr-Cyrl": "Гласовна глума",
+          "en": "Voice Acting"
+        },
+        {
+          "ro": "Analiză vorbire",
+          "sr-Latn": "Analiza govora",
+          "sr-Cyrl": "Анализа говора",
+          "en": "Speech Analysis"
+        }
+      ],
+      "command_count": 8
+    },
+    {
+      "category_id": "04.4",
+      "domain_id": "04",
+      "name": {
+        "ro": "Procesare audio",
+        "sr-Latn": "Obrada zvuka",
+        "sr-Cyrl": "Обрада звука",
+        "en": "Audio Processing"
+      },
+      "subcategories": [
+        {
+          "ro": "Curățare audio",
+          "sr-Latn": "Čišćenje zvuka",
+          "sr-Cyrl": "Чишћење звука",
+          "en": "Audio Cleanup"
+        },
+        {
+          "ro": "Mixaj",
+          "sr-Latn": "Miksovanje",
+          "sr-Cyrl": "Миксовање",
+          "en": "Mixing"
+        },
+        {
+          "ro": "Spațialitate",
+          "sr-Latn": "Prostornost",
+          "sr-Cyrl": "Просторност",
+          "en": "Spatial Effects"
+        },
+        {
+          "ro": "Standardizare",
+          "sr-Latn": "Standardizacija",
+          "sr-Cyrl": "Стандардизација",
+          "en": "Loudness Standards"
+        },
+        {
+          "ro": "Separare surse",
+          "sr-Latn": "Razdvajanje kanala",
+          "sr-Cyrl": "Раздвајање канала",
+          "en": "Stem Separation"
+        },
+        {
+          "ro": "Finisare",
+          "sr-Latn": "Završna obrada",
+          "sr-Cyrl": "Завршна обрада",
+          "en": "Final Polish"
+        }
+      ],
+      "command_count": 9
+    },
+    {
+      "category_id": "04.5",
+      "domain_id": "04",
+      "name": {
+        "ro": "Efecte sonore",
+        "sr-Latn": "Zvučni efekti",
+        "sr-Cyrl": "Звучни ефекти",
+        "en": "Sound Effects"
+      },
+      "subcategories": [
+        {
+          "ro": "Design sonor",
+          "sr-Latn": "Dizajn zvuka",
+          "sr-Cyrl": "Дизајн звука",
+          "en": "Sound Design"
+        },
+        {
+          "ro": "Sunete realiste",
+          "sr-Latn": "Realistični zvuci",
+          "sr-Cyrl": "Реалистични звуци",
+          "en": "Realistic Sounds"
+        },
+        {
+          "ro": "Mediu audio",
+          "sr-Latn": "Audio okruženje",
+          "sr-Cyrl": "Аудио окружење",
+          "en": "Audio Beds"
+        },
+        {
+          "ro": "Design sintetic",
+          "sr-Latn": "Sintetički dizajn",
+          "sr-Cyrl": "Синтетички дизајн",
+          "en": "Synthetic Design"
+        },
+        {
+          "ro": "Trailere și film",
+          "sr-Latn": "Trejleri i film",
+          "sr-Cyrl": "Трејлери и филм",
+          "en": "Trailers & Film"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "05.1",
+      "domain_id": "05",
+      "name": {
+        "ro": "Limbaje de programare",
+        "sr-Latn": "Programski jezici",
+        "sr-Cyrl": "Програмски језици",
+        "en": "Programming Languages"
+      },
+      "subcategories": [
+        {
+          "ro": "Frontend Web",
+          "sr-Latn": "Frontend veb",
+          "sr-Cyrl": "Frontend веб",
+          "en": "Web Frontend"
+        },
+        {
+          "ro": "Web & Fullstack",
+          "sr-Latn": "Veb i Fullstack",
+          "sr-Cyrl": "Веб и Fullstack",
+          "en": "Web & Fullstack"
+        },
+        {
+          "ro": "Backend & Data",
+          "sr-Latn": "Backend i podaci",
+          "sr-Cyrl": "Backend и подаци",
+          "en": "Backend & Data"
+        },
+        {
+          "ro": "Backend Web",
+          "sr-Latn": "Backend veb",
+          "sr-Cyrl": "Backend веб",
+          "en": "Web Backend"
+        },
+        {
+          "ro": "Enterprise",
+          "sr-Latn": "Enterprise razvoj",
+          "sr-Cyrl": "Ентерприсе развој",
+          "en": "Enterprise"
+        },
+        {
+          "ro": "Sisteme și performanță",
+          "sr-Latn": "Sistemi i performanse",
+          "sr-Cyrl": "Системи и перформансе",
+          "en": "Systems & Performance"
+        },
+        {
+          "ro": "Enterprise & Jocuri",
+          "sr-Latn": "Enterprise i igre",
+          "sr-Cyrl": "Ентерприсе и игре",
+          "en": "Enterprise & Gaming"
+        },
+        {
+          "ro": "Cloud & Backend",
+          "sr-Latn": "Cloud i Backend",
+          "sr-Cyrl": "Cloud и Backend",
+          "en": "Cloud & Backend"
+        },
+        {
+          "ro": "Baze de date",
+          "sr-Latn": "Baze podataka",
+          "sr-Cyrl": "Базе података",
+          "en": "Databases"
+        },
+        {
+          "ro": "Automatizare sistem",
+          "sr-Latn": "Sistemska automatizacija",
+          "sr-Cyrl": "Системска аутоматизација",
+          "en": "System Automation"
+        }
+      ],
+      "command_count": 14
+    },
+    {
+      "category_id": "05.2",
+      "domain_id": "05",
+      "name": {
+        "ro": "Dezvoltare web",
+        "sr-Latn": "Veb razvoj",
+        "sr-Cyrl": "Веб развој",
+        "en": "Web Development"
+      },
+      "subcategories": [
+        {
+          "ro": "Web general",
+          "sr-Latn": "Opšti veb",
+          "sr-Cyrl": "Општи веб",
+          "en": "General Web"
+        },
+        {
+          "ro": "Interfață client",
+          "sr-Latn": "Klijentski interfejs",
+          "sr-Cyrl": "Клијентски интерфејс",
+          "en": "Client Layer"
+        },
+        {
+          "ro": "Server și API",
+          "sr-Latn": "Server i API",
+          "sr-Cyrl": "Сервер и API",
+          "en": "Server Layer"
+        },
+        {
+          "ro": "Arhitectură completă",
+          "sr-Latn": "Kompletna arhitektura",
+          "sr-Cyrl": "Комплетна архитектура",
+          "en": "End-to-End"
+        },
+        {
+          "ro": "Adaptivitate",
+          "sr-Latn": "Prilagodljivost",
+          "sr-Cyrl": "Прилагодљивост",
+          "en": "Adaptivity"
+        },
+        {
+          "ro": "Capabilități moderne",
+          "sr-Latn": "Moderne mogućnosti",
+          "sr-Cyrl": "Модерне могућности",
+          "en": "Modern Web"
+        },
+        {
+          "ro": "Standarde calitate",
+          "sr-Latn": "Standardi kvaliteta",
+          "sr-Cyrl": "Стандарди квалитета",
+          "en": "Quality Standards"
+        },
+        {
+          "ro": "Optimizare",
+          "sr-Latn": "Optimizacija",
+          "sr-Cyrl": "Оптимизација",
+          "en": "Optimization"
+        }
+      ],
+      "command_count": 9
+    },
+    {
+      "category_id": "05.3",
+      "domain_id": "05",
+      "name": {
+        "ro": "Dezvoltare aplicații",
+        "sr-Latn": "Razvoj aplikacija",
+        "sr-Cyrl": "Развој апликација",
+        "en": "Application Development"
+      },
+      "subcategories": [
+        {
+          "ro": "Aplicații browser",
+          "sr-Latn": "Aplikacije u pregledaču",
+          "sr-Cyrl": "Апликације у прегледачу",
+          "en": "Browser Apps"
+        },
+        {
+          "ro": "Multi-platformă",
+          "sr-Latn": "Višeplatformske",
+          "sr-Cyrl": "Вишеплатформске",
+          "en": "Cross-Platform"
+        },
+        {
+          "ro": "Mobil",
+          "sr-Latn": "Mobilne",
+          "sr-Cyrl": "Мобилне",
+          "en": "Mobile"
+        },
+        {
+          "ro": "Autonomă / freeHTML.dev",
+          "sr-Latn": "Samostalna / freeHTML.dev",
+          "sr-Cyrl": "Самостална / freeHTML.dev",
+          "en": "Standalone / freeHTML.dev"
+        },
+        {
+          "ro": "Funcționare locală",
+          "sr-Latn": "Lokalni rad",
+          "sr-Cyrl": "Локални рад",
+          "en": "Local-First"
+        },
+        {
+          "ro": "Stocare browser",
+          "sr-Latn": "Skladištenje u pregledaču",
+          "sr-Cyrl": "Складиштење у прегледачу",
+          "en": "Browser Storage"
+        },
+        {
+          "ro": "Conectivitate",
+          "sr-Latn": "Povezivanje",
+          "sr-Cyrl": "Повезивање",
+          "en": "Connectivity"
+        }
+      ],
+      "command_count": 9
+    },
+    {
+      "category_id": "05.4",
+      "domain_id": "05",
+      "name": {
+        "ro": "Analiză și corectare cod",
+        "sr-Latn": "Analiza i ispravka koda",
+        "sr-Cyrl": "Анализа и исправка кода",
+        "en": "Code Analysis & Debugging"
+      },
+      "subcategories": [
+        {
+          "ro": "Diagnosticare",
+          "sr-Latn": "Dijagnostika",
+          "sr-Cyrl": "Дијагностика",
+          "en": "Diagnostics"
+        },
+        {
+          "ro": "Verificare",
+          "sr-Latn": "Provera",
+          "sr-Cyrl": "Провера",
+          "en": "Inspection"
+        },
+        {
+          "ro": "Îmbunătățire",
+          "sr-Latn": "Unapređenje",
+          "sr-Cyrl": "Унапређење",
+          "en": "Improvement"
+        },
+        {
+          "ro": "Performanță",
+          "sr-Latn": "Performanse",
+          "sr-Cyrl": "Перформансе",
+          "en": "Performance"
+        },
+        {
+          "ro": "Înțelegere",
+          "sr-Latn": "Razumevanje",
+          "sr-Cyrl": "Разумевање",
+          "en": "Comprehension"
+        },
+        {
+          "ro": "Migrare",
+          "sr-Latn": "Migracija",
+          "sr-Cyrl": "Миграција",
+          "en": "Migration"
+        },
+        {
+          "ro": "Testare",
+          "sr-Latn": "Testiranje",
+          "sr-Cyrl": "Тестирање",
+          "en": "Testing"
+        },
+        {
+          "ro": "Securitate",
+          "sr-Latn": "Bezbednost",
+          "sr-Cyrl": "Безбедност",
+          "en": "Security"
+        }
+      ],
+      "command_count": 10
+    },
+    {
+      "category_id": "05.5",
+      "domain_id": "05",
+      "name": {
+        "ro": "Arhitectură software",
+        "sr-Latn": "Softverska arhitektura",
+        "sr-Cyrl": "Софтверска архитектура",
+        "en": "Software Architecture"
+      },
+      "subcategories": [
+        {
+          "ro": "Proiectare sistem",
+          "sr-Latn": "Projektovanje sistema",
+          "sr-Cyrl": "Пројектовање система",
+          "en": "System Blueprint"
+        },
+        {
+          "ro": "Structură",
+          "sr-Latn": "Struktura",
+          "sr-Cyrl": "Структура",
+          "en": "Structure"
+        },
+        {
+          "ro": "Sisteme distribuite",
+          "sr-Latn": "Distribuirani sistemi",
+          "sr-Cyrl": "Дистрибуирани системи",
+          "en": "Distributed Systems"
+        },
+        {
+          "ro": "Bune practici",
+          "sr-Latn": "Dobre prakse",
+          "sr-Cyrl": "Добре праксе",
+          "en": "Best Practices"
+        },
+        {
+          "ro": "Performanță sistem",
+          "sr-Latn": "Performanse sistema",
+          "sr-Cyrl": "Перформансе система",
+          "en": "System Scale"
+        },
+        {
+          "ro": "Documentare",
+          "sr-Latn": "Dokumentovanje",
+          "sr-Cyrl": "Документовање",
+          "en": "Documentation"
+        }
+      ],
+      "command_count": 8
+    },
+    {
+      "category_id": "05.6",
+      "domain_id": "05",
+      "name": {
+        "ro": "DevOps și infrastructură",
+        "sr-Latn": "DevOps i infrastruktura",
+        "sr-Cyrl": "DevOps и инфраструктура",
+        "en": "DevOps & Infrastructure"
+      },
+      "subcategories": [
+        {
+          "ro": "Containere",
+          "sr-Latn": "Kontejneri",
+          "sr-Cyrl": "Контејнери",
+          "en": "Containers"
+        },
+        {
+          "ro": "Livrare continuă",
+          "sr-Latn": "Kontinuirana isporuka",
+          "sr-Cyrl": "Континуирана испорука",
+          "en": "Continuous Delivery"
+        },
+        {
+          "ro": "Observabilitate",
+          "sr-Latn": "Nadzor sistema",
+          "sr-Cyrl": "Надзор система",
+          "en": "Observability"
+        },
+        {
+          "ro": "Automatizare infrastructură",
+          "sr-Latn": "Automatizacija infrastrukture",
+          "sr-Cyrl": "Аутоматизација инфраструктуре",
+          "en": "Infrastructure Automation"
+        },
+        {
+          "ro": "Cloud",
+          "sr-Latn": "Cloud",
+          "sr-Cyrl": "Cloud",
+          "en": "Cloud"
+        }
+      ],
+      "command_count": 9
+    },
+    {
+      "category_id": "06.1",
+      "domain_id": "06",
+      "name": {
+        "ro": "Branding",
+        "sr-Latn": "Brendiranje",
+        "sr-Cyrl": "Брендирање",
+        "en": "Branding"
+      },
+      "subcategories": [
+        {
+          "ro": "Identitate vizuală",
+          "sr-Latn": "Vizuelni identitet",
+          "sr-Cyrl": "Визуелни идентитет",
+          "en": "Visual Identity"
+        },
+        {
+          "ro": "Simbol și marcă",
+          "sr-Latn": "Simbol i znak",
+          "sr-Cyrl": "Симбол и знак",
+          "en": "Brand Mark"
+        },
+        {
+          "ro": "Standarde brand",
+          "sr-Latn": "Standardi brenda",
+          "sr-Cyrl": "Стандарди бренда",
+          "en": "Brand Standards"
+        },
+        {
+          "ro": "Poziționare",
+          "sr-Latn": "Pozicioniranje",
+          "sr-Cyrl": "Позиционирање",
+          "en": "Positioning"
+        },
+        {
+          "ro": "Culoare",
+          "sr-Latn": "Boje",
+          "sr-Cyrl": "Боје",
+          "en": "Color"
+        },
+        {
+          "ro": "Tipografie",
+          "sr-Latn": "Tipografija",
+          "sr-Cyrl": "Типографија",
+          "en": "Typography"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "06.2",
+      "domain_id": "06",
+      "name": {
+        "ro": "Materiale publicitare",
+        "sr-Latn": "Reklamni materijali",
+        "sr-Cyrl": "Рекламни материјали",
+        "en": "Advertising Materials"
+      },
+      "subcategories": [
+        {
+          "ro": "Print",
+          "sr-Latn": "Štampa",
+          "sr-Cyrl": "Штампа",
+          "en": "Print"
+        },
+        {
+          "ro": "Digital & Web",
+          "sr-Latn": "Digitalno i veb",
+          "sr-Cyrl": "Дигитално и веб",
+          "en": "Digital & Web"
+        },
+        {
+          "ro": "Outdoor",
+          "sr-Latn": "Spoljno oglašavanje",
+          "sr-Cyrl": "Спољно оглашавање",
+          "en": "Out-of-Home"
+        },
+        {
+          "ro": "Campanii",
+          "sr-Latn": "Kampanje",
+          "sr-Cyrl": "Кампање",
+          "en": "Campaigns"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "06.3",
+      "domain_id": "06",
+      "name": {
+        "ro": "Tipografie",
+        "sr-Latn": "Tipografija",
+        "sr-Cyrl": "Типографија",
+        "en": "Typography"
+      },
+      "subcategories": [
+        {
+          "ro": "Sisteme tipografice",
+          "sr-Latn": "Tipografski sistemi",
+          "sr-Cyrl": "Типографски системи",
+          "en": "Type Systems"
+        },
+        {
+          "ro": "Litere desenate",
+          "sr-Latn": "Crtana slova",
+          "sr-Cyrl": "Цртана слова",
+          "en": "Hand-Drawn Type"
+        },
+        {
+          "ro": "Stiluri literă",
+          "sr-Latn": "Stilovi slova",
+          "sr-Cyrl": "Стилови слова",
+          "en": "Type Styles"
+        },
+        {
+          "ro": "Tipografie dinamică",
+          "sr-Latn": "Dinamična tipografija",
+          "sr-Cyrl": "Динамична типографија",
+          "en": "Motion Type"
+        },
+        {
+          "ro": "Afiș",
+          "sr-Latn": "Plakat",
+          "sr-Cyrl": "Плакат",
+          "en": "Poster"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "06.4",
+      "domain_id": "06",
+      "name": {
+        "ro": "Design editorial",
+        "sr-Latn": "Uređivački dizajn",
+        "sr-Cyrl": "Уређивачки дизајн",
+        "en": "Editorial Design"
+      },
+      "subcategories": [
+        {
+          "ro": "Publicații",
+          "sr-Latn": "Publikacije",
+          "sr-Cyrl": "Публикације",
+          "en": "Publications"
+        },
+        {
+          "ro": "Carte",
+          "sr-Latn": "Knjiga",
+          "sr-Cyrl": "Књига",
+          "en": "Books"
+        },
+        {
+          "ro": "Comunicare vizuală",
+          "sr-Latn": "Vizuelna komunikacija",
+          "sr-Cyrl": "Визуелна комуникација",
+          "en": "Visual Communication"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "06.5",
+      "domain_id": "06",
+      "name": {
+        "ro": "Ambalaje și produse",
+        "sr-Latn": "Ambalaža i proizvodi",
+        "sr-Cyrl": "Амбалажа и производи",
+        "en": "Packaging & Products"
+      },
+      "subcategories": [
+        {
+          "ro": "Ambalaje",
+          "sr-Latn": "Ambalaža",
+          "sr-Cyrl": "Амбалажа",
+          "en": "Packaging"
+        },
+        {
+          "ro": "Etichete",
+          "sr-Latn": "Etikete",
+          "sr-Cyrl": "Етикете",
+          "en": "Labels"
+        },
+        {
+          "ro": "Prezentare",
+          "sr-Latn": "Prezentacija",
+          "sr-Cyrl": "Презентација",
+          "en": "Presentation"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "07.1",
+      "domain_id": "07",
+      "name": {
+        "ro": "Interfețe digitale",
+        "sr-Latn": "Digitalni interfejsi",
+        "sr-Cyrl": "Дигитални интерфејси",
+        "en": "Interfaces"
+      },
+      "subcategories": [
+        {
+          "ro": "Interfață",
+          "sr-Latn": "Interfejs",
+          "sr-Cyrl": "Интерфејс",
+          "en": "Interface"
+        },
+        {
+          "ro": "Experiență",
+          "sr-Latn": "Iskustvo",
+          "sr-Cyrl": "Искуство",
+          "en": "Experience"
+        },
+        {
+          "ro": "Aplicații de date",
+          "sr-Latn": "Aplikacije za podatke",
+          "sr-Cyrl": "Апликације за податке",
+          "en": "Data Apps"
+        },
+        {
+          "ro": "Web",
+          "sr-Latn": "Veb",
+          "sr-Cyrl": "Веб",
+          "en": "Web"
+        },
+        {
+          "ro": "Mobil",
+          "sr-Latn": "Mobilni",
+          "sr-Cyrl": "Мобилни",
+          "en": "Mobile"
+        },
+        {
+          "ro": "Aplicații",
+          "sr-Latn": "Aplikacije",
+          "sr-Cyrl": "Апликације",
+          "en": "Applications"
+        },
+        {
+          "ro": "Operațiuni",
+          "sr-Latn": "Operacije",
+          "sr-Cyrl": "Операције",
+          "en": "Operations"
+        },
+        {
+          "ro": "Standardizare UI",
+          "sr-Latn": "UI standardizacija",
+          "sr-Cyrl": "UI стандардизација",
+          "en": "UI Standardization"
+        }
+      ],
+      "command_count": 8
+    },
+    {
+      "category_id": "07.2",
+      "domain_id": "07",
+      "name": {
+        "ro": "Experiența utilizatorului",
+        "sr-Latn": "Korisničko iskustvo (UX)",
+        "sr-Cyrl": "Корисничко искуство (UX)",
+        "en": "User Experience"
+      },
+      "subcategories": [
+        {
+          "ro": "Descoperire",
+          "sr-Latn": "Otkrivanje",
+          "sr-Cyrl": "Откривање",
+          "en": "Discovery"
+        },
+        {
+          "ro": "Cartografiere",
+          "sr-Latn": "Mapiranje",
+          "sr-Cyrl": "Мапирање",
+          "en": "Mapping"
+        },
+        {
+          "ro": "Prototipare",
+          "sr-Latn": "Prototipiranje",
+          "sr-Cyrl": "Прототипирање",
+          "en": "Prototyping"
+        },
+        {
+          "ro": "Validare",
+          "sr-Latn": "Validacija",
+          "sr-Cyrl": "Валидација",
+          "en": "Validation"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "07.3",
+      "domain_id": "07",
+      "name": {
+        "ro": "Stiluri de interfață",
+        "sr-Latn": "Stilovi interfejsa",
+        "sr-Cyrl": "Стилови интерфејса",
+        "en": "Interface Styles"
+      },
+      "subcategories": [
+        {
+          "ro": "Stiluri moderne",
+          "sr-Latn": "Moderni stilovi",
+          "sr-Cyrl": "Модерни стилови",
+          "en": "Modern Styles"
+        },
+        {
+          "ro": "Stiluri tactile",
+          "sr-Latn": "Taktilni stilovi",
+          "sr-Cyrl": "Тактилни стилови",
+          "en": "Tactile Styles"
+        },
+        {
+          "ro": "Stiluri curate",
+          "sr-Latn": "Čisti stilovi",
+          "sr-Cyrl": "Чисти стилови",
+          "en": "Clean Styles"
+        },
+        {
+          "ro": "Sisteme consacrate",
+          "sr-Latn": "Etablirani sistemi",
+          "sr-Cyrl": "Етаблирани системи",
+          "en": "Established Systems"
+        },
+        {
+          "ro": "Stiluri expresive",
+          "sr-Latn": "Izražajni stilovi",
+          "sr-Cyrl": "Изражајни стилови",
+          "en": "Expressive Styles"
+        },
+        {
+          "ro": "Teme cromatice",
+          "sr-Latn": "Kolorne teme",
+          "sr-Cyrl": "Колорне теме",
+          "en": "Color Themes"
+        }
+      ],
+      "command_count": 9
+    },
+    {
+      "category_id": "07.4",
+      "domain_id": "07",
+      "name": {
+        "ro": "Componente UI",
+        "sr-Latn": "UI komponente",
+        "sr-Cyrl": "UI компоненте",
+        "en": "UI Components"
+      },
+      "subcategories": [
+        {
+          "ro": "Navigare",
+          "sr-Latn": "Navigacija",
+          "sr-Cyrl": "Навигација",
+          "en": "Navigation"
+        },
+        {
+          "ro": "Overlay",
+          "sr-Latn": "Preklopni prozori",
+          "sr-Cyrl": "Преклопни прозори",
+          "en": "Overlays"
+        },
+        {
+          "ro": "Afișare conținut",
+          "sr-Latn": "Prikaz sadržaja",
+          "sr-Cyrl": "Приказ садржаја",
+          "en": "Content Display"
+        },
+        {
+          "ro": "Introducere date",
+          "sr-Latn": "Unos podataka",
+          "sr-Cyrl": "Унос података",
+          "en": "Data Input"
+        },
+        {
+          "ro": "Afișare date",
+          "sr-Latn": "Prikaz podataka",
+          "sr-Cyrl": "Приказ података",
+          "en": "Data Display"
+        },
+        {
+          "ro": "Layout",
+          "sr-Latn": "Raspored",
+          "sr-Cyrl": "Распоред",
+          "en": "Layout"
+        }
+      ],
+      "command_count": 8
+    },
+    {
+      "category_id": "08.1",
+      "domain_id": "08",
+      "name": {
+        "ro": "Modelare 3D",
+        "sr-Latn": "3D modelovanje",
+        "sr-Cyrl": "3D моделовање",
+        "en": "3D Modeling"
+      },
+      "subcategories": [
+        {
+          "ro": "Geometrie 3D",
+          "sr-Latn": "3D geometrija",
+          "sr-Cyrl": "3D геометрија",
+          "en": "3D Geometry"
+        },
+        {
+          "ro": "Obiecte rigide",
+          "sr-Latn": "Tvrde površine",
+          "sr-Cyrl": "Тврде површине",
+          "en": "Mechanical Forms"
+        },
+        {
+          "ro": "Forme organice",
+          "sr-Latn": "Organski oblici",
+          "sr-Cyrl": "Органски облици",
+          "en": "Organic Forms"
+        },
+        {
+          "ro": "Personaje 3D",
+          "sr-Latn": "3D likovi",
+          "sr-Cyrl": "3D ликови",
+          "en": "3D Characters"
+        },
+        {
+          "ro": "Medii 3D",
+          "sr-Latn": "3D okruženja",
+          "sr-Cyrl": "3D окружења",
+          "en": "3D Environments"
+        },
+        {
+          "ro": "Generativ 3D",
+          "sr-Latn": "Generativno 3D",
+          "sr-Cyrl": "Генеративно 3D",
+          "en": "Generative 3D"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "08.2",
+      "domain_id": "08",
+      "name": {
+        "ro": "Randare 3D",
+        "sr-Latn": "3D renderovanje",
+        "sr-Cyrl": "3D рендеровање",
+        "en": "3D Rendering"
+      },
+      "subcategories": [
+        {
+          "ro": "Randare",
+          "sr-Latn": "Renderovanje",
+          "sr-Cyrl": "Рендеровање",
+          "en": "Rendering"
+        },
+        {
+          "ro": "Simulare lumină",
+          "sr-Latn": "Simulacija svetlosti",
+          "sr-Cyrl": "Симулација светлости",
+          "en": "Light Transport"
+        },
+        {
+          "ro": "Evaluare formă",
+          "sr-Latn": "Procena forme",
+          "sr-Cyrl": "Процена форме",
+          "en": "Form Study"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "08.3",
+      "domain_id": "08",
+      "name": {
+        "ro": "Texturare 3D",
+        "sr-Latn": "3D teksturisanje",
+        "sr-Cyrl": "3D текстурисање",
+        "en": "3D Texturing"
+      },
+      "subcategories": [
+        {
+          "ro": "Shading fizic",
+          "sr-Latn": "Fizičko senčenje",
+          "sr-Cyrl": "Физичко сенчење",
+          "en": "Physically Based Shading"
+        },
+        {
+          "ro": "Pregătire textură",
+          "sr-Latn": "Priprema teksture",
+          "sr-Cyrl": "Припрема текстуре",
+          "en": "Texture Prep"
+        },
+        {
+          "ro": "Hărți de detaliu",
+          "sr-Latn": "Mape detalja",
+          "sr-Cyrl": "Мапе детаља",
+          "en": "Detail Maps"
+        },
+        {
+          "ro": "Hărți de suprafață",
+          "sr-Latn": "Mape površine",
+          "sr-Cyrl": "Мапе површине",
+          "en": "Surface Maps"
+        },
+        {
+          "ro": "Hărți de umbrire",
+          "sr-Latn": "Mape senčenja",
+          "sr-Cyrl": "Мапе сенчења",
+          "en": "Shading Maps"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "08.4",
+      "domain_id": "08",
+      "name": {
+        "ro": "Modelare spațială și XR",
+        "sr-Latn": "Prostorno modelovanje i XR",
+        "sr-Cyrl": "Просторно моделовање и XR",
+        "en": "Spatial Design & XR"
+      },
+      "subcategories": [
+        {
+          "ro": "Medii imersive",
+          "sr-Latn": "Imerzivna okruženja",
+          "sr-Cyrl": "Имерзивна окружења",
+          "en": "Immersive Worlds"
+        },
+        {
+          "ro": "Medii hibride",
+          "sr-Latn": "Hibridna okruženja",
+          "sr-Cyrl": "Хибридна окружења",
+          "en": "Augmented Worlds"
+        },
+        {
+          "ro": "Interfețe spațiale",
+          "sr-Latn": "Prostorni interfejsi",
+          "sr-Cyrl": "Просторни интерфејси",
+          "en": "Spatial UI"
+        },
+        {
+          "ro": "Simulare reală",
+          "sr-Latn": "Realna simulacija",
+          "sr-Cyrl": "Реална симулација",
+          "en": "Real-World Simulation"
+        },
+        {
+          "ro": "Scanare 3D",
+          "sr-Latn": "3D skeniranje",
+          "sr-Cyrl": "3D скенирање",
+          "en": "3D Scanning"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "09.1",
+      "domain_id": "09",
+      "name": {
+        "ro": "Arhitectură",
+        "sr-Latn": "Arhitektura",
+        "sr-Cyrl": "Архитектура",
+        "en": "Architecture"
+      },
+      "subcategories": [
+        {
+          "ro": "Proiectare",
+          "sr-Latn": "Projektovanje",
+          "sr-Cyrl": "Пројектовање",
+          "en": "Design"
+        },
+        {
+          "ro": "Stiluri arhitecturale",
+          "sr-Latn": "Arhitektonski stilovi",
+          "sr-Cyrl": "Архитектонски стилови",
+          "en": "Architectural Styles"
+        },
+        {
+          "ro": "Arhitectură avansată",
+          "sr-Latn": "Napredna arhitektura",
+          "sr-Cyrl": "Напредна архитектура",
+          "en": "Advanced Architecture"
+        },
+        {
+          "ro": "Eco-arhitectură",
+          "sr-Latn": "Eko-arhitektura",
+          "sr-Cyrl": "Еко-архитектура",
+          "en": "Eco-Architecture"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "09.2",
+      "domain_id": "09",
+      "name": {
+        "ro": "Design interior",
+        "sr-Latn": "Dizajn enterijera",
+        "sr-Cyrl": "Дизајн ентеријера",
+        "en": "Interior Design"
+      },
+      "subcategories": [
+        {
+          "ro": "Amenajare",
+          "sr-Latn": "Uređenje",
+          "sr-Cyrl": "Уређење",
+          "en": "Spaces"
+        },
+        {
+          "ro": "Stiluri interioare",
+          "sr-Latn": "Stilovi enterijera",
+          "sr-Cyrl": "Стилови ентеријера",
+          "en": "Interior Styles"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "09.3",
+      "domain_id": "09",
+      "name": {
+        "ro": "Planificare arhitecturală",
+        "sr-Latn": "Arhitektonsko planiranje",
+        "sr-Cyrl": "Архитектонско планирање",
+        "en": "Architectural Planning"
+      },
+      "subcategories": [
+        {
+          "ro": "Planuri 2D",
+          "sr-Latn": "2D planovi",
+          "sr-Cyrl": "2D планови",
+          "en": "2D Plans"
+        },
+        {
+          "ro": "Urbanism și sit",
+          "sr-Latn": "Urbanizam i parcela",
+          "sr-Cyrl": "Урбанизам и парцела",
+          "en": "Site & Urban"
+        },
+        {
+          "ro": "Planșe tehnice",
+          "sr-Latn": "Tehnički crteži",
+          "sr-Cyrl": "Технички цртежи",
+          "en": "Technical Plates"
+        },
+        {
+          "ro": "Funcționalitate",
+          "sr-Latn": "Funkcionalnost",
+          "sr-Cyrl": "Функционалност",
+          "en": "Functionality"
+        },
+        {
+          "ro": "Exterior",
+          "sr-Latn": "Eksterijer",
+          "sr-Cyrl": "Екстеријер",
+          "en": "Outdoors"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "09.4",
+      "domain_id": "09",
+      "name": {
+        "ro": "Vizualizare arhitecturală",
+        "sr-Latn": "Arhitektonska vizuelizacija",
+        "sr-Cyrl": "Архитектонска визуелизација",
+        "en": "Architectural Visualization"
+      },
+      "subcategories": [
+        {
+          "ro": "Randări clădiri",
+          "sr-Latn": "Renderi objekata",
+          "sr-Cyrl": "Рендери објеката",
+          "en": "Building Renders"
+        },
+        {
+          "ro": "Randări interior",
+          "sr-Latn": "Renderi enterijera",
+          "sr-Cyrl": "Рендери ентеријера",
+          "en": "Interior Renders"
+        },
+        {
+          "ro": "Imobiliare",
+          "sr-Latn": "Nekretnine",
+          "sr-Cyrl": "Некретнине",
+          "en": "Real Estate"
+        },
+        {
+          "ro": "Prezentare concept",
+          "sr-Latn": "Prezentacija koncepta",
+          "sr-Cyrl": "Презентација концепта",
+          "en": "Concept Presentation"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "10.1",
+      "domain_id": "10",
+      "name": {
+        "ro": "Analiză de date",
+        "sr-Latn": "Analiza podataka",
+        "sr-Cyrl": "Анализа података",
+        "en": "Data Analysis"
+      },
+      "subcategories": [
+        {
+          "ro": "Analiză",
+          "sr-Latn": "Analiza",
+          "sr-Cyrl": "Анализа",
+          "en": "Analysis"
+        },
+        {
+          "ro": "Pregătire date",
+          "sr-Latn": "Priprema podataka",
+          "sr-Cyrl": "Припрема података",
+          "en": "Data Preparation"
+        },
+        {
+          "ro": "Calitate date",
+          "sr-Latn": "Kvalitet podataka",
+          "sr-Cyrl": "Квалитет података",
+          "en": "Data Quality"
+        },
+        {
+          "ro": "Statistică",
+          "sr-Latn": "Statistika",
+          "sr-Cyrl": "Статистика",
+          "en": "Statistics"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "10.2",
+      "domain_id": "10",
+      "name": {
+        "ro": "Vizualizare date",
+        "sr-Latn": "Vizuelizacija podataka",
+        "sr-Cyrl": "Визуелизација података",
+        "en": "Data Visualization"
+      },
+      "subcategories": [
+        {
+          "ro": "General",
+          "sr-Latn": "Opšte",
+          "sr-Cyrl": "Опште",
+          "en": "General"
+        },
+        {
+          "ro": "Comparații",
+          "sr-Latn": "Poređenja",
+          "sr-Cyrl": "Поређења",
+          "en": "Comparisons"
+        },
+        {
+          "ro": "Tendințe",
+          "sr-Latn": "Trendovi",
+          "sr-Cyrl": "Трендови",
+          "en": "Trends"
+        },
+        {
+          "ro": "Proporții",
+          "sr-Latn": "Proporcije",
+          "sr-Cyrl": "Пропорције",
+          "en": "Proportions"
+        },
+        {
+          "ro": "Corelații",
+          "sr-Latn": "Korelacije",
+          "sr-Cyrl": "Корелације",
+          "en": "Correlations"
+        },
+        {
+          "ro": "Matrici și densitate",
+          "sr-Latn": "Matrice i gustina",
+          "sr-Cyrl": "Матрице и густина",
+          "en": "Matrices & Density"
+        },
+        {
+          "ro": "Sinteze interactive",
+          "sr-Latn": "Interaktivni pregledi",
+          "sr-Cyrl": "Интерактивни прегледи",
+          "en": "Interactive Views"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "10.3",
+      "domain_id": "10",
+      "name": {
+        "ro": "Machine Learning",
+        "sr-Latn": "Mašinsko učenje (Machine Learning)",
+        "sr-Cyrl": "Машинско учење (Machine Learning)",
+        "en": "Machine Learning"
+      },
+      "subcategories": [
+        {
+          "ro": "Flux ML",
+          "sr-Latn": "ML tok",
+          "sr-Cyrl": "ML ток",
+          "en": "ML Workflow"
+        },
+        {
+          "ro": "Învățare supervizată",
+          "sr-Latn": "Nadgledano učenje",
+          "sr-Cyrl": "Надгледано учење",
+          "en": "Supervised Learning"
+        },
+        {
+          "ro": "Învățare nesupervizată",
+          "sr-Latn": "Nenadgledano učenje",
+          "sr-Cyrl": "Ненадгледано учење",
+          "en": "Unsupervised Learning"
+        },
+        {
+          "ro": "Pregătire model",
+          "sr-Latn": "Priprema modela",
+          "sr-Cyrl": "Припрема модела",
+          "en": "Model Prep"
+        },
+        {
+          "ro": "Antrenare",
+          "sr-Latn": "Treniranje",
+          "sr-Cyrl": "Тренирање",
+          "en": "Training"
+        },
+        {
+          "ro": "Evaluare",
+          "sr-Latn": "Evaluacija",
+          "sr-Cyrl": "Евалуација",
+          "en": "Evaluation"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "10.4",
+      "domain_id": "10",
+      "name": {
+        "ro": "Deep Learning",
+        "sr-Latn": "Duboko učenje (Deep Learning)",
+        "sr-Cyrl": "Дубоко учење (Deep Learning)",
+        "en": "Deep Learning"
+      },
+      "subcategories": [
+        {
+          "ro": "Rețele neurale",
+          "sr-Latn": "Neuronske mreže",
+          "sr-Cyrl": "Неуронске мреже",
+          "en": "Neural Systems"
+        },
+        {
+          "ro": "Viziune AI",
+          "sr-Latn": "Računarski vid",
+          "sr-Cyrl": "Рачунарски вид",
+          "en": "Computer Vision"
+        },
+        {
+          "ro": "NLP & Secvențe",
+          "sr-Latn": "NLP i sekvence",
+          "sr-Cyrl": "NLP и секвенце",
+          "en": "NLP & Sequences"
+        },
+        {
+          "ro": "Căutare semantică",
+          "sr-Latn": "Semantička pretraga",
+          "sr-Cyrl": "Семантичка претрага",
+          "en": "Semantic Search"
+        },
+        {
+          "ro": "Adaptare model",
+          "sr-Latn": "Prilagođavanje modela",
+          "sr-Cyrl": "Прилагођавање модела",
+          "en": "Model Adaptation"
+        },
+        {
+          "ro": "Producție AI",
+          "sr-Latn": "AI produkcija",
+          "sr-Cyrl": "AI продукција",
+          "en": "Production AI"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "10.5",
+      "domain_id": "10",
+      "name": {
+        "ro": "Predicție și optimizare",
+        "sr-Latn": "Predviđanje i optimizacija",
+        "sr-Cyrl": "Предвиђање и оптимизација",
+        "en": "Prediction & Optimization"
+      },
+      "subcategories": [
+        {
+          "ro": "Predicție",
+          "sr-Latn": "Predviđanje",
+          "sr-Cyrl": "Предвиђање",
+          "en": "Prediction"
+        },
+        {
+          "ro": "Monitorizare date",
+          "sr-Latn": "Praćenje podataka",
+          "sr-Cyrl": "Праћење података",
+          "en": "Data Monitoring"
+        },
+        {
+          "ro": "Optimizare",
+          "sr-Latn": "Optimizacija",
+          "sr-Cyrl": "Оптимизација",
+          "en": "Optimization"
+        },
+        {
+          "ro": "Evaluare risc",
+          "sr-Latn": "Procena rizika",
+          "sr-Cyrl": "Процена ризика",
+          "en": "Risk Assessment"
+        },
+        {
+          "ro": "Modelare dinamică",
+          "sr-Latn": "Dinamičko modelovanje",
+          "sr-Cyrl": "Динамичко моделовање",
+          "en": "Dynamic Modeling"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "11.1",
+      "domain_id": "11",
+      "name": {
+        "ro": "Cercetare",
+        "sr-Latn": "Istraživanje",
+        "sr-Cyrl": "Истраживање",
+        "en": "Research"
+      },
+      "subcategories": [
+        {
+          "ro": "Investigație",
+          "sr-Latn": "Istraživanje",
+          "sr-Cyrl": "Истраживање",
+          "en": "Investigation"
+        },
+        {
+          "ro": "Cercetare academică",
+          "sr-Latn": "Akademsko istraživanje",
+          "sr-Cyrl": "Академско истраживање",
+          "en": "Academic Research"
+        },
+        {
+          "ro": "Analiză comparativă",
+          "sr-Latn": "Uporedna analiza",
+          "sr-Cyrl": "Упоредна анализа",
+          "en": "Comparative Analysis"
+        },
+        {
+          "ro": "Evaluare critică",
+          "sr-Latn": "Kritička procena",
+          "sr-Cyrl": "Критичка процена",
+          "en": "Critical Evaluation"
+        },
+        {
+          "ro": "Verificare",
+          "sr-Latn": "Provera",
+          "sr-Cyrl": "Провера",
+          "en": "Verification"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "11.2",
+      "domain_id": "11",
+      "name": {
+        "ro": "Educație și predare",
+        "sr-Latn": "Edukacija i podučavanje",
+        "sr-Cyrl": "Едукација и подучавање",
+        "en": "Education & Teaching"
+      },
+      "subcategories": [
+        {
+          "ro": "Învățare ghidată",
+          "sr-Latn": "Vođeno učenje",
+          "sr-Cyrl": "Вођено учење",
+          "en": "Guided Learning"
+        },
+        {
+          "ro": "Practică",
+          "sr-Latn": "Praksa",
+          "sr-Cyrl": "Пракса",
+          "en": "Hands-On"
+        },
+        {
+          "ro": "Proiectare didactică",
+          "sr-Latn": "Didaktičko planiranje",
+          "sr-Cyrl": "Дидактичко планирање",
+          "en": "Instructional Design"
+        },
+        {
+          "ro": "Recapitulare",
+          "sr-Latn": "Ponavljanje",
+          "sr-Cyrl": "Понављање",
+          "en": "Review"
+        },
+        {
+          "ro": "Memorare activă",
+          "sr-Latn": "Aktivno pamćenje",
+          "sr-Cyrl": "Активно памћење",
+          "en": "Active Recall"
+        },
+        {
+          "ro": "Evaluare cunoștințe",
+          "sr-Latn": "Provera znanja",
+          "sr-Cyrl": "Провера знања",
+          "en": "Knowledge Testing"
+        }
+      ],
+      "command_count": 8
+    },
+    {
+      "category_id": "11.3",
+      "domain_id": "11",
+      "name": {
+        "ro": "Știință",
+        "sr-Latn": "Nauka",
+        "sr-Cyrl": "Наука",
+        "en": "Science"
+      },
+      "subcategories": [
+        {
+          "ro": "General STEM",
+          "sr-Latn": "Opšti STEM",
+          "sr-Cyrl": "Општи STEM",
+          "en": "General STEM"
+        },
+        {
+          "ro": "Fizică",
+          "sr-Latn": "Fizika",
+          "sr-Cyrl": "Физика",
+          "en": "Physics"
+        },
+        {
+          "ro": "Chimie",
+          "sr-Latn": "Hemija",
+          "sr-Cyrl": "Хемија",
+          "en": "Chemistry"
+        },
+        {
+          "ro": "Biologie",
+          "sr-Latn": "Biologija",
+          "sr-Cyrl": "Биологија",
+          "en": "Biology"
+        },
+        {
+          "ro": "Științe spațiale",
+          "sr-Latn": "Svemirske nauke",
+          "sr-Cyrl": "Свемирске науке",
+          "en": "Space Science"
+        },
+        {
+          "ro": "Matematică",
+          "sr-Latn": "Matematika",
+          "sr-Cyrl": "Математика",
+          "en": "Mathematics"
+        },
+        {
+          "ro": "Modelare",
+          "sr-Latn": "Modelovanje",
+          "sr-Cyrl": "Моделовање",
+          "en": "Modeling"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "11.4",
+      "domain_id": "11",
+      "name": {
+        "ro": "Organizarea cunoașterii",
+        "sr-Latn": "Organizacija znanja",
+        "sr-Cyrl": "Организација знања",
+        "en": "Knowledge Organization"
+      },
+      "subcategories": [
+        {
+          "ro": "Arhitectură cunoaștere",
+          "sr-Latn": "Arhitektura znanja",
+          "sr-Cyrl": "Архитектура знања",
+          "en": "Knowledge Systems"
+        },
+        {
+          "ro": "Relații semantice",
+          "sr-Latn": "Semantičke veze",
+          "sr-Cyrl": "Семантичке везе",
+          "en": "Semantic Relations"
+        },
+        {
+          "ro": "Cartografiere vizuală",
+          "sr-Latn": "Vizuelno mapiranje",
+          "sr-Cyrl": "Визуелно мапирање",
+          "en": "Visual Mapping"
+        },
+        {
+          "ro": "Clasificare",
+          "sr-Latn": "Klasifikacija",
+          "sr-Cyrl": "Класификација",
+          "en": "Classification"
+        },
+        {
+          "ro": "Sinteză personală",
+          "sr-Latn": "Lična sinteza",
+          "sr-Cyrl": "Лична синтеза",
+          "en": "Personal Synthesis"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "12.1",
+      "domain_id": "12",
+      "name": {
+        "ro": "Strategie de afaceri",
+        "sr-Latn": "Poslovna strategija",
+        "sr-Cyrl": "Пословна стратегија",
+        "en": "Business Strategy"
+      },
+      "subcategories": [
+        {
+          "ro": "Planificare strategică",
+          "sr-Latn": "Strateško planiranje",
+          "sr-Cyrl": "Стратешко планирање",
+          "en": "Strategic Planning"
+        },
+        {
+          "ro": "Diagnostic",
+          "sr-Latn": "Dijagnostika",
+          "sr-Cyrl": "Дијагностика",
+          "en": "Diagnostics"
+        },
+        {
+          "ro": "Piață",
+          "sr-Latn": "Tržište",
+          "sr-Cyrl": "Тржиште",
+          "en": "Market"
+        },
+        {
+          "ro": "Dezvoltare",
+          "sr-Latn": "Razvoj",
+          "sr-Cyrl": "Развој",
+          "en": "Growth"
+        },
+        {
+          "ro": "Arhitectură business",
+          "sr-Latn": "Arhitektura biznisa",
+          "sr-Cyrl": "Архитектура бизниса",
+          "en": "Business Design"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "12.2",
+      "domain_id": "12",
+      "name": {
+        "ro": "Management și operațiuni",
+        "sr-Latn": "Menadžment i operacije",
+        "sr-Cyrl": "Менаџмент и операције",
+        "en": "Management & Operations"
+      },
+      "subcategories": [
+        {
+          "ro": "Proiecte",
+          "sr-Latn": "Projekti",
+          "sr-Cyrl": "Пројекти",
+          "en": "Projects"
+        },
+        {
+          "ro": "Execuție",
+          "sr-Latn": "Izvršenje",
+          "sr-Cyrl": "Извршење",
+          "en": "Execution"
+        },
+        {
+          "ro": "Procese",
+          "sr-Latn": "Procesi",
+          "sr-Cyrl": "Процеси",
+          "en": "Processes"
+        },
+        {
+          "ro": "Risc operațional",
+          "sr-Latn": "Operativni rizik",
+          "sr-Cyrl": "Оперативни ризик",
+          "en": "Operational Risk"
+        },
+        {
+          "ro": "Decizie",
+          "sr-Latn": "Odlučivanje",
+          "sr-Cyrl": "Одлучивање",
+          "en": "Decision Making"
+        },
+        {
+          "ro": "Performanță",
+          "sr-Latn": "Performanse",
+          "sr-Cyrl": "Перформансе",
+          "en": "Performance"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "12.3",
+      "domain_id": "12",
+      "name": {
+        "ro": "Finanțe",
+        "sr-Latn": "Finansije",
+        "sr-Cyrl": "Финансије",
+        "en": "Finance"
+      },
+      "subcategories": [
+        {
+          "ro": "Analiză",
+          "sr-Latn": "Analiza",
+          "sr-Cyrl": "Анализа",
+          "en": "Analysis"
+        },
+        {
+          "ro": "Buget",
+          "sr-Latn": "Budžet",
+          "sr-Cyrl": "Буџет",
+          "en": "Budgeting"
+        },
+        {
+          "ro": "Lichiditate",
+          "sr-Latn": "Likvidnost",
+          "sr-Cyrl": "Ликвидност",
+          "en": "Liquidity"
+        },
+        {
+          "ro": "Costuri",
+          "sr-Latn": "Troškovi",
+          "sr-Cyrl": "Трошкови",
+          "en": "Costs"
+        },
+        {
+          "ro": "Prognoză",
+          "sr-Latn": "Prognoza",
+          "sr-Cyrl": "Прогноза",
+          "en": "Forecasting"
+        },
+        {
+          "ro": "Rentabilitate",
+          "sr-Latn": "Profitabilnost",
+          "sr-Cyrl": "Профитабилност",
+          "en": "Profitability"
+        },
+        {
+          "ro": "Investiții",
+          "sr-Latn": "Investicije",
+          "sr-Cyrl": "Инвестиције",
+          "en": "Investments"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "12.4",
+      "domain_id": "12",
+      "name": {
+        "ro": "Resurse umane",
+        "sr-Latn": "Ljudski resursi (HR)",
+        "sr-Cyrl": "Људски ресурси (ХР)",
+        "en": "Human Resources"
+      },
+      "subcategories": [
+        {
+          "ro": "Atragere talente",
+          "sr-Latn": "Privlačenje talenata",
+          "sr-Cyrl": "Привлачење талената",
+          "en": "Talent Acquisition"
+        },
+        {
+          "ro": "Selecție",
+          "sr-Latn": "Selekcija",
+          "sr-Cyrl": "Селекција",
+          "en": "Selection"
+        },
+        {
+          "ro": "Integrare",
+          "sr-Latn": "Integracija",
+          "sr-Cyrl": "Интеграција",
+          "en": "Integration"
+        },
+        {
+          "ro": "Dezvoltare echipă",
+          "sr-Latn": "Razvoj tima",
+          "sr-Cyrl": "Развој тима",
+          "en": "Team Growth"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "12.5",
+      "domain_id": "12",
+      "name": {
+        "ro": "Vânzări",
+        "sr-Latn": "Prodaja",
+        "sr-Cyrl": "Продаја",
+        "en": "Sales"
+      },
+      "subcategories": [
+        {
+          "ro": "Strategie comercială",
+          "sr-Latn": "Prodajna strategija",
+          "sr-Cyrl": "Продајна стратегија",
+          "en": "Commercial Strategy"
+        },
+        {
+          "ro": "Prospectare",
+          "sr-Latn": "Prospektiranje",
+          "sr-Cyrl": "Проспектирање",
+          "en": "Prospecting"
+        },
+        {
+          "ro": "Conversie",
+          "sr-Latn": "Konverzija",
+          "sr-Cyrl": "Конверзија",
+          "en": "Conversion"
+        },
+        {
+          "ro": "Audiență",
+          "sr-Latn": "Publika",
+          "sr-Cyrl": "Публика",
+          "en": "Audience"
+        },
+        {
+          "ro": "Relații clienți",
+          "sr-Latn": "Odnosi sa klijentima",
+          "sr-Cyrl": "Односи са клијентима",
+          "en": "Customer Relations"
+        },
+        {
+          "ro": "Prognoză",
+          "sr-Latn": "Prognoza",
+          "sr-Cyrl": "Прогноза",
+          "en": "Forecasting"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "13.1",
+      "domain_id": "13",
+      "name": {
+        "ro": "Optimizare SEO",
+        "sr-Latn": "SEO optimizacija",
+        "sr-Cyrl": "SEO оптимизација",
+        "en": "SEO"
+      },
+      "subcategories": [
+        {
+          "ro": "Strategie SEO",
+          "sr-Latn": "SEO strategija",
+          "sr-Cyrl": "SEO стратегија",
+          "en": "SEO Strategy"
+        },
+        {
+          "ro": "Cercetare căutări",
+          "sr-Latn": "Istraživanje pretrage",
+          "sr-Cyrl": "Истраживање претраге",
+          "en": "Search Research"
+        },
+        {
+          "ro": "Optimizare conținut",
+          "sr-Latn": "Optimizacija sadržaja",
+          "sr-Cyrl": "Оптимизација садржаја",
+          "en": "Content Optimization"
+        },
+        {
+          "ro": "Infrastructură web",
+          "sr-Latn": "Veb infrastruktura",
+          "sr-Cyrl": "Веб инфраструктура",
+          "en": "Web Infrastructure"
+        },
+        {
+          "ro": "Arhitectură site",
+          "sr-Latn": "Arhitektura sajta",
+          "sr-Cyrl": "Архитектура сајта",
+          "en": "Site Architecture"
+        },
+        {
+          "ro": "SERP",
+          "sr-Latn": "SERP prikaz",
+          "sr-Cyrl": "SERP приказ",
+          "en": "SERP Snippets"
+        },
+        {
+          "ro": "Date structurate",
+          "sr-Latn": "Strukturisani podaci",
+          "sr-Cyrl": "Структурисани подаци",
+          "en": "Structured Data"
+        },
+        {
+          "ro": "Evaluare conținut",
+          "sr-Latn": "Procena sadržaja",
+          "sr-Cyrl": "Процена садржаја",
+          "en": "Content Review"
+        }
+      ],
+      "command_count": 9
+    },
+    {
+      "category_id": "13.2",
+      "domain_id": "13",
+      "name": {
+        "ro": "Marketing digital",
+        "sr-Latn": "Digitalni marketing",
+        "sr-Cyrl": "Дигитални маркетинг",
+        "en": "Digital Marketing"
+      },
+      "subcategories": [
+        {
+          "ro": "Strategie digitală",
+          "sr-Latn": "Digitalna strategija",
+          "sr-Cyrl": "Дигитална стратегија",
+          "en": "Digital Strategy"
+        },
+        {
+          "ro": "Conținut",
+          "sr-Latn": "Sadržaj",
+          "sr-Cyrl": "Садржај",
+          "en": "Content"
+        },
+        {
+          "ro": "Retenție",
+          "sr-Latn": "Zadržavanje",
+          "sr-Cyrl": "Задржавање",
+          "en": "Retention"
+        },
+        {
+          "ro": "Social Media",
+          "sr-Latn": "Društvene mreže",
+          "sr-Cyrl": "Друштвене мреже",
+          "en": "Social Media"
+        },
+        {
+          "ro": "Parteneriate",
+          "sr-Latn": "Partnerstva",
+          "sr-Cyrl": "Партнерства",
+          "en": "Partnerships"
+        },
+        {
+          "ro": "Achiziție plătită",
+          "sr-Latn": "Plaćena akvizicija",
+          "sr-Cyrl": "Плаћена аквизиција",
+          "en": "Paid Acquisition"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "13.3",
+      "domain_id": "13",
+      "name": {
+        "ro": "Social Media",
+        "sr-Latn": "Društvene mreže (Social Media)",
+        "sr-Cyrl": "Друштвене мреже (Социал Медиа)",
+        "en": "Social Media"
+      },
+      "subcategories": [
+        {
+          "ro": "Conținut general",
+          "sr-Latn": "Opšti sadržaj",
+          "sr-Cyrl": "Општи садржај",
+          "en": "General Social"
+        },
+        {
+          "ro": "Platforme",
+          "sr-Latn": "Platforme",
+          "sr-Cyrl": "Платформе",
+          "en": "Platforms"
+        },
+        {
+          "ro": "Video social",
+          "sr-Latn": "Video platforme",
+          "sr-Cyrl": "Видео платформе",
+          "en": "Video Platforms"
+        },
+        {
+          "ro": "Video scurt",
+          "sr-Latn": "Kratki video",
+          "sr-Cyrl": "Кратки видео",
+          "en": "Short-Form Video"
+        },
+        {
+          "ro": "Rețea profesională",
+          "sr-Latn": "Poslovna mreža",
+          "sr-Cyrl": "Пословна мрежа",
+          "en": "Professional Network"
+        },
+        {
+          "ro": "Planificare",
+          "sr-Latn": "Planiranje",
+          "sr-Cyrl": "Планирање",
+          "en": "Planning"
+        },
+        {
+          "ro": "Descoperire",
+          "sr-Latn": "Otkrivanje",
+          "sr-Cyrl": "Откривање",
+          "en": "Discovery"
+        }
+      ],
+      "command_count": 8
+    },
+    {
+      "category_id": "13.4",
+      "domain_id": "13",
+      "name": {
+        "ro": "Analiza audienței",
+        "sr-Latn": "Analiza publike",
+        "sr-Cyrl": "Анализа публике",
+        "en": "Audience Analysis"
+      },
+      "subcategories": [
+        {
+          "ro": "Profilare",
+          "sr-Latn": "Profilisanje",
+          "sr-Cyrl": "Профилисање",
+          "en": "Profiling"
+        },
+        {
+          "ro": "Performanță",
+          "sr-Latn": "Performanse",
+          "sr-Cyrl": "Перформансе",
+          "en": "Performance"
+        },
+        {
+          "ro": "Feedback",
+          "sr-Latn": "Povratne informacije",
+          "sr-Cyrl": "Повратне информације",
+          "en": "Feedback"
+        },
+        {
+          "ro": "Optimizare",
+          "sr-Latn": "Optimizacija",
+          "sr-Cyrl": "Оптимизација",
+          "en": "Optimization"
+        },
+        {
+          "ro": "Experimentare",
+          "sr-Latn": "Eksperimentisanje",
+          "sr-Cyrl": "Експериментисање",
+          "en": "Experimentation"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "14.1",
+      "domain_id": "14",
+      "name": {
+        "ro": "Materiale didactice",
+        "sr-Latn": "Didaktički materijali",
+        "sr-Cyrl": "Дидактички материјали",
+        "en": "Educational Materials"
+      },
+      "subcategories": [
+        {
+          "ro": "Resurse curs",
+          "sr-Latn": "Resursi kursa",
+          "sr-Cyrl": "Ресурси курса",
+          "en": "Course Resources"
+        },
+        {
+          "ro": "Practică",
+          "sr-Latn": "Vežba",
+          "sr-Cyrl": "Вежба",
+          "en": "Practice"
+        },
+        {
+          "ro": "Proiectare",
+          "sr-Latn": "Planiranje",
+          "sr-Cyrl": "Планирање",
+          "en": "Design"
+        },
+        {
+          "ro": "Programă",
+          "sr-Latn": "Program nastave",
+          "sr-Cyrl": "Програм наставе",
+          "en": "Curriculum"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "14.2",
+      "domain_id": "14",
+      "name": {
+        "ro": "Evaluare educațională",
+        "sr-Latn": "Obrazovno ocenjivanje",
+        "sr-Cyrl": "Образовно оцењивање",
+        "en": "Assessment & Evaluation"
+      },
+      "subcategories": [
+        {
+          "ro": "Itemi test",
+          "sr-Latn": "Zadaci testa",
+          "sr-Cyrl": "Задаци теста",
+          "en": "Test Items"
+        },
+        {
+          "ro": "Gândire critică",
+          "sr-Latn": "Kritičko razmišljanje",
+          "sr-Cyrl": "Критичко размишљање",
+          "en": "Critical Thinking"
+        },
+        {
+          "ro": "Testare rapidă",
+          "sr-Latn": "Brza provera",
+          "sr-Cyrl": "Брза провера",
+          "en": "Quick Testing"
+        },
+        {
+          "ro": "Evaluare completă",
+          "sr-Latn": "Kompletno testiranje",
+          "sr-Cyrl": "Комплетно тестирање",
+          "en": "Full Exams"
+        },
+        {
+          "ro": "Corectare",
+          "sr-Latn": "Ocenjivanje",
+          "sr-Cyrl": "Оцењивање",
+          "en": "Grading"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "14.3",
+      "domain_id": "14",
+      "name": {
+        "ro": "Metode de învățare",
+        "sr-Latn": "Metode učenja",
+        "sr-Cyrl": "Методе учења",
+        "en": "Learning Methods"
+      },
+      "subcategories": [
+        {
+          "ro": "Participare",
+          "sr-Latn": "Učešće",
+          "sr-Cyrl": "Учешће",
+          "en": "Engagement"
+        },
+        {
+          "ro": "Retenție",
+          "sr-Latn": "Pamćenje",
+          "sr-Cyrl": "Памћење",
+          "en": "Retention"
+        },
+        {
+          "ro": "Gândire critică",
+          "sr-Latn": "Kritičko razmišljanje",
+          "sr-Cyrl": "Критичко размишљање",
+          "en": "Critical Thinking"
+        },
+        {
+          "ro": "Aplicare practică",
+          "sr-Latn": "Praktična primena",
+          "sr-Cyrl": "Практична примена",
+          "en": "Applied Learning"
+        },
+        {
+          "ro": "Motivație",
+          "sr-Latn": "Motivacija",
+          "sr-Cyrl": "Мотивација",
+          "en": "Motivation"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "14.4",
+      "domain_id": "14",
+      "name": {
+        "ro": "Adaptarea conținutului",
+        "sr-Latn": "Prilagođavanje sadržaja",
+        "sr-Cyrl": "Прилагођавање садржаја",
+        "en": "Content Adaptation"
+      },
+      "subcategories": [
+        {
+          "ro": "Nivel dificultate",
+          "sr-Latn": "Nivo težine",
+          "sr-Cyrl": "Ниво тежине",
+          "en": "Difficulty Tier"
+        },
+        {
+          "ro": "Accesibilitate",
+          "sr-Latn": "Pristupačnost",
+          "sr-Cyrl": "Приступачност",
+          "en": "Accessibility"
+        },
+        {
+          "ro": "Personalizare",
+          "sr-Latn": "Personalizacija",
+          "sr-Cyrl": "Персонализација",
+          "en": "Personalization"
+        },
+        {
+          "ro": "Limbi și suport",
+          "sr-Latn": "Jezici i podrška",
+          "sr-Cyrl": "Језици и подршка",
+          "en": "Multilingual Support"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "15.1",
+      "domain_id": "15",
+      "name": {
+        "ro": "Automatizare",
+        "sr-Latn": "Automatizacija",
+        "sr-Cyrl": "Аутоматизација",
+        "en": "Automation"
+      },
+      "subcategories": [
+        {
+          "ro": "Fluxuri automate",
+          "sr-Latn": "Automatski tokovi",
+          "sr-Cyrl": "Аутоматски токови",
+          "en": "Automated Flows"
+        },
+        {
+          "ro": "Operațiuni",
+          "sr-Latn": "Operacije",
+          "sr-Cyrl": "Операције",
+          "en": "Operations"
+        },
+        {
+          "ro": "Web & UI",
+          "sr-Latn": "Veb i UI",
+          "sr-Cyrl": "Веб и UI",
+          "en": "Web & UI"
+        },
+        {
+          "ro": "Sistem fișiere",
+          "sr-Latn": "Sistem fajlova",
+          "sr-Cyrl": "Систем фајлова",
+          "en": "File System"
+        },
+        {
+          "ro": "Programare temporală",
+          "sr-Latn": "Vremensko zakazivanje",
+          "sr-Cyrl": "Временско заказивање",
+          "en": "Scheduling"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "15.2",
+      "domain_id": "15",
+      "name": {
+        "ro": "Agenți AI",
+        "sr-Latn": "AI agenti",
+        "sr-Cyrl": "AI агенти",
+        "en": "AI Agents"
+      },
+      "subcategories": [
+        {
+          "ro": "Arhitectură agent",
+          "sr-Latn": "Arhitektura agenta",
+          "sr-Cyrl": "Архитектура агента",
+          "en": "Agent Architecture"
+        },
+        {
+          "ro": "Colaborare agenți",
+          "sr-Latn": "Saradnja agenata",
+          "sr-Cyrl": "Сарадња агената",
+          "en": "Agent Collaboration"
+        },
+        {
+          "ro": "Agenți specializați",
+          "sr-Latn": "Specijalizovani agenti",
+          "sr-Cyrl": "Специјализовани агенти",
+          "en": "Specialized Agents"
+        },
+        {
+          "ro": "Planificare",
+          "sr-Latn": "Planiranje",
+          "sr-Cyrl": "Планирање",
+          "en": "Planning"
+        },
+        {
+          "ro": "Coordonare",
+          "sr-Latn": "Koordinacija",
+          "sr-Cyrl": "Координација",
+          "en": "Coordination"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "15.3",
+      "domain_id": "15",
+      "name": {
+        "ro": "Instrumente și integrare",
+        "sr-Latn": "Alati i integracija",
+        "sr-Cyrl": "Алати и интеграција",
+        "en": "Tools & Integration"
+      },
+      "subcategories": [
+        {
+          "ro": "Funcții AI",
+          "sr-Latn": "AI funkcije",
+          "sr-Cyrl": "AI функције",
+          "en": "AI Functions"
+        },
+        {
+          "ro": "Integrări",
+          "sr-Latn": "Integracije",
+          "sr-Cyrl": "Интеграције",
+          "en": "Integrations"
+        },
+        {
+          "ro": "Evenimente",
+          "sr-Latn": "Događaji",
+          "sr-Cyrl": "Догађаји",
+          "en": "Events"
+        },
+        {
+          "ro": "Date",
+          "sr-Latn": "Podaci",
+          "sr-Cyrl": "Подаци",
+          "en": "Data"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "15.4",
+      "domain_id": "15",
+      "name": {
+        "ro": "Control și monitorizare agenți",
+        "sr-Latn": "Kontrola i nadzor agenata",
+        "sr-Cyrl": "Контрола и надзор агената",
+        "en": "Agent Control & Monitoring"
+      },
+      "subcategories": [
+        {
+          "ro": "Observabilitate",
+          "sr-Latn": "Nadzor",
+          "sr-Cyrl": "Надзор",
+          "en": "Observability"
+        },
+        {
+          "ro": "Reziliență",
+          "sr-Latn": "Otpornost",
+          "sr-Cyrl": "Отпорност",
+          "en": "Resilience"
+        },
+        {
+          "ro": "Guvernanță",
+          "sr-Latn": "Upravljanje",
+          "sr-Cyrl": "Управљање",
+          "en": "Governance"
+        },
+        {
+          "ro": "Testare",
+          "sr-Latn": "Testiranje",
+          "sr-Cyrl": "Тестирање",
+          "en": "Testing"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "16.1",
+      "domain_id": "16",
+      "name": {
+        "ro": "Securitate informatică",
+        "sr-Latn": "Informaciona bezbednost",
+        "sr-Cyrl": "Информациона безбедност",
+        "en": "Cybersecurity"
+      },
+      "subcategories": [
+        {
+          "ro": "Evaluare defensivă",
+          "sr-Latn": "Odbrambena procena",
+          "sr-Cyrl": "Одбрамбена процена",
+          "en": "Defensive Review"
+        },
+        {
+          "ro": "Arhitectură sigură",
+          "sr-Latn": "Bezbedna arhitektura",
+          "sr-Cyrl": "Безбедна архитектура",
+          "en": "Secure Architecture"
+        },
+        {
+          "ro": "Dezvoltare sigură",
+          "sr-Latn": "Bezbedan razvoj",
+          "sr-Cyrl": "Безбедан развој",
+          "en": "Secure Development"
+        },
+        {
+          "ro": "Testare defensivă",
+          "sr-Latn": "Odbrambeno testiranje",
+          "sr-Cyrl": "Одбрамбено тестирање",
+          "en": "Defensive Testing"
+        },
+        {
+          "ro": "Operațiuni securitate",
+          "sr-Latn": "Bezbednosne operacije",
+          "sr-Cyrl": "Безбедносне операције",
+          "en": "Security Ops"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "16.2",
+      "domain_id": "16",
+      "name": {
+        "ro": "Protecția datelor",
+        "sr-Latn": "Zaštita podataka i privatnost",
+        "sr-Cyrl": "Заштита података и приватност",
+        "en": "Data Protection & Privacy"
+      },
+      "subcategories": [
+        {
+          "ro": "Evaluare confidențialitate",
+          "sr-Latn": "Procena privatnosti",
+          "sr-Cyrl": "Процена приватности",
+          "en": "Privacy Assessment"
+        },
+        {
+          "ro": "Privacy by Design",
+          "sr-Latn": "Privatnost po dizajnu",
+          "sr-Cyrl": "Приватност по дизајну",
+          "en": "Privacy by Design"
+        },
+        {
+          "ro": "Tehnici protecție",
+          "sr-Latn": "Tehnike zaštite",
+          "sr-Cyrl": "Технике заштите",
+          "en": "Protection Techniques"
+        },
+        {
+          "ro": "Guvernanță date",
+          "sr-Latn": "Upravljanje podacima",
+          "sr-Cyrl": "Управљање подацима",
+          "en": "Data Governance"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "16.3",
+      "domain_id": "16",
+      "name": {
+        "ro": "Securitatea aplicațiilor",
+        "sr-Latn": "Bezbednost aplikacija",
+        "sr-Cyrl": "Безбедност апликација",
+        "en": "Application Security"
+      },
+      "subcategories": [
+        {
+          "ro": "Apărare perimetru",
+          "sr-Latn": "Odbrana ulaza",
+          "sr-Cyrl": "Одбрана улаза",
+          "en": "Input Hygiene"
+        },
+        {
+          "ro": "Identitate",
+          "sr-Latn": "Identitet",
+          "sr-Cyrl": "Идентитет",
+          "en": "Identity"
+        },
+        {
+          "ro": "Criptografie",
+          "sr-Latn": "Kriptografija",
+          "sr-Cyrl": "Криптографија",
+          "en": "Cryptography"
+        },
+        {
+          "ro": "Stocare",
+          "sr-Latn": "Skladištenje",
+          "sr-Cyrl": "Складиштење",
+          "en": "Storage"
+        },
+        {
+          "ro": "Lanț de aprovizionare",
+          "sr-Latn": "Lanac snabdevanja",
+          "sr-Cyrl": "Ланац снабдевања",
+          "en": "Supply Chain"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "16.4",
+      "domain_id": "16",
+      "name": {
+        "ro": "Siguranța AI",
+        "sr-Latn": "Bezbednost AI sistema",
+        "sr-Cyrl": "Безбедност AI система",
+        "en": "AI Safety"
+      },
+      "subcategories": [
+        {
+          "ro": "Guvernanță tehnică",
+          "sr-Latn": "Tehničko upravljanje",
+          "sr-Cyrl": "Техничко управљање",
+          "en": "Safety Engineering"
+        },
+        {
+          "ro": "Echitate",
+          "sr-Latn": "Pravičnost",
+          "sr-Cyrl": "Правичност",
+          "en": "Fairness"
+        },
+        {
+          "ro": "Acuratețe",
+          "sr-Latn": "Tačnost",
+          "sr-Cyrl": "Тачност",
+          "en": "Accuracy"
+        },
+        {
+          "ro": "Calitate",
+          "sr-Latn": "Kvalitet",
+          "sr-Cyrl": "Квалитет",
+          "en": "Quality"
+        },
+        {
+          "ro": "Securitate LLM",
+          "sr-Latn": "LLM bezbednost",
+          "sr-Cyrl": "LLM безбедност",
+          "en": "LLM Security"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "17.1",
+      "domain_id": "17",
+      "name": {
+        "ro": "Organizare personală",
+        "sr-Latn": "Lična organizacija",
+        "sr-Cyrl": "Лична организација",
+        "en": "Personal Organization"
+      },
+      "subcategories": [
+        {
+          "ro": "Planificare timp",
+          "sr-Latn": "Planiranje vremena",
+          "sr-Cyrl": "Планирање времена",
+          "en": "Time Planning"
+        },
+        {
+          "ro": "Obiective",
+          "sr-Latn": "Ciljevi",
+          "sr-Cyrl": "Циљеви",
+          "en": "Goals"
+        },
+        {
+          "ro": "Priorități",
+          "sr-Latn": "Prioriteti",
+          "sr-Cyrl": "Приоритети",
+          "en": "Priorities"
+        },
+        {
+          "ro": "Rutine",
+          "sr-Latn": "Rutine",
+          "sr-Cyrl": "Рутине",
+          "en": "Routines"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "17.2",
+      "domain_id": "17",
+      "name": {
+        "ro": "Documente și productivitate",
+        "sr-Latn": "Dokumenti i produktivnost",
+        "sr-Cyrl": "Документи и продуктивност",
+        "en": "Documents & Files"
+      },
+      "subcategories": [
+        {
+          "ro": "Redactare",
+          "sr-Latn": "Izrada",
+          "sr-Cyrl": "Израда",
+          "en": "Authoring"
+        },
+        {
+          "ro": "Editare",
+          "sr-Latn": "Uređivanje",
+          "sr-Cyrl": "Уређивање",
+          "en": "Formatting"
+        },
+        {
+          "ro": "Verificare",
+          "sr-Latn": "Provera",
+          "sr-Cyrl": "Провера",
+          "en": "Review"
+        },
+        {
+          "ro": "Analiză fișiere",
+          "sr-Latn": "Analiza fajlova",
+          "sr-Cyrl": "Анализа фајлова",
+          "en": "File Analysis"
+        },
+        {
+          "ro": "Prezentări",
+          "sr-Latn": "Prezentacije",
+          "sr-Cyrl": "Презентације",
+          "en": "Presentations"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "17.3",
+      "domain_id": "17",
+      "name": {
+        "ro": "Comunicare zilnică",
+        "sr-Latn": "Svakodnevna komunikacija",
+        "sr-Cyrl": "Свакодневна комуникација",
+        "en": "Communication"
+      },
+      "subcategories": [
+        {
+          "ro": "Mesagerie",
+          "sr-Latn": "Poruke",
+          "sr-Cyrl": "Поруке",
+          "en": "Messaging"
+        },
+        {
+          "ro": "Întâlniri",
+          "sr-Latn": "Sastanci",
+          "sr-Cyrl": "Састанци",
+          "en": "Meetings"
+        },
+        {
+          "ro": "Sinteză",
+          "sr-Latn": "Sinteza",
+          "sr-Cyrl": "Синтеза",
+          "en": "Synthesis"
+        },
+        {
+          "ro": "Strategie dialog",
+          "sr-Latn": "Strategija razgovora",
+          "sr-Cyrl": "Стратегија разговора",
+          "en": "Dialogue Strategy"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "17.4",
+      "domain_id": "17",
+      "name": {
+        "ro": "Asistență și rezolvare probleme",
+        "sr-Latn": "Lična asistencija i rešavanje problema",
+        "sr-Cyrl": "Лична асистенција и решавање проблема",
+        "en": "Personal Assistance"
+      },
+      "subcategories": [
+        {
+          "ro": "Suport zilnic",
+          "sr-Latn": "Svakodnevna podrška",
+          "sr-Cyrl": "Свакодневна подршка",
+          "en": "Daily Support"
+        },
+        {
+          "ro": "Decizie",
+          "sr-Latn": "Odlučivanje",
+          "sr-Cyrl": "Одлучивање",
+          "en": "Decisions"
+        },
+        {
+          "ro": "Creativitate",
+          "sr-Latn": "Kreativnost",
+          "sr-Cyrl": "Креативност",
+          "en": "Creativity"
+        },
+        {
+          "ro": "Analiză",
+          "sr-Latn": "Analiza",
+          "sr-Cyrl": "Анализа",
+          "en": "Analysis"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "18.1",
+      "domain_id": "18",
+      "name": {
+        "ro": "Traducere specializată",
+        "sr-Latn": "Specijalizovano prevođenje",
+        "sr-Cyrl": "Специјализовано превођење",
+        "en": "Specialized Translation"
+      },
+      "subcategories": [
+        {
+          "ro": "General",
+          "sr-Latn": "Opšte",
+          "sr-Cyrl": "Опште",
+          "en": "General"
+        },
+        {
+          "ro": "Artă și cultură",
+          "sr-Latn": "Umetnost i kultura",
+          "sr-Cyrl": "Уметност и култура",
+          "en": "Arts & Culture"
+        },
+        {
+          "ro": "Tehnic",
+          "sr-Latn": "Tehnika",
+          "sr-Cyrl": "Техника",
+          "en": "Technical"
+        },
+        {
+          "ro": "Juridic",
+          "sr-Latn": "Pravo",
+          "sr-Cyrl": "Право",
+          "en": "Legal"
+        },
+        {
+          "ro": "Medical",
+          "sr-Latn": "Medicina",
+          "sr-Cyrl": "Медицина",
+          "en": "Medical"
+        },
+        {
+          "ro": "Audiovizual",
+          "sr-Latn": "Audiovizuelno",
+          "sr-Cyrl": "Аудиовизуелно",
+          "en": "Audiovisual"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "18.2",
+      "domain_id": "18",
+      "name": {
+        "ro": "Corectare lingvistică",
+        "sr-Latn": "Jezička korektura",
+        "sr-Cyrl": "Језичка коректура",
+        "en": "Linguistic Editing"
+      },
+      "subcategories": [
+        {
+          "ro": "Corectitudine",
+          "sr-Latn": "Ispravnost",
+          "sr-Cyrl": "Исправност",
+          "en": "Accuracy"
+        },
+        {
+          "ro": "Stilistică",
+          "sr-Latn": "Stilistika",
+          "sr-Cyrl": "Стилистика",
+          "en": "Stylistics"
+        },
+        {
+          "ro": "Finisare",
+          "sr-Latn": "Završna provera",
+          "sr-Cyrl": "Завршна провера",
+          "en": "Final Polish"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "18.3",
+      "domain_id": "18",
+      "name": {
+        "ro": "Adaptare regională și culturală",
+        "sr-Latn": "Regionalno i kulturološko prilagođavanje",
+        "sr-Cyrl": "Регионално и културолошко прилагођавање",
+        "en": "Regional & Cultural Adaptation"
+      },
+      "subcategories": [
+        {
+          "ro": "Localizare",
+          "sr-Latn": "Lokalizacija",
+          "sr-Cyrl": "Локализација",
+          "en": "Localization"
+        },
+        {
+          "ro": "Variante regionale",
+          "sr-Latn": "Regionalne varijante",
+          "sr-Cyrl": "Регионалне варијанте",
+          "en": "Regional Variants"
+        },
+        {
+          "ro": "Cultură",
+          "sr-Latn": "Kultura",
+          "sr-Cyrl": "Култура",
+          "en": "Culture"
+        },
+        {
+          "ro": "Marketing global",
+          "sr-Latn": "Globalni marketing",
+          "sr-Cyrl": "Глобални маркетинг",
+          "en": "Global Marketing"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "18.4",
+      "domain_id": "18",
+      "name": {
+        "ro": "Învățarea limbilor străine",
+        "sr-Latn": "Učenje stranih jezika",
+        "sr-Cyrl": "Учење страних језика",
+        "en": "Language Learning"
+      },
+      "subcategories": [
+        {
+          "ro": "Studiu structurat",
+          "sr-Latn": "Strukturisano učenje",
+          "sr-Cyrl": "Структурисано учење",
+          "en": "Structured Study"
+        },
+        {
+          "ro": "Vocabular",
+          "sr-Latn": "Rečnik",
+          "sr-Cyrl": "Речник",
+          "en": "Vocabulary"
+        },
+        {
+          "ro": "Fonetică",
+          "sr-Latn": "Fonetika",
+          "sr-Cyrl": "Фонетика",
+          "en": "Phonetics"
+        },
+        {
+          "ro": "Vorbire",
+          "sr-Latn": "Govor",
+          "sr-Cyrl": "Говор",
+          "en": "Speaking"
+        },
+        {
+          "ro": "Gramatică",
+          "sr-Latn": "Gramatika",
+          "sr-Cyrl": "Граматика",
+          "en": "Grammar"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "19.1",
+      "domain_id": "19",
+      "name": {
+        "ro": "Magazine online",
+        "sr-Latn": "Onlajn prodavnice",
+        "sr-Cyrl": "Онлајн продавнице",
+        "en": "Online Stores"
+      },
+      "subcategories": [
+        {
+          "ro": "Magazin",
+          "sr-Latn": "Prodavnica",
+          "sr-Cyrl": "Продавница",
+          "en": "Storefront"
+        },
+        {
+          "ro": "Catalog",
+          "sr-Latn": "Katalog",
+          "sr-Cyrl": "Каталог",
+          "en": "Catalog"
+        },
+        {
+          "ro": "Asistență decizie",
+          "sr-Latn": "Pomoć pri izboru",
+          "sr-Cyrl": "Помоћ при избору",
+          "en": "Decision Aid"
+        },
+        {
+          "ro": "Conversațional",
+          "sr-Latn": "Razgovorni asistent",
+          "sr-Cyrl": "Разговорни асистент",
+          "en": "Conversational"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "19.2",
+      "domain_id": "19",
+      "name": {
+        "ro": "Prețuri și vânzări retail",
+        "sr-Latn": "Cene i prodaja u maloprodaji",
+        "sr-Cyrl": "Цене и продаја у малопродаји",
+        "en": "Pricing & Retail Sales"
+      },
+      "subcategories": [
+        {
+          "ro": "Analiză",
+          "sr-Latn": "Analiza",
+          "sr-Cyrl": "Анализа",
+          "en": "Analysis"
+        },
+        {
+          "ro": "Strategie",
+          "sr-Latn": "Strategija",
+          "sr-Cyrl": "Стратегија",
+          "en": "Strategy"
+        },
+        {
+          "ro": "Piață",
+          "sr-Latn": "Tržište",
+          "sr-Cyrl": "Тржиште",
+          "en": "Market"
+        },
+        {
+          "ro": "Promoții",
+          "sr-Latn": "Promocije",
+          "sr-Cyrl": "Промоције",
+          "en": "Promotions"
+        },
+        {
+          "ro": "Cerere",
+          "sr-Latn": "Potražnja",
+          "sr-Cyrl": "Потражња",
+          "en": "Demand"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "19.3",
+      "domain_id": "19",
+      "name": {
+        "ro": "Experiența cumpărătorului",
+        "sr-Latn": "Iskustvo kupca",
+        "sr-Cyrl": "Искуство купца",
+        "en": "Customer Experience"
+      },
+      "subcategories": [
+        {
+          "ro": "Personalizare",
+          "sr-Latn": "Personalizacija",
+          "sr-Cyrl": "Персонализација",
+          "en": "Personalization"
+        },
+        {
+          "ro": "Suport",
+          "sr-Latn": "Podrška",
+          "sr-Cyrl": "Подршка",
+          "en": "Support"
+        },
+        {
+          "ro": "Educație cumpărător",
+          "sr-Latn": "Edukacija kupca",
+          "sr-Cyrl": "Едукација купца",
+          "en": "Buyer Education"
+        },
+        {
+          "ro": "Feedback",
+          "sr-Latn": "Povratne informacije",
+          "sr-Cyrl": "Повратне информације",
+          "en": "Feedback"
+        },
+        {
+          "ro": "Politici magazin",
+          "sr-Latn": "Politike prodavnice",
+          "sr-Cyrl": "Политике продавнице",
+          "en": "Store Policies"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "19.4",
+      "domain_id": "19",
+      "name": {
+        "ro": "Operațiuni e-commerce",
+        "sr-Latn": "E-commerce operacije",
+        "sr-Cyrl": "E-commerce операције",
+        "en": "E-Commerce Operations"
+      },
+      "subcategories": [
+        {
+          "ro": "Stocuri",
+          "sr-Latn": "Zalihe",
+          "sr-Cyrl": "Залихе",
+          "en": "Inventory"
+        },
+        {
+          "ro": "Fulfillment",
+          "sr-Latn": "Isporuka",
+          "sr-Cyrl": "Испорука",
+          "en": "Fulfillment"
+        },
+        {
+          "ro": "Aprovizionare",
+          "sr-Latn": "Nabavka",
+          "sr-Cyrl": "Набавка",
+          "en": "Procurement"
+        },
+        {
+          "ro": "Transport",
+          "sr-Latn": "Transport",
+          "sr-Cyrl": "Транспорт",
+          "en": "Shipping"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "20.1",
+      "domain_id": "20",
+      "name": {
+        "ro": "Documente juridice",
+        "sr-Latn": "Pravni dokumenti",
+        "sr-Cyrl": "Правни документи",
+        "en": "Legal Documents"
+      },
+      "subcategories": [
+        {
+          "ro": "Documentare juridică",
+          "sr-Latn": "Pravno istraživanje",
+          "sr-Cyrl": "Правно истраживање",
+          "en": "Legal Reference"
+        },
+        {
+          "ro": "Contracte",
+          "sr-Latn": "Ugovori",
+          "sr-Cyrl": "Уговори",
+          "en": "Contracts"
+        },
+        {
+          "ro": "Redactare draft",
+          "sr-Latn": "Izrada nacrta",
+          "sr-Cyrl": "Израда нацрта",
+          "en": "Drafting"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "20.2",
+      "domain_id": "20",
+      "name": {
+        "ro": "Conformitate",
+        "sr-Latn": "Usklađenost (Compliance)",
+        "sr-Cyrl": "Усклађеност (Цомплианце)",
+        "en": "Compliance"
+      },
+      "subcategories": [
+        {
+          "ro": "Audit intern",
+          "sr-Latn": "Interna provera",
+          "sr-Cyrl": "Интерна провера",
+          "en": "Internal Review"
+        },
+        {
+          "ro": "Protecția datelor",
+          "sr-Latn": "Zaštita podataka",
+          "sr-Cyrl": "Заштита података",
+          "en": "Data Privacy"
+        },
+        {
+          "ro": "Politici",
+          "sr-Latn": "Politike",
+          "sr-Cyrl": "Политике",
+          "en": "Policies"
+        },
+        {
+          "ro": "Reglementări",
+          "sr-Latn": "Propisi",
+          "sr-Cyrl": "Прописи",
+          "en": "Regulations"
+        },
+        {
+          "ro": "Audit",
+          "sr-Latn": "Revizija",
+          "sr-Cyrl": "Ревизија",
+          "en": "Auditing"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "20.3",
+      "domain_id": "20",
+      "name": {
+        "ro": "Guvernanță AI",
+        "sr-Latn": "Upravljanje AI sistemima (AI Governance)",
+        "sr-Cyrl": "Управљање AI системима (AI Говернанце)",
+        "en": "AI Governance"
+      },
+      "subcategories": [
+        {
+          "ro": "Guvernanță",
+          "sr-Latn": "Upravljanje",
+          "sr-Cyrl": "Управљање",
+          "en": "Governance"
+        },
+        {
+          "ro": "Transparență",
+          "sr-Latn": "Transparentnost",
+          "sr-Cyrl": "Транспарентност",
+          "en": "Transparency"
+        },
+        {
+          "ro": "Evaluare",
+          "sr-Latn": "Evaluacija",
+          "sr-Cyrl": "Евалуација",
+          "en": "Auditing"
+        },
+        {
+          "ro": "Management risc",
+          "sr-Latn": "Upravljanje rizikom",
+          "sr-Cyrl": "Управљање ризиком",
+          "en": "Risk Management"
+        },
+        {
+          "ro": "Control uman",
+          "sr-Latn": "Ljudska kontrola",
+          "sr-Cyrl": "Људска контрола",
+          "en": "Human Control"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "21.1",
+      "domain_id": "21",
+      "name": {
+        "ro": "Fizică și matematică",
+        "sr-Latn": "Fizika i matematika",
+        "sr-Cyrl": "Физика и математика",
+        "en": "Physics & Mathematics"
+      },
+      "subcategories": [
+        {
+          "ro": "Fizică",
+          "sr-Latn": "Fizika",
+          "sr-Cyrl": "Физика",
+          "en": "Physics"
+        },
+        {
+          "ro": "Fizică modernă",
+          "sr-Latn": "Moderna fizika",
+          "sr-Cyrl": "Модерна физика",
+          "en": "Modern Physics"
+        },
+        {
+          "ro": "Matematică aplicată",
+          "sr-Latn": "Primenjena matematika",
+          "sr-Cyrl": "Примењена математика",
+          "en": "Applied Math"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "21.2",
+      "domain_id": "21",
+      "name": {
+        "ro": "Chimie și biologie",
+        "sr-Latn": "Hemija i biologija",
+        "sr-Cyrl": "Хемија и биологија",
+        "en": "Chemistry & Biology"
+      },
+      "subcategories": [
+        {
+          "ro": "Chimie computațională",
+          "sr-Latn": "Računarska hemija",
+          "sr-Cyrl": "Рачунарска хемија",
+          "en": "Computational Chemistry"
+        },
+        {
+          "ro": "Științele vieții",
+          "sr-Latn": "Biološke nauke",
+          "sr-Cyrl": "Биолошке науке",
+          "en": "Life Sciences"
+        },
+        {
+          "ro": "Genetică",
+          "sr-Latn": "Genetika",
+          "sr-Cyrl": "Генетика",
+          "en": "Genetics"
+        },
+        {
+          "ro": "Biologie computațională",
+          "sr-Latn": "Računarska biologija",
+          "sr-Cyrl": "Рачунарска биологија",
+          "en": "Computational Biology"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "21.3",
+      "domain_id": "21",
+      "name": {
+        "ro": "Inginerie",
+        "sr-Latn": "Inženjerstvo",
+        "sr-Cyrl": "Инжењерство",
+        "en": "Engineering"
+      },
+      "subcategories": [
+        {
+          "ro": "Mecanică",
+          "sr-Latn": "Mašinstvo",
+          "sr-Cyrl": "Машинство",
+          "en": "Mechanical"
+        },
+        {
+          "ro": "Electric",
+          "sr-Latn": "Elektrotehnika",
+          "sr-Cyrl": "Електротехника",
+          "en": "Electrical"
+        },
+        {
+          "ro": "Construcții",
+          "sr-Latn": "Građevinarstvo",
+          "sr-Cyrl": "Грађевинарство",
+          "en": "Civil"
+        },
+        {
+          "ro": "Electronică",
+          "sr-Latn": "Elektronika",
+          "sr-Cyrl": "Електроника",
+          "en": "Electronics"
+        },
+        {
+          "ro": "Proiectare 3D",
+          "sr-Latn": "3D projektovanje",
+          "sr-Cyrl": "3D пројектовање",
+          "en": "3D CAD"
+        },
+        {
+          "ro": "Simulare structurală",
+          "sr-Latn": "Strukturna simulacija",
+          "sr-Cyrl": "Структурна симулација",
+          "en": "Structural Simulation"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "21.4",
+      "domain_id": "21",
+      "name": {
+        "ro": "Industrie și producție",
+        "sr-Latn": "Industrija i proizvodnja",
+        "sr-Cyrl": "Индустрија и производња",
+        "en": "Industry & Manufacturing"
+      },
+      "subcategories": [
+        {
+          "ro": "Industrie 4.0",
+          "sr-Latn": "Industrija 4.0",
+          "sr-Cyrl": "Индустрија 4.0",
+          "en": "Industry 4.0"
+        },
+        {
+          "ro": "Fiabilitate",
+          "sr-Latn": "Pouzdanost",
+          "sr-Cyrl": "Поузданост",
+          "en": "Reliability"
+        },
+        {
+          "ro": "Calitate",
+          "sr-Latn": "Kvalitet",
+          "sr-Cyrl": "Квалитет",
+          "en": "Quality"
+        },
+        {
+          "ro": "Optimizare",
+          "sr-Latn": "Optimizacija",
+          "sr-Cyrl": "Оптимизација",
+          "en": "Optimization"
+        },
+        {
+          "ro": "Sisteme autonome",
+          "sr-Latn": "Autonomni sistemi",
+          "sr-Cyrl": "Аутономни системи",
+          "en": "Autonomous Systems"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "22.1",
+      "domain_id": "22",
+      "name": {
+        "ro": "Fitness și antrenament",
+        "sr-Latn": "Fitnes i trening",
+        "sr-Cyrl": "Фитнес и тренинг",
+        "en": "Fitness"
+      },
+      "subcategories": [
+        {
+          "ro": "Antrenament",
+          "sr-Latn": "Trening",
+          "sr-Cyrl": "Тренинг",
+          "en": "Training"
+        },
+        {
+          "ro": "Tehnică",
+          "sr-Latn": "Tehnika",
+          "sr-Cyrl": "Техника",
+          "en": "Technique"
+        },
+        {
+          "ro": "Monitorizare",
+          "sr-Latn": "Praćenje",
+          "sr-Cyrl": "Праћење",
+          "en": "Tracking"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "22.2",
+      "domain_id": "22",
+      "name": {
+        "ro": "Nutriție și alimentație",
+        "sr-Latn": "Ishrana i nutricionizam",
+        "sr-Cyrl": "Исхрана и нутриционизам",
+        "en": "Nutrition"
+      },
+      "subcategories": [
+        {
+          "ro": "Plan alimentar",
+          "sr-Latn": "Plan ishrane",
+          "sr-Cyrl": "План исхране",
+          "en": "Meal Prep"
+        },
+        {
+          "ro": "Macronutrienți",
+          "sr-Latn": "Makronutrijenti",
+          "sr-Cyrl": "Макронутријенти",
+          "en": "Macronutrients"
+        },
+        {
+          "ro": "Gătit",
+          "sr-Latn": "Kuvanje",
+          "sr-Cyrl": "Кување",
+          "en": "Cooking"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "22.3",
+      "domain_id": "22",
+      "name": {
+        "ro": "Wellness și echilibru",
+        "sr-Latn": "Velnes i ravnoteža",
+        "sr-Cyrl": "Велнес и равнотежа",
+        "en": "Wellness"
+      },
+      "subcategories": [
+        {
+          "ro": "Echilibru",
+          "sr-Latn": "Ravnoteža",
+          "sr-Cyrl": "Равнотежа",
+          "en": "Balance"
+        },
+        {
+          "ro": "Odihnă",
+          "sr-Latn": "Odmor",
+          "sr-Cyrl": "Одмор",
+          "en": "Rest"
+        },
+        {
+          "ro": "Claritate mentală",
+          "sr-Latn": "Mentalna jasnoća",
+          "sr-Cyrl": "Ментална јасноћа",
+          "en": "Mental Clarity"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "22.4",
+      "domain_id": "22",
+      "name": {
+        "ro": "Informații medicale (Educaționale)",
+        "sr-Latn": "Medicinske informacije (Edukativne)",
+        "sr-Cyrl": "Медицинске информације (Едукативне)",
+        "en": "Medical Information (Educational)"
+      },
+      "subcategories": [
+        {
+          "ro": "Informare",
+          "sr-Latn": "Informisanje",
+          "sr-Cyrl": "Информисање",
+          "en": "Education"
+        },
+        {
+          "ro": "Terminologie",
+          "sr-Latn": "Terminologija",
+          "sr-Cyrl": "Терминологија",
+          "en": "Terminology"
+        },
+        {
+          "ro": "Organizare",
+          "sr-Latn": "Organizacija",
+          "sr-Cyrl": "Организација",
+          "en": "Organization"
+        }
+      ],
+      "command_count": 4
+    },
+    {
+      "category_id": "23.1",
+      "domain_id": "23",
+      "name": {
+        "ro": "Dezvoltare jocuri",
+        "sr-Latn": "Razvoj igara",
+        "sr-Cyrl": "Развој игара",
+        "en": "Game Development"
+      },
+      "subcategories": [
+        {
+          "ro": "Design joc",
+          "sr-Latn": "Dizajn igre",
+          "sr-Cyrl": "Дизајн игре",
+          "en": "Game Design"
+        },
+        {
+          "ro": "Pre-producție",
+          "sr-Latn": "Predprodukcija",
+          "sr-Cyrl": "Предпродукција",
+          "en": "Pre-Production"
+        },
+        {
+          "ro": "Niveluri",
+          "sr-Latn": "Nivoi",
+          "sr-Cyrl": "Нивои",
+          "en": "Levels"
+        },
+        {
+          "ro": "Sisteme",
+          "sr-Latn": "Sistemi",
+          "sr-Cyrl": "Системи",
+          "en": "Systems"
+        },
+        {
+          "ro": "Narațiune joc",
+          "sr-Latn": "Naracija igre",
+          "sr-Cyrl": "Нарација игре",
+          "en": "Game Narrative"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "23.2",
+      "domain_id": "23",
+      "name": {
+        "ro": "Personaje și lumi de joc",
+        "sr-Latn": "Likovi i svetovi igara",
+        "sr-Cyrl": "Ликови и светови игара",
+        "en": "Characters & Worlds"
+      },
+      "subcategories": [
+        {
+          "ro": "Personaje",
+          "sr-Latn": "Likovi",
+          "sr-Cyrl": "Ликови",
+          "en": "Characters"
+        },
+        {
+          "ro": "Dialog",
+          "sr-Latn": "Dijalog",
+          "sr-Cyrl": "Дијалог",
+          "en": "Dialogue"
+        },
+        {
+          "ro": "Lumi",
+          "sr-Latn": "Svetovi",
+          "sr-Cyrl": "Светови",
+          "en": "Worlds"
+        },
+        {
+          "ro": "Bestiar",
+          "sr-Latn": "Bestijarijum",
+          "sr-Cyrl": "Бестијаријум",
+          "en": "Bestiary"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "23.3",
+      "domain_id": "23",
+      "name": {
+        "ro": "Elemente grafice jocuri",
+        "sr-Latn": "Grafički resursi za igre",
+        "sr-Cyrl": "Графички ресурси за игре",
+        "en": "Game Graphics & Assets"
+      },
+      "subcategories": [
+        {
+          "ro": "Asset 2D",
+          "sr-Latn": "2D resursi",
+          "sr-Cyrl": "2D ресурси",
+          "en": "2D Assets"
+        },
+        {
+          "ro": "UI Joc",
+          "sr-Latn": "UI igre",
+          "sr-Cyrl": "UI игре",
+          "en": "Game UI"
+        },
+        {
+          "ro": "Recuzită",
+          "sr-Latn": "Rekviziti",
+          "sr-Cyrl": "Реквизити",
+          "en": "Props"
+        },
+        {
+          "ro": "Suprafețe",
+          "sr-Latn": "Površine",
+          "sr-Cyrl": "Површине",
+          "en": "Surfaces"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "23.4",
+      "domain_id": "23",
+      "name": {
+        "ro": "Narațiune interactivă",
+        "sr-Latn": "Interaktivna naracija",
+        "sr-Cyrl": "Интерактивна нарација",
+        "en": "Interactive Narrative"
+      },
+      "subcategories": [
+        {
+          "ro": "Alegere & consecințe",
+          "sr-Latn": "Izbori i posledice",
+          "sr-Cyrl": "Избори и последице",
+          "en": "Choices & Consequences"
+        },
+        {
+          "ro": "Aventură text",
+          "sr-Latn": "Tekstualna avantura",
+          "sr-Cyrl": "Текстуална авантура",
+          "en": "Text Adventure"
+        },
+        {
+          "ro": "Date dialog",
+          "sr-Latn": "Podaci dijaloga",
+          "sr-Cyrl": "Подаци дијалога",
+          "en": "Dialogue Data"
+        },
+        {
+          "ro": "Scenariu",
+          "sr-Latn": "Scenario",
+          "sr-Cyrl": "Сценарио",
+          "en": "Plot"
+        },
+        {
+          "ro": "Generativ",
+          "sr-Latn": "Generativno",
+          "sr-Cyrl": "Генеративно",
+          "en": "Procedural"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "24.1",
+      "domain_id": "24",
+      "name": {
+        "ro": "Modă și vestimentație",
+        "sr-Latn": "Moda i odevanje",
+        "sr-Cyrl": "Мода и одевање",
+        "en": "Fashion"
+      },
+      "subcategories": [
+        {
+          "ro": "Creație vestimentară",
+          "sr-Latn": "Kreiranje odeće",
+          "sr-Cyrl": "Креирање одеће",
+          "en": "Apparel Design"
+        },
+        {
+          "ro": "Styling",
+          "sr-Latn": "Stajling",
+          "sr-Cyrl": "Стајлинг",
+          "en": "Styling"
+        },
+        {
+          "ro": "Fotografie modă",
+          "sr-Latn": "Modna fotografija",
+          "sr-Cyrl": "Модна фотографија",
+          "en": "Fashion Photo"
+        },
+        {
+          "ro": "Schiță modă",
+          "sr-Latn": "Modna skica",
+          "sr-Cyrl": "Модна скица",
+          "en": "Fashion Sketch"
+        },
+        {
+          "ro": "Materiale",
+          "sr-Latn": "Materijali",
+          "sr-Cyrl": "Материјали",
+          "en": "Textiles"
+        },
+        {
+          "ro": "Tendințe",
+          "sr-Latn": "Trendovi",
+          "sr-Cyrl": "Трендови",
+          "en": "Trends"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "24.2",
+      "domain_id": "24",
+      "name": {
+        "ro": "Beauty și îngrijire",
+        "sr-Latn": "Lepota i nega (Beauty)",
+        "sr-Cyrl": "Лепота и нега (Beauty)",
+        "en": "Beauty"
+      },
+      "subcategories": [
+        {
+          "ro": "Estetică beauty",
+          "sr-Latn": "Estetika lepote",
+          "sr-Cyrl": "Естетика лепоте",
+          "en": "Beauty Aesthetics"
+        },
+        {
+          "ro": "Styling",
+          "sr-Latn": "Stajling",
+          "sr-Cyrl": "Стајлинг",
+          "en": "Styling"
+        },
+        {
+          "ro": "Fotografie beauty",
+          "sr-Latn": "Beauty fotografija",
+          "sr-Cyrl": "Beauty фотографија",
+          "en": "Beauty Photo"
+        },
+        {
+          "ro": "Îngrijire informativă",
+          "sr-Latn": "Informativna nega",
+          "sr-Cyrl": "Информативна нега",
+          "en": "Educational Care"
+        }
+      ],
+      "command_count": 4
+    },
+    {
+      "category_id": "24.3",
+      "domain_id": "24",
+      "name": {
+        "ro": "Lifestyle",
+        "sr-Latn": "Stil života (Lifestyle)",
+        "sr-Cyrl": "Стил живота (Lifestyle)",
+        "en": "Lifestyle"
+      },
+      "subcategories": [
+        {
+          "ro": "Fotografie",
+          "sr-Latn": "Fotografija",
+          "sr-Cyrl": "Фотографија",
+          "en": "Photography"
+        },
+        {
+          "ro": "Acasă",
+          "sr-Latn": "Dom",
+          "sr-Cyrl": "Дом",
+          "en": "Home"
+        },
+        {
+          "ro": "Călătorii",
+          "sr-Latn": "Putovanja",
+          "sr-Cyrl": "Путовања",
+          "en": "Travel"
+        },
+        {
+          "ro": "Styling",
+          "sr-Latn": "Stajling",
+          "sr-Cyrl": "Стајлинг",
+          "en": "Styling"
+        }
+      ],
+      "command_count": 4
+    },
+    {
+      "category_id": "25.1",
+      "domain_id": "25",
+      "name": {
+        "ro": "Călătorii și turism",
+        "sr-Latn": "Putovanja i turizam",
+        "sr-Cyrl": "Путовања и туризам",
+        "en": "Travel"
+      },
+      "subcategories": [
+        {
+          "ro": "Organizare",
+          "sr-Latn": "Organizacija",
+          "sr-Cyrl": "Организација",
+          "en": "Trip Planning"
+        },
+        {
+          "ro": "Program zilnic",
+          "sr-Latn": "Dnevni raspored",
+          "sr-Cyrl": "Дневни распоред",
+          "en": "Daily Schedule"
+        },
+        {
+          "ro": "Destinații",
+          "sr-Latn": "Destinacije",
+          "sr-Cyrl": "Дестинације",
+          "en": "Destinations"
+        },
+        {
+          "ro": "Finanțe călătorie",
+          "sr-Latn": "Troškovi putovanja",
+          "sr-Cyrl": "Трошкови путовања",
+          "en": "Trip Budget"
+        },
+        {
+          "ro": "Descoperire",
+          "sr-Latn": "Otkrivanje",
+          "sr-Cyrl": "Откривање",
+          "en": "Discovery"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "25.2",
+      "domain_id": "25",
+      "name": {
+        "ro": "Geografie și cartografie",
+        "sr-Latn": "Geografija i kartografija",
+        "sr-Cyrl": "Географија и картографија",
+        "en": "Geography & Cartography"
+      },
+      "subcategories": [
+        {
+          "ro": "Geografie",
+          "sr-Latn": "Geografija",
+          "sr-Cyrl": "Географија",
+          "en": "Geography"
+        },
+        {
+          "ro": "Hărți",
+          "sr-Latn": "Karte",
+          "sr-Cyrl": "Карте",
+          "en": "Maps"
+        },
+        {
+          "ro": "Relief 3D",
+          "sr-Latn": "3D reljef",
+          "sr-Cyrl": "3D рељеф",
+          "en": "3D Relief"
+        },
+        {
+          "ro": "GIS",
+          "sr-Latn": "GIS",
+          "sr-Cyrl": "GIS",
+          "en": "GIS"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "25.3",
+      "domain_id": "25",
+      "name": {
+        "ro": "Istorie și cultură",
+        "sr-Latn": "Istorija i kultura",
+        "sr-Cyrl": "Историја и култура",
+        "en": "History & Culture"
+      },
+      "subcategories": [
+        {
+          "ro": "Istorie",
+          "sr-Latn": "Istorija",
+          "sr-Cyrl": "Историја",
+          "en": "History"
+        },
+        {
+          "ro": "Cultură",
+          "sr-Latn": "Kultura",
+          "sr-Cyrl": "Култура",
+          "en": "Culture"
+        },
+        {
+          "ro": "Patrimoniu",
+          "sr-Latn": "Nasleđe",
+          "sr-Cyrl": "Наслеђе",
+          "en": "Heritage"
+        },
+        {
+          "ro": "Muzee",
+          "sr-Latn": "Muzeji",
+          "sr-Cyrl": "Музеји",
+          "en": "Museums"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "26.1",
+      "domain_id": "26",
+      "name": {
+        "ro": "Agricultură",
+        "sr-Latn": "Poljoprivreda",
+        "sr-Cyrl": "Пољопривреда",
+        "en": "Agriculture"
+      },
+      "subcategories": [
+        {
+          "ro": "Rotație culturi",
+          "sr-Latn": "Plodored",
+          "sr-Cyrl": "Плодоред",
+          "en": "Crop Planning"
+        },
+        {
+          "ro": "Agricultură de precizie",
+          "sr-Latn": "Precizna poljoprivreda",
+          "sr-Cyrl": "Прецизна пољопривреда",
+          "en": "Precision Ag"
+        },
+        {
+          "ro": "Sol",
+          "sr-Latn": "Zemljište",
+          "sr-Cyrl": "Земљиште",
+          "en": "Soil Health"
+        },
+        {
+          "ro": "Apă",
+          "sr-Latn": "Voda",
+          "sr-Cyrl": "Вода",
+          "en": "Water Management"
+        },
+        {
+          "ro": "Predicție agricolă",
+          "sr-Latn": "Poljoprivredna prognoza",
+          "sr-Cyrl": "Пољопривредна прогноза",
+          "en": "Ag Forecasting"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "26.2",
+      "domain_id": "26",
+      "name": {
+        "ro": "Mediu și sustenabilitate",
+        "sr-Latn": "Životna sredina i održivost",
+        "sr-Cyrl": "Животна средина и одрживост",
+        "en": "Environment & Sustainability"
+      },
+      "subcategories": [
+        {
+          "ro": "Monitorizare",
+          "sr-Latn": "Monitoring",
+          "sr-Cyrl": "Мониторинг",
+          "en": "Monitoring"
+        },
+        {
+          "ro": "Climă",
+          "sr-Latn": "Klima",
+          "sr-Cyrl": "Клима",
+          "en": "Climate"
+        },
+        {
+          "ro": "Ecologie",
+          "sr-Latn": "Ekologija",
+          "sr-Cyrl": "Екологија",
+          "en": "Ecology"
+        },
+        {
+          "ro": "Sustenabilitate",
+          "sr-Latn": "Održivost",
+          "sr-Cyrl": "Одрживост",
+          "en": "Sustainability"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "26.3",
+      "domain_id": "26",
+      "name": {
+        "ro": "Energie și surse regenerabile",
+        "sr-Latn": "Energija i obnovljivi izvori",
+        "sr-Cyrl": "Енергија и обновљиви извори",
+        "en": "Energy & Renewables"
+      },
+      "subcategories": [
+        {
+          "ro": "Eficiență",
+          "sr-Latn": "Efikasnost",
+          "sr-Cyrl": "Ефикасност",
+          "en": "Efficiency"
+        },
+        {
+          "ro": "Regenerabile",
+          "sr-Latn": "Obnovljivi izvori",
+          "sr-Cyrl": "Обновљиви извори",
+          "en": "Renewables"
+        },
+        {
+          "ro": "Predicție",
+          "sr-Latn": "Predviđanje",
+          "sr-Cyrl": "Предвиђање",
+          "en": "Forecasting"
+        },
+        {
+          "ro": "Infrastructură",
+          "sr-Latn": "Infrastruktura",
+          "sr-Cyrl": "Инфраструктура",
+          "en": "Grid Infrastructure"
+        }
+      ],
+      "command_count": 5
+    },
+    {
+      "category_id": "27.1",
+      "domain_id": "27",
+      "name": {
+        "ro": "Prezentări",
+        "sr-Latn": "Prezentacije",
+        "sr-Cyrl": "Презентације",
+        "en": "Presentations"
+      },
+      "subcategories": [
+        {
+          "ro": "Slide deck",
+          "sr-Latn": "Slajdovi",
+          "sr-Cyrl": "Слајдови",
+          "en": "Slide Decks"
+        },
+        {
+          "ro": "Startup & Finanțare",
+          "sr-Latn": "Startap i finansiranje",
+          "sr-Cyrl": "Стартап и финансирање",
+          "en": "Startup & Funding"
+        },
+        {
+          "ro": "Corporate",
+          "sr-Latn": "Korporativno",
+          "sr-Cyrl": "Корпоративно",
+          "en": "Corporate"
+        },
+        {
+          "ro": "Educație",
+          "sr-Latn": "Obrazovanje",
+          "sr-Cyrl": "Образовање",
+          "en": "Education"
+        },
+        {
+          "ro": "Design vizual",
+          "sr-Latn": "Vizuelni dizajn",
+          "sr-Cyrl": "Визуелни дизајн",
+          "en": "Visual Layout"
+        },
+        {
+          "ro": "Livrare prezentare",
+          "sr-Latn": "Izlaganje",
+          "sr-Cyrl": "Излагање",
+          "en": "Delivery"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "27.2",
+      "domain_id": "27",
+      "name": {
+        "ro": "Producție documente",
+        "sr-Latn": "Izrada dokumenata",
+        "sr-Cyrl": "Израда докумената",
+        "en": "Document Production"
+      },
+      "subcategories": [
+        {
+          "ro": "Rapoarte",
+          "sr-Latn": "Izveštaji",
+          "sr-Cyrl": "Извештаји",
+          "en": "Reports"
+        },
+        {
+          "ro": "Publicații tehnice",
+          "sr-Latn": "Stručne publikacije",
+          "sr-Cyrl": "Стручне публикације",
+          "en": "Thought Leadership"
+        },
+        {
+          "ro": "Publicații",
+          "sr-Latn": "Publikacije",
+          "sr-Cyrl": "Публикације",
+          "en": "Publishing"
+        },
+        {
+          "ro": "Documentație",
+          "sr-Latn": "Dokumentacija",
+          "sr-Cyrl": "Документација",
+          "en": "Documentation"
+        },
+        {
+          "ro": "Guvernanță",
+          "sr-Latn": "Upravljanje",
+          "sr-Cyrl": "Управљање",
+          "en": "Governance"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "27.3",
+      "domain_id": "27",
+      "name": {
+        "ro": "Formate și conversii fișiere",
+        "sr-Latn": "Formati i konverzije fajlova",
+        "sr-Cyrl": "Формати и конверзије фајлова",
+        "en": "File Formats & Conversions"
+      },
+      "subcategories": [
+        {
+          "ro": "Text structurat",
+          "sr-Latn": "Strukturisani tekst",
+          "sr-Cyrl": "Структурисани текст",
+          "en": "Structured Text"
+        },
+        {
+          "ro": "Web",
+          "sr-Latn": "Veb",
+          "sr-Cyrl": "Веб",
+          "en": "Web"
+        },
+        {
+          "ro": "Document tipăribil",
+          "sr-Latn": "Dokument za štampu",
+          "sr-Cyrl": "Документ за штампу",
+          "en": "Printable Document"
+        },
+        {
+          "ro": "Office",
+          "sr-Latn": "Kancelarijski formati",
+          "sr-Cyrl": "Канцеларијски формати",
+          "en": "Office Suite"
+        },
+        {
+          "ro": "Date tabulare",
+          "sr-Latn": "Tabelarni podaci",
+          "sr-Cyrl": "Табеларни подаци",
+          "en": "Tabular Data"
+        },
+        {
+          "ro": "Date structurate",
+          "sr-Latn": "Strukturisani podaci",
+          "sr-Cyrl": "Структурисани подаци",
+          "en": "Structured Data"
+        },
+        {
+          "ro": "Configurații",
+          "sr-Latn": "Konfiguracije",
+          "sr-Cyrl": "Конфигурације",
+          "en": "Configuration"
+        }
+      ],
+      "command_count": 9
+    },
+    {
+      "category_id": "28.1",
+      "domain_id": "28",
+      "name": {
+        "ro": "Nivel de detaliu",
+        "sr-Latn": "Nivo detalja",
+        "sr-Cyrl": "Ниво детаља",
+        "en": "Detail Level"
+      },
+      "subcategories": [
+        {
+          "ro": "Concizie",
+          "sr-Latn": "Sažetost",
+          "sr-Cyrl": "Сажетост",
+          "en": "Conciseness"
+        },
+        {
+          "ro": "Profunzime",
+          "sr-Latn": "Dubina",
+          "sr-Cyrl": "Дубина",
+          "en": "Depth"
+        },
+        {
+          "ro": "Structură logică",
+          "sr-Latn": "Logička struktura",
+          "sr-Cyrl": "Логичка структура",
+          "en": "Logical Sequence"
+        },
+        {
+          "ro": "Sinteză decizională",
+          "sr-Latn": "Sažetak za upravu",
+          "sr-Cyrl": "Сажетак за управу",
+          "en": "Decision Synthesis"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "28.2",
+      "domain_id": "28",
+      "name": {
+        "ro": "Ton și stil de comunicare",
+        "sr-Latn": "Ton i stil komunikacije",
+        "sr-Cyrl": "Тон и стил комуникације",
+        "en": "Tone & Style"
+      },
+      "subcategories": [
+        {
+          "ro": "Business",
+          "sr-Latn": "Poslovni",
+          "sr-Cyrl": "Пословни",
+          "en": "Business"
+        },
+        {
+          "ro": "Oficial",
+          "sr-Latn": "Zvanični",
+          "sr-Cyrl": "Званични",
+          "en": "Official"
+        },
+        {
+          "ro": "Conversațional",
+          "sr-Latn": "Razgovorni",
+          "sr-Cyrl": "Разговорни",
+          "en": "Conversational"
+        },
+        {
+          "ro": "Științific",
+          "sr-Latn": "Naučni",
+          "sr-Cyrl": "Научни",
+          "en": "Scholarly"
+        },
+        {
+          "ro": "Inginerie",
+          "sr-Latn": "Inženjerski",
+          "sr-Cyrl": "Инжењерски",
+          "en": "Engineering"
+        },
+        {
+          "ro": "Marketing",
+          "sr-Latn": "Marketing",
+          "sr-Cyrl": "Маркетинг",
+          "en": "Marketing"
+        },
+        {
+          "ro": "Obiectiv",
+          "sr-Latn": "Objektivan",
+          "sr-Cyrl": "Објективан",
+          "en": "Objective"
+        },
+        {
+          "ro": "Expresiv",
+          "sr-Latn": "Izražajan",
+          "sr-Cyrl": "Изражајан",
+          "en": "Expressive"
+        }
+      ],
+      "command_count": 10
+    },
+    {
+      "category_id": "28.3",
+      "domain_id": "28",
+      "name": {
+        "ro": "Formatul rezultatului",
+        "sr-Latn": "Format rezultata",
+        "sr-Cyrl": "Формат резултата",
+        "en": "Output Format"
+      },
+      "subcategories": [
+        {
+          "ro": "Liste",
+          "sr-Latn": "Liste",
+          "sr-Cyrl": "Листе",
+          "en": "Lists"
+        },
+        {
+          "ro": "Tabele",
+          "sr-Latn": "Tabele",
+          "sr-Cyrl": "Табеле",
+          "en": "Tables"
+        },
+        {
+          "ro": "Date structurate",
+          "sr-Latn": "Strukturisani podaci",
+          "sr-Cyrl": "Структурисани подаци",
+          "en": "Structured Data"
+        },
+        {
+          "ro": "Text structurat",
+          "sr-Latn": "Strukturisani tekst",
+          "sr-Cyrl": "Структурисани текст",
+          "en": "Structured Text"
+        },
+        {
+          "ro": "Web",
+          "sr-Latn": "Veb",
+          "sr-Cyrl": "Веб",
+          "en": "Web"
+        },
+        {
+          "ro": "Documente",
+          "sr-Latn": "Dokumenti",
+          "sr-Cyrl": "Документи",
+          "en": "Documents"
+        }
+      ],
+      "command_count": 9
+    },
+    {
+      "category_id": "28.4",
+      "domain_id": "28",
+      "name": {
+        "ro": "Analiză și verificare",
+        "sr-Latn": "Analiza i provera",
+        "sr-Cyrl": "Анализа и провера",
+        "en": "Analysis & Verification"
+      },
+      "subcategories": [
+        {
+          "ro": "Analiză",
+          "sr-Latn": "Analiza",
+          "sr-Cyrl": "Анализа",
+          "en": "Analysis"
+        },
+        {
+          "ro": "Comparație",
+          "sr-Latn": "Poređenje",
+          "sr-Cyrl": "Поређење",
+          "en": "Comparison"
+        },
+        {
+          "ro": "Evaluare",
+          "sr-Latn": "Evaluacija",
+          "sr-Cyrl": "Евалуација",
+          "en": "Evaluation"
+        },
+        {
+          "ro": "Verificare",
+          "sr-Latn": "Provera",
+          "sr-Cyrl": "Провера",
+          "en": "Verification"
+        },
+        {
+          "ro": "Diagnostic",
+          "sr-Latn": "Dijagnostika",
+          "sr-Cyrl": "Дијагностика",
+          "en": "Diagnostics"
+        },
+        {
+          "ro": "Calitate date",
+          "sr-Latn": "Kvalitet podataka",
+          "sr-Cyrl": "Квалитет података",
+          "en": "Data Quality"
+        }
+      ],
+      "command_count": 9
+    },
+    {
+      "category_id": "28.5",
+      "domain_id": "28",
+      "name": {
+        "ro": "Optimizare universală",
+        "sr-Latn": "Univerzalna optimizacija",
+        "sr-Cyrl": "Универзална оптимизација",
+        "en": "Universal Optimization"
+      },
+      "subcategories": [
+        {
+          "ro": "Optimizare",
+          "sr-Latn": "Optimizacija",
+          "sr-Cyrl": "Оптимизација",
+          "en": "Optimization"
+        },
+        {
+          "ro": "Claritate",
+          "sr-Latn": "Jasnoća",
+          "sr-Cyrl": "Јасноћа",
+          "en": "Clarity"
+        },
+        {
+          "ro": "Rafinare",
+          "sr-Latn": "Unapređenje",
+          "sr-Cyrl": "Унапређење",
+          "en": "Refinement"
+        },
+        {
+          "ro": "Organizare",
+          "sr-Latn": "Organizacija",
+          "sr-Cyrl": "Организација",
+          "en": "Reorganization"
+        },
+        {
+          "ro": "Decizie",
+          "sr-Latn": "Odlučivanje",
+          "sr-Cyrl": "Одлучивање",
+          "en": "Prioritization"
+        },
+        {
+          "ro": "Uniformitate",
+          "sr-Latn": "Ujednačavanje",
+          "sr-Cyrl": "Уједначавање",
+          "en": "Standardization"
+        }
+      ],
+      "command_count": 8
+    },
+    {
+      "category_id": "28.6",
+      "domain_id": "28",
+      "name": {
+        "ro": "Restricții și cerințe stricte",
+        "sr-Latn": "Ograničenja i strogi zahtevi",
+        "sr-Cyrl": "Ограничења и строги захтеви",
+        "en": "Constraints & Guardrails"
+      },
+      "subcategories": [
+        {
+          "ro": "Rigoare",
+          "sr-Latn": "Preciznost",
+          "sr-Cyrl": "Прецизност",
+          "en": "Rigor"
+        },
+        {
+          "ro": "Acuratețe",
+          "sr-Latn": "Tačnost",
+          "sr-Cyrl": "Тачност",
+          "en": "Accuracy"
+        },
+        {
+          "ro": "Claritate",
+          "sr-Latn": "Jasnoća",
+          "sr-Cyrl": "Јасноћа",
+          "en": "Clarity"
+        },
+        {
+          "ro": "Structură",
+          "sr-Latn": "Struktura",
+          "sr-Cyrl": "Структура",
+          "en": "Structure"
+        },
+        {
+          "ro": "Calitate date",
+          "sr-Latn": "Kvalitet podataka",
+          "sr-Cyrl": "Квалитет података",
+          "en": "Data Quality"
+        },
+        {
+          "ro": "Interacțiune",
+          "sr-Latn": "Interakcija",
+          "sr-Cyrl": "Интеракција",
+          "en": "Interaction"
+        }
+      ],
+      "command_count": 8
+    },
+    {
+      "category_id": "29.1",
+      "domain_id": "29",
+      "name": {
+        "ro": "Parametri pentru imagini",
+        "sr-Latn": "Parametri za slike",
+        "sr-Cyrl": "Параметри за слике",
+        "en": "Image Parameters"
+      },
+      "subcategories": [
+        {
+          "ro": "Rezoluție",
+          "sr-Latn": "Rezolucija",
+          "sr-Cyrl": "Резолуција",
+          "en": "Resolution"
+        },
+        {
+          "ro": "Raport de aspect",
+          "sr-Latn": "Odnos stranica",
+          "sr-Cyrl": "Однос страница",
+          "en": "Aspect Ratio"
+        },
+        {
+          "ro": "Calitate",
+          "sr-Latn": "Kvalitet",
+          "sr-Cyrl": "Квалитет",
+          "en": "Quality"
+        },
+        {
+          "ro": "Fundal",
+          "sr-Latn": "Pozadina",
+          "sr-Cyrl": "Позадина",
+          "en": "Background"
+        },
+        {
+          "ro": "Focalizare",
+          "sr-Latn": "Fokus",
+          "sr-Cyrl": "Фокус",
+          "en": "Focus"
+        },
+        {
+          "ro": "Coerență",
+          "sr-Latn": "Doslednost",
+          "sr-Cyrl": "Доследност",
+          "en": "Consistency"
+        },
+        {
+          "ro": "Compoziție",
+          "sr-Latn": "Kompozicija",
+          "sr-Cyrl": "Композиција",
+          "en": "Composition"
+        }
+      ],
+      "command_count": 16
+    },
+    {
+      "category_id": "29.2",
+      "domain_id": "29",
+      "name": {
+        "ro": "Parametri pentru video",
+        "sr-Latn": "Parametri za video",
+        "sr-Cyrl": "Параметри за видео",
+        "en": "Video Parameters"
+      },
+      "subcategories": [
+        {
+          "ro": "Durată",
+          "sr-Latn": "Trajanje",
+          "sr-Cyrl": "Трајање",
+          "en": "Duration"
+        },
+        {
+          "ro": "Rată cadre",
+          "sr-Latn": "Brzina kadrova",
+          "sr-Cyrl": "Брзина кадрова",
+          "en": "Frame Rate"
+        },
+        {
+          "ro": "Orientare cadru",
+          "sr-Latn": "Orijentacija kadra",
+          "sr-Cyrl": "Оријентација кадра",
+          "en": "Frame Orientation"
+        },
+        {
+          "ro": "Dinamică",
+          "sr-Latn": "Dinamika",
+          "sr-Cyrl": "Динамика",
+          "en": "Motion Dynamics"
+        },
+        {
+          "ro": "Continuitate",
+          "sr-Latn": "Kontinuitet",
+          "sr-Cyrl": "Континуитет",
+          "en": "Continuity"
+        }
+      ],
+      "command_count": 13
+    },
+    {
+      "category_id": "29.3",
+      "domain_id": "29",
+      "name": {
+        "ro": "Parametri pentru text",
+        "sr-Latn": "Parametri za tekst",
+        "sr-Cyrl": "Параметри за текст",
+        "en": "Text Parameters"
+      },
+      "subcategories": [
+        {
+          "ro": "Lungime",
+          "sr-Latn": "Dužina",
+          "sr-Cyrl": "Дужина",
+          "en": "Length"
+        },
+        {
+          "ro": "Limbă",
+          "sr-Latn": "Jezik",
+          "sr-Cyrl": "Језик",
+          "en": "Language"
+        },
+        {
+          "ro": "Nivel",
+          "sr-Latn": "Nivo",
+          "sr-Cyrl": "Ниво",
+          "en": "Expertise Level"
+        },
+        {
+          "ro": "Audiență",
+          "sr-Latn": "Publika",
+          "sr-Cyrl": "Публика",
+          "en": "Audience"
+        },
+        {
+          "ro": "Structură",
+          "sr-Latn": "Struktura",
+          "sr-Cyrl": "Структура",
+          "en": "Structure"
+        }
+      ],
+      "command_count": 15
+    },
+    {
+      "category_id": "29.4",
+      "domain_id": "29",
+      "name": {
+        "ro": "Parametri pentru programare",
+        "sr-Latn": "Parametri za programiranje",
+        "sr-Cyrl": "Параметри за програмирање",
+        "en": "Programming Parameters"
+      },
+      "subcategories": [
+        {
+          "ro": "Compatibilitate",
+          "sr-Latn": "Kompatibilnost",
+          "sr-Cyrl": "Компатибилност",
+          "en": "Compatibility"
+        },
+        {
+          "ro": "Calitate cod",
+          "sr-Latn": "Kvalitet koda",
+          "sr-Cyrl": "Квалитет кода",
+          "en": "Code Quality"
+        },
+        {
+          "ro": "Performanță",
+          "sr-Latn": "Performanse",
+          "sr-Cyrl": "Перформансе",
+          "en": "Performance"
+        },
+        {
+          "ro": "Securitate",
+          "sr-Latn": "Bezbednost",
+          "sr-Cyrl": "Безбедност",
+          "en": "Security"
+        },
+        {
+          "ro": "Documentare",
+          "sr-Latn": "Dokumentovanje",
+          "sr-Cyrl": "Документовање",
+          "en": "Documentation"
+        },
+        {
+          "ro": "Testare",
+          "sr-Latn": "Testiranje",
+          "sr-Cyrl": "Тестирање",
+          "en": "Testing"
+        }
+      ],
+      "command_count": 11
+    },
+    {
+      "category_id": "30.1",
+      "domain_id": "30",
+      "name": {
+        "ro": "Midjourney (Comenzi și parametri nativi)",
+        "sr-Latn": "Midjourney (Izvorne komande i parametri)",
+        "sr-Cyrl": "Midjourney (Изворне команде и параметри)",
+        "en": "Midjourney (Native Commands & Parameters)"
+      },
+      "subcategories": [
+        {
+          "ro": "Comandă slash nativă",
+          "sr-Latn": "Izvorna slash komanda",
+          "sr-Cyrl": "Изворна сласх команда",
+          "en": "Native Slash Command"
+        },
+        {
+          "ro": "Parametru model",
+          "sr-Latn": "Parametar modela",
+          "sr-Cyrl": "Параметар модела",
+          "en": "Model Parameter"
+        }
+      ],
+      "command_count": 15
+    },
+    {
+      "category_id": "30.2",
+      "domain_id": "30",
+      "name": {
+        "ro": "Stable Diffusion & ComfyUI (Sintaxă nativă)",
+        "sr-Latn": "Stable Diffusion i ComfyUI (Izvorna sintaksa)",
+        "sr-Cyrl": "Stable Diffusion и ComfyUI (Изворна синтакса)",
+        "en": "Stable Diffusion & ComfyUI (Native Syntax)"
+      },
+      "subcategories": [
+        {
+          "ro": "Sintaxă prompt",
+          "sr-Latn": "Sintaksa prompta",
+          "sr-Cyrl": "Синтакса промпта",
+          "en": "Prompt Syntax"
+        },
+        {
+          "ro": "Parametru model",
+          "sr-Latn": "Parametar modela",
+          "sr-Cyrl": "Параметар модела",
+          "en": "Model Parameter"
+        },
+        {
+          "ro": "Extensie model",
+          "sr-Latn": "Ekstenzija modela",
+          "sr-Cyrl": "Екстензија модела",
+          "en": "Model Extension"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "30.3",
+      "domain_id": "30",
+      "name": {
+        "ro": "ChatGPT & OpenAI (Comenzi și parametri API)",
+        "sr-Latn": "ChatGPT i OpenAI (Komande i API parametri)",
+        "sr-Cyrl": "ChatGPT и OpenAI (Команде и API параметри)",
+        "en": "ChatGPT & OpenAI (Native Controls & API)"
+      },
+      "subcategories": [
+        {
+          "ro": "Comandă interfață",
+          "sr-Latn": "Komanda interfejsa",
+          "sr-Cyrl": "Команда интерфејса",
+          "en": "Interface Command"
+        },
+        {
+          "ro": "Parametru API",
+          "sr-Latn": "API parametar",
+          "sr-Cyrl": "API параметар",
+          "en": "API Parameter"
+        }
+      ],
+      "command_count": 7
+    },
+    {
+      "category_id": "30.4",
+      "domain_id": "30",
+      "name": {
+        "ro": "Claude & Claude Code (Anthropic nativ)",
+        "sr-Latn": "Claude i Claude Code (Izvorne Anthropic komande)",
+        "sr-Cyrl": "Claude и Claude Code (Изворне Anthropic команде)",
+        "en": "Claude & Claude Code (Native Anthropic)"
+      },
+      "subcategories": [
+        {
+          "ro": "CLI Slash Command",
+          "sr-Latn": "CLI slash komanda",
+          "sr-Cyrl": "CLI сласх команда",
+          "en": "CLI Slash Command"
+        },
+        {
+          "ro": "Tehnică oficială",
+          "sr-Latn": "Zvanična tehnika",
+          "sr-Cyrl": "Званична техника",
+          "en": "Official Prompting Pattern"
+        },
+        {
+          "ro": "Parametru model",
+          "sr-Latn": "Parametar modela",
+          "sr-Cyrl": "Параметар модела",
+          "en": "Model Parameter"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "30.5",
+      "domain_id": "30",
+      "name": {
+        "ro": "Cursor & GitHub Copilot (Comenzi IDE AI)",
+        "sr-Latn": "Cursor i GitHub Copilot (AI IDE komande)",
+        "sr-Cyrl": "Cursor и GitHub Copilot (AI IDE команде)",
+        "en": "Cursor & GitHub Copilot (AI IDE Commands)"
+      },
+      "subcategories": [
+        {
+          "ro": "Context IDE",
+          "sr-Latn": "IDE kontekst",
+          "sr-Cyrl": "IDE контекст",
+          "en": "IDE Context"
+        },
+        {
+          "ro": "Slash Command IDE",
+          "sr-Latn": "IDE slash komanda",
+          "sr-Cyrl": "IDE сласх команда",
+          "en": "IDE Slash Command"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "30.6",
+      "domain_id": "30",
+      "name": {
+        "ro": "Suno & Udio (Meta-etichete muzicale native)",
+        "sr-Latn": "Suno i Udio (Izvorne muzičke meta-oznake)",
+        "sr-Cyrl": "Suno и Udio (Изворне музичке мета-ознаке)",
+        "en": "Suno & Udio (Native Musical Metatags)"
+      },
+      "subcategories": [
+        {
+          "ro": "Meta-etichetă structură",
+          "sr-Latn": "Strukturna meta-oznaka",
+          "sr-Cyrl": "Структурна мета-ознака",
+          "en": "Structural Metatag"
+        },
+        {
+          "ro": "Meta-etichetă dinamică",
+          "sr-Latn": "Dinamička meta-oznaka",
+          "sr-Cyrl": "Динамичка мета-ознака",
+          "en": "Dynamic Metatag"
+        }
+      ],
+      "command_count": 6
+    },
+    {
+      "category_id": "30.7",
+      "domain_id": "30",
+      "name": {
+        "ro": "Runway, Sora & Kling (Controale video native)",
+        "sr-Latn": "Runway, Sora i Kling (Izvorne video kontrole)",
+        "sr-Cyrl": "Runway, Sora и Kling (Изворне видео контроле)",
+        "en": "Runway, Sora & Kling (Native Video Controls)"
+      },
+      "subcategories": [
+        {
+          "ro": "Control regizoral",
+          "sr-Latn": "Rediteljska kontrola",
+          "sr-Cyrl": "Редитељска контрола",
+          "en": "Directorial Control"
+        },
+        {
+          "ro": "Control regiune",
+          "sr-Latn": "Kontrola regiona",
+          "sr-Cyrl": "Контрола региона",
+          "en": "Regional Control"
+        },
+        {
+          "ro": "Continuitate",
+          "sr-Latn": "Kontinuitet",
+          "sr-Cyrl": "Континуитет",
+          "en": "Continuity"
+        },
+        {
+          "ro": "Temporalitate",
+          "sr-Latn": "Trajanje",
+          "sr-Cyrl": "Трајање",
+          "en": "Temporality"
+        }
+      ],
+      "command_count": 4
+    },
+    {
+      "category_id": "30.8",
+      "domain_id": "30",
+      "name": {
+        "ro": "Perplexity & Operatori Căutare AI",
+        "sr-Latn": "Perplexity i operatori AI pretrage",
+        "sr-Cyrl": "Perplexity и оператори AI претраге",
+        "en": "Perplexity & AI Search Operators"
+      },
+      "subcategories": [
+        {
+          "ro": "Mod căutare",
+          "sr-Latn": "Režim pretrage",
+          "sr-Cyrl": "Режим претраге",
+          "en": "Search Mode"
+        },
+        {
+          "ro": "Operator web",
+          "sr-Latn": "Veb operator",
+          "sr-Cyrl": "Веб оператор",
+          "en": "Search Operator"
+        }
+      ],
+      "command_count": 3
+    }
+  ]
+}

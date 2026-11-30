@@ -1,0 +1,1212 @@
+{
+  "domain": {
+    "num": "26",
+    "code": "AGR",
+    "folder": "26-AGRICULTURE-ENVIRONMENT",
+    "group": "domain",
+    "name": {
+      "ro": "Agricultură, mediu și energie",
+      "sr-Latn": "Poljoprivreda, životna sredina i energija",
+      "sr-Cyrl": "Пољопривреда, животна средина и енергија",
+      "en": "AI Agriculture & Environment"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Perplexity"
+    ]
+  },
+  "count": 15,
+  "commands": [
+    {
+      "id": "AGR-AGR-001",
+      "domain_id": "26",
+      "domain_code": "AGR",
+      "domain": {
+        "ro": "Agricultură, mediu și energie",
+        "sr-Latn": "Poljoprivreda, životna sredina i energija",
+        "sr-Cyrl": "Пољопривреда, животна средина и енергија",
+        "en": "AI Agriculture & Environment"
+      },
+      "domain_group": "domain",
+      "category_id": "26.1",
+      "category": {
+        "ro": "Agricultură",
+        "sr-Latn": "Poljoprivreda",
+        "sr-Cyrl": "Пољопривреда",
+        "en": "Agriculture"
+      },
+      "subcategory": {
+        "ro": "Rotație culturi",
+        "sr-Latn": "Plodored",
+        "sr-Cyrl": "Плодоред",
+        "en": "Crop Planning"
+      },
+      "specialization": {
+        "ro": "Planificare agricolă",
+        "sr-Latn": "Poljoprivredno planiranje",
+        "sr-Cyrl": "Пољопривредно планирање",
+        "en": "Agricultural Planning"
+      },
+      "command": "/agriculturalplanning",
+      "name": {
+        "ro": "Planificare agricolă",
+        "sr-Latn": "Poljoprivredno planiranje",
+        "sr-Cyrl": "Пољопривредно планирање",
+        "en": "Agricultural Planning"
+      },
+      "description": {
+        "ro": "Sprijină planificarea agricolă modernă și sustenabilă prin planificare agricolă, integrând date de sol, climă și rotație.",
+        "sr-Latn": "Podržava savremeno i održivo poljoprivredno planiranje kroz «Poljoprivredno planiranje», spajajući podatke o zemljištu, klimi i plodoredu.",
+        "sr-Cyrl": "Подржава савремено и одрживо пољопривредно планирање кроз «Пољопривредно планирање», спајајући податке о земљишту, клими и плодореду.",
+        "en": "Supports modern precision and sustainable farming through agricultural planning, integrating soil, weather, and crop data."
+      },
+      "purpose": {
+        "ro": "Util pentru fermieri, agronomi și proiecte de agricultură de precizie (rotație culturi).",
+        "sr-Latn": "Korisno za poljoprivrednike, agronome i projekte precizne poljoprivrede («Plodored»).",
+        "sr-Cyrl": "Корисно за пољопривреднике, агрономе и пројекте прецизне пољопривреде («Плодоред»).",
+        "en": "Used by growers, agronomists, and agri-tech analysts (crop planning)."
+      },
+      "example": "/agriculturalplanning design a 4-year regenerative crop rotation plan for fertile chernozem plains",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/irrigationplanning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGR-AGR-002",
+      "domain_id": "26",
+      "domain_code": "AGR",
+      "domain": {
+        "ro": "Agricultură, mediu și energie",
+        "sr-Latn": "Poljoprivreda, životna sredina i energija",
+        "sr-Cyrl": "Пољопривреда, животна средина и енергија",
+        "en": "AI Agriculture & Environment"
+      },
+      "domain_group": "domain",
+      "category_id": "26.1",
+      "category": {
+        "ro": "Agricultură",
+        "sr-Latn": "Poljoprivreda",
+        "sr-Cyrl": "Пољопривреда",
+        "en": "Agriculture"
+      },
+      "subcategory": {
+        "ro": "Agricultură de precizie",
+        "sr-Latn": "Precizna poljoprivreda",
+        "sr-Cyrl": "Прецизна пољопривреда",
+        "en": "Precision Ag"
+      },
+      "specialization": {
+        "ro": "Monitorizare culturi",
+        "sr-Latn": "Praćenje useva",
+        "sr-Cyrl": "Праћење усева",
+        "en": "Crop Monitoring"
+      },
+      "command": "/cropmonitoring",
+      "name": {
+        "ro": "Monitorizare culturi",
+        "sr-Latn": "Praćenje useva",
+        "sr-Cyrl": "Праћење усева",
+        "en": "Crop Monitoring"
+      },
+      "description": {
+        "ro": "Sprijină planificarea agricolă modernă și sustenabilă prin monitorizare culturi, integrând date de sol, climă și rotație.",
+        "sr-Latn": "Podržava savremeno i održivo poljoprivredno planiranje kroz «Praćenje useva», spajajući podatke o zemljištu, klimi i plodoredu.",
+        "sr-Cyrl": "Подржава савремено и одрживо пољопривредно планирање кроз «Праћење усева», спајајући податке о земљишту, клими и плодореду.",
+        "en": "Supports modern precision and sustainable farming through crop monitoring, integrating soil, weather, and crop data."
+      },
+      "purpose": {
+        "ro": "Util pentru fermieri, agronomi și proiecte de agricultură de precizie (agricultură de precizie).",
+        "sr-Latn": "Korisno za poljoprivrednike, agronome i projekte precizne poljoprivrede («Precizna poljoprivreda»).",
+        "sr-Cyrl": "Корисно за пољопривреднике, агрономе и пројекте прецизне пољопривреде («Прецизна пољопривреда»).",
+        "en": "Used by growers, agronomists, and agri-tech analysts (precision ag)."
+      },
+      "example": "/cropmonitoring explain how NDVI satellite indices detect early crop water stress across parcels",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/geospatialanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGR-AGR-003",
+      "domain_id": "26",
+      "domain_code": "AGR",
+      "domain": {
+        "ro": "Agricultură, mediu și energie",
+        "sr-Latn": "Poljoprivreda, životna sredina i energija",
+        "sr-Cyrl": "Пољопривреда, животна средина и енергија",
+        "en": "AI Agriculture & Environment"
+      },
+      "domain_group": "domain",
+      "category_id": "26.1",
+      "category": {
+        "ro": "Agricultură",
+        "sr-Latn": "Poljoprivreda",
+        "sr-Cyrl": "Пољопривреда",
+        "en": "Agriculture"
+      },
+      "subcategory": {
+        "ro": "Sol",
+        "sr-Latn": "Zemljište",
+        "sr-Cyrl": "Земљиште",
+        "en": "Soil Health"
+      },
+      "specialization": {
+        "ro": "Interpretare analiză sol",
+        "sr-Latn": "Tumačenje analize zemljišta",
+        "sr-Cyrl": "Тумачење анализе земљишта",
+        "en": "Soil Analysis"
+      },
+      "command": "/soilanalysis",
+      "name": {
+        "ro": "Interpretare analiză sol",
+        "sr-Latn": "Tumačenje analize zemljišta",
+        "sr-Cyrl": "Тумачење анализе земљишта",
+        "en": "Soil Analysis"
+      },
+      "description": {
+        "ro": "Sprijină planificarea agricolă modernă și sustenabilă prin interpretare analiză sol, integrând date de sol, climă și rotație.",
+        "sr-Latn": "Podržava savremeno i održivo poljoprivredno planiranje kroz «Tumačenje analize zemljišta», spajajući podatke o zemljištu, klimi i plodoredu.",
+        "sr-Cyrl": "Подржава савремено и одрживо пољопривредно планирање кроз «Тумачење анализе земљишта», спајајући податке о земљишту, клими и плодореду.",
+        "en": "Supports modern precision and sustainable farming through soil analysis, integrating soil, weather, and crop data."
+      },
+      "purpose": {
+        "ro": "Util pentru fermieri, agronomi și proiecte de agricultură de precizie (sol).",
+        "sr-Latn": "Korisno za poljoprivrednike, agronome i projekte precizne poljoprivrede («Zemljište»).",
+        "sr-Cyrl": "Корисно за пољопривреднике, агрономе и пројекте прецизне пољопривреде («Земљиште»).",
+        "en": "Used by growers, agronomists, and agri-tech analysts (soil health)."
+      },
+      "example": "/soilanalysis interpret pH, humus percentage, and NPK lab table with sustainable amendment options",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/agriculturalplanning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGR-AGR-004",
+      "domain_id": "26",
+      "domain_code": "AGR",
+      "domain": {
+        "ro": "Agricultură, mediu și energie",
+        "sr-Latn": "Poljoprivreda, životna sredina i energija",
+        "sr-Cyrl": "Пољопривреда, животна средина и енергија",
+        "en": "AI Agriculture & Environment"
+      },
+      "domain_group": "domain",
+      "category_id": "26.1",
+      "category": {
+        "ro": "Agricultură",
+        "sr-Latn": "Poljoprivreda",
+        "sr-Cyrl": "Пољопривреда",
+        "en": "Agriculture"
+      },
+      "subcategory": {
+        "ro": "Apă",
+        "sr-Latn": "Voda",
+        "sr-Cyrl": "Вода",
+        "en": "Water Management"
+      },
+      "specialization": {
+        "ro": "Planificare irigații",
+        "sr-Latn": "Planiranje navodnjavanja",
+        "sr-Cyrl": "Планирање наводњавања",
+        "en": "Irrigation Planning"
+      },
+      "command": "/irrigationplanning",
+      "name": {
+        "ro": "Planificare irigații",
+        "sr-Latn": "Planiranje navodnjavanja",
+        "sr-Cyrl": "Планирање наводњавања",
+        "en": "Irrigation Planning"
+      },
+      "description": {
+        "ro": "Sprijină planificarea agricolă modernă și sustenabilă prin planificare irigații, integrând date de sol, climă și rotație.",
+        "sr-Latn": "Podržava savremeno i održivo poljoprivredno planiranje kroz «Planiranje navodnjavanja», spajajući podatke o zemljištu, klimi i plodoredu.",
+        "sr-Cyrl": "Подржава савремено и одрживо пољопривредно планирање кроз «Планирање наводњавања», спајајући податке о земљишту, клими и плодореду.",
+        "en": "Supports modern precision and sustainable farming through irrigation planning, integrating soil, weather, and crop data."
+      },
+      "purpose": {
+        "ro": "Util pentru fermieri, agronomi și proiecte de agricultură de precizie (apă).",
+        "sr-Latn": "Korisno za poljoprivrednike, agronome i projekte precizne poljoprivrede («Voda»).",
+        "sr-Cyrl": "Корисно за пољопривреднике, агрономе и пројекте прецизне пољопривреде («Вода»).",
+        "en": "Used by growers, agronomists, and agri-tech analysts (water management)."
+      },
+      "example": "/irrigationplanning calculate drip irrigation scheduling based on evapotranspiration and soil moisture",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/agriculturalplanning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGR-AGR-005",
+      "domain_id": "26",
+      "domain_code": "AGR",
+      "domain": {
+        "ro": "Agricultură, mediu și energie",
+        "sr-Latn": "Poljoprivreda, životna sredina i energija",
+        "sr-Cyrl": "Пољопривреда, животна средина и енергија",
+        "en": "AI Agriculture & Environment"
+      },
+      "domain_group": "domain",
+      "category_id": "26.1",
+      "category": {
+        "ro": "Agricultură",
+        "sr-Latn": "Poljoprivreda",
+        "sr-Cyrl": "Пољопривреда",
+        "en": "Agriculture"
+      },
+      "subcategory": {
+        "ro": "Predicție agricolă",
+        "sr-Latn": "Poljoprivredna prognoza",
+        "sr-Cyrl": "Пољопривредна прогноза",
+        "en": "Ag Forecasting"
+      },
+      "specialization": {
+        "ro": "Prognoză recoltă",
+        "sr-Latn": "Prognoza prinosa",
+        "sr-Cyrl": "Прогноза приноса",
+        "en": "Yield Forecast"
+      },
+      "command": "/yieldforecast",
+      "name": {
+        "ro": "Prognoză recoltă",
+        "sr-Latn": "Prognoza prinosa",
+        "sr-Cyrl": "Прогноза приноса",
+        "en": "Yield Forecast"
+      },
+      "description": {
+        "ro": "Sprijină planificarea agricolă modernă și sustenabilă prin prognoză recoltă, integrând date de sol, climă și rotație.",
+        "sr-Latn": "Podržava savremeno i održivo poljoprivredno planiranje kroz «Prognoza prinosa», spajajući podatke o zemljištu, klimi i plodoredu.",
+        "sr-Cyrl": "Подржава савремено и одрживо пољопривредно планирање кроз «Прогноза приноса», спајајући податке о земљишту, клими и плодореду.",
+        "en": "Supports modern precision and sustainable farming through yield forecast, integrating soil, weather, and crop data."
+      },
+      "purpose": {
+        "ro": "Util pentru fermieri, agronomi și proiecte de agricultură de precizie (predicție agricolă).",
+        "sr-Latn": "Korisno za poljoprivrednike, agronome i projekte precizne poljoprivrede («Poljoprivredna prognoza»).",
+        "sr-Cyrl": "Корисно за пољопривреднике, агрономе и пројекте прецизне пољопривреде («Пољопривредна прогноза»).",
+        "en": "Used by growers, agronomists, and agri-tech analysts (ag forecasting)."
+      },
+      "example": "/yieldforecast structure key weather, growing-degree-day, and soil features for regional yield modeling",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/forecasting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGR-ENV-001",
+      "domain_id": "26",
+      "domain_code": "AGR",
+      "domain": {
+        "ro": "Agricultură, mediu și energie",
+        "sr-Latn": "Poljoprivreda, životna sredina i energija",
+        "sr-Cyrl": "Пољопривреда, животна средина и енергија",
+        "en": "AI Agriculture & Environment"
+      },
+      "domain_group": "domain",
+      "category_id": "26.2",
+      "category": {
+        "ro": "Mediu și sustenabilitate",
+        "sr-Latn": "Životna sredina i održivost",
+        "sr-Cyrl": "Животна средина и одрживост",
+        "en": "Environment & Sustainability"
+      },
+      "subcategory": {
+        "ro": "Monitorizare",
+        "sr-Latn": "Monitoring",
+        "sr-Cyrl": "Мониторинг",
+        "en": "Monitoring"
+      },
+      "specialization": {
+        "ro": "Monitorizare de mediu",
+        "sr-Latn": "Praćenje životne sredine",
+        "sr-Cyrl": "Праћење животне средине",
+        "en": "Environmental Monitoring"
+      },
+      "command": "/environmentalmonitoring",
+      "name": {
+        "ro": "Monitorizare de mediu",
+        "sr-Latn": "Praćenje životne sredine",
+        "sr-Cyrl": "Праћење животне средине",
+        "en": "Environmental Monitoring"
+      },
+      "description": {
+        "ro": "Evaluează impactul ecologic, biodiversitatea și tendințele climatice prin monitorizare de mediu.",
+        "sr-Latn": "Procenjuje ekološki uticaj, biodiverzitet i klimatske trendove pomoću «Praćenje životne sredine».",
+        "sr-Cyrl": "Процењује еколошки утицај, биодиверзитет и климатске трендове помоћу «Праћење животне средине».",
+        "en": "Evaluates ecological impact, biodiversity, and climate trends through environmental monitoring."
+      },
+      "purpose": {
+        "ro": "Sprijină proiectele de conservare, raportarea ESG și tranziția verde (monitorizare).",
+        "sr-Latn": "Podržava projekte očuvanja prirode, ESG izveštavanje i zelenu tranziciju («Monitoring»).",
+        "sr-Cyrl": "Подржава пројекте очувања природе, ESG извештавање и зелену транзицију («Мониторинг»).",
+        "en": "Supports conservation initiatives, sustainability reporting, and ecological planning (monitoring)."
+      },
+      "example": "/environmentalmonitoring design air-quality PM2.5 and water-turbidity community sensor reporting dashboard",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/anomalydetection"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGR-ENV-002",
+      "domain_id": "26",
+      "domain_code": "AGR",
+      "domain": {
+        "ro": "Agricultură, mediu și energie",
+        "sr-Latn": "Poljoprivreda, životna sredina i energija",
+        "sr-Cyrl": "Пољопривреда, животна средина и енергија",
+        "en": "AI Agriculture & Environment"
+      },
+      "domain_group": "domain",
+      "category_id": "26.2",
+      "category": {
+        "ro": "Mediu și sustenabilitate",
+        "sr-Latn": "Životna sredina i održivost",
+        "sr-Cyrl": "Животна средина и одрживост",
+        "en": "Environment & Sustainability"
+      },
+      "subcategory": {
+        "ro": "Climă",
+        "sr-Latn": "Klima",
+        "sr-Cyrl": "Клима",
+        "en": "Climate"
+      },
+      "specialization": {
+        "ro": "Analiză climatică",
+        "sr-Latn": "Klimatska analiza",
+        "sr-Cyrl": "Климатска анализа",
+        "en": "Climate Analysis"
+      },
+      "command": "/climateanalysis",
+      "name": {
+        "ro": "Analiză climatică",
+        "sr-Latn": "Klimatska analiza",
+        "sr-Cyrl": "Климатска анализа",
+        "en": "Climate Analysis"
+      },
+      "description": {
+        "ro": "Evaluează impactul ecologic, biodiversitatea și tendințele climatice prin analiză climatică.",
+        "sr-Latn": "Procenjuje ekološki uticaj, biodiverzitet i klimatske trendove pomoću «Klimatska analiza».",
+        "sr-Cyrl": "Процењује еколошки утицај, биодиверзитет и климатске трендове помоћу «Климатска анализа».",
+        "en": "Evaluates ecological impact, biodiversity, and climate trends through climate analysis."
+      },
+      "purpose": {
+        "ro": "Sprijină proiectele de conservare, raportarea ESG și tranziția verde (climă).",
+        "sr-Latn": "Podržava projekte očuvanja prirode, ESG izveštavanje i zelenu tranziciju («Klima»).",
+        "sr-Cyrl": "Подржава пројекте очувања природе, ESG извештавање и зелену транзицију («Клима»).",
+        "en": "Supports conservation initiatives, sustainability reporting, and ecological planning (climate)."
+      },
+      "example": "/climateanalysis analyze 30-year summer heatwave frequency trends and urban heat-island mitigation",
+      "parameters": [
+        "/structuredreport",
+        "/citesources"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/timeseries"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGR-ENV-003",
+      "domain_id": "26",
+      "domain_code": "AGR",
+      "domain": {
+        "ro": "Agricultură, mediu și energie",
+        "sr-Latn": "Poljoprivreda, životna sredina i energija",
+        "sr-Cyrl": "Пољопривреда, животна средина и енергија",
+        "en": "AI Agriculture & Environment"
+      },
+      "domain_group": "domain",
+      "category_id": "26.2",
+      "category": {
+        "ro": "Mediu și sustenabilitate",
+        "sr-Latn": "Životna sredina i održivost",
+        "sr-Cyrl": "Животна средина и одрживост",
+        "en": "Environment & Sustainability"
+      },
+      "subcategory": {
+        "ro": "Ecologie",
+        "sr-Latn": "Ekologija",
+        "sr-Cyrl": "Екологија",
+        "en": "Ecology"
+      },
+      "specialization": {
+        "ro": "Evaluare biodiversitate",
+        "sr-Latn": "Procena biodiverziteta",
+        "sr-Cyrl": "Процена биодиверзитета",
+        "en": "Biodiversity Assessment"
+      },
+      "command": "/biodiversity",
+      "name": {
+        "ro": "Evaluare biodiversitate",
+        "sr-Latn": "Procena biodiverziteta",
+        "sr-Cyrl": "Процена биодиверзитета",
+        "en": "Biodiversity Assessment"
+      },
+      "description": {
+        "ro": "Evaluează impactul ecologic, biodiversitatea și tendințele climatice prin evaluare biodiversitate.",
+        "sr-Latn": "Procenjuje ekološki uticaj, biodiverzitet i klimatske trendove pomoću «Procena biodiverziteta».",
+        "sr-Cyrl": "Процењује еколошки утицај, биодиверзитет и климатске трендове помоћу «Процена биодиверзитета».",
+        "en": "Evaluates ecological impact, biodiversity, and climate trends through biodiversity assessment."
+      },
+      "purpose": {
+        "ro": "Sprijină proiectele de conservare, raportarea ESG și tranziția verde (ecologie).",
+        "sr-Latn": "Podržava projekte očuvanja prirode, ESG izveštavanje i zelenu tranziciju («Ekologija»).",
+        "sr-Cyrl": "Подржава пројекте очувања природе, ESG извештавање и зелену транзицију («Екологија»).",
+        "en": "Supports conservation initiatives, sustainability reporting, and ecological planning (ecology)."
+      },
+      "example": "/biodiversity recommend native pollinator-friendly meadow species for regional wetland restoration",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/ecosystemmodeling"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGR-ENV-004",
+      "domain_id": "26",
+      "domain_code": "AGR",
+      "domain": {
+        "ro": "Agricultură, mediu și energie",
+        "sr-Latn": "Poljoprivreda, životna sredina i energija",
+        "sr-Cyrl": "Пољопривреда, животна средина и енергија",
+        "en": "AI Agriculture & Environment"
+      },
+      "domain_group": "domain",
+      "category_id": "26.2",
+      "category": {
+        "ro": "Mediu și sustenabilitate",
+        "sr-Latn": "Životna sredina i održivost",
+        "sr-Cyrl": "Животна средина и одрживост",
+        "en": "Environment & Sustainability"
+      },
+      "subcategory": {
+        "ro": "Ecologie",
+        "sr-Latn": "Ekologija",
+        "sr-Cyrl": "Екологија",
+        "en": "Ecology"
+      },
+      "specialization": {
+        "ro": "Modelare ecosisteme",
+        "sr-Latn": "Modelovanje ekosistema",
+        "sr-Cyrl": "Моделовање екосистема",
+        "en": "Ecosystem Modeling"
+      },
+      "command": "/ecosystemmodeling",
+      "name": {
+        "ro": "Modelare ecosisteme",
+        "sr-Latn": "Modelovanje ekosistema",
+        "sr-Cyrl": "Моделовање екосистема",
+        "en": "Ecosystem Modeling"
+      },
+      "description": {
+        "ro": "Evaluează impactul ecologic, biodiversitatea și tendințele climatice prin modelare ecosisteme.",
+        "sr-Latn": "Procenjuje ekološki uticaj, biodiverzitet i klimatske trendove pomoću «Modelovanje ekosistema».",
+        "sr-Cyrl": "Процењује еколошки утицај, биодиверзитет и климатске трендове помоћу «Моделовање екосистема».",
+        "en": "Evaluates ecological impact, biodiversity, and climate trends through ecosystem modeling."
+      },
+      "purpose": {
+        "ro": "Sprijină proiectele de conservare, raportarea ESG și tranziția verde (ecologie).",
+        "sr-Latn": "Podržava projekte očuvanja prirode, ESG izveštavanje i zelenu tranziciju («Ekologija»).",
+        "sr-Cyrl": "Подржава пројекте очувања природе, ESG извештавање и зелену транзицију («Екологија»).",
+        "en": "Supports conservation initiatives, sustainability reporting, and ecological planning (ecology)."
+      },
+      "example": "/ecosystemmodeling map trophic interactions and watershed resilience factors in a river delta",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/biodiversity"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGR-ENV-005",
+      "domain_id": "26",
+      "domain_code": "AGR",
+      "domain": {
+        "ro": "Agricultură, mediu și energie",
+        "sr-Latn": "Poljoprivreda, životna sredina i energija",
+        "sr-Cyrl": "Пољопривреда, животна средина и енергија",
+        "en": "AI Agriculture & Environment"
+      },
+      "domain_group": "domain",
+      "category_id": "26.2",
+      "category": {
+        "ro": "Mediu și sustenabilitate",
+        "sr-Latn": "Životna sredina i održivost",
+        "sr-Cyrl": "Животна средина и одрживост",
+        "en": "Environment & Sustainability"
+      },
+      "subcategory": {
+        "ro": "Sustenabilitate",
+        "sr-Latn": "Održivost",
+        "sr-Cyrl": "Одрживост",
+        "en": "Sustainability"
+      },
+      "specialization": {
+        "ro": "Evaluare sustenabilitate (LCA/ESG)",
+        "sr-Latn": "Procena održivosti (LCA/ESG)",
+        "sr-Cyrl": "Процена одрживости (LCA/ESG)",
+        "en": "Sustainability Assessment"
+      },
+      "command": "/sustainabilityassessment",
+      "name": {
+        "ro": "Evaluare sustenabilitate (LCA/ESG)",
+        "sr-Latn": "Procena održivosti (LCA/ESG)",
+        "sr-Cyrl": "Процена одрживости (LCA/ESG)",
+        "en": "Sustainability Assessment"
+      },
+      "description": {
+        "ro": "Evaluează impactul ecologic, biodiversitatea și tendințele climatice prin evaluare sustenabilitate (LCA/ESG).",
+        "sr-Latn": "Procenjuje ekološki uticaj, biodiverzitet i klimatske trendove pomoću «Procena održivosti (LCA/ESG)».",
+        "sr-Cyrl": "Процењује еколошки утицај, биодиверзитет и климатске трендове помоћу «Процена одрживости (LCA/ESG)».",
+        "en": "Evaluates ecological impact, biodiversity, and climate trends through sustainability assessment."
+      },
+      "purpose": {
+        "ro": "Sprijină proiectele de conservare, raportarea ESG și tranziția verde (sustenabilitate).",
+        "sr-Latn": "Podržava projekte očuvanja prirode, ESG izveštavanje i zelenu tranziciju («Održivost»).",
+        "sr-Cyrl": "Подржава пројекте очувања природе, ESG извештавање и зелену транзицију («Одрживост»).",
+        "en": "Supports conservation initiatives, sustainability reporting, and ecological planning (sustainability)."
+      },
+      "example": "/sustainabilityassessment outline Scope 1, 2, and 3 emissions inventory checklist for a mid-size company",
+      "parameters": [
+        "/checklist",
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/energyoptimization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGR-ENR-001",
+      "domain_id": "26",
+      "domain_code": "AGR",
+      "domain": {
+        "ro": "Agricultură, mediu și energie",
+        "sr-Latn": "Poljoprivreda, životna sredina i energija",
+        "sr-Cyrl": "Пољопривреда, животна средина и енергија",
+        "en": "AI Agriculture & Environment"
+      },
+      "domain_group": "domain",
+      "category_id": "26.3",
+      "category": {
+        "ro": "Energie și surse regenerabile",
+        "sr-Latn": "Energija i obnovljivi izvori",
+        "sr-Cyrl": "Енергија и обновљиви извори",
+        "en": "Energy & Renewables"
+      },
+      "subcategory": {
+        "ro": "Eficiență",
+        "sr-Latn": "Efikasnost",
+        "sr-Cyrl": "Ефикасност",
+        "en": "Efficiency"
+      },
+      "specialization": {
+        "ro": "Optimizare consum energetic",
+        "sr-Latn": "Optimizacija potrošnje energije",
+        "sr-Cyrl": "Оптимизација потрошње енергије",
+        "en": "Energy Optimization"
+      },
+      "command": "/energyoptimization",
+      "name": {
+        "ro": "Optimizare consum energetic",
+        "sr-Latn": "Optimizacija potrošnje energije",
+        "sr-Cyrl": "Оптимизација потрошње енергије",
+        "en": "Energy Optimization"
+      },
+      "description": {
+        "ro": "Analizează și optimizează producția, stocarea și consumul energetic prin optimizare consum energetic.",
+        "sr-Latn": "Analizira i optimizuje proizvodnju, skladištenje i potrošnju energije pomoću «Optimizacija potrošnje energije».",
+        "sr-Cyrl": "Анализира и оптимизује производњу, складиштење и потрошњу енергије помоћу «Оптимизација потрошње енергије».",
+        "en": "Analyzes and optimizes energy generation, storage, and grid efficiency via energy optimization."
+      },
+      "purpose": {
+        "ro": "Sprijină proiectele solare, eoliene, eficiența clădirilor și rețelele inteligente (eficiență).",
+        "sr-Latn": "Podržava solarne i vetro projekte, energetsku efikasnost i pametne mreže («Efikasnost»).",
+        "sr-Cyrl": "Подржава соларне и ветро пројекте, енергетску ефикасност и паметне мреже («Ефикасност»).",
+        "en": "Supports solar/wind sizing, building efficiency, and smart-grid engineering (efficiency)."
+      },
+      "example": "/energyoptimization identify highest-ROI insulation, heat-pump, and tariff-shifting measures for a home",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/sustainabilityassessment"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGR-ENR-002",
+      "domain_id": "26",
+      "domain_code": "AGR",
+      "domain": {
+        "ro": "Agricultură, mediu și energie",
+        "sr-Latn": "Poljoprivreda, životna sredina i energija",
+        "sr-Cyrl": "Пољопривреда, животна средина и енергија",
+        "en": "AI Agriculture & Environment"
+      },
+      "domain_group": "domain",
+      "category_id": "26.3",
+      "category": {
+        "ro": "Energie și surse regenerabile",
+        "sr-Latn": "Energija i obnovljivi izvori",
+        "sr-Cyrl": "Енергија и обновљиви извори",
+        "en": "Energy & Renewables"
+      },
+      "subcategory": {
+        "ro": "Regenerabile",
+        "sr-Latn": "Obnovljivi izvori",
+        "sr-Cyrl": "Обновљиви извори",
+        "en": "Renewables"
+      },
+      "specialization": {
+        "ro": "Energie solară fotovoltaică",
+        "sr-Latn": "Solarna energija",
+        "sr-Cyrl": "Соларна енергија",
+        "en": "Solar Energy"
+      },
+      "command": "/solarenergy",
+      "name": {
+        "ro": "Energie solară fotovoltaică",
+        "sr-Latn": "Solarna energija",
+        "sr-Cyrl": "Соларна енергија",
+        "en": "Solar Energy"
+      },
+      "description": {
+        "ro": "Analizează și optimizează producția, stocarea și consumul energetic prin energie solară fotovoltaică.",
+        "sr-Latn": "Analizira i optimizuje proizvodnju, skladištenje i potrošnju energije pomoću «Solarna energija».",
+        "sr-Cyrl": "Анализира и оптимизује производњу, складиштење и потрошњу енергије помоћу «Соларна енергија».",
+        "en": "Analyzes and optimizes energy generation, storage, and grid efficiency via solar energy."
+      },
+      "purpose": {
+        "ro": "Sprijină proiectele solare, eoliene, eficiența clădirilor și rețelele inteligente (regenerabile).",
+        "sr-Latn": "Podržava solarne i vetro projekte, energetsku efikasnost i pametne mreže («Obnovljivi izvori»).",
+        "sr-Cyrl": "Подржава соларне и ветро пројекте, енергетску ефикасност и паметне мреже («Обновљиви извори»).",
+        "en": "Supports solar/wind sizing, building efficiency, and smart-grid engineering (renewables)."
+      },
+      "example": "/solarenergy estimate annual kWh production and payback for a 10 kWp rooftop PV system at 45° latitude",
+      "parameters": [
+        "/table",
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/energyoptimization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGR-ENR-003",
+      "domain_id": "26",
+      "domain_code": "AGR",
+      "domain": {
+        "ro": "Agricultură, mediu și energie",
+        "sr-Latn": "Poljoprivreda, životna sredina i energija",
+        "sr-Cyrl": "Пољопривреда, животна средина и енергија",
+        "en": "AI Agriculture & Environment"
+      },
+      "domain_group": "domain",
+      "category_id": "26.3",
+      "category": {
+        "ro": "Energie și surse regenerabile",
+        "sr-Latn": "Energija i obnovljivi izvori",
+        "sr-Cyrl": "Енергија и обновљиви извори",
+        "en": "Energy & Renewables"
+      },
+      "subcategory": {
+        "ro": "Regenerabile",
+        "sr-Latn": "Obnovljivi izvori",
+        "sr-Cyrl": "Обновљиви извори",
+        "en": "Renewables"
+      },
+      "specialization": {
+        "ro": "Energie eoliană",
+        "sr-Latn": "Energija vetra",
+        "sr-Cyrl": "Енергија ветра",
+        "en": "Wind Energy"
+      },
+      "command": "/windenergy",
+      "name": {
+        "ro": "Energie eoliană",
+        "sr-Latn": "Energija vetra",
+        "sr-Cyrl": "Енергија ветра",
+        "en": "Wind Energy"
+      },
+      "description": {
+        "ro": "Analizează și optimizează producția, stocarea și consumul energetic prin energie eoliană.",
+        "sr-Latn": "Analizira i optimizuje proizvodnju, skladištenje i potrošnju energije pomoću «Energija vetra».",
+        "sr-Cyrl": "Анализира и оптимизује производњу, складиштење и потрошњу енергије помоћу «Енергија ветра».",
+        "en": "Analyzes and optimizes energy generation, storage, and grid efficiency via wind energy."
+      },
+      "purpose": {
+        "ro": "Sprijină proiectele solare, eoliene, eficiența clădirilor și rețelele inteligente (regenerabile).",
+        "sr-Latn": "Podržava solarne i vetro projekte, energetsku efikasnost i pametne mreže («Obnovljivi izvori»).",
+        "sr-Cyrl": "Подржава соларне и ветро пројекте, енергетску ефикасност и паметне мреже («Обновљиви извори»).",
+        "en": "Supports solar/wind sizing, building efficiency, and smart-grid engineering (renewables)."
+      },
+      "example": "/windenergy explain Weibull wind-speed distribution and capacity factor estimation for plains sites",
+      "parameters": [
+        "/technical"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/solarenergy"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGR-ENR-004",
+      "domain_id": "26",
+      "domain_code": "AGR",
+      "domain": {
+        "ro": "Agricultură, mediu și energie",
+        "sr-Latn": "Poljoprivreda, životna sredina i energija",
+        "sr-Cyrl": "Пољопривреда, животна средина и енергија",
+        "en": "AI Agriculture & Environment"
+      },
+      "domain_group": "domain",
+      "category_id": "26.3",
+      "category": {
+        "ro": "Energie și surse regenerabile",
+        "sr-Latn": "Energija i obnovljivi izvori",
+        "sr-Cyrl": "Енергија и обновљиви извори",
+        "en": "Energy & Renewables"
+      },
+      "subcategory": {
+        "ro": "Predicție",
+        "sr-Latn": "Predviđanje",
+        "sr-Cyrl": "Предвиђање",
+        "en": "Forecasting"
+      },
+      "specialization": {
+        "ro": "Prognoză sarcină energetică",
+        "sr-Latn": "Prognoza opterećenja mreže",
+        "sr-Cyrl": "Прогноза оптерећења мреже",
+        "en": "Energy Forecasting"
+      },
+      "command": "/energyforecasting",
+      "name": {
+        "ro": "Prognoză sarcină energetică",
+        "sr-Latn": "Prognoza opterećenja mreže",
+        "sr-Cyrl": "Прогноза оптерећења мреже",
+        "en": "Energy Forecasting"
+      },
+      "description": {
+        "ro": "Analizează și optimizează producția, stocarea și consumul energetic prin prognoză sarcină energetică.",
+        "sr-Latn": "Analizira i optimizuje proizvodnju, skladištenje i potrošnju energije pomoću «Prognoza opterećenja mreže».",
+        "sr-Cyrl": "Анализира и оптимизује производњу, складиштење и потрошњу енергије помоћу «Прогноза оптерећења мреже».",
+        "en": "Analyzes and optimizes energy generation, storage, and grid efficiency via energy forecasting."
+      },
+      "purpose": {
+        "ro": "Sprijină proiectele solare, eoliene, eficiența clădirilor și rețelele inteligente (predicție).",
+        "sr-Latn": "Podržava solarne i vetro projekte, energetsku efikasnost i pametne mreže («Predviđanje»).",
+        "sr-Cyrl": "Подржава соларне и ветро пројекте, енергетску ефикасност и паметне мреже («Предвиђање»).",
+        "en": "Supports solar/wind sizing, building efficiency, and smart-grid engineering (forecasting)."
+      },
+      "example": "/energyforecasting design hourly load-and-solar generation forecasting pipeline using weather inputs",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/timeseries"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AGR-ENR-005",
+      "domain_id": "26",
+      "domain_code": "AGR",
+      "domain": {
+        "ro": "Agricultură, mediu și energie",
+        "sr-Latn": "Poljoprivreda, životna sredina i energija",
+        "sr-Cyrl": "Пољопривреда, животна средина и енергија",
+        "en": "AI Agriculture & Environment"
+      },
+      "domain_group": "domain",
+      "category_id": "26.3",
+      "category": {
+        "ro": "Energie și surse regenerabile",
+        "sr-Latn": "Energija i obnovljivi izvori",
+        "sr-Cyrl": "Енергија и обновљиви извори",
+        "en": "Energy & Renewables"
+      },
+      "subcategory": {
+        "ro": "Infrastructură",
+        "sr-Latn": "Infrastruktura",
+        "sr-Cyrl": "Инфраструктура",
+        "en": "Grid Infrastructure"
+      },
+      "specialization": {
+        "ro": "Rețele inteligente (Smart Grid)",
+        "sr-Latn": "Pametne mreže (Smart Grid)",
+        "sr-Cyrl": "Паметне мреже (Smart Grid)",
+        "en": "Smart Grid"
+      },
+      "command": "/smartgrid",
+      "name": {
+        "ro": "Rețele inteligente (Smart Grid)",
+        "sr-Latn": "Pametne mreže (Smart Grid)",
+        "sr-Cyrl": "Паметне мреже (Smart Grid)",
+        "en": "Smart Grid"
+      },
+      "description": {
+        "ro": "Analizează și optimizează producția, stocarea și consumul energetic prin rețele inteligente (Smart Grid).",
+        "sr-Latn": "Analizira i optimizuje proizvodnju, skladištenje i potrošnju energije pomoću «Pametne mreže (Smart Grid)».",
+        "sr-Cyrl": "Анализира и оптимизује производњу, складиштење и потрошњу енергије помоћу «Паметне мреже (Smart Grid)».",
+        "en": "Analyzes and optimizes energy generation, storage, and grid efficiency via smart grid."
+      },
+      "purpose": {
+        "ro": "Sprijină proiectele solare, eoliene, eficiența clădirilor și rețelele inteligente (infrastructură).",
+        "sr-Latn": "Podržava solarne i vetro projekte, energetsku efikasnost i pametne mreže («Infrastruktura»).",
+        "sr-Cyrl": "Подржава соларне и ветро пројекте, енергетску ефикасност и паметне мреже («Инфраструктура»).",
+        "en": "Supports solar/wind sizing, building efficiency, and smart-grid engineering (grid infrastructure)."
+      },
+      "example": "/smartgrid outline demand-response incentives, battery buffering, and bidirectional EV charging architecture",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/energyoptimization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

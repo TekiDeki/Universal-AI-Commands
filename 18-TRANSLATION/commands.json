@@ -1,0 +1,1744 @@
+{
+  "domain": {
+    "num": "18",
+    "code": "TRN",
+    "folder": "18-TRANSLATION",
+    "group": "domain",
+    "name": {
+      "ro": "Traducere și limbaj",
+      "sr-Latn": "Prevođenje i jezik",
+      "sr-Cyrl": "Превођење и језик",
+      "en": "AI Translation & Language"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "ChatGPT",
+      "Claude",
+      "Gemini"
+    ]
+  },
+  "count": 22,
+  "commands": [
+    {
+      "id": "TRN-TRN-001",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.1",
+      "category": {
+        "ro": "Traducere specializată",
+        "sr-Latn": "Specijalizovano prevođenje",
+        "sr-Cyrl": "Специјализовано превођење",
+        "en": "Specialized Translation"
+      },
+      "subcategory": {
+        "ro": "General",
+        "sr-Latn": "Opšte",
+        "sr-Cyrl": "Опште",
+        "en": "General"
+      },
+      "specialization": {
+        "ro": "Traducere profesională",
+        "sr-Latn": "Profesionalni prevod",
+        "sr-Cyrl": "Професионални превод",
+        "en": "Professional Translation"
+      },
+      "command": "/translation",
+      "name": {
+        "ro": "Traducere profesională",
+        "sr-Latn": "Profesionalni prevod",
+        "sr-Cyrl": "Професионални превод",
+        "en": "Professional Translation"
+      },
+      "description": {
+        "ro": "Realizează traduceri fidele și adaptate registrului profesional prin traducere profesională, păstrând terminologia de specialitate.",
+        "sr-Latn": "Izrađuje verne prevode prilagođene stručnom registru pomoću «Profesionalni prevod», čuvajući specijalizovanu terminologiju.",
+        "sr-Cyrl": "Израђује верне преводе прилагођене стручном регистру помоћу «Професионални превод», чувајући специјализовану терминологију.",
+        "en": "Delivers domain-accurate professional translation preserving specialized terminology, nuance, and target-language fluency."
+      },
+      "purpose": {
+        "ro": "Util pentru documente tehnice, literare, juridice, medicale și media (general).",
+        "sr-Latn": "Korisno za tehničke, književne, pravne, medicinske i medijske prevode («Opšte»).",
+        "sr-Cyrl": "Корисно за техничке, књижевне, правне, медицинске и медијске преводе («Опште»).",
+        "en": "Used for technical, literary, legal, medical, and audiovisual translation workflows (general)."
+      },
+      "example": "/translation translate this executive handbook into natural Romanian and Serbian Ekavica",
+      "parameters": [
+        "/preserveformat"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/translate"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-TRN-002",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.1",
+      "category": {
+        "ro": "Traducere specializată",
+        "sr-Latn": "Specijalizovano prevođenje",
+        "sr-Cyrl": "Специјализовано превођење",
+        "en": "Specialized Translation"
+      },
+      "subcategory": {
+        "ro": "Artă și cultură",
+        "sr-Latn": "Umetnost i kultura",
+        "sr-Cyrl": "Уметност и култура",
+        "en": "Arts & Culture"
+      },
+      "specialization": {
+        "ro": "Traducere literară",
+        "sr-Latn": "Književni prevod",
+        "sr-Cyrl": "Књижевни превод",
+        "en": "Literary Translation"
+      },
+      "command": "/literarytranslation",
+      "name": {
+        "ro": "Traducere literară",
+        "sr-Latn": "Književni prevod",
+        "sr-Cyrl": "Књижевни превод",
+        "en": "Literary Translation"
+      },
+      "description": {
+        "ro": "Realizează traduceri fidele și adaptate registrului profesional prin traducere literară, păstrând terminologia de specialitate.",
+        "sr-Latn": "Izrađuje verne prevode prilagođene stručnom registru pomoću «Književni prevod», čuvajući specijalizovanu terminologiju.",
+        "sr-Cyrl": "Израђује верне преводе прилагођене стручном регистру помоћу «Књижевни превод», чувајући специјализовану терминологију.",
+        "en": "Delivers domain-accurate literary translation preserving specialized terminology, nuance, and target-language fluency."
+      },
+      "purpose": {
+        "ro": "Util pentru documente tehnice, literare, juridice, medicale și media (artă și cultură).",
+        "sr-Latn": "Korisno za tehničke, književne, pravne, medicinske i medijske prevode («Umetnost i kultura»).",
+        "sr-Cyrl": "Корисно за техничке, књижевне, правне, медицинске и медијске преводе («Уметност и култура»).",
+        "en": "Used for technical, literary, legal, medical, and audiovisual translation workflows (arts & culture)."
+      },
+      "example": "/literarytranslation translate short story passage preserving rhythm, imagery, and emotional subtext",
+      "parameters": [
+        "/creative"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/translation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-TRN-003",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.1",
+      "category": {
+        "ro": "Traducere specializată",
+        "sr-Latn": "Specijalizovano prevođenje",
+        "sr-Cyrl": "Специјализовано превођење",
+        "en": "Specialized Translation"
+      },
+      "subcategory": {
+        "ro": "Tehnic",
+        "sr-Latn": "Tehnika",
+        "sr-Cyrl": "Техника",
+        "en": "Technical"
+      },
+      "specialization": {
+        "ro": "Traducere tehnică",
+        "sr-Latn": "Tehnički prevod",
+        "sr-Cyrl": "Технички превод",
+        "en": "Technical Translation"
+      },
+      "command": "/technicaltranslation",
+      "name": {
+        "ro": "Traducere tehnică",
+        "sr-Latn": "Tehnički prevod",
+        "sr-Cyrl": "Технички превод",
+        "en": "Technical Translation"
+      },
+      "description": {
+        "ro": "Realizează traduceri fidele și adaptate registrului profesional prin traducere tehnică, păstrând terminologia de specialitate.",
+        "sr-Latn": "Izrađuje verne prevode prilagođene stručnom registru pomoću «Tehnički prevod», čuvajući specijalizovanu terminologiju.",
+        "sr-Cyrl": "Израђује верне преводе прилагођене стручном регистру помоћу «Технички превод», чувајући специјализовану терминологију.",
+        "en": "Delivers domain-accurate technical translation preserving specialized terminology, nuance, and target-language fluency."
+      },
+      "purpose": {
+        "ro": "Util pentru documente tehnice, literare, juridice, medicale și media (tehnic).",
+        "sr-Latn": "Korisno za tehničke, književne, pravne, medicinske i medijske prevode («Tehnika»).",
+        "sr-Cyrl": "Корисно за техничке, књижевне, правне, медицинске и медијске преводе («Техника»).",
+        "en": "Used for technical, literary, legal, medical, and audiovisual translation workflows (technical)."
+      },
+      "example": "/technicaltranslation translate software manual keeping API identifiers and slash commands intact",
+      "parameters": [
+        "/technical",
+        "/preserveformat"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/technicalwriting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-TRN-004",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.1",
+      "category": {
+        "ro": "Traducere specializată",
+        "sr-Latn": "Specijalizovano prevođenje",
+        "sr-Cyrl": "Специјализовано превођење",
+        "en": "Specialized Translation"
+      },
+      "subcategory": {
+        "ro": "Juridic",
+        "sr-Latn": "Pravo",
+        "sr-Cyrl": "Право",
+        "en": "Legal"
+      },
+      "specialization": {
+        "ro": "Traducere juridică (Draft)",
+        "sr-Latn": "Pravni prevod (Nacrt)",
+        "sr-Cyrl": "Правни превод (Нацрт)",
+        "en": "Legal Translation Draft"
+      },
+      "command": "/legaltranslation",
+      "name": {
+        "ro": "Traducere juridică (Draft)",
+        "sr-Latn": "Pravni prevod (Nacrt)",
+        "sr-Cyrl": "Правни превод (Нацрт)",
+        "en": "Legal Translation Draft"
+      },
+      "description": {
+        "ro": "Realizează traduceri fidele și adaptate registrului profesional prin traducere juridică (Draft), păstrând terminologia de specialitate.",
+        "sr-Latn": "Izrađuje verne prevode prilagođene stručnom registru pomoću «Pravni prevod (Nacrt)», čuvajući specijalizovanu terminologiju.",
+        "sr-Cyrl": "Израђује верне преводе прилагођене стручном регистру помоћу «Правни превод (Нацрт)», чувајући специјализовану терминологију.",
+        "en": "Delivers domain-accurate legal translation draft preserving specialized terminology, nuance, and target-language fluency."
+      },
+      "purpose": {
+        "ro": "Util pentru documente tehnice, literare, juridice, medicale și media (juridic).",
+        "sr-Latn": "Korisno za tehničke, književne, pravne, medicinske i medijske prevode («Pravo»).",
+        "sr-Cyrl": "Корисно за техничке, књижевне, правне, медицинске и медијске преводе («Право»).",
+        "en": "Used for technical, literary, legal, medical, and audiovisual translation workflows (legal)."
+      },
+      "example": "/legaltranslation draft bilingual clause translation flagging jurisdiction-specific legal terms for attorney review",
+      "parameters": [
+        "/formal",
+        "/noassumptions"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/contractreview"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-TRN-005",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.1",
+      "category": {
+        "ro": "Traducere specializată",
+        "sr-Latn": "Specijalizovano prevođenje",
+        "sr-Cyrl": "Специјализовано превођење",
+        "en": "Specialized Translation"
+      },
+      "subcategory": {
+        "ro": "Medical",
+        "sr-Latn": "Medicina",
+        "sr-Cyrl": "Медицина",
+        "en": "Medical"
+      },
+      "specialization": {
+        "ro": "Traducere medicală (Informativă)",
+        "sr-Latn": "Medicinski prevod (Informativni)",
+        "sr-Cyrl": "Медицински превод (Информативни)",
+        "en": "Medical Translation Draft"
+      },
+      "command": "/medicaltranslation",
+      "name": {
+        "ro": "Traducere medicală (Informativă)",
+        "sr-Latn": "Medicinski prevod (Informativni)",
+        "sr-Cyrl": "Медицински превод (Информативни)",
+        "en": "Medical Translation Draft"
+      },
+      "description": {
+        "ro": "Realizează traduceri fidele și adaptate registrului profesional prin traducere medicală (Informativă), păstrând terminologia de specialitate.",
+        "sr-Latn": "Izrađuje verne prevode prilagođene stručnom registru pomoću «Medicinski prevod (Informativni)», čuvajući specijalizovanu terminologiju.",
+        "sr-Cyrl": "Израђује верне преводе прилагођене стручном регистру помоћу «Медицински превод (Информативни)», чувајући специјализовану терминологију.",
+        "en": "Delivers domain-accurate medical translation draft preserving specialized terminology, nuance, and target-language fluency."
+      },
+      "purpose": {
+        "ro": "Util pentru documente tehnice, literare, juridice, medicale și media (medical).",
+        "sr-Latn": "Korisno za tehničke, književne, pravne, medicinske i medijske prevode («Medicina»).",
+        "sr-Cyrl": "Корисно за техничке, књижевне, правне, медицинске и медијске преводе («Медицина»).",
+        "en": "Used for technical, literary, legal, medical, and audiovisual translation workflows (medical)."
+      },
+      "example": "/medicaltranslation translate patient care leaflet into clear plain Romanian/Serbian for certified review",
+      "parameters": [
+        "/noassumptions"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/medicalterminology"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-TRN-006",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.1",
+      "category": {
+        "ro": "Traducere specializată",
+        "sr-Latn": "Specijalizovano prevođenje",
+        "sr-Cyrl": "Специјализовано превођење",
+        "en": "Specialized Translation"
+      },
+      "subcategory": {
+        "ro": "Audiovizual",
+        "sr-Latn": "Audiovizuelno",
+        "sr-Cyrl": "Аудиовизуелно",
+        "en": "Audiovisual"
+      },
+      "specialization": {
+        "ro": "Traducere subtitrări (SRT/VTT)",
+        "sr-Latn": "Prevod titlova (SRT/VTT)",
+        "sr-Cyrl": "Превод титлова (SRT/VTT)",
+        "en": "Subtitle Translation"
+      },
+      "command": "/subtitletranslation",
+      "name": {
+        "ro": "Traducere subtitrări (SRT/VTT)",
+        "sr-Latn": "Prevod titlova (SRT/VTT)",
+        "sr-Cyrl": "Превод титлова (SRT/VTT)",
+        "en": "Subtitle Translation"
+      },
+      "description": {
+        "ro": "Realizează traduceri fidele și adaptate registrului profesional prin traducere subtitrări (SRT/VTT), păstrând terminologia de specialitate.",
+        "sr-Latn": "Izrađuje verne prevode prilagođene stručnom registru pomoću «Prevod titlova (SRT/VTT)», čuvajući specijalizovanu terminologiju.",
+        "sr-Cyrl": "Израђује верне преводе прилагођене стручном регистру помоћу «Превод титлова (SRT/VTT)», чувајући специјализовану терминологију.",
+        "en": "Delivers domain-accurate subtitle translation preserving specialized terminology, nuance, and target-language fluency."
+      },
+      "purpose": {
+        "ro": "Util pentru documente tehnice, literare, juridice, medicale și media (audiovizual).",
+        "sr-Latn": "Korisno za tehničke, književne, pravne, medicinske i medijske prevode («Audiovizuelno»).",
+        "sr-Cyrl": "Корисно за техничке, књижевне, правне, медицинске и медијске преводе («Аудиовизуелно»).",
+        "en": "Used for technical, literary, legal, medical, and audiovisual translation workflows (audiovisual)."
+      },
+      "example": "/subtitletranslation translate SRT file maintaining timecodes and <=2-line reading speed limits",
+      "parameters": [
+        "/preserveformat"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/captionlocalization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-LNG-001",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.2",
+      "category": {
+        "ro": "Corectare lingvistică",
+        "sr-Latn": "Jezička korektura",
+        "sr-Cyrl": "Језичка коректура",
+        "en": "Linguistic Editing"
+      },
+      "subcategory": {
+        "ro": "Corectitudine",
+        "sr-Latn": "Ispravnost",
+        "sr-Cyrl": "Исправност",
+        "en": "Accuracy"
+      },
+      "specialization": {
+        "ro": "Corectare gramaticală",
+        "sr-Latn": "Gramatička korekcija",
+        "sr-Cyrl": "Граматичка корекција",
+        "en": "Grammar Correction"
+      },
+      "command": "/grammar",
+      "name": {
+        "ro": "Corectare gramaticală",
+        "sr-Latn": "Gramatička korekcija",
+        "sr-Cyrl": "Граматичка корекција",
+        "en": "Grammar Correction"
+      },
+      "description": {
+        "ro": "Perfecționează acuratețea și naturalețea textelor prin corectare gramaticală, eliminând erorile gramaticale și stilistice.",
+        "sr-Latn": "Usavršava tačnost i prirodnost teksta pomoću «Gramatička korekcija», uklanjajući gramatičke i stilske greške.",
+        "sr-Cyrl": "Усавршава тачност и природност текста помоћу «Граматичка корекција», уклањајући граматичке и стилске грешке.",
+        "en": "Polishes linguistic accuracy and natural flow via grammar correction, eliminating grammar, spelling, and style flaws."
+      },
+      "purpose": {
+        "ro": "Esențial înaintea publicării articolelor, cărților, site-urilor și documentelor oficiale (corectitudine).",
+        "sr-Latn": "Ključno pre objavljivanja članaka, knjiga, sajtova i zvaničnih dokumenata («Ispravnost»).",
+        "sr-Cyrl": "Кључно пре објављивања чланака, књига, сајтова и званичних докумената («Исправност»).",
+        "en": "Essential prior to publishing articles, books, websites, and official communications (accuracy)."
+      },
+      "example": "/grammar fix grammatical agreement, verb tenses, and syntax errors with brief explanations",
+      "parameters": [
+        "/preserveformat"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/grammarcheck"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-LNG-002",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.2",
+      "category": {
+        "ro": "Corectare lingvistică",
+        "sr-Latn": "Jezička korektura",
+        "sr-Cyrl": "Језичка коректура",
+        "en": "Linguistic Editing"
+      },
+      "subcategory": {
+        "ro": "Corectitudine",
+        "sr-Latn": "Ispravnost",
+        "sr-Cyrl": "Исправност",
+        "en": "Accuracy"
+      },
+      "specialization": {
+        "ro": "Verificare ortografie",
+        "sr-Latn": "Provera pravopisa",
+        "sr-Cyrl": "Провера правописа",
+        "en": "Spelling Check"
+      },
+      "command": "/spelling",
+      "name": {
+        "ro": "Verificare ortografie",
+        "sr-Latn": "Provera pravopisa",
+        "sr-Cyrl": "Провера правописа",
+        "en": "Spelling Check"
+      },
+      "description": {
+        "ro": "Perfecționează acuratețea și naturalețea textelor prin verificare ortografie, eliminând erorile gramaticale și stilistice.",
+        "sr-Latn": "Usavršava tačnost i prirodnost teksta pomoću «Provera pravopisa», uklanjajući gramatičke i stilske greške.",
+        "sr-Cyrl": "Усавршава тачност и природност текста помоћу «Провера правописа», уклањајући граматичке и стилске грешке.",
+        "en": "Polishes linguistic accuracy and natural flow via spelling check, eliminating grammar, spelling, and style flaws."
+      },
+      "purpose": {
+        "ro": "Esențial înaintea publicării articolelor, cărților, site-urilor și documentelor oficiale (corectitudine).",
+        "sr-Latn": "Ključno pre objavljivanja članaka, knjiga, sajtova i zvaničnih dokumenata («Ispravnost»).",
+        "sr-Cyrl": "Кључно пре објављивања чланака, књига, сајтова и званичних докумената («Исправност»).",
+        "en": "Essential prior to publishing articles, books, websites, and official communications (accuracy)."
+      },
+      "example": "/spelling verify diacritics (ă, â, î, ș, ț / č, ć, đ, š, ž) and eliminate typographical errors",
+      "parameters": [
+        "/preserveformat"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/proofreading"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-LNG-003",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.2",
+      "category": {
+        "ro": "Corectare lingvistică",
+        "sr-Latn": "Jezička korektura",
+        "sr-Cyrl": "Језичка коректура",
+        "en": "Linguistic Editing"
+      },
+      "subcategory": {
+        "ro": "Corectitudine",
+        "sr-Latn": "Ispravnost",
+        "sr-Cyrl": "Исправност",
+        "en": "Accuracy"
+      },
+      "specialization": {
+        "ro": "Corectare punctuație",
+        "sr-Latn": "Korekcija interpunkcije",
+        "sr-Cyrl": "Корекција интерпункције",
+        "en": "Punctuation"
+      },
+      "command": "/punctuation",
+      "name": {
+        "ro": "Corectare punctuație",
+        "sr-Latn": "Korekcija interpunkcije",
+        "sr-Cyrl": "Корекција интерпункције",
+        "en": "Punctuation"
+      },
+      "description": {
+        "ro": "Perfecționează acuratețea și naturalețea textelor prin corectare punctuație, eliminând erorile gramaticale și stilistice.",
+        "sr-Latn": "Usavršava tačnost i prirodnost teksta pomoću «Korekcija interpunkcije», uklanjajući gramatičke i stilske greške.",
+        "sr-Cyrl": "Усавршава тачност и природност текста помоћу «Корекција интерпункције», уклањајући граматичке и стилске грешке.",
+        "en": "Polishes linguistic accuracy and natural flow via punctuation, eliminating grammar, spelling, and style flaws."
+      },
+      "purpose": {
+        "ro": "Esențial înaintea publicării articolelor, cărților, site-urilor și documentelor oficiale (corectitudine).",
+        "sr-Latn": "Ključno pre objavljivanja članaka, knjiga, sajtova i zvaničnih dokumenata («Ispravnost»).",
+        "sr-Cyrl": "Кључно пре објављивања чланака, књига, сајтова и званичних докумената («Исправност»).",
+        "en": "Essential prior to publishing articles, books, websites, and official communications (accuracy)."
+      },
+      "example": "/punctuation normalize commas, dashes, quotation marks, and list punctuation cleanly",
+      "parameters": [
+        "/preserveformat"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/grammar"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-LNG-004",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.2",
+      "category": {
+        "ro": "Corectare lingvistică",
+        "sr-Latn": "Jezička korektura",
+        "sr-Cyrl": "Језичка коректура",
+        "en": "Linguistic Editing"
+      },
+      "subcategory": {
+        "ro": "Stilistică",
+        "sr-Latn": "Stilistika",
+        "sr-Cyrl": "Стилистика",
+        "en": "Stylistics"
+      },
+      "specialization": {
+        "ro": "Corectare de stil",
+        "sr-Latn": "Stilska redaktura",
+        "sr-Cyrl": "Стилска редактура",
+        "en": "Style Correction"
+      },
+      "command": "/stylecorrection",
+      "name": {
+        "ro": "Corectare de stil",
+        "sr-Latn": "Stilska redaktura",
+        "sr-Cyrl": "Стилска редактура",
+        "en": "Style Correction"
+      },
+      "description": {
+        "ro": "Perfecționează acuratețea și naturalețea textelor prin corectare de stil, eliminând erorile gramaticale și stilistice.",
+        "sr-Latn": "Usavršava tačnost i prirodnost teksta pomoću «Stilska redaktura», uklanjajući gramatičke i stilske greške.",
+        "sr-Cyrl": "Усавршава тачност и природност текста помоћу «Стилска редактура», уклањајући граматичке и стилске грешке.",
+        "en": "Polishes linguistic accuracy and natural flow via style correction, eliminating grammar, spelling, and style flaws."
+      },
+      "purpose": {
+        "ro": "Esențial înaintea publicării articolelor, cărților, site-urilor și documentelor oficiale (stilistică).",
+        "sr-Latn": "Ključno pre objavljivanja članaka, knjiga, sajtova i zvaničnih dokumenata («Stilistika»).",
+        "sr-Cyrl": "Кључно пре објављивања чланака, књига, сајтова и званичних докумената («Стилистика»).",
+        "en": "Essential prior to publishing articles, books, websites, and official communications (stylistics)."
+      },
+      "example": "/stylecorrection replace wordy passive constructions with crisp, active, natural phrasing",
+      "parameters": [
+        "/refine"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/rewrite"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-LNG-005",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.2",
+      "category": {
+        "ro": "Corectare lingvistică",
+        "sr-Latn": "Jezička korektura",
+        "sr-Cyrl": "Језичка коректура",
+        "en": "Linguistic Editing"
+      },
+      "subcategory": {
+        "ro": "Finisare",
+        "sr-Latn": "Završna provera",
+        "sr-Cyrl": "Завршна провера",
+        "en": "Final Polish"
+      },
+      "specialization": {
+        "ro": "Corectură editorială completă",
+        "sr-Latn": "Kompletna lektura (Proofreading)",
+        "sr-Cyrl": "Комплетна лектура (Proofreading)",
+        "en": "Proofreading"
+      },
+      "command": "/proofreading",
+      "name": {
+        "ro": "Corectură editorială completă",
+        "sr-Latn": "Kompletna lektura (Proofreading)",
+        "sr-Cyrl": "Комплетна лектура (Proofreading)",
+        "en": "Proofreading"
+      },
+      "description": {
+        "ro": "Perfecționează acuratețea și naturalețea textelor prin corectură editorială completă, eliminând erorile gramaticale și stilistice.",
+        "sr-Latn": "Usavršava tačnost i prirodnost teksta pomoću «Kompletna lektura (Proofreading)», uklanjajući gramatičke i stilske greške.",
+        "sr-Cyrl": "Усавршава тачност и природност текста помоћу «Комплетна лектура (Proofreading)», уклањајући граматичке и стилске грешке.",
+        "en": "Polishes linguistic accuracy and natural flow via proofreading, eliminating grammar, spelling, and style flaws."
+      },
+      "purpose": {
+        "ro": "Esențial înaintea publicării articolelor, cărților, site-urilor și documentelor oficiale (finisare).",
+        "sr-Latn": "Ključno pre objavljivanja članaka, knjiga, sajtova i zvaničnih dokumenata («Završna provera»).",
+        "sr-Cyrl": "Кључно пре објављивања чланака, књига, сајтова и званичних докумената («Завршна провера»).",
+        "en": "Essential prior to publishing articles, books, websites, and official communications (final polish)."
+      },
+      "example": "/proofreading final pre-publication pass checking orthography, typography, and consistency",
+      "parameters": [
+        "/consistencycheck"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/proofread"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-LNG-006",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.2",
+      "category": {
+        "ro": "Corectare lingvistică",
+        "sr-Latn": "Jezička korektura",
+        "sr-Cyrl": "Језичка коректура",
+        "en": "Linguistic Editing"
+      },
+      "subcategory": {
+        "ro": "Stilistică",
+        "sr-Latn": "Stilistika",
+        "sr-Cyrl": "Стилистика",
+        "en": "Stylistics"
+      },
+      "specialization": {
+        "ro": "Fluență nativă",
+        "sr-Latn": "Prirodnost izvornog govornika",
+        "sr-Cyrl": "Природност изворног говорника",
+        "en": "Native Fluency"
+      },
+      "command": "/nativefluency",
+      "name": {
+        "ro": "Fluență nativă",
+        "sr-Latn": "Prirodnost izvornog govornika",
+        "sr-Cyrl": "Природност изворног говорника",
+        "en": "Native Fluency"
+      },
+      "description": {
+        "ro": "Perfecționează acuratețea și naturalețea textelor prin fluență nativă, eliminând erorile gramaticale și stilistice.",
+        "sr-Latn": "Usavršava tačnost i prirodnost teksta pomoću «Prirodnost izvornog govornika», uklanjajući gramatičke i stilske greške.",
+        "sr-Cyrl": "Усавршава тачност и природност текста помоћу «Природност изворног говорника», уклањајући граматичке и стилске грешке.",
+        "en": "Polishes linguistic accuracy and natural flow via native fluency, eliminating grammar, spelling, and style flaws."
+      },
+      "purpose": {
+        "ro": "Esențial înaintea publicării articolelor, cărților, site-urilor și documentelor oficiale (stilistică).",
+        "sr-Latn": "Ključno pre objavljivanja članaka, knjiga, sajtova i zvaničnih dokumenata («Stilistika»).",
+        "sr-Cyrl": "Кључно пре објављивања чланака, књига, сајтова и званичних докумената («Стилистика»).",
+        "en": "Essential prior to publishing articles, books, websites, and official communications (stylistics)."
+      },
+      "example": "/nativefluency polish non-native English draft so it reads effortlessly like a native editor wrote it",
+      "parameters": [
+        "/preserveformat"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/stylecorrection"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-LOC-001",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.3",
+      "category": {
+        "ro": "Adaptare regională și culturală",
+        "sr-Latn": "Regionalno i kulturološko prilagođavanje",
+        "sr-Cyrl": "Регионално и културолошко прилагођавање",
+        "en": "Regional & Cultural Adaptation"
+      },
+      "subcategory": {
+        "ro": "Localizare",
+        "sr-Latn": "Lokalizacija",
+        "sr-Cyrl": "Локализација",
+        "en": "Localization"
+      },
+      "specialization": {
+        "ro": "Localizare completă (L10n)",
+        "sr-Latn": "Kompletna lokalizacija (L10n)",
+        "sr-Cyrl": "Комплетна локализација (Л10н)",
+        "en": "Localization"
+      },
+      "command": "/localization",
+      "name": {
+        "ro": "Localizare completă (L10n)",
+        "sr-Latn": "Kompletna lokalizacija (L10n)",
+        "sr-Cyrl": "Комплетна локализација (Л10н)",
+        "en": "Localization"
+      },
+      "description": {
+        "ro": "Adaptează mesajele pentru piețe și dialecte specifice prin localizare completă (L10n), dincolo de traducerea literală.",
+        "sr-Latn": "Prilagođava poruke specifičnim tržištima i govorima pomoću «Kompletna lokalizacija (L10n)», daleko iznad doslovnog prevoda.",
+        "sr-Cyrl": "Прилагођава поруке специфичним тржиштима и говорима помоћу «Комплетна локализација (Л10н)», далеко изнад дословног превода.",
+        "en": "Adapts messaging for target regions and varieties via localization, going beyond literal translation."
+      },
+      "purpose": {
+        "ro": "Crucial pentru software multilingv, marketing internațional și conținut regional (localizare).",
+        "sr-Latn": "Ključno za višejezični softver, međunarodni marketing i regionalni sadržaj («Lokalizacija»).",
+        "sr-Cyrl": "Кључно за вишејезични софтвер, међународни маркетинг и регионални садржај («Локализација»).",
+        "en": "Crucial for multilingual software, global campaigns, and regional content (localization)."
+      },
+      "example": "/localization adapt app strings, date formats, units, and pluralization rules for RO and SR",
+      "parameters": [
+        "/json"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/localize"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-LOC-002",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.3",
+      "category": {
+        "ro": "Adaptare regională și culturală",
+        "sr-Latn": "Regionalno i kulturološko prilagođavanje",
+        "sr-Cyrl": "Регионално и културолошко прилагођавање",
+        "en": "Regional & Cultural Adaptation"
+      },
+      "subcategory": {
+        "ro": "Variante regionale",
+        "sr-Latn": "Regionalne varijante",
+        "sr-Cyrl": "Регионалне варијанте",
+        "en": "Regional Variants"
+      },
+      "specialization": {
+        "ro": "Adaptare regională",
+        "sr-Latn": "Regionalno prilagođavanje",
+        "sr-Cyrl": "Регионално прилагођавање",
+        "en": "Regional Adaptation"
+      },
+      "command": "/regionaladaptation",
+      "name": {
+        "ro": "Adaptare regională",
+        "sr-Latn": "Regionalno prilagođavanje",
+        "sr-Cyrl": "Регионално прилагођавање",
+        "en": "Regional Adaptation"
+      },
+      "description": {
+        "ro": "Adaptează mesajele pentru piețe și dialecte specifice prin adaptare regională, dincolo de traducerea literală.",
+        "sr-Latn": "Prilagođava poruke specifičnim tržištima i govorima pomoću «Regionalno prilagođavanje», daleko iznad doslovnog prevoda.",
+        "sr-Cyrl": "Прилагођава поруке специфичним тржиштима и говорима помоћу «Регионално прилагођавање», далеко изнад дословног превода.",
+        "en": "Adapts messaging for target regions and varieties via regional adaptation, going beyond literal translation."
+      },
+      "purpose": {
+        "ro": "Crucial pentru software multilingv, marketing internațional și conținut regional (variante regionale).",
+        "sr-Latn": "Ključno za višejezični softver, međunarodni marketing i regionalni sadržaj («Regionalne varijante»).",
+        "sr-Cyrl": "Кључно за вишејезични софтвер, међународни маркетинг и регионални садржај («Регионалне варијанте»).",
+        "en": "Crucial for multilingual software, global campaigns, and regional content (regional variants)."
+      },
+      "example": "/regionaladaptation adapt US English technical copy to UK English or Serbian Ekavica conventions",
+      "parameters": [
+        "/preserveformat"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/dialectadaptation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-LOC-003",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.3",
+      "category": {
+        "ro": "Adaptare regională și culturală",
+        "sr-Latn": "Regionalno i kulturološko prilagođavanje",
+        "sr-Cyrl": "Регионално и културолошко прилагођавање",
+        "en": "Regional & Cultural Adaptation"
+      },
+      "subcategory": {
+        "ro": "Variante regionale",
+        "sr-Latn": "Regionalne varijante",
+        "sr-Cyrl": "Регионалне варијанте",
+        "en": "Regional Variants"
+      },
+      "specialization": {
+        "ro": "Adaptare dialect / variantă",
+        "sr-Latn": "Prilagođavanje narečju / izgovoru",
+        "sr-Cyrl": "Прилагођавање наречју / изговору",
+        "en": "Dialect Adaptation"
+      },
+      "command": "/dialectadaptation",
+      "name": {
+        "ro": "Adaptare dialect / variantă",
+        "sr-Latn": "Prilagođavanje narečju / izgovoru",
+        "sr-Cyrl": "Прилагођавање наречју / изговору",
+        "en": "Dialect Adaptation"
+      },
+      "description": {
+        "ro": "Adaptează mesajele pentru piețe și dialecte specifice prin adaptare dialect / variantă, dincolo de traducerea literală.",
+        "sr-Latn": "Prilagođava poruke specifičnim tržištima i govorima pomoću «Prilagođavanje narečju / izgovoru», daleko iznad doslovnog prevoda.",
+        "sr-Cyrl": "Прилагођава поруке специфичним тржиштима и говорима помоћу «Прилагођавање наречју / изговору», далеко изнад дословног превода.",
+        "en": "Adapts messaging for target regions and varieties via dialect adaptation, going beyond literal translation."
+      },
+      "purpose": {
+        "ro": "Crucial pentru software multilingv, marketing internațional și conținut regional (variante regionale).",
+        "sr-Latn": "Ključno za višejezični softver, međunarodni marketing i regionalni sadržaj («Regionalne varijante»).",
+        "sr-Cyrl": "Кључно за вишејезични софтвер, међународни маркетинг и регионални садржај («Регионалне варијанте»).",
+        "en": "Crucial for multilingual software, global campaigns, and regional content (regional variants)."
+      },
+      "example": "/dialectadaptation ensure strict Serbian Ekavica throughout (vreme, primer, rešenje, never ijekavica)",
+      "parameters": [
+        "/consistencycheck"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/regionaladaptation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-LOC-004",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.3",
+      "category": {
+        "ro": "Adaptare regională și culturală",
+        "sr-Latn": "Regionalno i kulturološko prilagođavanje",
+        "sr-Cyrl": "Регионално и културолошко прилагођавање",
+        "en": "Regional & Cultural Adaptation"
+      },
+      "subcategory": {
+        "ro": "Cultură",
+        "sr-Latn": "Kultura",
+        "sr-Cyrl": "Култура",
+        "en": "Culture"
+      },
+      "specialization": {
+        "ro": "Adaptare culturală completă",
+        "sr-Latn": "Kulturološka adaptacija",
+        "sr-Cyrl": "Културолошка адаптација",
+        "en": "Cultural Adaptation"
+      },
+      "command": "/culturaladaptation",
+      "name": {
+        "ro": "Adaptare culturală completă",
+        "sr-Latn": "Kulturološka adaptacija",
+        "sr-Cyrl": "Културолошка адаптација",
+        "en": "Cultural Adaptation"
+      },
+      "description": {
+        "ro": "Adaptează mesajele pentru piețe și dialecte specifice prin adaptare culturală completă, dincolo de traducerea literală.",
+        "sr-Latn": "Prilagođava poruke specifičnim tržištima i govorima pomoću «Kulturološka adaptacija», daleko iznad doslovnog prevoda.",
+        "sr-Cyrl": "Прилагођава поруке специфичним тржиштима и говорима помоћу «Културолошка адаптација», далеко изнад дословног превода.",
+        "en": "Adapts messaging for target regions and varieties via cultural adaptation, going beyond literal translation."
+      },
+      "purpose": {
+        "ro": "Crucial pentru software multilingv, marketing internațional și conținut regional (cultură).",
+        "sr-Latn": "Ključno za višejezični softver, međunarodni marketing i regionalni sadržaj («Kultura»).",
+        "sr-Cyrl": "Кључно за вишејезични софтвер, међународни маркетинг и регионални садржај («Култура»).",
+        "en": "Crucial for multilingual software, global campaigns, and regional content (culture)."
+      },
+      "example": "/culturaladaptation adjust examples, humor, and social etiquette to resonate naturally in Balkan markets",
+      "parameters": [
+        "/medium"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/adaptculture"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-LOC-005",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.3",
+      "category": {
+        "ro": "Adaptare regională și culturală",
+        "sr-Latn": "Regionalno i kulturološko prilagođavanje",
+        "sr-Cyrl": "Регионално и културолошко прилагођавање",
+        "en": "Regional & Cultural Adaptation"
+      },
+      "subcategory": {
+        "ro": "Marketing global",
+        "sr-Latn": "Globalni marketing",
+        "sr-Cyrl": "Глобални маркетинг",
+        "en": "Global Marketing"
+      },
+      "specialization": {
+        "ro": "Transcreație creativă",
+        "sr-Latn": "Transkreacija (Kreativni prevod)",
+        "sr-Cyrl": "Транскреација (Креативни превод)",
+        "en": "Transcreation"
+      },
+      "command": "/transcreation",
+      "name": {
+        "ro": "Transcreație creativă",
+        "sr-Latn": "Transkreacija (Kreativni prevod)",
+        "sr-Cyrl": "Транскреација (Креативни превод)",
+        "en": "Transcreation"
+      },
+      "description": {
+        "ro": "Adaptează mesajele pentru piețe și dialecte specifice prin transcreație creativă, dincolo de traducerea literală.",
+        "sr-Latn": "Prilagođava poruke specifičnim tržištima i govorima pomoću «Transkreacija (Kreativni prevod)», daleko iznad doslovnog prevoda.",
+        "sr-Cyrl": "Прилагођава поруке специфичним тржиштима и говорима помоћу «Транскреација (Креативни превод)», далеко изнад дословног превода.",
+        "en": "Adapts messaging for target regions and varieties via transcreation, going beyond literal translation."
+      },
+      "purpose": {
+        "ro": "Crucial pentru software multilingv, marketing internațional și conținut regional (marketing global).",
+        "sr-Latn": "Ključno za višejezični softver, međunarodni marketing i regionalni sadržaj («Globalni marketing»).",
+        "sr-Cyrl": "Кључно за вишејезични софтвер, међународни маркетинг и регионални садржај («Глобални маркетинг»).",
+        "en": "Crucial for multilingual software, global campaigns, and regional content (global marketing)."
+      },
+      "example": "/transcreation recreate playful brand slogan in Romanian and Serbian keeping emotional punch",
+      "parameters": [
+        "/creative",
+        "/numberedlist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/copywriting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-LGL-001",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.4",
+      "category": {
+        "ro": "Învățarea limbilor străine",
+        "sr-Latn": "Učenje stranih jezika",
+        "sr-Cyrl": "Учење страних језика",
+        "en": "Language Learning"
+      },
+      "subcategory": {
+        "ro": "Studiu structurat",
+        "sr-Latn": "Strukturisano učenje",
+        "sr-Cyrl": "Структурисано учење",
+        "en": "Structured Study"
+      },
+      "specialization": {
+        "ro": "Plan învățare limbă",
+        "sr-Latn": "Plan učenja jezika",
+        "sr-Cyrl": "План учења језика",
+        "en": "Language Learning"
+      },
+      "command": "/languagelearning",
+      "name": {
+        "ro": "Plan învățare limbă",
+        "sr-Latn": "Plan učenja jezika",
+        "sr-Cyrl": "План учења језика",
+        "en": "Language Learning"
+      },
+      "description": {
+        "ro": "Transformă AI într-un tutor lingvistic interactiv prin plan învățare limbă, oferind exerciții, feedback și conversație practică.",
+        "sr-Latn": "Pretvara AI u interaktivnog jezičkog mentora pomoću «Plan učenja jezika», nudeći vežbe, povratne informacije i konverzaciju.",
+        "sr-Cyrl": "Претвара AI у интерактивног језичког ментора помоћу «План учења језика», нудећи вежбе, повратне информације и конверзацију.",
+        "en": "Turns AI into an interactive language tutor via language learning, offering drills, feedback, and live conversation."
+      },
+      "purpose": {
+        "ro": "Ideal pentru învățarea limbilor străine la orice nivel CEFR (A1–C2) (studiu structurat).",
+        "sr-Latn": "Idealno za učenje stranih jezika na svim CEFR nivoima (A1–C2) («Strukturisano učenje»).",
+        "sr-Cyrl": "Идеално за учење страних језика на свим CEFR нивоима (А1–Ц2) («Структурисано учење»).",
+        "en": "Ideal for learning new languages across all CEFR proficiency levels (A1–C2) (structured study)."
+      },
+      "example": "/languagelearning build a 30-day B1 German study routine balancing listening, reading, and speaking",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/studyguide"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-LGL-002",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.4",
+      "category": {
+        "ro": "Învățarea limbilor străine",
+        "sr-Latn": "Učenje stranih jezika",
+        "sr-Cyrl": "Учење страних језика",
+        "en": "Language Learning"
+      },
+      "subcategory": {
+        "ro": "Vocabular",
+        "sr-Latn": "Rečnik",
+        "sr-Cyrl": "Речник",
+        "en": "Vocabulary"
+      },
+      "specialization": {
+        "ro": "Dezvoltare vocabular",
+        "sr-Latn": "Proširivanje rečnika",
+        "sr-Cyrl": "Проширивање речника",
+        "en": "Vocabulary Builder"
+      },
+      "command": "/vocabularybuilder",
+      "name": {
+        "ro": "Dezvoltare vocabular",
+        "sr-Latn": "Proširivanje rečnika",
+        "sr-Cyrl": "Проширивање речника",
+        "en": "Vocabulary Builder"
+      },
+      "description": {
+        "ro": "Transformă AI într-un tutor lingvistic interactiv prin dezvoltare vocabular, oferind exerciții, feedback și conversație practică.",
+        "sr-Latn": "Pretvara AI u interaktivnog jezičkog mentora pomoću «Proširivanje rečnika», nudeći vežbe, povratne informacije i konverzaciju.",
+        "sr-Cyrl": "Претвара AI у интерактивног језичког ментора помоћу «Проширивање речника», нудећи вежбе, повратне информације и конверзацију.",
+        "en": "Turns AI into an interactive language tutor via vocabulary builder, offering drills, feedback, and live conversation."
+      },
+      "purpose": {
+        "ro": "Ideal pentru învățarea limbilor străine la orice nivel CEFR (A1–C2) (vocabular).",
+        "sr-Latn": "Idealno za učenje stranih jezika na svim CEFR nivoima (A1–C2) («Rečnik»).",
+        "sr-Cyrl": "Идеално за учење страних језика на свим CEFR нивоима (А1–Ц2) («Речник»).",
+        "en": "Ideal for learning new languages across all CEFR proficiency levels (A1–C2) (vocabulary)."
+      },
+      "example": "/vocabularybuilder introduce 15 high-frequency business English idioms with examples and mini-quiz",
+      "parameters": [
+        "/table",
+        "/useexamples"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/flashcards"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-LGL-003",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.4",
+      "category": {
+        "ro": "Învățarea limbilor străine",
+        "sr-Latn": "Učenje stranih jezika",
+        "sr-Cyrl": "Учење страних језика",
+        "en": "Language Learning"
+      },
+      "subcategory": {
+        "ro": "Fonetică",
+        "sr-Latn": "Fonetika",
+        "sr-Cyrl": "Фонетика",
+        "en": "Phonetics"
+      },
+      "specialization": {
+        "ro": "Ghid pronunție",
+        "sr-Latn": "Vodič za izgovor",
+        "sr-Cyrl": "Водич за изговор",
+        "en": "Pronunciation Guide"
+      },
+      "command": "/pronunciation",
+      "name": {
+        "ro": "Ghid pronunție",
+        "sr-Latn": "Vodič za izgovor",
+        "sr-Cyrl": "Водич за изговор",
+        "en": "Pronunciation Guide"
+      },
+      "description": {
+        "ro": "Transformă AI într-un tutor lingvistic interactiv prin ghid pronunție, oferind exerciții, feedback și conversație practică.",
+        "sr-Latn": "Pretvara AI u interaktivnog jezičkog mentora pomoću «Vodič za izgovor», nudeći vežbe, povratne informacije i konverzaciju.",
+        "sr-Cyrl": "Претвара AI у интерактивног језичког ментора помоћу «Водич за изговор», нудећи вежбе, повратне информације и конверзацију.",
+        "en": "Turns AI into an interactive language tutor via pronunciation guide, offering drills, feedback, and live conversation."
+      },
+      "purpose": {
+        "ro": "Ideal pentru învățarea limbilor străine la orice nivel CEFR (A1–C2) (fonetică).",
+        "sr-Latn": "Idealno za učenje stranih jezika na svim CEFR nivoima (A1–C2) («Fonetika»).",
+        "sr-Cyrl": "Идеално за учење страних језика на свим CEFR нивоима (А1–Ц2) («Фонетика»).",
+        "en": "Ideal for learning new languages across all CEFR proficiency levels (A1–C2) (phonetics)."
+      },
+      "example": "/pronunciation explain tricky vowel and consonant contrasts with IPA symbols and tongue-position tips",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/languagelearning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-LGL-004",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.4",
+      "category": {
+        "ro": "Învățarea limbilor străine",
+        "sr-Latn": "Učenje stranih jezika",
+        "sr-Cyrl": "Учење страних језика",
+        "en": "Language Learning"
+      },
+      "subcategory": {
+        "ro": "Vorbire",
+        "sr-Latn": "Govor",
+        "sr-Cyrl": "Говор",
+        "en": "Speaking"
+      },
+      "specialization": {
+        "ro": "Practică conversațională",
+        "sr-Latn": "Vežba konverzacije",
+        "sr-Cyrl": "Вежба конверзације",
+        "en": "Conversation Practice"
+      },
+      "command": "/conversationpractice",
+      "name": {
+        "ro": "Practică conversațională",
+        "sr-Latn": "Vežba konverzacije",
+        "sr-Cyrl": "Вежба конверзације",
+        "en": "Conversation Practice"
+      },
+      "description": {
+        "ro": "Transformă AI într-un tutor lingvistic interactiv prin practică conversațională, oferind exerciții, feedback și conversație practică.",
+        "sr-Latn": "Pretvara AI u interaktivnog jezičkog mentora pomoću «Vežba konverzacije», nudeći vežbe, povratne informacije i konverzaciju.",
+        "sr-Cyrl": "Претвара AI у интерактивног језичког ментора помоћу «Вежба конверзације», нудећи вежбе, повратне информације и конверзацију.",
+        "en": "Turns AI into an interactive language tutor via conversation practice, offering drills, feedback, and live conversation."
+      },
+      "purpose": {
+        "ro": "Ideal pentru învățarea limbilor străine la orice nivel CEFR (A1–C2) (vorbire).",
+        "sr-Latn": "Idealno za učenje stranih jezika na svim CEFR nivoima (A1–C2) («Govor»).",
+        "sr-Cyrl": "Идеално за учење страних језика на свим CEFR нивоима (А1–Ц2) («Говор»).",
+        "en": "Ideal for learning new languages across all CEFR proficiency levels (A1–C2) (speaking)."
+      },
+      "example": "/conversationpractice role-play checking into a hotel in Italian and gently correct my replies after each turn",
+      "parameters": [
+        "/friendly"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/languagelearning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "TRN-LGL-005",
+      "domain_id": "18",
+      "domain_code": "TRN",
+      "domain": {
+        "ro": "Traducere și limbaj",
+        "sr-Latn": "Prevođenje i jezik",
+        "sr-Cyrl": "Превођење и језик",
+        "en": "AI Translation & Language"
+      },
+      "domain_group": "domain",
+      "category_id": "18.4",
+      "category": {
+        "ro": "Învățarea limbilor străine",
+        "sr-Latn": "Učenje stranih jezika",
+        "sr-Cyrl": "Учење страних језика",
+        "en": "Language Learning"
+      },
+      "subcategory": {
+        "ro": "Gramatică",
+        "sr-Latn": "Gramatika",
+        "sr-Cyrl": "Граматика",
+        "en": "Grammar"
+      },
+      "specialization": {
+        "ro": "Lecție de gramatică",
+        "sr-Latn": "Lekcija gramatike",
+        "sr-Cyrl": "Лекција граматике",
+        "en": "Grammar Lesson"
+      },
+      "command": "/grammarlesson",
+      "name": {
+        "ro": "Lecție de gramatică",
+        "sr-Latn": "Lekcija gramatike",
+        "sr-Cyrl": "Лекција граматике",
+        "en": "Grammar Lesson"
+      },
+      "description": {
+        "ro": "Transformă AI într-un tutor lingvistic interactiv prin lecție de gramatică, oferind exerciții, feedback și conversație practică.",
+        "sr-Latn": "Pretvara AI u interaktivnog jezičkog mentora pomoću «Lekcija gramatike», nudeći vežbe, povratne informacije i konverzaciju.",
+        "sr-Cyrl": "Претвара AI у интерактивног језичког ментора помоћу «Лекција граматике», нудећи вежбе, повратне информације и конверзацију.",
+        "en": "Turns AI into an interactive language tutor via grammar lesson, offering drills, feedback, and live conversation."
+      },
+      "purpose": {
+        "ro": "Ideal pentru învățarea limbilor străine la orice nivel CEFR (A1–C2) (gramatică).",
+        "sr-Latn": "Idealno za učenje stranih jezika na svim CEFR nivoima (A1–C2) («Gramatika»).",
+        "sr-Cyrl": "Идеално за учење страних језика на свим CEFR нивоима (А1–Ц2) («Граматика»).",
+        "en": "Ideal for learning new languages across all CEFR proficiency levels (A1–C2) (grammar)."
+      },
+      "example": "/grammarlesson explain Serbian seven grammatical cases with clear color-coded examples and 5 drills",
+      "parameters": [
+        "/useexamples",
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/teach"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

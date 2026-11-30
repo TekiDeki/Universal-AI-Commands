@@ -1,0 +1,1922 @@
+{
+  "domain": {
+    "num": "21",
+    "code": "SCI",
+    "folder": "21-SCIENCE-ENGINEERING",
+    "group": "domain",
+    "name": {
+      "ro": "Știință, inginerie și industrie",
+      "sr-Latn": "Nauka, inženjerstvo i industrija",
+      "sr-Cyrl": "Наука, инжењерство и индустрија",
+      "en": "AI Science, Engineering & Industry"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "Claude",
+      "ChatGPT",
+      "Gemini",
+      "Perplexity"
+    ]
+  },
+  "count": 24,
+  "commands": [
+    {
+      "id": "SCI-PHY-001",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.1",
+      "category": {
+        "ro": "Fizică și matematică",
+        "sr-Latn": "Fizika i matematika",
+        "sr-Cyrl": "Физика и математика",
+        "en": "Physics & Mathematics"
+      },
+      "subcategory": {
+        "ro": "Fizică",
+        "sr-Latn": "Fizika",
+        "sr-Cyrl": "Физика",
+        "en": "Physics"
+      },
+      "specialization": {
+        "ro": "Fizică generală",
+        "sr-Latn": "Opšta fizika",
+        "sr-Cyrl": "Општа физика",
+        "en": "Physics"
+      },
+      "command": "/physics",
+      "name": {
+        "ro": "Fizică generală",
+        "sr-Latn": "Opšta fizika",
+        "sr-Cyrl": "Општа физика",
+        "en": "Physics"
+      },
+      "description": {
+        "ro": "Formulează și analizează modele riguroase de fizică generală, prezentând ecuațiile, unitățile și interpretarea fizică.",
+        "sr-Latn": "Formuliše i analizira precizne modele iz oblasti «Opšta fizika», prikazujući jednačine, jedinice i fizičko tumačenje.",
+        "sr-Cyrl": "Формулише и анализира прецизне моделе из области «Општа физика», приказујући једначине, јединице и физичко тумачење.",
+        "en": "Formulates and analyzes rigorous physics models showing governing equations, units, and physical interpretation."
+      },
+      "purpose": {
+        "ro": "Util pentru cercetare tehnică, calcul numeric și educație universitară (fizică).",
+        "sr-Latn": "Korisno za tehnička istraživanja, numeričke proračune i univerzitetsku nastavu («Fizika»).",
+        "sr-Cyrl": "Корисно за техничка истраживања, нумеричке прорачуне и универзитетску наставу («Физика»).",
+        "en": "Used for engineering research, numerical computation, and STEM coursework (physics)."
+      },
+      "example": "/physics derive conservation of momentum and kinetic energy for an elastic two-body collision",
+      "parameters": [
+        "/stepbystep",
+        "/academic"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/physicsanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-PHY-002",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.1",
+      "category": {
+        "ro": "Fizică și matematică",
+        "sr-Latn": "Fizika i matematika",
+        "sr-Cyrl": "Физика и математика",
+        "en": "Physics & Mathematics"
+      },
+      "subcategory": {
+        "ro": "Fizică modernă",
+        "sr-Latn": "Moderna fizika",
+        "sr-Cyrl": "Модерна физика",
+        "en": "Modern Physics"
+      },
+      "specialization": {
+        "ro": "Fizică cuantică",
+        "sr-Latn": "Kvantna fizika",
+        "sr-Cyrl": "Квантна физика",
+        "en": "Quantum Physics"
+      },
+      "command": "/quantumphysics",
+      "name": {
+        "ro": "Fizică cuantică",
+        "sr-Latn": "Kvantna fizika",
+        "sr-Cyrl": "Квантна физика",
+        "en": "Quantum Physics"
+      },
+      "description": {
+        "ro": "Formulează și analizează modele riguroase de fizică cuantică, prezentând ecuațiile, unitățile și interpretarea fizică.",
+        "sr-Latn": "Formuliše i analizira precizne modele iz oblasti «Kvantna fizika», prikazujući jednačine, jedinice i fizičko tumačenje.",
+        "sr-Cyrl": "Формулише и анализира прецизне моделе из области «Квантна физика», приказујући једначине, јединице и физичко тумачење.",
+        "en": "Formulates and analyzes rigorous quantum physics models showing governing equations, units, and physical interpretation."
+      },
+      "purpose": {
+        "ro": "Util pentru cercetare tehnică, calcul numeric și educație universitară (fizică modernă).",
+        "sr-Latn": "Korisno za tehnička istraživanja, numeričke proračune i univerzitetsku nastavu («Moderna fizika»).",
+        "sr-Cyrl": "Корисно за техничка истраживања, нумеричке прорачуне и универзитетску наставу («Модерна физика»).",
+        "en": "Used for engineering research, numerical computation, and STEM coursework (modern physics)."
+      },
+      "example": "/quantumphysics explain quantum superposition, tunneling, and measurement collapse intuitively",
+      "parameters": [
+        "/academic"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/physics"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-PHY-003",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.1",
+      "category": {
+        "ro": "Fizică și matematică",
+        "sr-Latn": "Fizika i matematika",
+        "sr-Cyrl": "Физика и математика",
+        "en": "Physics & Mathematics"
+      },
+      "subcategory": {
+        "ro": "Fizică",
+        "sr-Latn": "Fizika",
+        "sr-Cyrl": "Физика",
+        "en": "Physics"
+      },
+      "specialization": {
+        "ro": "Mecanică clasică",
+        "sr-Latn": "Klasična mehanika",
+        "sr-Cyrl": "Класична механика",
+        "en": "Classical Mechanics"
+      },
+      "command": "/classicalmechanics",
+      "name": {
+        "ro": "Mecanică clasică",
+        "sr-Latn": "Klasična mehanika",
+        "sr-Cyrl": "Класична механика",
+        "en": "Classical Mechanics"
+      },
+      "description": {
+        "ro": "Formulează și analizează modele riguroase de mecanică clasică, prezentând ecuațiile, unitățile și interpretarea fizică.",
+        "sr-Latn": "Formuliše i analizira precizne modele iz oblasti «Klasična mehanika», prikazujući jednačine, jedinice i fizičko tumačenje.",
+        "sr-Cyrl": "Формулише и анализира прецизне моделе из области «Класична механика», приказујући једначине, јединице и физичко тумачење.",
+        "en": "Formulates and analyzes rigorous classical mechanics models showing governing equations, units, and physical interpretation."
+      },
+      "purpose": {
+        "ro": "Util pentru cercetare tehnică, calcul numeric și educație universitară (fizică).",
+        "sr-Latn": "Korisno za tehnička istraživanja, numeričke proračune i univerzitetsku nastavu («Fizika»).",
+        "sr-Cyrl": "Корисно за техничка истраживања, нумеричке прорачуне и универзитетску наставу («Физика»).",
+        "en": "Used for engineering research, numerical computation, and STEM coursework (physics)."
+      },
+      "example": "/classicalmechanics derive Lagrangian equations of motion for a double pendulum system",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/mechanicalengineering"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-PHY-004",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.1",
+      "category": {
+        "ro": "Fizică și matematică",
+        "sr-Latn": "Fizika i matematika",
+        "sr-Cyrl": "Физика и математика",
+        "en": "Physics & Mathematics"
+      },
+      "subcategory": {
+        "ro": "Fizică",
+        "sr-Latn": "Fizika",
+        "sr-Cyrl": "Физика",
+        "en": "Physics"
+      },
+      "specialization": {
+        "ro": "Termodinamică",
+        "sr-Latn": "Termodinamika",
+        "sr-Cyrl": "Термодинамика",
+        "en": "Thermodynamics"
+      },
+      "command": "/thermodynamics",
+      "name": {
+        "ro": "Termodinamică",
+        "sr-Latn": "Termodinamika",
+        "sr-Cyrl": "Термодинамика",
+        "en": "Thermodynamics"
+      },
+      "description": {
+        "ro": "Formulează și analizează modele riguroase de termodinamică, prezentând ecuațiile, unitățile și interpretarea fizică.",
+        "sr-Latn": "Formuliše i analizira precizne modele iz oblasti «Termodinamika», prikazujući jednačine, jedinice i fizičko tumačenje.",
+        "sr-Cyrl": "Формулише и анализира прецизне моделе из области «Термодинамика», приказујући једначине, јединице и физичко тумачење.",
+        "en": "Formulates and analyzes rigorous thermodynamics models showing governing equations, units, and physical interpretation."
+      },
+      "purpose": {
+        "ro": "Util pentru cercetare tehnică, calcul numeric și educație universitară (fizică).",
+        "sr-Latn": "Korisno za tehnička istraživanja, numeričke proračune i univerzitetsku nastavu («Fizika»).",
+        "sr-Cyrl": "Корисно за техничка истраживања, нумеричке прорачуне и универзитетску наставу («Физика»).",
+        "en": "Used for engineering research, numerical computation, and STEM coursework (physics)."
+      },
+      "example": "/thermodynamics compute Carnot efficiency and heat-pump COP across winter ambient temperatures",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/energyoptimization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-PHY-005",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.1",
+      "category": {
+        "ro": "Fizică și matematică",
+        "sr-Latn": "Fizika i matematika",
+        "sr-Cyrl": "Физика и математика",
+        "en": "Physics & Mathematics"
+      },
+      "subcategory": {
+        "ro": "Fizică",
+        "sr-Latn": "Fizika",
+        "sr-Cyrl": "Физика",
+        "en": "Physics"
+      },
+      "specialization": {
+        "ro": "Electromagnetism",
+        "sr-Latn": "Elektromagnetizam",
+        "sr-Cyrl": "Електромагнетизам",
+        "en": "Electromagnetism"
+      },
+      "command": "/electromagnetism",
+      "name": {
+        "ro": "Electromagnetism",
+        "sr-Latn": "Elektromagnetizam",
+        "sr-Cyrl": "Електромагнетизам",
+        "en": "Electromagnetism"
+      },
+      "description": {
+        "ro": "Formulează și analizează modele riguroase de electromagnetism, prezentând ecuațiile, unitățile și interpretarea fizică.",
+        "sr-Latn": "Formuliše i analizira precizne modele iz oblasti «Elektromagnetizam», prikazujući jednačine, jedinice i fizičko tumačenje.",
+        "sr-Cyrl": "Формулише и анализира прецизне моделе из области «Електромагнетизам», приказујући једначине, јединице и физичко тумачење.",
+        "en": "Formulates and analyzes rigorous electromagnetism models showing governing equations, units, and physical interpretation."
+      },
+      "purpose": {
+        "ro": "Util pentru cercetare tehnică, calcul numeric și educație universitară (fizică).",
+        "sr-Latn": "Korisno za tehnička istraživanja, numeričke proračune i univerzitetsku nastavu («Fizika»).",
+        "sr-Cyrl": "Корисно за техничка истраживања, нумеричке прорачуне и универзитетску наставу («Физика»).",
+        "en": "Used for engineering research, numerical computation, and STEM coursework (physics)."
+      },
+      "example": "/electromagnetism explain Maxwell's equations and electromagnetic induction in transformers",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/electricalengineering"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-PHY-006",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.1",
+      "category": {
+        "ro": "Fizică și matematică",
+        "sr-Latn": "Fizika i matematika",
+        "sr-Cyrl": "Физика и математика",
+        "en": "Physics & Mathematics"
+      },
+      "subcategory": {
+        "ro": "Matematică aplicată",
+        "sr-Latn": "Primenjena matematika",
+        "sr-Cyrl": "Примењена математика",
+        "en": "Applied Math"
+      },
+      "specialization": {
+        "ro": "Modelare matematică",
+        "sr-Latn": "Matematičko modelovanje",
+        "sr-Cyrl": "Математичко моделовање",
+        "en": "Mathematical Modeling"
+      },
+      "command": "/mathematicalmodeling",
+      "name": {
+        "ro": "Modelare matematică",
+        "sr-Latn": "Matematičko modelovanje",
+        "sr-Cyrl": "Математичко моделовање",
+        "en": "Mathematical Modeling"
+      },
+      "description": {
+        "ro": "Formulează și analizează modele riguroase de modelare matematică, prezentând ecuațiile, unitățile și interpretarea fizică.",
+        "sr-Latn": "Formuliše i analizira precizne modele iz oblasti «Matematičko modelovanje», prikazujući jednačine, jedinice i fizičko tumačenje.",
+        "sr-Cyrl": "Формулише и анализира прецизне моделе из области «Математичко моделовање», приказујући једначине, јединице и физичко тумачење.",
+        "en": "Formulates and analyzes rigorous mathematical modeling models showing governing equations, units, and physical interpretation."
+      },
+      "purpose": {
+        "ro": "Util pentru cercetare tehnică, calcul numeric și educație universitară (matematică aplicată).",
+        "sr-Latn": "Korisno za tehnička istraživanja, numeričke proračune i univerzitetsku nastavu («Primenjena matematika»).",
+        "sr-Cyrl": "Корисно за техничка истраживања, нумеричке прорачуне и универзитетску наставу («Примењена математика»).",
+        "en": "Used for engineering research, numerical computation, and STEM coursework (applied math)."
+      },
+      "example": "/mathematicalmodeling formulate coupled ODE model of predator-prey population dynamics in Python",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/scientificmodeling"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-PHY-007",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.1",
+      "category": {
+        "ro": "Fizică și matematică",
+        "sr-Latn": "Fizika i matematika",
+        "sr-Cyrl": "Физика и математика",
+        "en": "Physics & Mathematics"
+      },
+      "subcategory": {
+        "ro": "Matematică aplicată",
+        "sr-Latn": "Primenjena matematika",
+        "sr-Cyrl": "Примењена математика",
+        "en": "Applied Math"
+      },
+      "specialization": {
+        "ro": "Analiză numerică",
+        "sr-Latn": "Numerička analiza",
+        "sr-Cyrl": "Нумеричка анализа",
+        "en": "Numerical Analysis"
+      },
+      "command": "/numericalanalysis",
+      "name": {
+        "ro": "Analiză numerică",
+        "sr-Latn": "Numerička analiza",
+        "sr-Cyrl": "Нумеричка анализа",
+        "en": "Numerical Analysis"
+      },
+      "description": {
+        "ro": "Formulează și analizează modele riguroase de analiză numerică, prezentând ecuațiile, unitățile și interpretarea fizică.",
+        "sr-Latn": "Formuliše i analizira precizne modele iz oblasti «Numerička analiza», prikazujući jednačine, jedinice i fizičko tumačenje.",
+        "sr-Cyrl": "Формулише и анализира прецизне моделе из области «Нумеричка анализа», приказујући једначине, јединице и физичко тумачење.",
+        "en": "Formulates and analyzes rigorous numerical analysis models showing governing equations, units, and physical interpretation."
+      },
+      "purpose": {
+        "ro": "Util pentru cercetare tehnică, calcul numeric și educație universitară (matematică aplicată).",
+        "sr-Latn": "Korisno za tehnička istraživanja, numeričke proračune i univerzitetsku nastavu («Primenjena matematika»).",
+        "sr-Cyrl": "Корисно за техничка истраживања, нумеричке прорачуне и универзитетску наставу («Примењена математика»).",
+        "en": "Used for engineering research, numerical computation, and STEM coursework (applied math)."
+      },
+      "example": "/numericalanalysis compare Runge-Kutta RK4 vs Euler step-size stability and truncation error",
+      "parameters": [
+        "/python",
+        "/technical"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/mathematicalmodeling"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-BIO-001",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.2",
+      "category": {
+        "ro": "Chimie și biologie",
+        "sr-Latn": "Hemija i biologija",
+        "sr-Cyrl": "Хемија и биологија",
+        "en": "Chemistry & Biology"
+      },
+      "subcategory": {
+        "ro": "Chimie computațională",
+        "sr-Latn": "Računarska hemija",
+        "sr-Cyrl": "Рачунарска хемија",
+        "en": "Computational Chemistry"
+      },
+      "specialization": {
+        "ro": "Modelare moleculară",
+        "sr-Latn": "Molekularno modelovanje",
+        "sr-Cyrl": "Молекуларно моделовање",
+        "en": "Molecular Modeling"
+      },
+      "command": "/molecularmodeling",
+      "name": {
+        "ro": "Modelare moleculară",
+        "sr-Latn": "Molekularno modelovanje",
+        "sr-Cyrl": "Молекуларно моделовање",
+        "en": "Molecular Modeling"
+      },
+      "description": {
+        "ro": "Sprijină analiza computațională și documentarea științifică pentru modelare moleculară.",
+        "sr-Latn": "Podržava računarsku analizu i naučnu dokumentaciju za oblast «Molekularno modelovanje».",
+        "sr-Cyrl": "Подржава рачунарску анализу и научну документацију за област «Молекуларно моделовање».",
+        "en": "Supports computational analysis and scientific synthesis in molecular modeling."
+      },
+      "purpose": {
+        "ro": "Destinat cercetătorilor, studenților și laboratoarelor din științele vieții (chimie computațională).",
+        "sr-Latn": "Namenjeno istraživačima, studentima i laboratorijama prirodnih nauka («Računarska hemija»).",
+        "sr-Cyrl": "Намењено истраживачима, студентима и лабораторијама природних наука («Рачунарска хемија»).",
+        "en": "Designed for life-science researchers, students, and computational laboratories (computational chemistry)."
+      },
+      "example": "/molecularmodeling outline workflow for ligand-protein docking preparation and energy minimization",
+      "parameters": [
+        "/academic"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/chemicalsimulation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-BIO-002",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.2",
+      "category": {
+        "ro": "Chimie și biologie",
+        "sr-Latn": "Hemija i biologija",
+        "sr-Cyrl": "Хемија и биологија",
+        "en": "Chemistry & Biology"
+      },
+      "subcategory": {
+        "ro": "Chimie computațională",
+        "sr-Latn": "Računarska hemija",
+        "sr-Cyrl": "Рачунарска хемија",
+        "en": "Computational Chemistry"
+      },
+      "specialization": {
+        "ro": "Simulare chimică",
+        "sr-Latn": "Hemijska simulacija",
+        "sr-Cyrl": "Хемијска симулација",
+        "en": "Chemical Simulation"
+      },
+      "command": "/chemicalsimulation",
+      "name": {
+        "ro": "Simulare chimică",
+        "sr-Latn": "Hemijska simulacija",
+        "sr-Cyrl": "Хемијска симулација",
+        "en": "Chemical Simulation"
+      },
+      "description": {
+        "ro": "Sprijină analiza computațională și documentarea științifică pentru simulare chimică.",
+        "sr-Latn": "Podržava računarsku analizu i naučnu dokumentaciju za oblast «Hemijska simulacija».",
+        "sr-Cyrl": "Подржава рачунарску анализу и научну документацију за област «Хемијска симулација».",
+        "en": "Supports computational analysis and scientific synthesis in chemical simulation."
+      },
+      "purpose": {
+        "ro": "Destinat cercetătorilor, studenților și laboratoarelor din științele vieții (chimie computațională).",
+        "sr-Latn": "Namenjeno istraživačima, studentima i laboratorijama prirodnih nauka («Računarska hemija»).",
+        "sr-Cyrl": "Намењено истраживачима, студентима и лабораторијама природних наука («Рачунарска хемија»).",
+        "en": "Designed for life-science researchers, students, and computational laboratories (computational chemistry)."
+      },
+      "example": "/chemicalsimulation model first-order reaction kinetics concentration curves over time in Python",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/chemistryanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-BIO-003",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.2",
+      "category": {
+        "ro": "Chimie și biologie",
+        "sr-Latn": "Hemija i biologija",
+        "sr-Cyrl": "Хемија и биологија",
+        "en": "Chemistry & Biology"
+      },
+      "subcategory": {
+        "ro": "Științele vieții",
+        "sr-Latn": "Biološke nauke",
+        "sr-Cyrl": "Биолошке науке",
+        "en": "Life Sciences"
+      },
+      "specialization": {
+        "ro": "Analiză biologică",
+        "sr-Latn": "Biološka analiza",
+        "sr-Cyrl": "Биолошка анализа",
+        "en": "Biological Analysis"
+      },
+      "command": "/biologicalanalysis",
+      "name": {
+        "ro": "Analiză biologică",
+        "sr-Latn": "Biološka analiza",
+        "sr-Cyrl": "Биолошка анализа",
+        "en": "Biological Analysis"
+      },
+      "description": {
+        "ro": "Sprijină analiza computațională și documentarea științifică pentru analiză biologică.",
+        "sr-Latn": "Podržava računarsku analizu i naučnu dokumentaciju za oblast «Biološka analiza».",
+        "sr-Cyrl": "Подржава рачунарску анализу и научну документацију за област «Биолошка анализа».",
+        "en": "Supports computational analysis and scientific synthesis in biological analysis."
+      },
+      "purpose": {
+        "ro": "Destinat cercetătorilor, studenților și laboratoarelor din științele vieții (științele vieții).",
+        "sr-Latn": "Namenjeno istraživačima, studentima i laboratorijama prirodnih nauka («Biološke nauke»).",
+        "sr-Cyrl": "Намењено истраживачима, студентима и лабораторијама природних наука («Биолошке науке»).",
+        "en": "Designed for life-science researchers, students, and computational laboratories (life sciences)."
+      },
+      "example": "/biologicalanalysis compare metabolic pathway regulation under aerobic vs anaerobic conditions",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/biologyanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-BIO-004",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.2",
+      "category": {
+        "ro": "Chimie și biologie",
+        "sr-Latn": "Hemija i biologija",
+        "sr-Cyrl": "Хемија и биологија",
+        "en": "Chemistry & Biology"
+      },
+      "subcategory": {
+        "ro": "Genetică",
+        "sr-Latn": "Genetika",
+        "sr-Cyrl": "Генетика",
+        "en": "Genetics"
+      },
+      "specialization": {
+        "ro": "Cercetare genomică",
+        "sr-Latn": "Genomska istraživanja",
+        "sr-Cyrl": "Геномска истраживања",
+        "en": "Genomics Research"
+      },
+      "command": "/genomicsresearch",
+      "name": {
+        "ro": "Cercetare genomică",
+        "sr-Latn": "Genomska istraživanja",
+        "sr-Cyrl": "Геномска истраживања",
+        "en": "Genomics Research"
+      },
+      "description": {
+        "ro": "Sprijină analiza computațională și documentarea științifică pentru cercetare genomică.",
+        "sr-Latn": "Podržava računarsku analizu i naučnu dokumentaciju za oblast «Genomska istraživanja».",
+        "sr-Cyrl": "Подржава рачунарску анализу и научну документацију за област «Геномска истраживања».",
+        "en": "Supports computational analysis and scientific synthesis in genomics research."
+      },
+      "purpose": {
+        "ro": "Destinat cercetătorilor, studenților și laboratoarelor din științele vieții (genetică).",
+        "sr-Latn": "Namenjeno istraživačima, studentima i laboratorijama prirodnih nauka («Genetika»).",
+        "sr-Cyrl": "Намењено истраживачима, студентима и лабораторијама природних наука («Генетика»).",
+        "en": "Designed for life-science researchers, students, and computational laboratories (genetics)."
+      },
+      "example": "/genomicsresearch explain FASTQ quality trimming, read alignment, and variant calling steps",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/bioinformatics"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-BIO-005",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.2",
+      "category": {
+        "ro": "Chimie și biologie",
+        "sr-Latn": "Hemija i biologija",
+        "sr-Cyrl": "Хемија и биологија",
+        "en": "Chemistry & Biology"
+      },
+      "subcategory": {
+        "ro": "Biologie computațională",
+        "sr-Latn": "Računarska biologija",
+        "sr-Cyrl": "Рачунарска биологија",
+        "en": "Computational Biology"
+      },
+      "specialization": {
+        "ro": "Bioinformatică",
+        "sr-Latn": "Bioinformatika",
+        "sr-Cyrl": "Биоинформатика",
+        "en": "Bioinformatics"
+      },
+      "command": "/bioinformatics",
+      "name": {
+        "ro": "Bioinformatică",
+        "sr-Latn": "Bioinformatika",
+        "sr-Cyrl": "Биоинформатика",
+        "en": "Bioinformatics"
+      },
+      "description": {
+        "ro": "Sprijină analiza computațională și documentarea științifică pentru bioinformatică.",
+        "sr-Latn": "Podržava računarsku analizu i naučnu dokumentaciju za oblast «Bioinformatika».",
+        "sr-Cyrl": "Подржава рачунарску анализу и научну документацију за област «Биоинформатика».",
+        "en": "Supports computational analysis and scientific synthesis in bioinformatics."
+      },
+      "purpose": {
+        "ro": "Destinat cercetătorilor, studenților și laboratoarelor din științele vieții (biologie computațională).",
+        "sr-Latn": "Namenjeno istraživačima, studentima i laboratorijama prirodnih nauka («Računarska biologija»).",
+        "sr-Cyrl": "Намењено истраживачима, студентима и лабораторијама природних наука («Рачунарска биологија»).",
+        "en": "Designed for life-science researchers, students, and computational laboratories (computational biology)."
+      },
+      "example": "/bioinformatics write Python Biopython script computing GC content and sequence motif matches",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/genomicsresearch"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-ENG-001",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.3",
+      "category": {
+        "ro": "Inginerie",
+        "sr-Latn": "Inženjerstvo",
+        "sr-Cyrl": "Инжењерство",
+        "en": "Engineering"
+      },
+      "subcategory": {
+        "ro": "Mecanică",
+        "sr-Latn": "Mašinstvo",
+        "sr-Cyrl": "Машинство",
+        "en": "Mechanical"
+      },
+      "specialization": {
+        "ro": "Inginerie mecanică",
+        "sr-Latn": "Mašinsko inženjerstvo",
+        "sr-Cyrl": "Машинско инжењерство",
+        "en": "Mechanical Engineering"
+      },
+      "command": "/mechanicalengineering",
+      "name": {
+        "ro": "Inginerie mecanică",
+        "sr-Latn": "Mašinsko inženjerstvo",
+        "sr-Cyrl": "Машинско инжењерство",
+        "en": "Mechanical Engineering"
+      },
+      "description": {
+        "ro": "Asistă calculul preliminar, specificațiile și proiectarea tehnică pentru inginerie mecanică.",
+        "sr-Latn": "Pomaže preliminarne proračune, specifikacije i tehničko projektovanje u oblasti «Mašinsko inženjerstvo».",
+        "sr-Cyrl": "Помаже прелиминарне прорачуне, спецификације и техничко пројектовање у области «Машинско инжењерство».",
+        "en": "Assists preliminary engineering calculations, specifications, and technical design in mechanical engineering."
+      },
+      "purpose": {
+        "ro": "Util pentru prototipare tehnică, specificații de materiale și verificare conceptuală (mecanică).",
+        "sr-Latn": "Korisno za tehničko prototipiranje, specifikacije materijala i konceptualne provere («Mašinstvo»).",
+        "sr-Cyrl": "Корисно за техничко прототипирање, спецификације материјала и концептуалне провере («Машинство»).",
+        "en": "Useful for technical prototyping, design calculations, and specification reviews (mechanical)."
+      },
+      "example": "/mechanicalengineering calculate beam bending stress and safety factor for aluminum cantilever bracket",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/finiteelementanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-ENG-002",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.3",
+      "category": {
+        "ro": "Inginerie",
+        "sr-Latn": "Inženjerstvo",
+        "sr-Cyrl": "Инжењерство",
+        "en": "Engineering"
+      },
+      "subcategory": {
+        "ro": "Electric",
+        "sr-Latn": "Elektrotehnika",
+        "sr-Cyrl": "Електротехника",
+        "en": "Electrical"
+      },
+      "specialization": {
+        "ro": "Inginerie electrică",
+        "sr-Latn": "Elektrotehnika",
+        "sr-Cyrl": "Електротехника",
+        "en": "Electrical Engineering"
+      },
+      "command": "/electricalengineering",
+      "name": {
+        "ro": "Inginerie electrică",
+        "sr-Latn": "Elektrotehnika",
+        "sr-Cyrl": "Електротехника",
+        "en": "Electrical Engineering"
+      },
+      "description": {
+        "ro": "Asistă calculul preliminar, specificațiile și proiectarea tehnică pentru inginerie electrică.",
+        "sr-Latn": "Pomaže preliminarne proračune, specifikacije i tehničko projektovanje u oblasti «Elektrotehnika».",
+        "sr-Cyrl": "Помаже прелиминарне прорачуне, спецификације и техничко пројектовање у области «Електротехника».",
+        "en": "Assists preliminary engineering calculations, specifications, and technical design in electrical engineering."
+      },
+      "purpose": {
+        "ro": "Util pentru prototipare tehnică, specificații de materiale și verificare conceptuală (electric).",
+        "sr-Latn": "Korisno za tehničko prototipiranje, specifikacije materijala i konceptualne provere («Elektrotehnika»).",
+        "sr-Cyrl": "Корисно за техничко прототипирање, спецификације материјала и концептуалне провере («Електротехника»).",
+        "en": "Useful for technical prototyping, design calculations, and specification reviews (electrical)."
+      },
+      "example": "/electricalengineering size solar inverter cabling, breaker rating, and voltage drop over 25 meters",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/electronicsdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-ENG-003",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.3",
+      "category": {
+        "ro": "Inginerie",
+        "sr-Latn": "Inženjerstvo",
+        "sr-Cyrl": "Инжењерство",
+        "en": "Engineering"
+      },
+      "subcategory": {
+        "ro": "Construcții",
+        "sr-Latn": "Građevinarstvo",
+        "sr-Cyrl": "Грађевинарство",
+        "en": "Civil"
+      },
+      "specialization": {
+        "ro": "Inginerie civilă",
+        "sr-Latn": "Građevinarstvo",
+        "sr-Cyrl": "Грађевинарство",
+        "en": "Civil Engineering"
+      },
+      "command": "/civilengineering",
+      "name": {
+        "ro": "Inginerie civilă",
+        "sr-Latn": "Građevinarstvo",
+        "sr-Cyrl": "Грађевинарство",
+        "en": "Civil Engineering"
+      },
+      "description": {
+        "ro": "Asistă calculul preliminar, specificațiile și proiectarea tehnică pentru inginerie civilă.",
+        "sr-Latn": "Pomaže preliminarne proračune, specifikacije i tehničko projektovanje u oblasti «Građevinarstvo».",
+        "sr-Cyrl": "Помаже прелиминарне прорачуне, спецификације и техничко пројектовање у области «Грађевинарство».",
+        "en": "Assists preliminary engineering calculations, specifications, and technical design in civil engineering."
+      },
+      "purpose": {
+        "ro": "Util pentru prototipare tehnică, specificații de materiale și verificare conceptuală (construcții).",
+        "sr-Latn": "Korisno za tehničko prototipiranje, specifikacije materijala i konceptualne provere («Građevinarstvo»).",
+        "sr-Cyrl": "Корисно за техничко прототипирање, спецификације материјала и концептуалне провере («Грађевинарство»).",
+        "en": "Useful for technical prototyping, design calculations, and specification reviews (civil)."
+      },
+      "example": "/civilengineering outline geotechnical site investigation and stormwater drainage design criteria",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/architecture"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-ENG-004",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.3",
+      "category": {
+        "ro": "Inginerie",
+        "sr-Latn": "Inženjerstvo",
+        "sr-Cyrl": "Инжењерство",
+        "en": "Engineering"
+      },
+      "subcategory": {
+        "ro": "Electronică",
+        "sr-Latn": "Elektronika",
+        "sr-Cyrl": "Електроника",
+        "en": "Electronics"
+      },
+      "specialization": {
+        "ro": "Proiectare electronică",
+        "sr-Latn": "Dizajn elektronike",
+        "sr-Cyrl": "Дизајн електронике",
+        "en": "Electronics Design"
+      },
+      "command": "/electronicsdesign",
+      "name": {
+        "ro": "Proiectare electronică",
+        "sr-Latn": "Dizajn elektronike",
+        "sr-Cyrl": "Дизајн електронике",
+        "en": "Electronics Design"
+      },
+      "description": {
+        "ro": "Asistă calculul preliminar, specificațiile și proiectarea tehnică pentru proiectare electronică.",
+        "sr-Latn": "Pomaže preliminarne proračune, specifikacije i tehničko projektovanje u oblasti «Dizajn elektronike».",
+        "sr-Cyrl": "Помаже прелиминарне прорачуне, спецификације и техничко пројектовање у области «Дизајн електронике».",
+        "en": "Assists preliminary engineering calculations, specifications, and technical design in electronics design."
+      },
+      "purpose": {
+        "ro": "Util pentru prototipare tehnică, specificații de materiale și verificare conceptuală (electronică).",
+        "sr-Latn": "Korisno za tehničko prototipiranje, specifikacije materijala i konceptualne provere («Elektronika»).",
+        "sr-Cyrl": "Корисно за техничко прототипирање, спецификације материјала и концептуалне провере («Електроника»).",
+        "en": "Useful for technical prototyping, design calculations, and specification reviews (electronics)."
+      },
+      "example": "/electronicsdesign design ESP32 battery-powered sensor schematic with low-quiescent LDO regulator",
+      "parameters": [
+        "/technical"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/electricalengineering"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-ENG-005",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.3",
+      "category": {
+        "ro": "Inginerie",
+        "sr-Latn": "Inženjerstvo",
+        "sr-Cyrl": "Инжењерство",
+        "en": "Engineering"
+      },
+      "subcategory": {
+        "ro": "Proiectare 3D",
+        "sr-Latn": "3D projektovanje",
+        "sr-Cyrl": "3D пројектовање",
+        "en": "3D CAD"
+      },
+      "specialization": {
+        "ro": "Modelare CAD",
+        "sr-Latn": "CAD modelovanje",
+        "sr-Cyrl": "CAD моделовање",
+        "en": "CAD Modeling"
+      },
+      "command": "/cadmodeling",
+      "name": {
+        "ro": "Modelare CAD",
+        "sr-Latn": "CAD modelovanje",
+        "sr-Cyrl": "CAD моделовање",
+        "en": "CAD Modeling"
+      },
+      "description": {
+        "ro": "Asistă calculul preliminar, specificațiile și proiectarea tehnică pentru modelare CAD.",
+        "sr-Latn": "Pomaže preliminarne proračune, specifikacije i tehničko projektovanje u oblasti «CAD modelovanje».",
+        "sr-Cyrl": "Помаже прелиминарне прорачуне, спецификације и техничко пројектовање у области «CAD моделовање».",
+        "en": "Assists preliminary engineering calculations, specifications, and technical design in CAD modeling."
+      },
+      "purpose": {
+        "ro": "Util pentru prototipare tehnică, specificații de materiale și verificare conceptuală (proiectare 3D).",
+        "sr-Latn": "Korisno za tehničko prototipiranje, specifikacije materijala i konceptualne provere («3D projektovanje»).",
+        "sr-Cyrl": "Корисно за техничко прототипирање, спецификације материјала и концептуалне провере («3D пројектовање»).",
+        "en": "Useful for technical prototyping, design calculations, and specification reviews (3D CAD)."
+      },
+      "example": "/cadmodeling generate parametric OpenSCAD script for a ventilated snap-fit electronics enclosure",
+      "parameters": [
+        "/technical"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/hardsurface"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-ENG-006",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.3",
+      "category": {
+        "ro": "Inginerie",
+        "sr-Latn": "Inženjerstvo",
+        "sr-Cyrl": "Инжењерство",
+        "en": "Engineering"
+      },
+      "subcategory": {
+        "ro": "Simulare structurală",
+        "sr-Latn": "Strukturna simulacija",
+        "sr-Cyrl": "Структурна симулација",
+        "en": "Structural Simulation"
+      },
+      "specialization": {
+        "ro": "Analiză cu elemente finite (FEA)",
+        "sr-Latn": "Analiza metodom konačnih elemenata (FEA)",
+        "sr-Cyrl": "Анализа методом коначних елемената (FEA)",
+        "en": "Finite Element Analysis"
+      },
+      "command": "/finiteelementanalysis",
+      "name": {
+        "ro": "Analiză cu elemente finite (FEA)",
+        "sr-Latn": "Analiza metodom konačnih elemenata (FEA)",
+        "sr-Cyrl": "Анализа методом коначних елемената (FEA)",
+        "en": "Finite Element Analysis"
+      },
+      "description": {
+        "ro": "Asistă calculul preliminar, specificațiile și proiectarea tehnică pentru analiză cu elemente finite (FEA).",
+        "sr-Latn": "Pomaže preliminarne proračune, specifikacije i tehničko projektovanje u oblasti «Analiza metodom konačnih elemenata (FEA)».",
+        "sr-Cyrl": "Помаже прелиминарне прорачуне, спецификације и техничко пројектовање у области «Анализа методом коначних елемената (FEA)».",
+        "en": "Assists preliminary engineering calculations, specifications, and technical design in finite element analysis."
+      },
+      "purpose": {
+        "ro": "Util pentru prototipare tehnică, specificații de materiale și verificare conceptuală (simulare structurală).",
+        "sr-Latn": "Korisno za tehničko prototipiranje, specifikacije materijala i konceptualne provere («Strukturna simulacija»).",
+        "sr-Cyrl": "Корисно за техничко прототипирање, спецификације материјала и концептуалне провере («Структурна симулација»).",
+        "en": "Useful for technical prototyping, design calculations, and specification reviews (structural simulation)."
+      },
+      "example": "/finiteelementanalysis define mesh refinement zones, boundary constraints, and von Mises convergence checks",
+      "parameters": [
+        "/technical"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/mechanicalengineering"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-IND-001",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.4",
+      "category": {
+        "ro": "Industrie și producție",
+        "sr-Latn": "Industrija i proizvodnja",
+        "sr-Cyrl": "Индустрија и производња",
+        "en": "Industry & Manufacturing"
+      },
+      "subcategory": {
+        "ro": "Industrie 4.0",
+        "sr-Latn": "Industrija 4.0",
+        "sr-Cyrl": "Индустрија 4.0",
+        "en": "Industry 4.0"
+      },
+      "specialization": {
+        "ro": "Automatizare industrială",
+        "sr-Latn": "Industrijska automatizacija",
+        "sr-Cyrl": "Индустријска аутоматизација",
+        "en": "Industrial Automation"
+      },
+      "command": "/industrialautomation",
+      "name": {
+        "ro": "Automatizare industrială",
+        "sr-Latn": "Industrijska automatizacija",
+        "sr-Cyrl": "Индустријска аутоматизација",
+        "en": "Industrial Automation"
+      },
+      "description": {
+        "ro": "Optimizează procesele industriale, calitatea și fiabilitatea echipamentelor prin automatizare industrială.",
+        "sr-Latn": "Optimizuje industrijske procese, kontrolu kvaliteta i pouzdanost opreme pomoću «Industrijska automatizacija».",
+        "sr-Cyrl": "Оптимизује индустријске процесе, контролу квалитета и поузданост опреме помоћу «Индустријска аутоматизација».",
+        "en": "Optimizes manufacturing lines, quality assurance, and equipment reliability via industrial automation."
+      },
+      "purpose": {
+        "ro": "Reduce timpii morți, rebuturile și costurile energetice în fabrici moderne (industrie 4.0).",
+        "sr-Latn": "Smanjuje zastoje, škart i troškove energije u savremenim pogonima («Industrija 4.0»).",
+        "sr-Cyrl": "Смањује застоје, шкарт и трошкове енергије у савременим погонима («Индустрија 4.0»).",
+        "en": "Reduces unplanned downtime, defect rates, and manufacturing bottlenecks (industry 4.0)."
+      },
+      "example": "/industrialautomation design PLC ladder-logic safety interlock sequence for conveyor sorting station",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/robotics"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-IND-002",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.4",
+      "category": {
+        "ro": "Industrie și producție",
+        "sr-Latn": "Industrija i proizvodnja",
+        "sr-Cyrl": "Индустрија и производња",
+        "en": "Industry & Manufacturing"
+      },
+      "subcategory": {
+        "ro": "Fiabilitate",
+        "sr-Latn": "Pouzdanost",
+        "sr-Cyrl": "Поузданост",
+        "en": "Reliability"
+      },
+      "specialization": {
+        "ro": "Mentenanță predictivă",
+        "sr-Latn": "Prediktivno održavanje",
+        "sr-Cyrl": "Предиктивно одржавање",
+        "en": "Predictive Maintenance"
+      },
+      "command": "/predictivemaintenance",
+      "name": {
+        "ro": "Mentenanță predictivă",
+        "sr-Latn": "Prediktivno održavanje",
+        "sr-Cyrl": "Предиктивно одржавање",
+        "en": "Predictive Maintenance"
+      },
+      "description": {
+        "ro": "Optimizează procesele industriale, calitatea și fiabilitatea echipamentelor prin mentenanță predictivă.",
+        "sr-Latn": "Optimizuje industrijske procese, kontrolu kvaliteta i pouzdanost opreme pomoću «Prediktivno održavanje».",
+        "sr-Cyrl": "Оптимизује индустријске процесе, контролу квалитета и поузданост опреме помоћу «Предиктивно одржавање».",
+        "en": "Optimizes manufacturing lines, quality assurance, and equipment reliability via predictive maintenance."
+      },
+      "purpose": {
+        "ro": "Reduce timpii morți, rebuturile și costurile energetice în fabrici moderne (fiabilitate).",
+        "sr-Latn": "Smanjuje zastoje, škart i troškove energije u savremenim pogonima («Pouzdanost»).",
+        "sr-Cyrl": "Смањује застоје, шкарт и трошкове енергије у савременим погонима («Поузданост»).",
+        "en": "Reduces unplanned downtime, defect rates, and manufacturing bottlenecks (reliability)."
+      },
+      "example": "/predictivemaintenance outline vibration-sensor anomaly features predicting bearing wear ahead of failure",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/anomalydetection"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-IND-003",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.4",
+      "category": {
+        "ro": "Industrie și producție",
+        "sr-Latn": "Industrija i proizvodnja",
+        "sr-Cyrl": "Индустрија и производња",
+        "en": "Industry & Manufacturing"
+      },
+      "subcategory": {
+        "ro": "Calitate",
+        "sr-Latn": "Kvalitet",
+        "sr-Cyrl": "Квалитет",
+        "en": "Quality"
+      },
+      "specialization": {
+        "ro": "Controlul calității (QC)",
+        "sr-Latn": "Kontrola kvaliteta (QC)",
+        "sr-Cyrl": "Контрола квалитета (QЦ)",
+        "en": "Quality Control"
+      },
+      "command": "/qualitycontrol",
+      "name": {
+        "ro": "Controlul calității (QC)",
+        "sr-Latn": "Kontrola kvaliteta (QC)",
+        "sr-Cyrl": "Контрола квалитета (QЦ)",
+        "en": "Quality Control"
+      },
+      "description": {
+        "ro": "Optimizează procesele industriale, calitatea și fiabilitatea echipamentelor prin controlul calității (QC).",
+        "sr-Latn": "Optimizuje industrijske procese, kontrolu kvaliteta i pouzdanost opreme pomoću «Kontrola kvaliteta (QC)».",
+        "sr-Cyrl": "Оптимизује индустријске процесе, контролу квалитета и поузданост опреме помоћу «Контрола квалитета (QЦ)».",
+        "en": "Optimizes manufacturing lines, quality assurance, and equipment reliability via quality control."
+      },
+      "purpose": {
+        "ro": "Reduce timpii morți, rebuturile și costurile energetice în fabrici moderne (calitate).",
+        "sr-Latn": "Smanjuje zastoje, škart i troškove energije u savremenim pogonima («Kvalitet»).",
+        "sr-Cyrl": "Смањује застоје, шкарт и трошкове енергије у савременим погонима («Квалитет»).",
+        "en": "Reduces unplanned downtime, defect rates, and manufacturing bottlenecks (quality)."
+      },
+      "example": "/qualitycontrol build Statistical Process Control (SPC) X-bar/R chart rules and corrective action plan",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/processoptimization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-IND-004",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.4",
+      "category": {
+        "ro": "Industrie și producție",
+        "sr-Latn": "Industrija i proizvodnja",
+        "sr-Cyrl": "Индустрија и производња",
+        "en": "Industry & Manufacturing"
+      },
+      "subcategory": {
+        "ro": "Optimizare",
+        "sr-Latn": "Optimizacija",
+        "sr-Cyrl": "Оптимизација",
+        "en": "Optimization"
+      },
+      "specialization": {
+        "ro": "Simulare procese industriale",
+        "sr-Latn": "Simulacija industrijskih procesa",
+        "sr-Cyrl": "Симулација индустријских процеса",
+        "en": "Process Simulation"
+      },
+      "command": "/processsimulation",
+      "name": {
+        "ro": "Simulare procese industriale",
+        "sr-Latn": "Simulacija industrijskih procesa",
+        "sr-Cyrl": "Симулација индустријских процеса",
+        "en": "Process Simulation"
+      },
+      "description": {
+        "ro": "Optimizează procesele industriale, calitatea și fiabilitatea echipamentelor prin simulare procese industriale.",
+        "sr-Latn": "Optimizuje industrijske procese, kontrolu kvaliteta i pouzdanost opreme pomoću «Simulacija industrijskih procesa».",
+        "sr-Cyrl": "Оптимизује индустријске процесе, контролу квалитета и поузданост опреме помоћу «Симулација индустријских процеса».",
+        "en": "Optimizes manufacturing lines, quality assurance, and equipment reliability via process simulation."
+      },
+      "purpose": {
+        "ro": "Reduce timpii morți, rebuturile și costurile energetice în fabrici moderne (optimizare).",
+        "sr-Latn": "Smanjuje zastoje, škart i troškove energije u savremenim pogonima («Optimizacija»).",
+        "sr-Cyrl": "Смањује застоје, шкарт и трошкове енергије у савременим погонима («Оптимизација»).",
+        "en": "Reduces unplanned downtime, defect rates, and manufacturing bottlenecks (optimization)."
+      },
+      "example": "/processsimulation model assembly-line cycle times and buffer sizing to eliminate station starvation",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/simulation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-IND-005",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.4",
+      "category": {
+        "ro": "Industrie și producție",
+        "sr-Latn": "Industrija i proizvodnja",
+        "sr-Cyrl": "Индустрија и производња",
+        "en": "Industry & Manufacturing"
+      },
+      "subcategory": {
+        "ro": "Sisteme autonome",
+        "sr-Latn": "Autonomni sistemi",
+        "sr-Cyrl": "Аутономни системи",
+        "en": "Autonomous Systems"
+      },
+      "specialization": {
+        "ro": "Robotică",
+        "sr-Latn": "Robotika",
+        "sr-Cyrl": "Роботика",
+        "en": "Robotics"
+      },
+      "command": "/robotics",
+      "name": {
+        "ro": "Robotică",
+        "sr-Latn": "Robotika",
+        "sr-Cyrl": "Роботика",
+        "en": "Robotics"
+      },
+      "description": {
+        "ro": "Optimizează procesele industriale, calitatea și fiabilitatea echipamentelor prin robotică.",
+        "sr-Latn": "Optimizuje industrijske procese, kontrolu kvaliteta i pouzdanost opreme pomoću «Robotika».",
+        "sr-Cyrl": "Оптимизује индустријске процесе, контролу квалитета и поузданост опреме помоћу «Роботика».",
+        "en": "Optimizes manufacturing lines, quality assurance, and equipment reliability via robotics."
+      },
+      "purpose": {
+        "ro": "Reduce timpii morți, rebuturile și costurile energetice în fabrici moderne (sisteme autonome).",
+        "sr-Latn": "Smanjuje zastoje, škart i troškove energije u savremenim pogonima («Autonomni sistemi»).",
+        "sr-Cyrl": "Смањује застоје, шкарт и трошкове енергије у савременим погонима («Аутономни системи»).",
+        "en": "Reduces unplanned downtime, defect rates, and manufacturing bottlenecks (autonomous systems)."
+      },
+      "example": "/robotics explain inverse kinematics and PID trajectory smoothing for a 6-DOF robotic arm",
+      "parameters": [
+        "/technical"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/industrialautomation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "SCI-IND-006",
+      "domain_id": "21",
+      "domain_code": "SCI",
+      "domain": {
+        "ro": "Știință, inginerie și industrie",
+        "sr-Latn": "Nauka, inženjerstvo i industrija",
+        "sr-Cyrl": "Наука, инжењерство и индустрија",
+        "en": "AI Science, Engineering & Industry"
+      },
+      "domain_group": "domain",
+      "category_id": "21.4",
+      "category": {
+        "ro": "Industrie și producție",
+        "sr-Latn": "Industrija i proizvodnja",
+        "sr-Cyrl": "Индустрија и производња",
+        "en": "Industry & Manufacturing"
+      },
+      "subcategory": {
+        "ro": "Industrie 4.0",
+        "sr-Latn": "Industrija 4.0",
+        "sr-Cyrl": "Индустрија 4.0",
+        "en": "Industry 4.0"
+      },
+      "specialization": {
+        "ro": "Optimizare producție (Lean)",
+        "sr-Latn": "Optimizacija proizvodnje (Lean)",
+        "sr-Cyrl": "Оптимизација производње (Lean)",
+        "en": "Manufacturing Optimization"
+      },
+      "command": "/manufacturingoptimization",
+      "name": {
+        "ro": "Optimizare producție (Lean)",
+        "sr-Latn": "Optimizacija proizvodnje (Lean)",
+        "sr-Cyrl": "Оптимизација производње (Lean)",
+        "en": "Manufacturing Optimization"
+      },
+      "description": {
+        "ro": "Optimizează procesele industriale, calitatea și fiabilitatea echipamentelor prin optimizare producție (Lean).",
+        "sr-Latn": "Optimizuje industrijske procese, kontrolu kvaliteta i pouzdanost opreme pomoću «Optimizacija proizvodnje (Lean)».",
+        "sr-Cyrl": "Оптимизује индустријске процесе, контролу квалитета и поузданост опреме помоћу «Оптимизација производње (Lean)».",
+        "en": "Optimizes manufacturing lines, quality assurance, and equipment reliability via manufacturing optimization."
+      },
+      "purpose": {
+        "ro": "Reduce timpii morți, rebuturile și costurile energetice în fabrici moderne (industrie 4.0).",
+        "sr-Latn": "Smanjuje zastoje, škart i troškove energije u savremenim pogonima («Industrija 4.0»).",
+        "sr-Cyrl": "Смањује застоје, шкарт и трошкове енергије у савременим погонима («Индустрија 4.0»).",
+        "en": "Reduces unplanned downtime, defect rates, and manufacturing bottlenecks (industry 4.0)."
+      },
+      "example": "/manufacturingoptimization calculate OEE (Availability × Performance × Quality) and prioritize bottleneck losses",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Perplexity"
+      ],
+      "synonyms": [
+        "/processoptimization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

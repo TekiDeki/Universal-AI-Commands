@@ -1,0 +1,820 @@
+{
+  "category_id": "01.5",
+  "count": 10,
+  "commands": [
+    {
+      "id": "IMG-HIS-001",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.5",
+      "category": {
+        "ro": "Stiluri istorice și retro",
+        "sr-Latn": "Istorijski i retro stilovi",
+        "sr-Cyrl": "Историјски и ретро стилови",
+        "en": "Historical & Retro Styles"
+      },
+      "subcategory": {
+        "ro": "Retro general",
+        "sr-Latn": "Opšti retro",
+        "sr-Cyrl": "Општи ретро",
+        "en": "General Retro"
+      },
+      "specialization": {
+        "ro": "Vintage",
+        "sr-Latn": "Vintidž stil",
+        "sr-Cyrl": "Винтиџ стил",
+        "en": "Vintage"
+      },
+      "command": "/vintage",
+      "name": {
+        "ro": "Vintage",
+        "sr-Latn": "Vintidž stil",
+        "sr-Cyrl": "Винтиџ стил",
+        "en": "Vintage"
+      },
+      "description": {
+        "ro": "Aplică estetica autentică vintage, reproducând texturile de epocă, paleta cromatică și convențiile grafice specifice perioadei.",
+        "sr-Latn": "Primenjuje autentičnu estetiku stila «Vintidž stil», verno reprodukujući teksture epohe, paletu boja i grafičke konvencije perioda.",
+        "sr-Cyrl": "Примењује аутентичну естетику стила «Винтиџ стил», верно репродукујући текстуре епохе, палету боја и графичке конвенције периода.",
+        "en": "Applies authentic vintage aesthetics, reproducing period textures, color palettes, and historic graphic conventions."
+      },
+      "purpose": {
+        "ro": "Util pentru identități nostalgice, postere tematice, ilustrații de epocă și design inspirat din retro general.",
+        "sr-Latn": "Korisno za nostalgične identitete, tematske postere, ilustracije epohe i dizajn inspirisan oblasti «Opšti retro».",
+        "sr-Cyrl": "Корисно за носталгичне идентитете, тематске постере, илустрације епохе и дизајн инспирисан области «Општи ретро».",
+        "en": "Useful for nostalgic branding, heritage posters, period artwork, and designs grounded in general retro."
+      },
+      "example": "/vintage 1950s mountain railway travel postcard, muted warm inks and gently worn paper edges",
+      "parameters": [
+        "/3:2",
+        "/papertexture"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/retro"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-HIS-002",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.5",
+      "category": {
+        "ro": "Stiluri istorice și retro",
+        "sr-Latn": "Istorijski i retro stilovi",
+        "sr-Cyrl": "Историјски и ретро стилови",
+        "en": "Historical & Retro Styles"
+      },
+      "subcategory": {
+        "ro": "Retro general",
+        "sr-Latn": "Opšti retro",
+        "sr-Cyrl": "Општи ретро",
+        "en": "General Retro"
+      },
+      "specialization": {
+        "ro": "Retro",
+        "sr-Latn": "Retro stil",
+        "sr-Cyrl": "Ретро стил",
+        "en": "Retro"
+      },
+      "command": "/retro",
+      "name": {
+        "ro": "Retro",
+        "sr-Latn": "Retro stil",
+        "sr-Cyrl": "Ретро стил",
+        "en": "Retro"
+      },
+      "description": {
+        "ro": "Aplică estetica autentică retro, reproducând texturile de epocă, paleta cromatică și convențiile grafice specifice perioadei.",
+        "sr-Latn": "Primenjuje autentičnu estetiku stila «Retro stil», verno reprodukujući teksture epohe, paletu boja i grafičke konvencije perioda.",
+        "sr-Cyrl": "Примењује аутентичну естетику стила «Ретро стил», верно репродукујући текстуре епохе, палету боја и графичке конвенције периода.",
+        "en": "Applies authentic retro aesthetics, reproducing period textures, color palettes, and historic graphic conventions."
+      },
+      "purpose": {
+        "ro": "Util pentru identități nostalgice, postere tematice, ilustrații de epocă și design inspirat din retro general.",
+        "sr-Latn": "Korisno za nostalgične identitete, tematske postere, ilustracije epohe i dizajn inspirisan oblasti «Opšti retro».",
+        "sr-Cyrl": "Корисно за носталгичне идентитете, тематске постере, илустрације епохе и дизајн инспирисан области «Општи ретро».",
+        "en": "Useful for nostalgic branding, heritage posters, period artwork, and designs grounded in general retro."
+      },
+      "example": "/retro 1980s synthwave cassette player graphic with chrome gradients and magenta grid",
+      "parameters": [
+        "/1:1",
+        "/neonlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/vintage"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-HIS-003",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.5",
+      "category": {
+        "ro": "Stiluri istorice și retro",
+        "sr-Latn": "Istorijski i retro stilovi",
+        "sr-Cyrl": "Историјски и ретро стилови",
+        "en": "Historical & Retro Styles"
+      },
+      "subcategory": {
+        "ro": "Blueprint și desen tehnic",
+        "sr-Latn": "Blueprint i tehnički crtež",
+        "sr-Cyrl": "Blueprint и технички цртеж",
+        "en": "Blueprint & Technical Drafting"
+      },
+      "specialization": {
+        "ro": "Vintage Blueprint",
+        "sr-Latn": "Vintage Blueprint (Tehnički nacrt)",
+        "sr-Cyrl": "Vintage Blueprint (Технички нацрт)",
+        "en": "Vintage Blueprint"
+      },
+      "command": "/vintageblueprint",
+      "name": {
+        "ro": "Vintage Blueprint",
+        "sr-Latn": "Vintage Blueprint (Tehnički nacrt)",
+        "sr-Cyrl": "Vintage Blueprint (Технички нацрт)",
+        "en": "Vintage Blueprint"
+      },
+      "description": {
+        "ro": "Creează o reprezentare vizuală inspirată de planșele tehnice și arhitecturale vintage, cu linii precise, aspect de documentație tehnică și textură de hârtie veche.",
+        "sr-Latn": "Kreira vizuelni prikaz inspirisan starinskim tehničkim i arhitektonskim nacrtima, sa preciznim belim linijama, tehničkim oznakama i teksturom starog papira.",
+        "sr-Cyrl": "Креира визуелни приказ инспирисан старинским техничким и архитектонским нацртима, са прецизним белим линијама, техничким ознакама и текстуром старог папира.",
+        "en": "Creates a visual inspired by vintage technical and architectural blueprints, featuring crisp white drafting lines, engineering annotations, and aged cyanotype paper texture."
+      },
+      "purpose": {
+        "ro": "Ilustrații arhitecturale, obiecte tehnice, concepte industriale și design retro de documentație.",
+        "sr-Latn": "Arhitektonske ilustracije, tehnički objekti, industrijski koncepti i retro tehnički dizajn.",
+        "sr-Cyrl": "Архитектонске илустрације, технички објекти, индустријски концепти и ретро технички дизајн.",
+        "en": "Architectural illustrations, mechanical objects, industrial concepts, and retro engineering artwork."
+      },
+      "example": "/vintageblueprint vintage mechanical clock, intricate technical annotations, aged paper, precise white drafting lines",
+      "parameters": [
+        "/4:5",
+        "/highdetail",
+        "/papertexture"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/technicaldrawing"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-HIS-004",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.5",
+      "category": {
+        "ro": "Stiluri istorice și retro",
+        "sr-Latn": "Istorijski i retro stilovi",
+        "sr-Cyrl": "Историјски и ретро стилови",
+        "en": "Historical & Retro Styles"
+      },
+      "subcategory": {
+        "ro": "Epoci istorice",
+        "sr-Latn": "Istorijske epohe",
+        "sr-Cyrl": "Историјске епохе",
+        "en": "Historical Eras"
+      },
+      "specialization": {
+        "ro": "Victorian",
+        "sr-Latn": "Viktorijanski stil",
+        "sr-Cyrl": "Викторијански стил",
+        "en": "Victorian"
+      },
+      "command": "/victorian",
+      "name": {
+        "ro": "Victorian",
+        "sr-Latn": "Viktorijanski stil",
+        "sr-Cyrl": "Викторијански стил",
+        "en": "Victorian"
+      },
+      "description": {
+        "ro": "Aplică estetica autentică Victorian, reproducând texturile de epocă, paleta cromatică și convențiile grafice specifice perioadei.",
+        "sr-Latn": "Primenjuje autentičnu estetiku stila «Viktorijanski stil», verno reprodukujući teksture epohe, paletu boja i grafičke konvencije perioda.",
+        "sr-Cyrl": "Примењује аутентичну естетику стила «Викторијански стил», верно репродукујући текстуре епохе, палету боја и графичке конвенције периода.",
+        "en": "Applies authentic Victorian aesthetics, reproducing period textures, color palettes, and historic graphic conventions."
+      },
+      "purpose": {
+        "ro": "Util pentru identități nostalgice, postere tematice, ilustrații de epocă și design inspirat din epoci istorice.",
+        "sr-Latn": "Korisno za nostalgične identitete, tematske postere, ilustracije epohe i dizajn inspirisan oblasti «Istorijske epohe».",
+        "sr-Cyrl": "Корисно за носталгичне идентитете, тематске постере, илустрације епохе и дизајн инспирисан области «Историјске епохе».",
+        "en": "Useful for nostalgic branding, heritage posters, period artwork, and designs grounded in historical eras."
+      },
+      "example": "/victorian ornate botanical conservatory interior with wrought-iron arches and gas lamps",
+      "parameters": [
+        "/4:5",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/edwardian",
+        "/steampunk"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-HIS-005",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.5",
+      "category": {
+        "ro": "Stiluri istorice și retro",
+        "sr-Latn": "Istorijski i retro stilovi",
+        "sr-Cyrl": "Историјски и ретро стилови",
+        "en": "Historical & Retro Styles"
+      },
+      "subcategory": {
+        "ro": "Epoci istorice",
+        "sr-Latn": "Istorijske epohe",
+        "sr-Cyrl": "Историјске епохе",
+        "en": "Historical Eras"
+      },
+      "specialization": {
+        "ro": "Edwardian",
+        "sr-Latn": "Edvardijanski stil",
+        "sr-Cyrl": "Едвардијански стил",
+        "en": "Edwardian"
+      },
+      "command": "/edwardian",
+      "name": {
+        "ro": "Edwardian",
+        "sr-Latn": "Edvardijanski stil",
+        "sr-Cyrl": "Едвардијански стил",
+        "en": "Edwardian"
+      },
+      "description": {
+        "ro": "Aplică estetica autentică Edwardian, reproducând texturile de epocă, paleta cromatică și convențiile grafice specifice perioadei.",
+        "sr-Latn": "Primenjuje autentičnu estetiku stila «Edvardijanski stil», verno reprodukujući teksture epohe, paletu boja i grafičke konvencije perioda.",
+        "sr-Cyrl": "Примењује аутентичну естетику стила «Едвардијански стил», верно репродукујући текстуре епохе, палету боја и графичке конвенције периода.",
+        "en": "Applies authentic Edwardian aesthetics, reproducing period textures, color palettes, and historic graphic conventions."
+      },
+      "purpose": {
+        "ro": "Util pentru identități nostalgice, postere tematice, ilustrații de epocă și design inspirat din epoci istorice.",
+        "sr-Latn": "Korisno za nostalgične identitete, tematske postere, ilustracije epohe i dizajn inspirisan oblasti «Istorijske epohe».",
+        "sr-Cyrl": "Корисно за носталгичне идентитете, тематске постере, илустрације епохе и дизајн инспирисан области «Историјске епохе».",
+        "en": "Useful for nostalgic branding, heritage posters, period artwork, and designs grounded in historical eras."
+      },
+      "example": "/edwardian sunlit garden tea pavilion with lace parasols and graceful early-1900s elegance",
+      "parameters": [
+        "/3:2",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/victorian"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-HIS-006",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.5",
+      "category": {
+        "ro": "Stiluri istorice și retro",
+        "sr-Latn": "Istorijski i retro stilovi",
+        "sr-Cyrl": "Историјски и ретро стилови",
+        "en": "Historical & Retro Styles"
+      },
+      "subcategory": {
+        "ro": "Modernism secolul XX",
+        "sr-Latn": "Modernizam XX veka",
+        "sr-Cyrl": "Модернизам XX века",
+        "en": "20th-Century Modernism"
+      },
+      "specialization": {
+        "ro": "Mid-Century Modern",
+        "sr-Latn": "Mid-Century Modern stil",
+        "sr-Cyrl": "Мид-Центурy Модерн стил",
+        "en": "Mid-Century Modern"
+      },
+      "command": "/midcenturymodern",
+      "name": {
+        "ro": "Mid-Century Modern",
+        "sr-Latn": "Mid-Century Modern stil",
+        "sr-Cyrl": "Мид-Центурy Модерн стил",
+        "en": "Mid-Century Modern"
+      },
+      "description": {
+        "ro": "Aplică estetica autentică Mid-Century modern, reproducând texturile de epocă, paleta cromatică și convențiile grafice specifice perioadei.",
+        "sr-Latn": "Primenjuje autentičnu estetiku stila «Mid-Century Modern stil», verno reprodukujući teksture epohe, paletu boja i grafičke konvencije perioda.",
+        "sr-Cyrl": "Примењује аутентичну естетику стила «Мид-Центурy Модерн стил», верно репродукујући текстуре епохе, палету боја и графичке конвенције периода.",
+        "en": "Applies authentic Mid-Century modern aesthetics, reproducing period textures, color palettes, and historic graphic conventions."
+      },
+      "purpose": {
+        "ro": "Util pentru identități nostalgice, postere tematice, ilustrații de epocă și design inspirat din modernism secolul XX.",
+        "sr-Latn": "Korisno za nostalgične identitete, tematske postere, ilustracije epohe i dizajn inspirisan oblasti «Modernizam XX veka».",
+        "sr-Cyrl": "Корисно за носталгичне идентитете, тематске постере, илустрације епохе и дизајн инспирисан области «Модернизам XX века».",
+        "en": "Useful for nostalgic branding, heritage posters, period artwork, and designs grounded in 20th-Century modernism."
+      },
+      "example": "/midcenturymodern minimalist living room poster with teak credenza, mustard armchair and clean curves",
+      "parameters": [
+        "/4:5",
+        "/consistentstyle"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/bauhaus"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-HIS-007",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.5",
+      "category": {
+        "ro": "Stiluri istorice și retro",
+        "sr-Latn": "Istorijski i retro stilovi",
+        "sr-Cyrl": "Историјски и ретро стилови",
+        "en": "Historical & Retro Styles"
+      },
+      "subcategory": {
+        "ro": "Modernism secolul XX",
+        "sr-Latn": "Modernizam XX veka",
+        "sr-Cyrl": "Модернизам XX века",
+        "en": "20th-Century Modernism"
+      },
+      "specialization": {
+        "ro": "Bauhaus",
+        "sr-Latn": "Bauhaus stil",
+        "sr-Cyrl": "Bauhaus стил",
+        "en": "Bauhaus"
+      },
+      "command": "/bauhaus",
+      "name": {
+        "ro": "Bauhaus",
+        "sr-Latn": "Bauhaus stil",
+        "sr-Cyrl": "Bauhaus стил",
+        "en": "Bauhaus"
+      },
+      "description": {
+        "ro": "Aplică estetica autentică Bauhaus, reproducând texturile de epocă, paleta cromatică și convențiile grafice specifice perioadei.",
+        "sr-Latn": "Primenjuje autentičnu estetiku stila «Bauhaus stil», verno reprodukujući teksture epohe, paletu boja i grafičke konvencije perioda.",
+        "sr-Cyrl": "Примењује аутентичну естетику стила «Bauhaus стил», верно репродукујући текстуре епохе, палету боја и графичке конвенције периода.",
+        "en": "Applies authentic Bauhaus aesthetics, reproducing period textures, color palettes, and historic graphic conventions."
+      },
+      "purpose": {
+        "ro": "Util pentru identități nostalgice, postere tematice, ilustrații de epocă și design inspirat din modernism secolul XX.",
+        "sr-Latn": "Korisno za nostalgične identitete, tematske postere, ilustracije epohe i dizajn inspirisan oblasti «Modernizam XX veka».",
+        "sr-Cyrl": "Корисно за носталгичне идентитете, тематске постере, илустрације епохе и дизајн инспирисан области «Модернизам XX века».",
+        "en": "Useful for nostalgic branding, heritage posters, period artwork, and designs grounded in 20th-Century modernism."
+      },
+      "example": "/bauhaus geometric exhibition poster using primary red, blue, yellow circles and bold sans-serif grid",
+      "parameters": [
+        "/4:5",
+        "/symmetrical"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/midcenturymodern"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-HIS-008",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.5",
+      "category": {
+        "ro": "Stiluri istorice și retro",
+        "sr-Latn": "Istorijski i retro stilovi",
+        "sr-Cyrl": "Историјски и ретро стилови",
+        "en": "Historical & Retro Styles"
+      },
+      "subcategory": {
+        "ro": "Afiș istoric",
+        "sr-Latn": "Istorijski plakat",
+        "sr-Cyrl": "Историјски плакат",
+        "en": "Historical Poster Art"
+      },
+      "specialization": {
+        "ro": "Poster sovietic (Constructivist)",
+        "sr-Latn": "Konstruktivistički poster",
+        "sr-Cyrl": "Конструктивистички постер",
+        "en": "Constructivist / Soviet Poster"
+      },
+      "command": "/sovietposter",
+      "name": {
+        "ro": "Poster sovietic (Constructivist)",
+        "sr-Latn": "Konstruktivistički poster",
+        "sr-Cyrl": "Конструктивистички постер",
+        "en": "Constructivist / Soviet Poster"
+      },
+      "description": {
+        "ro": "Aplică estetica autentică poster sovietic (Constructivist), reproducând texturile de epocă, paleta cromatică și convențiile grafice specifice perioadei.",
+        "sr-Latn": "Primenjuje autentičnu estetiku stila «Konstruktivistički poster», verno reprodukujući teksture epohe, paletu boja i grafičke konvencije perioda.",
+        "sr-Cyrl": "Примењује аутентичну естетику стила «Конструктивистички постер», верно репродукујући текстуре епохе, палету боја и графичке конвенције периода.",
+        "en": "Applies authentic constructivist / soviet poster aesthetics, reproducing period textures, color palettes, and historic graphic conventions."
+      },
+      "purpose": {
+        "ro": "Util pentru identități nostalgice, postere tematice, ilustrații de epocă și design inspirat din afiș istoric.",
+        "sr-Latn": "Korisno za nostalgične identitete, tematske postere, ilustracije epohe i dizajn inspirisan oblasti «Istorijski plakat».",
+        "sr-Cyrl": "Корисно за носталгичне идентитете, тематске постере, илустрације епохе и дизајн инспирисан области «Историјски плакат».",
+        "en": "Useful for nostalgic branding, heritage posters, period artwork, and designs grounded in historical poster Art."
+      },
+      "example": "/sovietposter bold constructivist space exploration poster in crimson, cream, and charcoal diagonals",
+      "parameters": [
+        "/4:5",
+        "/papertexture"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/vintageadvertising"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-HIS-009",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.5",
+      "category": {
+        "ro": "Stiluri istorice și retro",
+        "sr-Latn": "Istorijski i retro stilovi",
+        "sr-Cyrl": "Историјски и ретро стилови",
+        "en": "Historical & Retro Styles"
+      },
+      "subcategory": {
+        "ro": "Afiș istoric",
+        "sr-Latn": "Istorijski plakat",
+        "sr-Cyrl": "Историјски плакат",
+        "en": "Historical Poster Art"
+      },
+      "specialization": {
+        "ro": "Publicitate vintage",
+        "sr-Latn": "Vintidž reklama",
+        "sr-Cyrl": "Винтиџ реклама",
+        "en": "Vintage Advertising"
+      },
+      "command": "/vintageadvertising",
+      "name": {
+        "ro": "Publicitate vintage",
+        "sr-Latn": "Vintidž reklama",
+        "sr-Cyrl": "Винтиџ реклама",
+        "en": "Vintage Advertising"
+      },
+      "description": {
+        "ro": "Aplică estetica autentică publicitate vintage, reproducând texturile de epocă, paleta cromatică și convențiile grafice specifice perioadei.",
+        "sr-Latn": "Primenjuje autentičnu estetiku stila «Vintidž reklama», verno reprodukujući teksture epohe, paletu boja i grafičke konvencije perioda.",
+        "sr-Cyrl": "Примењује аутентичну естетику стила «Винтиџ реклама», верно репродукујући текстуре епохе, палету боја и графичке конвенције периода.",
+        "en": "Applies authentic vintage advertising aesthetics, reproducing period textures, color palettes, and historic graphic conventions."
+      },
+      "purpose": {
+        "ro": "Util pentru identități nostalgice, postere tematice, ilustrații de epocă și design inspirat din afiș istoric.",
+        "sr-Latn": "Korisno za nostalgične identitete, tematske postere, ilustracije epohe i dizajn inspirisan oblasti «Istorijski plakat».",
+        "sr-Cyrl": "Корисно за носталгичне идентитете, тематске постере, илустрације епохе и дизајн инспирисан области «Историјски плакат».",
+        "en": "Useful for nostalgic branding, heritage posters, period artwork, and designs grounded in historical poster Art."
+      },
+      "example": "/vintageadvertising 1930s European artisan coffee tin ad with hand-painted lettering",
+      "parameters": [
+        "/4:5",
+        "/papertexture"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/vintage",
+        "/posterdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-HIS-010",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.5",
+      "category": {
+        "ro": "Stiluri istorice și retro",
+        "sr-Latn": "Istorijski i retro stilovi",
+        "sr-Cyrl": "Историјски и ретро стилови",
+        "en": "Historical & Retro Styles"
+      },
+      "subcategory": {
+        "ro": "Futurism istoric",
+        "sr-Latn": "Istorijski futurizam",
+        "sr-Cyrl": "Историјски футуризам",
+        "en": "Retro-Futurism"
+      },
+      "specialization": {
+        "ro": "Retro-futurism",
+        "sr-Latn": "Retro-futurizam",
+        "sr-Cyrl": "Ретро-футуризам",
+        "en": "Retro-Futurism"
+      },
+      "command": "/retrofuturistic",
+      "name": {
+        "ro": "Retro-futurism",
+        "sr-Latn": "Retro-futurizam",
+        "sr-Cyrl": "Ретро-футуризам",
+        "en": "Retro-Futurism"
+      },
+      "description": {
+        "ro": "Aplică estetica autentică retro-futurism, reproducând texturile de epocă, paleta cromatică și convențiile grafice specifice perioadei.",
+        "sr-Latn": "Primenjuje autentičnu estetiku stila «Retro-futurizam», verno reprodukujući teksture epohe, paletu boja i grafičke konvencije perioda.",
+        "sr-Cyrl": "Примењује аутентичну естетику стила «Ретро-футуризам», верно репродукујући текстуре епохе, палету боја и графичке конвенције периода.",
+        "en": "Applies authentic Retro-Futurism aesthetics, reproducing period textures, color palettes, and historic graphic conventions."
+      },
+      "purpose": {
+        "ro": "Util pentru identități nostalgice, postere tematice, ilustrații de epocă și design inspirat din futurism istoric.",
+        "sr-Latn": "Korisno za nostalgične identitete, tematske postere, ilustracije epohe i dizajn inspirisan oblasti «Istorijski futurizam».",
+        "sr-Cyrl": "Корисно за носталгичне идентитете, тематске постере, илустрације епохе и дизајн инспирисан области «Историјски футуризам».",
+        "en": "Useful for nostalgic branding, heritage posters, period artwork, and designs grounded in Retro-Futurism."
+      },
+      "example": "/retrofuturistic 1960s vision of chrome monorail gliding past glass dome city, optimistic pastel sky",
+      "parameters": [
+        "/16:9",
+        "/goldenhour"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/atompunk",
+        "/scifiart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

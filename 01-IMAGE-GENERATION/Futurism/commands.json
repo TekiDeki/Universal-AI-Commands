@@ -1,0 +1,825 @@
+{
+  "category_id": "01.6",
+  "count": 10,
+  "commands": [
+    {
+      "id": "IMG-FUT-001",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.6",
+      "category": {
+        "ro": "Futurism și science fiction",
+        "sr-Latn": "Futurizam i naučna fantastika",
+        "sr-Cyrl": "Футуризам и научна фантастика",
+        "en": "Futurism & Science Fiction"
+      },
+      "subcategory": {
+        "ro": "Subgenuri Punk",
+        "sr-Latn": "Punk podžanrovi",
+        "sr-Cyrl": "Пунк поджанрови",
+        "en": "Punk Subgenres"
+      },
+      "specialization": {
+        "ro": "Cyberpunk",
+        "sr-Latn": "Cyberpunk",
+        "sr-Cyrl": "Cyberpunk",
+        "en": "Cyberpunk"
+      },
+      "command": "/cyberpunk",
+      "name": {
+        "ro": "Cyberpunk",
+        "sr-Latn": "Cyberpunk",
+        "sr-Cyrl": "Cyberpunk",
+        "en": "Cyberpunk"
+      },
+      "description": {
+        "ro": "Construiește scene speculative în estetica Cyberpunk, definind arhitectura, tehnologia și atmosfera vizuală specifice subgenului.",
+        "sr-Latn": "Gradi spekulativne scene u estetici «Cyberpunk», definišući arhitekturu, tehnologiju i atmosferu svojstvenu podžanru.",
+        "sr-Cyrl": "Гради спекулативне сцене у естетици «Cyberpunk», дефинишући архитектуру, технологију и атмосферу својствену поджанру.",
+        "en": "Builds speculative scenes in Cyberpunk aesthetics, defining characteristic architecture, technology, and world atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru worldbuilding vizual, concepte de jocuri, coperte SF și medii din subgenuri punk.",
+        "sr-Latn": "Idealno za vizuelno građenje svetova, koncepte igara, SF naslovnice i okruženja iz «Punk podžanrovi».",
+        "sr-Cyrl": "Идеално за визуелно грађење светова, концепте игара, СФ насловнице и окружења из «Пунк поджанрови».",
+        "en": "Ideal for visual worldbuilding, game concept art, sci-fi book covers, and punk subgenres environments."
+      },
+      "example": "/cyberpunk rain-soaked neon megacity alley with holographic signs and chrome cybernetics",
+      "parameters": [
+        "/16:9",
+        "/neonlighting",
+        "/volumetriclighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/scifiart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-FUT-002",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.6",
+      "category": {
+        "ro": "Futurism și science fiction",
+        "sr-Latn": "Futurizam i naučna fantastika",
+        "sr-Cyrl": "Футуризам и научна фантастика",
+        "en": "Futurism & Science Fiction"
+      },
+      "subcategory": {
+        "ro": "Subgenuri Punk",
+        "sr-Latn": "Punk podžanrovi",
+        "sr-Cyrl": "Пунк поджанрови",
+        "en": "Punk Subgenres"
+      },
+      "specialization": {
+        "ro": "Steampunk",
+        "sr-Latn": "Steampunk",
+        "sr-Cyrl": "Steampunk",
+        "en": "Steampunk"
+      },
+      "command": "/steampunk",
+      "name": {
+        "ro": "Steampunk",
+        "sr-Latn": "Steampunk",
+        "sr-Cyrl": "Steampunk",
+        "en": "Steampunk"
+      },
+      "description": {
+        "ro": "Construiește scene speculative în estetica Steampunk, definind arhitectura, tehnologia și atmosfera vizuală specifice subgenului.",
+        "sr-Latn": "Gradi spekulativne scene u estetici «Steampunk», definišući arhitekturu, tehnologiju i atmosferu svojstvenu podžanru.",
+        "sr-Cyrl": "Гради спекулативне сцене у естетици «Steampunk», дефинишући архитектуру, технологију и атмосферу својствену поджанру.",
+        "en": "Builds speculative scenes in Steampunk aesthetics, defining characteristic architecture, technology, and world atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru worldbuilding vizual, concepte de jocuri, coperte SF și medii din subgenuri punk.",
+        "sr-Latn": "Idealno za vizuelno građenje svetova, koncepte igara, SF naslovnice i okruženja iz «Punk podžanrovi».",
+        "sr-Cyrl": "Идеално за визуелно грађење светова, концепте игара, СФ насловнице и окружења из «Пунк поджанрови».",
+        "en": "Ideal for visual worldbuilding, game concept art, sci-fi book covers, and punk subgenres environments."
+      },
+      "example": "/steampunk brass airship docked at Victorian clocktower terminal, billowing steam and copper gears",
+      "parameters": [
+        "/16:9",
+        "/highdetail",
+        "/goldenhour"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/victorian",
+        "/dieselpunk"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-FUT-003",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.6",
+      "category": {
+        "ro": "Futurism și science fiction",
+        "sr-Latn": "Futurizam i naučna fantastika",
+        "sr-Cyrl": "Футуризам и научна фантастика",
+        "en": "Futurism & Science Fiction"
+      },
+      "subcategory": {
+        "ro": "Subgenuri Punk",
+        "sr-Latn": "Punk podžanrovi",
+        "sr-Cyrl": "Пунк поджанрови",
+        "en": "Punk Subgenres"
+      },
+      "specialization": {
+        "ro": "Dieselpunk",
+        "sr-Latn": "Dieselpunk",
+        "sr-Cyrl": "Dieselpunk",
+        "en": "Dieselpunk"
+      },
+      "command": "/dieselpunk",
+      "name": {
+        "ro": "Dieselpunk",
+        "sr-Latn": "Dieselpunk",
+        "sr-Cyrl": "Dieselpunk",
+        "en": "Dieselpunk"
+      },
+      "description": {
+        "ro": "Construiește scene speculative în estetica Dieselpunk, definind arhitectura, tehnologia și atmosfera vizuală specifice subgenului.",
+        "sr-Latn": "Gradi spekulativne scene u estetici «Dieselpunk», definišući arhitekturu, tehnologiju i atmosferu svojstvenu podžanru.",
+        "sr-Cyrl": "Гради спекулативне сцене у естетици «Dieselpunk», дефинишући архитектуру, технологију и атмосферу својствену поджанру.",
+        "en": "Builds speculative scenes in Dieselpunk aesthetics, defining characteristic architecture, technology, and world atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru worldbuilding vizual, concepte de jocuri, coperte SF și medii din subgenuri punk.",
+        "sr-Latn": "Idealno za vizuelno građenje svetova, koncepte igara, SF naslovnice i okruženja iz «Punk podžanrovi».",
+        "sr-Cyrl": "Идеално за визуелно грађење светова, концепте игара, СФ насловнице и окружења из «Пунк поджанрови».",
+        "en": "Ideal for visual worldbuilding, game concept art, sci-fi book covers, and punk subgenres environments."
+      },
+      "example": "/dieselpunk Art Deco armored locomotive crossing misty steel bridge, warm industrial tungsten glow",
+      "parameters": [
+        "/16:9",
+        "/dramaticlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/steampunk",
+        "/artdeco"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-FUT-004",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.6",
+      "category": {
+        "ro": "Futurism și science fiction",
+        "sr-Latn": "Futurizam i naučna fantastika",
+        "sr-Cyrl": "Футуризам и научна фантастика",
+        "en": "Futurism & Science Fiction"
+      },
+      "subcategory": {
+        "ro": "Subgenuri Punk",
+        "sr-Latn": "Punk podžanrovi",
+        "sr-Cyrl": "Пунк поджанрови",
+        "en": "Punk Subgenres"
+      },
+      "specialization": {
+        "ro": "Solarpunk",
+        "sr-Latn": "Solarpunk",
+        "sr-Cyrl": "Solarpunk",
+        "en": "Solarpunk"
+      },
+      "command": "/solarpunk",
+      "name": {
+        "ro": "Solarpunk",
+        "sr-Latn": "Solarpunk",
+        "sr-Cyrl": "Solarpunk",
+        "en": "Solarpunk"
+      },
+      "description": {
+        "ro": "Construiește scene speculative în estetica Solarpunk, definind arhitectura, tehnologia și atmosfera vizuală specifice subgenului.",
+        "sr-Latn": "Gradi spekulativne scene u estetici «Solarpunk», definišući arhitekturu, tehnologiju i atmosferu svojstvenu podžanru.",
+        "sr-Cyrl": "Гради спекулативне сцене у естетици «Solarpunk», дефинишући архитектуру, технологију и атмосферу својствену поджанру.",
+        "en": "Builds speculative scenes in Solarpunk aesthetics, defining characteristic architecture, technology, and world atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru worldbuilding vizual, concepte de jocuri, coperte SF și medii din subgenuri punk.",
+        "sr-Latn": "Idealno za vizuelno građenje svetova, koncepte igara, SF naslovnice i okruženja iz «Punk podžanrovi».",
+        "sr-Cyrl": "Идеално за визуелно грађење светова, концепте игара, СФ насловнице и окружења из «Пунк поджанрови».",
+        "en": "Ideal for visual worldbuilding, game concept art, sci-fi book covers, and punk subgenres environments."
+      },
+      "example": "/solarpunk lush terraced eco-city with stained-glass solar sails, waterfalls, and wooden skybridges",
+      "parameters": [
+        "/16:9",
+        "/goldenhour",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/sustainablearchitecture"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-FUT-005",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.6",
+      "category": {
+        "ro": "Futurism și science fiction",
+        "sr-Latn": "Futurizam i naučna fantastika",
+        "sr-Cyrl": "Футуризам и научна фантастика",
+        "en": "Futurism & Science Fiction"
+      },
+      "subcategory": {
+        "ro": "Subgenuri Punk",
+        "sr-Latn": "Punk podžanrovi",
+        "sr-Cyrl": "Пунк поджанрови",
+        "en": "Punk Subgenres"
+      },
+      "specialization": {
+        "ro": "Biopunk",
+        "sr-Latn": "Biopunk",
+        "sr-Cyrl": "Biopunk",
+        "en": "Biopunk"
+      },
+      "command": "/biopunk",
+      "name": {
+        "ro": "Biopunk",
+        "sr-Latn": "Biopunk",
+        "sr-Cyrl": "Biopunk",
+        "en": "Biopunk"
+      },
+      "description": {
+        "ro": "Construiește scene speculative în estetica Biopunk, definind arhitectura, tehnologia și atmosfera vizuală specifice subgenului.",
+        "sr-Latn": "Gradi spekulativne scene u estetici «Biopunk», definišući arhitekturu, tehnologiju i atmosferu svojstvenu podžanru.",
+        "sr-Cyrl": "Гради спекулативне сцене у естетици «Biopunk», дефинишући архитектуру, технологију и атмосферу својствену поджанру.",
+        "en": "Builds speculative scenes in Biopunk aesthetics, defining characteristic architecture, technology, and world atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru worldbuilding vizual, concepte de jocuri, coperte SF și medii din subgenuri punk.",
+        "sr-Latn": "Idealno za vizuelno građenje svetova, koncepte igara, SF naslovnice i okruženja iz «Punk podžanrovi».",
+        "sr-Cyrl": "Идеално за визуелно грађење светова, концепте игара, СФ насловнице и окружења из «Пунк поджанрови».",
+        "en": "Ideal for visual worldbuilding, game concept art, sci-fi book covers, and punk subgenres environments."
+      },
+      "example": "/biopunk bioluminescent greenhouse laboratory growing translucent organic architecture",
+      "parameters": [
+        "/16:9",
+        "/volumetriclighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/cyberpunk"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-FUT-006",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.6",
+      "category": {
+        "ro": "Futurism și science fiction",
+        "sr-Latn": "Futurizam i naučna fantastika",
+        "sr-Cyrl": "Футуризам и научна фантастика",
+        "en": "Futurism & Science Fiction"
+      },
+      "subcategory": {
+        "ro": "Subgenuri Punk",
+        "sr-Latn": "Punk podžanrovi",
+        "sr-Cyrl": "Пунк поджанрови",
+        "en": "Punk Subgenres"
+      },
+      "specialization": {
+        "ro": "Atompunk",
+        "sr-Latn": "Atompunk",
+        "sr-Cyrl": "Atompunk",
+        "en": "Atompunk"
+      },
+      "command": "/atompunk",
+      "name": {
+        "ro": "Atompunk",
+        "sr-Latn": "Atompunk",
+        "sr-Cyrl": "Atompunk",
+        "en": "Atompunk"
+      },
+      "description": {
+        "ro": "Construiește scene speculative în estetica Atompunk, definind arhitectura, tehnologia și atmosfera vizuală specifice subgenului.",
+        "sr-Latn": "Gradi spekulativne scene u estetici «Atompunk», definišući arhitekturu, tehnologiju i atmosferu svojstvenu podžanru.",
+        "sr-Cyrl": "Гради спекулативне сцене у естетици «Atompunk», дефинишући архитектуру, технологију и атмосферу својствену поджанру.",
+        "en": "Builds speculative scenes in Atompunk aesthetics, defining characteristic architecture, technology, and world atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru worldbuilding vizual, concepte de jocuri, coperte SF și medii din subgenuri punk.",
+        "sr-Latn": "Idealno za vizuelno građenje svetova, koncepte igara, SF naslovnice i okruženja iz «Punk podžanrovi».",
+        "sr-Cyrl": "Идеално за визуелно грађење светова, концепте игара, СФ насловнице и окружења из «Пунк поджанрови».",
+        "en": "Ideal for visual worldbuilding, game concept art, sci-fi book covers, and punk subgenres environments."
+      },
+      "example": "/atompunk mid-century atomic-age spaceport lounge with chrome fins and turquoise neon accents",
+      "parameters": [
+        "/16:9",
+        "/retrofuturistic"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/retrofuturistic"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-FUT-007",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.6",
+      "category": {
+        "ro": "Futurism și science fiction",
+        "sr-Latn": "Futurizam i naučna fantastika",
+        "sr-Cyrl": "Футуризам и научна фантастика",
+        "en": "Futurism & Science Fiction"
+      },
+      "subcategory": {
+        "ro": "Sci-Fi epic",
+        "sr-Latn": "Epski Sci-Fi",
+        "sr-Cyrl": "Епски Сци-Фи",
+        "en": "Epic Sci-Fi"
+      },
+      "specialization": {
+        "ro": "Space Opera",
+        "sr-Latn": "Svemirska opera (Space Opera)",
+        "sr-Cyrl": "Свемирска опера (Спаце Опера)",
+        "en": "Space Opera"
+      },
+      "command": "/spaceopera",
+      "name": {
+        "ro": "Space Opera",
+        "sr-Latn": "Svemirska opera (Space Opera)",
+        "sr-Cyrl": "Свемирска опера (Спаце Опера)",
+        "en": "Space Opera"
+      },
+      "description": {
+        "ro": "Construiește scene speculative în estetica space opera, definind arhitectura, tehnologia și atmosfera vizuală specifice subgenului.",
+        "sr-Latn": "Gradi spekulativne scene u estetici «Svemirska opera (Space Opera)», definišući arhitekturu, tehnologiju i atmosferu svojstvenu podžanru.",
+        "sr-Cyrl": "Гради спекулативне сцене у естетици «Свемирска опера (Спаце Опера)», дефинишући архитектуру, технологију и атмосферу својствену поджанру.",
+        "en": "Builds speculative scenes in space opera aesthetics, defining characteristic architecture, technology, and world atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru worldbuilding vizual, concepte de jocuri, coperte SF și medii din Sci-Fi epic.",
+        "sr-Latn": "Idealno za vizuelno građenje svetova, koncepte igara, SF naslovnice i okruženja iz «Epski Sci-Fi».",
+        "sr-Cyrl": "Идеално за визуелно грађење светова, концепте игара, СФ насловнице и окружења из «Епски Сци-Фи».",
+        "en": "Ideal for visual worldbuilding, game concept art, sci-fi book covers, and epic Sci-Fi environments."
+      },
+      "example": "/spaceopera colossal starfleet emerging from glowing crimson nebula above ancient ringworld",
+      "parameters": [
+        "/16:9",
+        "/8k",
+        "/dramaticlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/scifiart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-FUT-008",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.6",
+      "category": {
+        "ro": "Futurism și science fiction",
+        "sr-Latn": "Futurizam i naučna fantastika",
+        "sr-Cyrl": "Футуризам и научна фантастика",
+        "en": "Futurism & Science Fiction"
+      },
+      "subcategory": {
+        "ro": "Lumi futuriste",
+        "sr-Latn": "Futuristički svetovi",
+        "sr-Cyrl": "Футуристички светови",
+        "en": "Futuristic Worlds"
+      },
+      "specialization": {
+        "ro": "Arhitectură Sci-Fi (Concept)",
+        "sr-Latn": "Sci-Fi arhitektura (Koncept)",
+        "sr-Cyrl": "Сци-Фи архитектура (Концепт)",
+        "en": "Sci-Fi Architecture Concept"
+      },
+      "command": "/scifiarchitecture",
+      "name": {
+        "ro": "Arhitectură Sci-Fi (Concept)",
+        "sr-Latn": "Sci-Fi arhitektura (Koncept)",
+        "sr-Cyrl": "Сци-Фи архитектура (Концепт)",
+        "en": "Sci-Fi Architecture Concept"
+      },
+      "description": {
+        "ro": "Construiește scene speculative în estetica arhitectură Sci-Fi (Concept), definind arhitectura, tehnologia și atmosfera vizuală specifice subgenului.",
+        "sr-Latn": "Gradi spekulativne scene u estetici «Sci-Fi arhitektura (Koncept)», definišući arhitekturu, tehnologiju i atmosferu svojstvenu podžanru.",
+        "sr-Cyrl": "Гради спекулативне сцене у естетици «Сци-Фи архитектура (Концепт)», дефинишући архитектуру, технологију и атмосферу својствену поджанру.",
+        "en": "Builds speculative scenes in Sci-Fi architecture concept aesthetics, defining characteristic architecture, technology, and world atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru worldbuilding vizual, concepte de jocuri, coperte SF și medii din lumi futuriste.",
+        "sr-Latn": "Idealno za vizuelno građenje svetova, koncepte igara, SF naslovnice i okruženja iz «Futuristički svetovi».",
+        "sr-Cyrl": "Идеално за визуелно грађење светова, концепте игара, СФ насловнице и окружења из «Футуристички светови».",
+        "en": "Ideal for visual worldbuilding, game concept art, sci-fi book covers, and futuristic worlds environments."
+      },
+      "example": "/scifiarchitecture towering crystalline arcology piercing cloud layer, soaring flying shuttles",
+      "parameters": [
+        "/16:9",
+        "/wideangle",
+        "/8k"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/futuristicarchitecture"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-FUT-009",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.6",
+      "category": {
+        "ro": "Futurism și science fiction",
+        "sr-Latn": "Futurizam i naučna fantastika",
+        "sr-Cyrl": "Футуризам и научна фантастика",
+        "en": "Futurism & Science Fiction"
+      },
+      "subcategory": {
+        "ro": "Lumi futuriste",
+        "sr-Latn": "Futuristički svetovi",
+        "sr-Cyrl": "Футуристички светови",
+        "en": "Futuristic Worlds"
+      },
+      "specialization": {
+        "ro": "Lumi extraterestre",
+        "sr-Latn": "Vanzemaljski svetovi",
+        "sr-Cyrl": "Ванземаљски светови",
+        "en": "Alien Worlds"
+      },
+      "command": "/alienworlds",
+      "name": {
+        "ro": "Lumi extraterestre",
+        "sr-Latn": "Vanzemaljski svetovi",
+        "sr-Cyrl": "Ванземаљски светови",
+        "en": "Alien Worlds"
+      },
+      "description": {
+        "ro": "Construiește scene speculative în estetica lumi extraterestre, definind arhitectura, tehnologia și atmosfera vizuală specifice subgenului.",
+        "sr-Latn": "Gradi spekulativne scene u estetici «Vanzemaljski svetovi», definišući arhitekturu, tehnologiju i atmosferu svojstvenu podžanru.",
+        "sr-Cyrl": "Гради спекулативне сцене у естетици «Ванземаљски светови», дефинишући архитектуру, технологију и атмосферу својствену поджанру.",
+        "en": "Builds speculative scenes in alien worlds aesthetics, defining characteristic architecture, technology, and world atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru worldbuilding vizual, concepte de jocuri, coperte SF și medii din lumi futuriste.",
+        "sr-Latn": "Idealno za vizuelno građenje svetova, koncepte igara, SF naslovnice i okruženja iz «Futuristički svetovi».",
+        "sr-Cyrl": "Идеално за визуелно грађење светова, концепте игара, СФ насловнице и окружења из «Футуристички светови».",
+        "en": "Ideal for visual worldbuilding, game concept art, sci-fi book covers, and futuristic worlds environments."
+      },
+      "example": "/alienworlds exoplanet desert with twin moons, towering violet basalt spires and glowing flora",
+      "parameters": [
+        "/16:9",
+        "/wideangle",
+        "/volumetriclighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/scifienvironment"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-FUT-010",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.6",
+      "category": {
+        "ro": "Futurism și science fiction",
+        "sr-Latn": "Futurizam i naučna fantastika",
+        "sr-Cyrl": "Футуризам и научна фантастика",
+        "en": "Futurism & Science Fiction"
+      },
+      "subcategory": {
+        "ro": "Lumi futuriste",
+        "sr-Latn": "Futuristički svetovi",
+        "sr-Cyrl": "Футуристички светови",
+        "en": "Futuristic Worlds"
+      },
+      "specialization": {
+        "ro": "Mediu Sci-Fi",
+        "sr-Latn": "Sci-Fi okruženje",
+        "sr-Cyrl": "Сци-Фи окружење",
+        "en": "Sci-Fi Environment"
+      },
+      "command": "/scifienvironment",
+      "name": {
+        "ro": "Mediu Sci-Fi",
+        "sr-Latn": "Sci-Fi okruženje",
+        "sr-Cyrl": "Сци-Фи окружење",
+        "en": "Sci-Fi Environment"
+      },
+      "description": {
+        "ro": "Construiește scene speculative în estetica mediu Sci-Fi, definind arhitectura, tehnologia și atmosfera vizuală specifice subgenului.",
+        "sr-Latn": "Gradi spekulativne scene u estetici «Sci-Fi okruženje», definišući arhitekturu, tehnologiju i atmosferu svojstvenu podžanru.",
+        "sr-Cyrl": "Гради спекулативне сцене у естетици «Сци-Фи окружење», дефинишући архитектуру, технологију и атмосферу својствену поджанру.",
+        "en": "Builds speculative scenes in Sci-Fi environment aesthetics, defining characteristic architecture, technology, and world atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru worldbuilding vizual, concepte de jocuri, coperte SF și medii din lumi futuriste.",
+        "sr-Latn": "Idealno za vizuelno građenje svetova, koncepte igara, SF naslovnice i okruženja iz «Futuristički svetovi».",
+        "sr-Cyrl": "Идеално за визуелно грађење светова, концепте игара, СФ насловнице и окружења из «Футуристички светови».",
+        "en": "Ideal for visual worldbuilding, game concept art, sci-fi book covers, and futuristic worlds environments."
+      },
+      "example": "/scifienvironment clean futuristic botanical research atrium aboard deep-space colony ship",
+      "parameters": [
+        "/16:9",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/environmentart",
+        "/alienworlds"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

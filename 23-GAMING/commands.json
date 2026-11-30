@@ -1,0 +1,1710 @@
+{
+  "domain": {
+    "num": "23",
+    "code": "GAM",
+    "folder": "23-GAMING",
+    "group": "domain",
+    "name": {
+      "ro": "Jocuri și divertisment interactiv",
+      "sr-Latn": "Igre i interaktivna zabava",
+      "sr-Cyrl": "Игре и интерактивна забава",
+      "en": "AI Gaming & Interactive Entertainment"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "ChatGPT",
+      "Claude",
+      "Midjourney",
+      "Unity",
+      "Unreal Engine"
+    ]
+  },
+  "count": 21,
+  "commands": [
+    {
+      "id": "GAM-GDV-001",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.1",
+      "category": {
+        "ro": "Dezvoltare jocuri",
+        "sr-Latn": "Razvoj igara",
+        "sr-Cyrl": "Развој игара",
+        "en": "Game Development"
+      },
+      "subcategory": {
+        "ro": "Design joc",
+        "sr-Latn": "Dizajn igre",
+        "sr-Cyrl": "Дизајн игре",
+        "en": "Game Design"
+      },
+      "specialization": {
+        "ro": "Dezvoltare joc (GDD)",
+        "sr-Latn": "Razvoj igre (GDD)",
+        "sr-Cyrl": "Развој игре (GDD)",
+        "en": "Game Development"
+      },
+      "command": "/gamedevelopment",
+      "name": {
+        "ro": "Dezvoltare joc (GDD)",
+        "sr-Latn": "Razvoj igre (GDD)",
+        "sr-Cyrl": "Развој игре (GDD)",
+        "en": "Game Development"
+      },
+      "description": {
+        "ro": "Proiectează sisteme, reguli și structuri interactive de dezvoltare joc (GDD) pentru experiențe de joc echilibrate și captivante.",
+        "sr-Latn": "Dizajnira sisteme, pravila i interaktivne strukture za «Razvoj igre (GDD)» radi uravnoteženog i zanimljivog igranja.",
+        "sr-Cyrl": "Дизајнира системе, правила и интерактивне структуре за «Развој игре (GDD)» ради уравнотеженог и занимљивог играња.",
+        "en": "Designs interactive systems, rules, and pacing for game development to craft engaging, balanced gameplay."
+      },
+      "purpose": {
+        "ro": "Sprijină designerii de jocuri indie și studiourile în pre-producție și echilibrare (design joc).",
+        "sr-Latn": "Pomaže indi dizajnerima igara i studijima u predprodukciji i balansiranju («Dizajn igre»).",
+        "sr-Cyrl": "Помаже инди дизајнерима игара и студијима у предпродукцији и балансирању («Дизајн игре»).",
+        "en": "Supports indie developers and game studios during pre-production, iteration, and balancing (game design)."
+      },
+      "example": "/gamedevelopment write a concise 2-page Game Design Document for a cozy isometric puzzle game",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/gameconcept"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GDV-002",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.1",
+      "category": {
+        "ro": "Dezvoltare jocuri",
+        "sr-Latn": "Razvoj igara",
+        "sr-Cyrl": "Развој игара",
+        "en": "Game Development"
+      },
+      "subcategory": {
+        "ro": "Pre-producție",
+        "sr-Latn": "Predprodukcija",
+        "sr-Cyrl": "Предпродукција",
+        "en": "Pre-Production"
+      },
+      "specialization": {
+        "ro": "Concept de joc",
+        "sr-Latn": "Koncept igre",
+        "sr-Cyrl": "Концепт игре",
+        "en": "Game Concept"
+      },
+      "command": "/gameconcept",
+      "name": {
+        "ro": "Concept de joc",
+        "sr-Latn": "Koncept igre",
+        "sr-Cyrl": "Концепт игре",
+        "en": "Game Concept"
+      },
+      "description": {
+        "ro": "Proiectează sisteme, reguli și structuri interactive de concept de joc pentru experiențe de joc echilibrate și captivante.",
+        "sr-Latn": "Dizajnira sisteme, pravila i interaktivne strukture za «Koncept igre» radi uravnoteženog i zanimljivog igranja.",
+        "sr-Cyrl": "Дизајнира системе, правила и интерактивне структуре за «Концепт игре» ради уравнотеженог и занимљивог играња.",
+        "en": "Designs interactive systems, rules, and pacing for game concept to craft engaging, balanced gameplay."
+      },
+      "purpose": {
+        "ro": "Sprijină designerii de jocuri indie și studiourile în pre-producție și echilibrare (pre-producție).",
+        "sr-Latn": "Pomaže indi dizajnerima igara i studijima u predprodukciji i balansiranju («Predprodukcija»).",
+        "sr-Cyrl": "Помаже инди дизајнерима игара и студијима у предпродукцији и балансирању («Предпродукција»).",
+        "en": "Supports indie developers and game studios during pre-production, iteration, and balancing (Pre-Production)."
+      },
+      "example": "/gameconcept pitch 3 original core gameplay loops combining time manipulation with botanical gardening",
+      "parameters": [
+        "/numberedlist",
+        "/creative"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/gamedevelopment"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GDV-003",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.1",
+      "category": {
+        "ro": "Dezvoltare jocuri",
+        "sr-Latn": "Razvoj igara",
+        "sr-Cyrl": "Развој игара",
+        "en": "Game Development"
+      },
+      "subcategory": {
+        "ro": "Niveluri",
+        "sr-Latn": "Nivoi",
+        "sr-Cyrl": "Нивои",
+        "en": "Levels"
+      },
+      "specialization": {
+        "ro": "Design de niveluri",
+        "sr-Latn": "Dizajn nivoa (Level Design)",
+        "sr-Cyrl": "Дизајн нивоа (Level Design)",
+        "en": "Game Level Design"
+      },
+      "command": "/gameleveldesign",
+      "name": {
+        "ro": "Design de niveluri",
+        "sr-Latn": "Dizajn nivoa (Level Design)",
+        "sr-Cyrl": "Дизајн нивоа (Level Design)",
+        "en": "Game Level Design"
+      },
+      "description": {
+        "ro": "Proiectează sisteme, reguli și structuri interactive de design de niveluri pentru experiențe de joc echilibrate și captivante.",
+        "sr-Latn": "Dizajnira sisteme, pravila i interaktivne strukture za «Dizajn nivoa (Level Design)» radi uravnoteženog i zanimljivog igranja.",
+        "sr-Cyrl": "Дизајнира системе, правила и интерактивне структуре за «Дизајн нивоа (Level Design)» ради уравнотеженог и занимљивог играња.",
+        "en": "Designs interactive systems, rules, and pacing for game level design to craft engaging, balanced gameplay."
+      },
+      "purpose": {
+        "ro": "Sprijină designerii de jocuri indie și studiourile în pre-producție și echilibrare (niveluri).",
+        "sr-Latn": "Pomaže indi dizajnerima igara i studijima u predprodukciji i balansiranju («Nivoi»).",
+        "sr-Cyrl": "Помаже инди дизајнерима игара и студијима у предпродукцији и балансирању («Нивои»).",
+        "en": "Supports indie developers and game studios during pre-production, iteration, and balancing (levels)."
+      },
+      "example": "/gameleveldesign design a tutorial dungeon introducing jump, grapple, and switch puzzles organically",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/environmentdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GDV-004",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.1",
+      "category": {
+        "ro": "Dezvoltare jocuri",
+        "sr-Latn": "Razvoj igara",
+        "sr-Cyrl": "Развој игара",
+        "en": "Game Development"
+      },
+      "subcategory": {
+        "ro": "Sisteme",
+        "sr-Latn": "Sistemi",
+        "sr-Cyrl": "Системи",
+        "en": "Systems"
+      },
+      "specialization": {
+        "ro": "Echilibrare joc (Balancing)",
+        "sr-Latn": "Balansiranje igre",
+        "sr-Cyrl": "Балансирање игре",
+        "en": "Game Balancing"
+      },
+      "command": "/gamebalancing",
+      "name": {
+        "ro": "Echilibrare joc (Balancing)",
+        "sr-Latn": "Balansiranje igre",
+        "sr-Cyrl": "Балансирање игре",
+        "en": "Game Balancing"
+      },
+      "description": {
+        "ro": "Proiectează sisteme, reguli și structuri interactive de echilibrare joc (Balancing) pentru experiențe de joc echilibrate și captivante.",
+        "sr-Latn": "Dizajnira sisteme, pravila i interaktivne strukture za «Balansiranje igre» radi uravnoteženog i zanimljivog igranja.",
+        "sr-Cyrl": "Дизајнира системе, правила и интерактивне структуре за «Балансирање игре» ради уравнотеженог и занимљивог играња.",
+        "en": "Designs interactive systems, rules, and pacing for game balancing to craft engaging, balanced gameplay."
+      },
+      "purpose": {
+        "ro": "Sprijină designerii de jocuri indie și studiourile în pre-producție și echilibrare (sisteme).",
+        "sr-Latn": "Pomaže indi dizajnerima igara i studijima u predprodukciji i balansiranju («Sistemi»).",
+        "sr-Cyrl": "Помаже инди дизајнерима игара и студијима у предпродукцији и балансирању («Системи»).",
+        "en": "Supports indie developers and game studios during pre-production, iteration, and balancing (systems)."
+      },
+      "example": "/gamebalancing balance DPS, cooldowns, and resource economy table across 4 playable RPG classes",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/gamemechanics"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GDV-005",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.1",
+      "category": {
+        "ro": "Dezvoltare jocuri",
+        "sr-Latn": "Razvoj igara",
+        "sr-Cyrl": "Развој игара",
+        "en": "Game Development"
+      },
+      "subcategory": {
+        "ro": "Sisteme",
+        "sr-Latn": "Sistemi",
+        "sr-Cyrl": "Системи",
+        "en": "Systems"
+      },
+      "specialization": {
+        "ro": "Mecanici de joc",
+        "sr-Latn": "Mehanike igre",
+        "sr-Cyrl": "Механике игре",
+        "en": "Game Mechanics"
+      },
+      "command": "/gamemechanics",
+      "name": {
+        "ro": "Mecanici de joc",
+        "sr-Latn": "Mehanike igre",
+        "sr-Cyrl": "Механике игре",
+        "en": "Game Mechanics"
+      },
+      "description": {
+        "ro": "Proiectează sisteme, reguli și structuri interactive de mecanici de joc pentru experiențe de joc echilibrate și captivante.",
+        "sr-Latn": "Dizajnira sisteme, pravila i interaktivne strukture za «Mehanike igre» radi uravnoteženog i zanimljivog igranja.",
+        "sr-Cyrl": "Дизајнира системе, правила и интерактивне структуре за «Механике игре» ради уравнотеженог и занимљивог играња.",
+        "en": "Designs interactive systems, rules, and pacing for game mechanics to craft engaging, balanced gameplay."
+      },
+      "purpose": {
+        "ro": "Sprijină designerii de jocuri indie și studiourile în pre-producție și echilibrare (sisteme).",
+        "sr-Latn": "Pomaže indi dizajnerima igara i studijima u predprodukciji i balansiranju («Sistemi»).",
+        "sr-Cyrl": "Помаже инди дизајнерима игара и студијима у предпродукцији и балансирању («Системи»).",
+        "en": "Supports indie developers and game studios during pre-production, iteration, and balancing (systems)."
+      },
+      "example": "/gamemechanics design a risk-reward crafting system with clear player feedback loops",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/gamebalancing"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GDV-006",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.1",
+      "category": {
+        "ro": "Dezvoltare jocuri",
+        "sr-Latn": "Razvoj igara",
+        "sr-Cyrl": "Развој игара",
+        "en": "Game Development"
+      },
+      "subcategory": {
+        "ro": "Narațiune joc",
+        "sr-Latn": "Naracija igre",
+        "sr-Cyrl": "Нарација игре",
+        "en": "Game Narrative"
+      },
+      "specialization": {
+        "ro": "Design de misiuni (Quests)",
+        "sr-Latn": "Dizajn zadataka (Quest Design)",
+        "sr-Cyrl": "Дизајн задатака (Quest Design)",
+        "en": "Quest Design"
+      },
+      "command": "/questdesign",
+      "name": {
+        "ro": "Design de misiuni (Quests)",
+        "sr-Latn": "Dizajn zadataka (Quest Design)",
+        "sr-Cyrl": "Дизајн задатака (Quest Design)",
+        "en": "Quest Design"
+      },
+      "description": {
+        "ro": "Proiectează sisteme, reguli și structuri interactive de design de misiuni (Quests) pentru experiențe de joc echilibrate și captivante.",
+        "sr-Latn": "Dizajnira sisteme, pravila i interaktivne strukture za «Dizajn zadataka (Quest Design)» radi uravnoteženog i zanimljivog igranja.",
+        "sr-Cyrl": "Дизајнира системе, правила и интерактивне структуре за «Дизајн задатака (Quest Design)» ради уравнотеженог и занимљивог играња.",
+        "en": "Designs interactive systems, rules, and pacing for quest design to craft engaging, balanced gameplay."
+      },
+      "purpose": {
+        "ro": "Sprijină designerii de jocuri indie și studiourile în pre-producție și echilibrare (narațiune joc).",
+        "sr-Latn": "Pomaže indi dizajnerima igara i studijima u predprodukciji i balansiranju («Naracija igre»).",
+        "sr-Cyrl": "Помаже инди дизајнерима игара и студијима у предпродукцији и балансирању («Нарација игре»).",
+        "en": "Supports indie developers and game studios during pre-production, iteration, and balancing (game narrative)."
+      },
+      "example": "/questdesign create a multi-ending investigative side quest with three distinct moral resolutions",
+      "parameters": [
+        "/withheadings"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/questgenerator"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GCH-001",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.2",
+      "category": {
+        "ro": "Personaje și lumi de joc",
+        "sr-Latn": "Likovi i svetovi igara",
+        "sr-Cyrl": "Ликови и светови игара",
+        "en": "Characters & Worlds"
+      },
+      "subcategory": {
+        "ro": "Personaje",
+        "sr-Latn": "Likovi",
+        "sr-Cyrl": "Ликови",
+        "en": "Characters"
+      },
+      "specialization": {
+        "ro": "Personaj de joc",
+        "sr-Latn": "Lik iz igre",
+        "sr-Cyrl": "Лик из игре",
+        "en": "Game Character"
+      },
+      "command": "/gamecharacter",
+      "name": {
+        "ro": "Personaj de joc",
+        "sr-Latn": "Lik iz igre",
+        "sr-Cyrl": "Лик из игре",
+        "en": "Game Character"
+      },
+      "description": {
+        "ro": "Construiește elemente narative și vizuale memorabile pentru personaj de joc în jocuri video și RPG-uri.",
+        "sr-Latn": "Stvara pamtljive narativne i vizuelne elemente za «Lik iz igre» u video igrama i RPG svetovima.",
+        "sr-Cyrl": "Ствара памтљиве наративне и визуелне елементе за «Лик из игре» у видео играма и РПГ световима.",
+        "en": "Builds memorable narrative and visual foundations for game character across video games and tabletop RPGs."
+      },
+      "purpose": {
+        "ro": "Oferă consistență lore-ului, replicilor și mediilor interactive (personaje).",
+        "sr-Latn": "Obezbeđuje doslednost priče, dijaloga i interaktivnih okruženja («Likovi»).",
+        "sr-Cyrl": "Обезбеђује доследност приче, дијалога и интерактивних окружења («Ликови»).",
+        "en": "Ensures deep lore consistency, expressive dialogue, and cohesive game worlds (characters)."
+      },
+      "example": "/gamecharacter design backstory, visual silhouette traits, skill tree, and personality flaws for a ranger",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/characterart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GCH-002",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.2",
+      "category": {
+        "ro": "Personaje și lumi de joc",
+        "sr-Latn": "Likovi i svetovi igara",
+        "sr-Cyrl": "Ликови и светови игара",
+        "en": "Characters & Worlds"
+      },
+      "subcategory": {
+        "ro": "Dialog",
+        "sr-Latn": "Dijalog",
+        "sr-Cyrl": "Дијалог",
+        "en": "Dialogue"
+      },
+      "specialization": {
+        "ro": "Dialog NPC",
+        "sr-Latn": "Dijalog NPC likova",
+        "sr-Cyrl": "Дијалог NPC ликова",
+        "en": "NPC Dialogue"
+      },
+      "command": "/npcdialogue",
+      "name": {
+        "ro": "Dialog NPC",
+        "sr-Latn": "Dijalog NPC likova",
+        "sr-Cyrl": "Дијалог NPC ликова",
+        "en": "NPC Dialogue"
+      },
+      "description": {
+        "ro": "Construiește elemente narative și vizuale memorabile pentru dialog NPC în jocuri video și RPG-uri.",
+        "sr-Latn": "Stvara pamtljive narativne i vizuelne elemente za «Dijalog NPC likova» u video igrama i RPG svetovima.",
+        "sr-Cyrl": "Ствара памтљиве наративне и визуелне елементе за «Дијалог NPC ликова» у видео играма и РПГ световима.",
+        "en": "Builds memorable narrative and visual foundations for NPC dialogue across video games and tabletop RPGs."
+      },
+      "purpose": {
+        "ro": "Oferă consistență lore-ului, replicilor și mediilor interactive (dialog).",
+        "sr-Latn": "Obezbeđuje doslednost priče, dijaloga i interaktivnih okruženja («Dijalog»).",
+        "sr-Cyrl": "Обезбеђује доследност приче, дијалога и интерактивних окружења («Дијалог»).",
+        "en": "Ensures deep lore consistency, expressive dialogue, and cohesive game worlds (dialogue)."
+      },
+      "example": "/npcdialogue write 12 reactive ambient bark lines and branching shopkeeper dialogue states",
+      "parameters": [
+        "/json"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/dialoguewriting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GCH-003",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.2",
+      "category": {
+        "ro": "Personaje și lumi de joc",
+        "sr-Latn": "Likovi i svetovi igara",
+        "sr-Cyrl": "Ликови и светови игара",
+        "en": "Characters & Worlds"
+      },
+      "subcategory": {
+        "ro": "Lumi",
+        "sr-Latn": "Svetovi",
+        "sr-Cyrl": "Светови",
+        "en": "Worlds"
+      },
+      "specialization": {
+        "ro": "Construcție lume de joc",
+        "sr-Latn": "Građenje sveta igre",
+        "sr-Cyrl": "Грађење света игре",
+        "en": "Game Worldbuilding"
+      },
+      "command": "/gameworldbuilding",
+      "name": {
+        "ro": "Construcție lume de joc",
+        "sr-Latn": "Građenje sveta igre",
+        "sr-Cyrl": "Грађење света игре",
+        "en": "Game Worldbuilding"
+      },
+      "description": {
+        "ro": "Construiește elemente narative și vizuale memorabile pentru construcție lume de joc în jocuri video și RPG-uri.",
+        "sr-Latn": "Stvara pamtljive narativne i vizuelne elemente za «Građenje sveta igre» u video igrama i RPG svetovima.",
+        "sr-Cyrl": "Ствара памтљиве наративне и визуелне елементе за «Грађење света игре» у видео играма и РПГ световима.",
+        "en": "Builds memorable narrative and visual foundations for game worldbuilding across video games and tabletop RPGs."
+      },
+      "purpose": {
+        "ro": "Oferă consistență lore-ului, replicilor și mediilor interactive (lumi).",
+        "sr-Latn": "Obezbeđuje doslednost priče, dijaloga i interaktivnih okruženja («Svetovi»).",
+        "sr-Cyrl": "Обезбеђује доследност приче, дијалога и интерактивних окружења («Светови»).",
+        "en": "Ensures deep lore consistency, expressive dialogue, and cohesive game worlds (worlds)."
+      },
+      "example": "/gameworldbuilding detail 4 distinct biomes, factions, currencies, and visual landmarks for an open world",
+      "parameters": [
+        "/comprehensive"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/worldbuilding"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GCH-004",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.2",
+      "category": {
+        "ro": "Personaje și lumi de joc",
+        "sr-Latn": "Likovi i svetovi igara",
+        "sr-Cyrl": "Ликови и светови игара",
+        "en": "Characters & Worlds"
+      },
+      "subcategory": {
+        "ro": "Lumi",
+        "sr-Latn": "Svetovi",
+        "sr-Cyrl": "Светови",
+        "en": "Worlds"
+      },
+      "specialization": {
+        "ro": "Design medii de joc",
+        "sr-Latn": "Dizajn okruženja igre",
+        "sr-Cyrl": "Дизајн окружења игре",
+        "en": "Game Environment Design"
+      },
+      "command": "/environmentdesign",
+      "name": {
+        "ro": "Design medii de joc",
+        "sr-Latn": "Dizajn okruženja igre",
+        "sr-Cyrl": "Дизајн окружења игре",
+        "en": "Game Environment Design"
+      },
+      "description": {
+        "ro": "Construiește elemente narative și vizuale memorabile pentru design medii de joc în jocuri video și RPG-uri.",
+        "sr-Latn": "Stvara pamtljive narativne i vizuelne elemente za «Dizajn okruženja igre» u video igrama i RPG svetovima.",
+        "sr-Cyrl": "Ствара памтљиве наративне и визуелне елементе за «Дизајн окружења игре» у видео играма и РПГ световима.",
+        "en": "Builds memorable narrative and visual foundations for game environment design across video games and tabletop RPGs."
+      },
+      "purpose": {
+        "ro": "Oferă consistență lore-ului, replicilor și mediilor interactive (lumi).",
+        "sr-Latn": "Obezbeđuje doslednost priče, dijaloga i interaktivnih okruženja («Svetovi»).",
+        "sr-Cyrl": "Обезбеђује доследност приче, дијалога и интерактивних окружења («Светови»).",
+        "en": "Ensures deep lore consistency, expressive dialogue, and cohesive game worlds (worlds)."
+      },
+      "example": "/environmentdesign specify environmental storytelling props, sightlines, and lighting cues for a ruined harbor",
+      "parameters": [
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/environmentart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GCH-005",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.2",
+      "category": {
+        "ro": "Personaje și lumi de joc",
+        "sr-Latn": "Likovi i svetovi igara",
+        "sr-Cyrl": "Ликови и светови игара",
+        "en": "Characters & Worlds"
+      },
+      "subcategory": {
+        "ro": "Bestiar",
+        "sr-Latn": "Bestijarijum",
+        "sr-Cyrl": "Бестијаријум",
+        "en": "Bestiary"
+      },
+      "specialization": {
+        "ro": "Design de creaturi",
+        "sr-Latn": "Dizajn stvorenja (Creature Design)",
+        "sr-Cyrl": "Дизајн створења (Creature Design)",
+        "en": "Creature Design"
+      },
+      "command": "/creaturedesign",
+      "name": {
+        "ro": "Design de creaturi",
+        "sr-Latn": "Dizajn stvorenja (Creature Design)",
+        "sr-Cyrl": "Дизајн створења (Creature Design)",
+        "en": "Creature Design"
+      },
+      "description": {
+        "ro": "Construiește elemente narative și vizuale memorabile pentru design de creaturi în jocuri video și RPG-uri.",
+        "sr-Latn": "Stvara pamtljive narativne i vizuelne elemente za «Dizajn stvorenja (Creature Design)» u video igrama i RPG svetovima.",
+        "sr-Cyrl": "Ствара памтљиве наративне и визуелне елементе за «Дизајн створења (Creature Design)» у видео играма и РПГ световима.",
+        "en": "Builds memorable narrative and visual foundations for creature design across video games and tabletop RPGs."
+      },
+      "purpose": {
+        "ro": "Oferă consistență lore-ului, replicilor și mediilor interactive (bestiar).",
+        "sr-Latn": "Obezbeđuje doslednost priče, dijaloga i interaktivnih okruženja («Bestijarijum»).",
+        "sr-Cyrl": "Обезбеђује доследност приче, дијалога и интерактивних окружења («Бестијаријум»).",
+        "en": "Ensures deep lore consistency, expressive dialogue, and cohesive game worlds (bestiary)."
+      },
+      "example": "/creaturedesign conceptualize an alpine bioluminescent stag with ecology, behavior, and visual notes",
+      "parameters": [
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/fantasyart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GAS-001",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.3",
+      "category": {
+        "ro": "Elemente grafice jocuri",
+        "sr-Latn": "Grafički resursi za igre",
+        "sr-Cyrl": "Графички ресурси за игре",
+        "en": "Game Graphics & Assets"
+      },
+      "subcategory": {
+        "ro": "Asset 2D",
+        "sr-Latn": "2D resursi",
+        "sr-Cyrl": "2D ресурси",
+        "en": "2D Assets"
+      },
+      "specialization": {
+        "ro": "Sprite 2D pentru joc",
+        "sr-Latn": "2D sprajt za igru (Sprite)",
+        "sr-Cyrl": "2D спрајт за игру (Sprite)",
+        "en": "Game Sprite"
+      },
+      "command": "/gamesprite",
+      "name": {
+        "ro": "Sprite 2D pentru joc",
+        "sr-Latn": "2D sprajt za igru (Sprite)",
+        "sr-Cyrl": "2D спрајт за игру (Sprite)",
+        "en": "Game Sprite"
+      },
+      "description": {
+        "ro": "Generează sau specifică resurse grafice coerente de tip sprite 2D pentru joc, pregătite pentru integrare în motoare de joc.",
+        "sr-Latn": "Generiše ili specifikuje dosledne grafičke resurse tipa «2D sprajt za igru (Sprite)», spremne za ugradnju u game engine.",
+        "sr-Cyrl": "Генерише или спецификује доследне графичке ресурсе типа «2D спрајт за игру (Sprite)», спремне за уградњу у гаме енгине.",
+        "en": "Generates or specifies cohesive game sprite visual assets ready for game engine pipelines."
+      },
+      "purpose": {
+        "ro": "Accelerează crearea prototipurilor vizuale, interfețelor HUD și pachetelor de asset-uri (asset 2D).",
+        "sr-Latn": "Ubrzava izradu vizuelnih prototipova, HUD interfejsa i paketa grafičkih elemenata («2D resursi»).",
+        "sr-Cyrl": "Убрзава израду визуелних прототипова, HUD интерфејса и пакета графичких елемената («2D ресурси»).",
+        "en": "Accelerates prototyping for 2D/3D art packs, inventory icons, and HUD interfaces (2D assets)."
+      },
+      "example": "/gamesprite crisp pixel-art medieval blacksmith character sprite on clean solid background",
+      "parameters": [
+        "/1:1",
+        "/transparentbackground"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/pixelart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GAS-002",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.3",
+      "category": {
+        "ro": "Elemente grafice jocuri",
+        "sr-Latn": "Grafički resursi za igre",
+        "sr-Cyrl": "Графички ресурси за игре",
+        "en": "Game Graphics & Assets"
+      },
+      "subcategory": {
+        "ro": "UI Joc",
+        "sr-Latn": "UI igre",
+        "sr-Cyrl": "UI игре",
+        "en": "Game UI"
+      },
+      "specialization": {
+        "ro": "Iconiță de joc",
+        "sr-Latn": "Ikonica za igru",
+        "sr-Cyrl": "Иконица за игру",
+        "en": "Game Icon"
+      },
+      "command": "/gameicon",
+      "name": {
+        "ro": "Iconiță de joc",
+        "sr-Latn": "Ikonica za igru",
+        "sr-Cyrl": "Иконица за игру",
+        "en": "Game Icon"
+      },
+      "description": {
+        "ro": "Generează sau specifică resurse grafice coerente de tip iconiță de joc, pregătite pentru integrare în motoare de joc.",
+        "sr-Latn": "Generiše ili specifikuje dosledne grafičke resurse tipa «Ikonica za igru», spremne za ugradnju u game engine.",
+        "sr-Cyrl": "Генерише или спецификује доследне графичке ресурсе типа «Иконица за игру», спремне за уградњу у гаме енгине.",
+        "en": "Generates or specifies cohesive game icon visual assets ready for game engine pipelines."
+      },
+      "purpose": {
+        "ro": "Accelerează crearea prototipurilor vizuale, interfețelor HUD și pachetelor de asset-uri (UI joc).",
+        "sr-Latn": "Ubrzava izradu vizuelnih prototipova, HUD interfejsa i paketa grafičkih elemenata («UI igre»).",
+        "sr-Cyrl": "Убрзава израду визуелних прототипова, HUD интерфејса и пакета графичких елемената («UI игре»).",
+        "en": "Accelerates prototyping for 2D/3D art packs, inventory icons, and HUD interfaces (game UI)."
+      },
+      "example": "/gameicon stylized painted glowing sapphire mana potion inventory icon, crisp silhouette",
+      "parameters": [
+        "/1:1",
+        "/centeredcomposition"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/gameasset"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GAS-003",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.3",
+      "category": {
+        "ro": "Elemente grafice jocuri",
+        "sr-Latn": "Grafički resursi za igre",
+        "sr-Cyrl": "Графички ресурси за игре",
+        "en": "Game Graphics & Assets"
+      },
+      "subcategory": {
+        "ro": "UI Joc",
+        "sr-Latn": "UI igre",
+        "sr-Cyrl": "UI игре",
+        "en": "Game UI"
+      },
+      "specialization": {
+        "ro": "Interfață HUD joc",
+        "sr-Latn": "HUD interfejs igre",
+        "sr-Cyrl": "HUD интерфејс игре",
+        "en": "Game Interface (HUD)"
+      },
+      "command": "/gameinterface",
+      "name": {
+        "ro": "Interfață HUD joc",
+        "sr-Latn": "HUD interfejs igre",
+        "sr-Cyrl": "HUD интерфејс игре",
+        "en": "Game Interface (HUD)"
+      },
+      "description": {
+        "ro": "Generează sau specifică resurse grafice coerente de tip interfață HUD joc, pregătite pentru integrare în motoare de joc.",
+        "sr-Latn": "Generiše ili specifikuje dosledne grafičke resurse tipa «HUD interfejs igre», spremne za ugradnju u game engine.",
+        "sr-Cyrl": "Генерише или спецификује доследне графичке ресурсе типа «HUD интерфејс игре», спремне за уградњу у гаме енгине.",
+        "en": "Generates or specifies cohesive game interface (HUD) visual assets ready for game engine pipelines."
+      },
+      "purpose": {
+        "ro": "Accelerează crearea prototipurilor vizuale, interfețelor HUD și pachetelor de asset-uri (UI joc).",
+        "sr-Latn": "Ubrzava izradu vizuelnih prototipova, HUD interfejsa i paketa grafičkih elemenata («UI igre»).",
+        "sr-Cyrl": "Убрзава израду визуелних прототипова, HUD интерфејса и пакета графичких елемената («UI игре»).",
+        "en": "Accelerates prototyping for 2D/3D art packs, inventory icons, and HUD interfaces (game UI)."
+      },
+      "example": "/gameinterface minimal diegetic sci-fi cockpit HUD displaying health, compass, and stamina cleanly",
+      "parameters": [
+        "/16:9"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/uidesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GAS-004",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.3",
+      "category": {
+        "ro": "Elemente grafice jocuri",
+        "sr-Latn": "Grafički resursi za igre",
+        "sr-Cyrl": "Графички ресурси за игре",
+        "en": "Game Graphics & Assets"
+      },
+      "subcategory": {
+        "ro": "Recuzită",
+        "sr-Latn": "Rekviziti",
+        "sr-Cyrl": "Реквизити",
+        "en": "Props"
+      },
+      "specialization": {
+        "ro": "Asset vizual de joc",
+        "sr-Latn": "Grafički objekat igre (Asset)",
+        "sr-Cyrl": "Графички објекат игре (Asset)",
+        "en": "Game Asset"
+      },
+      "command": "/gameasset",
+      "name": {
+        "ro": "Asset vizual de joc",
+        "sr-Latn": "Grafički objekat igre (Asset)",
+        "sr-Cyrl": "Графички објекат игре (Asset)",
+        "en": "Game Asset"
+      },
+      "description": {
+        "ro": "Generează sau specifică resurse grafice coerente de tip asset vizual de joc, pregătite pentru integrare în motoare de joc.",
+        "sr-Latn": "Generiše ili specifikuje dosledne grafičke resurse tipa «Grafički objekat igre (Asset)», spremne za ugradnju u game engine.",
+        "sr-Cyrl": "Генерише или спецификује доследне графичке ресурсе типа «Графички објекат игре (Asset)», спремне за уградњу у гаме енгине.",
+        "en": "Generates or specifies cohesive game asset visual assets ready for game engine pipelines."
+      },
+      "purpose": {
+        "ro": "Accelerează crearea prototipurilor vizuale, interfețelor HUD și pachetelor de asset-uri (recuzită).",
+        "sr-Latn": "Ubrzava izradu vizuelnih prototipova, HUD interfejsa i paketa grafičkih elemenata («Rekviziti»).",
+        "sr-Cyrl": "Убрзава израду визуелних прототипова, HUD интерфејса и пакета графичких елемената («Реквизити»).",
+        "en": "Accelerates prototyping for 2D/3D art packs, inventory icons, and HUD interfaces (props)."
+      },
+      "example": "/gameasset stylized hand-painted wooden treasure chest prop with wrought-iron bands, isolated",
+      "parameters": [
+        "/1:1",
+        "/whitebackground"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/gameart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GAS-005",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.3",
+      "category": {
+        "ro": "Elemente grafice jocuri",
+        "sr-Latn": "Grafički resursi za igre",
+        "sr-Cyrl": "Графички ресурси за игре",
+        "en": "Game Graphics & Assets"
+      },
+      "subcategory": {
+        "ro": "Suprafețe",
+        "sr-Latn": "Površine",
+        "sr-Cyrl": "Површине",
+        "en": "Surfaces"
+      },
+      "specialization": {
+        "ro": "Textură tileable de joc",
+        "sr-Latn": "Ponavljajuća tekstura igre",
+        "sr-Cyrl": "Понављајућа текстура игре",
+        "en": "Game Texture"
+      },
+      "command": "/gametexture",
+      "name": {
+        "ro": "Textură tileable de joc",
+        "sr-Latn": "Ponavljajuća tekstura igre",
+        "sr-Cyrl": "Понављајућа текстура игре",
+        "en": "Game Texture"
+      },
+      "description": {
+        "ro": "Generează sau specifică resurse grafice coerente de tip textură tileable de joc, pregătite pentru integrare în motoare de joc.",
+        "sr-Latn": "Generiše ili specifikuje dosledne grafičke resurse tipa «Ponavljajuća tekstura igre», spremne za ugradnju u game engine.",
+        "sr-Cyrl": "Генерише или спецификује доследне графичке ресурсе типа «Понављајућа текстура игре», спремне за уградњу у гаме енгине.",
+        "en": "Generates or specifies cohesive game texture visual assets ready for game engine pipelines."
+      },
+      "purpose": {
+        "ro": "Accelerează crearea prototipurilor vizuale, interfețelor HUD și pachetelor de asset-uri (suprafețe).",
+        "sr-Latn": "Ubrzava izradu vizuelnih prototipova, HUD interfejsa i paketa grafičkih elemenata («Površine»).",
+        "sr-Cyrl": "Убрзава израду визуелних прототипова, HUD интерфејса и пакета графичких елемената («Површине»).",
+        "en": "Accelerates prototyping for 2D/3D art packs, inventory icons, and HUD interfaces (surfaces)."
+      },
+      "example": "/gametexture seamless tileable stylized mossy cobblestone dungeon floor texture, top-down",
+      "parameters": [
+        "/1:1",
+        "/4k"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/pbr"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GNR-001",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.4",
+      "category": {
+        "ro": "Narațiune interactivă",
+        "sr-Latn": "Interaktivna naracija",
+        "sr-Cyrl": "Интерактивна нарација",
+        "en": "Interactive Narrative"
+      },
+      "subcategory": {
+        "ro": "Alegere & consecințe",
+        "sr-Latn": "Izbori i posledice",
+        "sr-Cyrl": "Избори и последице",
+        "en": "Choices & Consequences"
+      },
+      "specialization": {
+        "ro": "Poveste ramificată",
+        "sr-Latn": "Granajuća priča",
+        "sr-Cyrl": "Гранајућа прича",
+        "en": "Branching Story"
+      },
+      "command": "/branchingstory",
+      "name": {
+        "ro": "Poveste ramificată",
+        "sr-Latn": "Granajuća priča",
+        "sr-Cyrl": "Гранајућа прича",
+        "en": "Branching Story"
+      },
+      "description": {
+        "ro": "Construiește povești ramificate și sisteme de dialog interactive prin poveste ramificată.",
+        "sr-Latn": "Gradi granajuće priče i interaktivne sisteme dijaloga kroz «Granajuća priča».",
+        "sr-Cyrl": "Гради гранајуће приче и интерактивне системе дијалога кроз «Гранајућа прича».",
+        "en": "Builds branching storylines and player-reactive narrative structures via branching story."
+      },
+      "purpose": {
+        "ro": "Ideal pentru jocuri narative, romane vizuale, aventuri text și RPG-uri (alegere & consecințe).",
+        "sr-Latn": "Idealno za narativne igre, vizuelne romane, tekstualne avanture i RPG naslove («Izbori i posledice»).",
+        "sr-Cyrl": "Идеално за наративне игре, визуелне романе, текстуалне авантуре и РПГ наслове («Избори и последице»).",
+        "en": "Ideal for narrative games, visual novels, text adventures, and choice-driven RPGs (choices & consequences)."
+      },
+      "example": "/branchingstory design a 3-branch diplomatic encounter with tracked trust state variables",
+      "parameters": [
+        "/json"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/interactivefiction"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GNR-002",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.4",
+      "category": {
+        "ro": "Narațiune interactivă",
+        "sr-Latn": "Interaktivna naracija",
+        "sr-Cyrl": "Интерактивна нарација",
+        "en": "Interactive Narrative"
+      },
+      "subcategory": {
+        "ro": "Aventură text",
+        "sr-Latn": "Tekstualna avantura",
+        "sr-Cyrl": "Текстуална авантура",
+        "en": "Text Adventure"
+      },
+      "specialization": {
+        "ro": "Ficțiune interactivă",
+        "sr-Latn": "Interaktivna fikcija",
+        "sr-Cyrl": "Интерактивна фикција",
+        "en": "Interactive Fiction"
+      },
+      "command": "/interactivefiction",
+      "name": {
+        "ro": "Ficțiune interactivă",
+        "sr-Latn": "Interaktivna fikcija",
+        "sr-Cyrl": "Интерактивна фикција",
+        "en": "Interactive Fiction"
+      },
+      "description": {
+        "ro": "Construiește povești ramificate și sisteme de dialog interactive prin ficțiune interactivă.",
+        "sr-Latn": "Gradi granajuće priče i interaktivne sisteme dijaloga kroz «Interaktivna fikcija».",
+        "sr-Cyrl": "Гради гранајуће приче и интерактивне системе дијалога кроз «Интерактивна фикција».",
+        "en": "Builds branching storylines and player-reactive narrative structures via interactive fiction."
+      },
+      "purpose": {
+        "ro": "Ideal pentru jocuri narative, romane vizuale, aventuri text și RPG-uri (aventură text).",
+        "sr-Latn": "Idealno za narativne igre, vizuelne romane, tekstualne avanture i RPG naslove («Tekstualna avantura»).",
+        "sr-Cyrl": "Идеално за наративне игре, визуелне романе, текстуалне авантуре и РПГ наслове («Текстуална авантура»).",
+        "en": "Ideal for narrative games, visual novels, text adventures, and choice-driven RPGs (text adventure)."
+      },
+      "example": "/interactivefiction write an atmospheric Twine-ready opening chapter with 3 meaningful player choices",
+      "parameters": [
+        "/creative"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/branchingstory"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GNR-003",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.4",
+      "category": {
+        "ro": "Narațiune interactivă",
+        "sr-Latn": "Interaktivna naracija",
+        "sr-Cyrl": "Интерактивна нарација",
+        "en": "Interactive Narrative"
+      },
+      "subcategory": {
+        "ro": "Date dialog",
+        "sr-Latn": "Podaci dijaloga",
+        "sr-Cyrl": "Подаци дијалога",
+        "en": "Dialogue Data"
+      },
+      "specialization": {
+        "ro": "Sistem de dialog structurat",
+        "sr-Latn": "Strukturisani sistem dijaloga",
+        "sr-Cyrl": "Структурисани систем дијалога",
+        "en": "Dialogue System"
+      },
+      "command": "/dialoguesystem",
+      "name": {
+        "ro": "Sistem de dialog structurat",
+        "sr-Latn": "Strukturisani sistem dijaloga",
+        "sr-Cyrl": "Структурисани систем дијалога",
+        "en": "Dialogue System"
+      },
+      "description": {
+        "ro": "Construiește povești ramificate și sisteme de dialog interactive prin sistem de dialog structurat.",
+        "sr-Latn": "Gradi granajuće priče i interaktivne sisteme dijaloga kroz «Strukturisani sistem dijaloga».",
+        "sr-Cyrl": "Гради гранајуће приче и интерактивне системе дијалога кроз «Структурисани систем дијалога».",
+        "en": "Builds branching storylines and player-reactive narrative structures via dialogue system."
+      },
+      "purpose": {
+        "ro": "Ideal pentru jocuri narative, romane vizuale, aventuri text și RPG-uri (date dialog).",
+        "sr-Latn": "Idealno za narativne igre, vizuelne romane, tekstualne avanture i RPG naslove («Podaci dijaloga»).",
+        "sr-Cyrl": "Идеално за наративне игре, визуелне романе, текстуалне авантуре и РПГ наслове («Подаци дијалога»).",
+        "en": "Ideal for narrative games, visual novels, text adventures, and choice-driven RPGs (dialogue data)."
+      },
+      "example": "/dialoguesystem output node-graph JSON schema supporting conditions, flags, and localized speaker lines",
+      "parameters": [
+        "/json"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/npcdialogue"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GNR-004",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.4",
+      "category": {
+        "ro": "Narațiune interactivă",
+        "sr-Latn": "Interaktivna naracija",
+        "sr-Cyrl": "Интерактивна нарација",
+        "en": "Interactive Narrative"
+      },
+      "subcategory": {
+        "ro": "Scenariu",
+        "sr-Latn": "Scenario",
+        "sr-Cyrl": "Сценарио",
+        "en": "Plot"
+      },
+      "specialization": {
+        "ro": "Scenariu principal joc",
+        "sr-Latn": "Glavna priča igre",
+        "sr-Cyrl": "Главна прича игре",
+        "en": "Game Story"
+      },
+      "command": "/gamestory",
+      "name": {
+        "ro": "Scenariu principal joc",
+        "sr-Latn": "Glavna priča igre",
+        "sr-Cyrl": "Главна прича игре",
+        "en": "Game Story"
+      },
+      "description": {
+        "ro": "Construiește povești ramificate și sisteme de dialog interactive prin scenariu principal joc.",
+        "sr-Latn": "Gradi granajuće priče i interaktivne sisteme dijaloga kroz «Glavna priča igre».",
+        "sr-Cyrl": "Гради гранајуће приче и интерактивне системе дијалога кроз «Главна прича игре».",
+        "en": "Builds branching storylines and player-reactive narrative structures via game story."
+      },
+      "purpose": {
+        "ro": "Ideal pentru jocuri narative, romane vizuale, aventuri text și RPG-uri (scenariu).",
+        "sr-Latn": "Idealno za narativne igre, vizuelne romane, tekstualne avanture i RPG naslove («Scenario»).",
+        "sr-Cyrl": "Идеално за наративне игре, визуелне романе, текстуалне авантуре и РПГ наслове («Сценарио»).",
+        "en": "Ideal for narrative games, visual novels, text adventures, and choice-driven RPGs (plot)."
+      },
+      "example": "/gamestory craft 3-act main storyline syncing narrative twists with major gameplay progression unlocks",
+      "parameters": [
+        "/withheadings"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/novelwriting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GAM-GNR-005",
+      "domain_id": "23",
+      "domain_code": "GAM",
+      "domain": {
+        "ro": "Jocuri și divertisment interactiv",
+        "sr-Latn": "Igre i interaktivna zabava",
+        "sr-Cyrl": "Игре и интерактивна забава",
+        "en": "AI Gaming & Interactive Entertainment"
+      },
+      "domain_group": "domain",
+      "category_id": "23.4",
+      "category": {
+        "ro": "Narațiune interactivă",
+        "sr-Latn": "Interaktivna naracija",
+        "sr-Cyrl": "Интерактивна нарација",
+        "en": "Interactive Narrative"
+      },
+      "subcategory": {
+        "ro": "Generativ",
+        "sr-Latn": "Generativno",
+        "sr-Cyrl": "Генеративно",
+        "en": "Procedural"
+      },
+      "specialization": {
+        "ro": "Generator de misiuni",
+        "sr-Latn": "Generator zadataka (Quests)",
+        "sr-Cyrl": "Генератор задатака (Quests)",
+        "en": "Quest Generator"
+      },
+      "command": "/questgenerator",
+      "name": {
+        "ro": "Generator de misiuni",
+        "sr-Latn": "Generator zadataka (Quests)",
+        "sr-Cyrl": "Генератор задатака (Quests)",
+        "en": "Quest Generator"
+      },
+      "description": {
+        "ro": "Construiește povești ramificate și sisteme de dialog interactive prin generator de misiuni.",
+        "sr-Latn": "Gradi granajuće priče i interaktivne sisteme dijaloga kroz «Generator zadataka (Quests)».",
+        "sr-Cyrl": "Гради гранајуће приче и интерактивне системе дијалога кроз «Генератор задатака (Quests)».",
+        "en": "Builds branching storylines and player-reactive narrative structures via quest generator."
+      },
+      "purpose": {
+        "ro": "Ideal pentru jocuri narative, romane vizuale, aventuri text și RPG-uri (generativ).",
+        "sr-Latn": "Idealno za narativne igre, vizuelne romane, tekstualne avanture i RPG naslove («Generativno»).",
+        "sr-Cyrl": "Идеално за наративне игре, визуелне романе, текстуалне авантуре и РПГ наслове («Генеративно»).",
+        "en": "Ideal for narrative games, visual novels, text adventures, and choice-driven RPGs (procedural)."
+      },
+      "example": "/questgenerator generate 6 modular guild contracts with hook, objective, twist, and balanced reward",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "synonyms": [
+        "/questdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

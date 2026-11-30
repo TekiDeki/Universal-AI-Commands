@@ -1,0 +1,1139 @@
+{
+  "domain": {
+    "num": "24",
+    "code": "FSH",
+    "folder": "24-FASHION-LIFESTYLE",
+    "group": "domain",
+    "name": {
+      "ro": "Modă, beauty și lifestyle",
+      "sr-Latn": "Moda, lepota i stil života",
+      "sr-Cyrl": "Мода, лепота и стил живота",
+      "en": "AI Fashion, Beauty & Lifestyle"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "Midjourney",
+      "Flux",
+      "DALL-E 3",
+      "ChatGPT"
+    ]
+  },
+  "count": 14,
+  "commands": [
+    {
+      "id": "FSH-FSH-001",
+      "domain_id": "24",
+      "domain_code": "FSH",
+      "domain": {
+        "ro": "Modă, beauty și lifestyle",
+        "sr-Latn": "Moda, lepota i stil života",
+        "sr-Cyrl": "Мода, лепота и стил живота",
+        "en": "AI Fashion, Beauty & Lifestyle"
+      },
+      "domain_group": "domain",
+      "category_id": "24.1",
+      "category": {
+        "ro": "Modă și vestimentație",
+        "sr-Latn": "Moda i odevanje",
+        "sr-Cyrl": "Мода и одевање",
+        "en": "Fashion"
+      },
+      "subcategory": {
+        "ro": "Creație vestimentară",
+        "sr-Latn": "Kreiranje odeće",
+        "sr-Cyrl": "Креирање одеће",
+        "en": "Apparel Design"
+      },
+      "specialization": {
+        "ro": "Design vestimentar",
+        "sr-Latn": "Modni dizajn",
+        "sr-Cyrl": "Модни дизајн",
+        "en": "Fashion Design"
+      },
+      "command": "/fashiondesign",
+      "name": {
+        "ro": "Design vestimentar",
+        "sr-Latn": "Modni dizajn",
+        "sr-Cyrl": "Модни дизајн",
+        "en": "Fashion Design"
+      },
+      "description": {
+        "ro": "Concepe colecții, siluete și vizualuri de modă prin design vestimentar, cu atenție la croială, materiale și tendințe.",
+        "sr-Latn": "Osmišljava kolekcije, siluete i modne vizuale kroz «Modni dizajn», uz pažnju na kroj, tkanine i trendove.",
+        "sr-Cyrl": "Осмишљава колекције, силуете и модне визуале кроз «Модни дизајн», уз пажњу на крој, тканине и трендове.",
+        "en": "Conceptualizes collections, garments, and fashion visuals via fashion design, highlighting silhouette, textiles, and trends."
+      },
+      "purpose": {
+        "ro": "Util pentru designeri vestimentari, lookbook-uri, retail și editorial de modă (creație vestimentară).",
+        "sr-Latn": "Korisno za modne dizajnere, kataloge (lookbook), maloprodaju i modne editorijale («Kreiranje odeće»).",
+        "sr-Cyrl": "Корисно за модне дизајнере, каталоге (лоокбоок), малопродају и модне едиторијале («Креирање одеће»).",
+        "en": "Used by fashion designers, stylists, brands, and editorial teams (apparel design)."
+      },
+      "example": "/fashiondesign minimalist autumn tailored wool trench coat with sculptural lapel and slate-blue lining",
+      "parameters": [
+        "/4:5",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/outfitdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "FSH-FSH-002",
+      "domain_id": "24",
+      "domain_code": "FSH",
+      "domain": {
+        "ro": "Modă, beauty și lifestyle",
+        "sr-Latn": "Moda, lepota i stil života",
+        "sr-Cyrl": "Мода, лепота и стил живота",
+        "en": "AI Fashion, Beauty & Lifestyle"
+      },
+      "domain_group": "domain",
+      "category_id": "24.1",
+      "category": {
+        "ro": "Modă și vestimentație",
+        "sr-Latn": "Moda i odevanje",
+        "sr-Cyrl": "Мода и одевање",
+        "en": "Fashion"
+      },
+      "subcategory": {
+        "ro": "Styling",
+        "sr-Latn": "Stajling",
+        "sr-Cyrl": "Стајлинг",
+        "en": "Styling"
+      },
+      "specialization": {
+        "ro": "Combinare ținute (Outfit)",
+        "sr-Latn": "Kombinovanje odevnih kombinacija",
+        "sr-Cyrl": "Комбиновање одевних комбинација",
+        "en": "Outfit Design"
+      },
+      "command": "/outfitdesign",
+      "name": {
+        "ro": "Combinare ținute (Outfit)",
+        "sr-Latn": "Kombinovanje odevnih kombinacija",
+        "sr-Cyrl": "Комбиновање одевних комбинација",
+        "en": "Outfit Design"
+      },
+      "description": {
+        "ro": "Concepe colecții, siluete și vizualuri de modă prin combinare ținute (Outfit), cu atenție la croială, materiale și tendințe.",
+        "sr-Latn": "Osmišljava kolekcije, siluete i modne vizuale kroz «Kombinovanje odevnih kombinacija», uz pažnju na kroj, tkanine i trendove.",
+        "sr-Cyrl": "Осмишљава колекције, силуете и модне визуале кроз «Комбиновање одевних комбинација», уз пажњу на крој, тканине и трендове.",
+        "en": "Conceptualizes collections, garments, and fashion visuals via outfit design, highlighting silhouette, textiles, and trends."
+      },
+      "purpose": {
+        "ro": "Util pentru designeri vestimentari, lookbook-uri, retail și editorial de modă (styling).",
+        "sr-Latn": "Korisno za modne dizajnere, kataloge (lookbook), maloprodaju i modne editorijale («Stajling»).",
+        "sr-Cyrl": "Корисно за модне дизајнере, каталоге (лоокбоок), малопродају и модне едиторијале («Стајлинг»).",
+        "en": "Used by fashion designers, stylists, brands, and editorial teams (styling)."
+      },
+      "example": "/outfitdesign capsule wardrobe of 12 versatile pieces forming 20 smart-casual European city outfits",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/personalstyle"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "FSH-FSH-003",
+      "domain_id": "24",
+      "domain_code": "FSH",
+      "domain": {
+        "ro": "Modă, beauty și lifestyle",
+        "sr-Latn": "Moda, lepota i stil života",
+        "sr-Cyrl": "Мода, лепота и стил живота",
+        "en": "AI Fashion, Beauty & Lifestyle"
+      },
+      "domain_group": "domain",
+      "category_id": "24.1",
+      "category": {
+        "ro": "Modă și vestimentație",
+        "sr-Latn": "Moda i odevanje",
+        "sr-Cyrl": "Мода и одевање",
+        "en": "Fashion"
+      },
+      "subcategory": {
+        "ro": "Fotografie modă",
+        "sr-Latn": "Modna fotografija",
+        "sr-Cyrl": "Модна фотографија",
+        "en": "Fashion Photo"
+      },
+      "specialization": {
+        "ro": "Editorial de modă",
+        "sr-Latn": "Modni editorijal",
+        "sr-Cyrl": "Модни едиторијал",
+        "en": "Fashion Editorial"
+      },
+      "command": "/fashioneditorial",
+      "name": {
+        "ro": "Editorial de modă",
+        "sr-Latn": "Modni editorijal",
+        "sr-Cyrl": "Модни едиторијал",
+        "en": "Fashion Editorial"
+      },
+      "description": {
+        "ro": "Concepe colecții, siluete și vizualuri de modă prin editorial de modă, cu atenție la croială, materiale și tendințe.",
+        "sr-Latn": "Osmišljava kolekcije, siluete i modne vizuale kroz «Modni editorijal», uz pažnju na kroj, tkanine i trendove.",
+        "sr-Cyrl": "Осмишљава колекције, силуете и модне визуале кроз «Модни едиторијал», уз пажњу на крој, тканине и трендове.",
+        "en": "Conceptualizes collections, garments, and fashion visuals via fashion editorial, highlighting silhouette, textiles, and trends."
+      },
+      "purpose": {
+        "ro": "Util pentru designeri vestimentari, lookbook-uri, retail și editorial de modă (fotografie modă).",
+        "sr-Latn": "Korisno za modne dizajnere, kataloge (lookbook), maloprodaju i modne editorijale («Modna fotografija»).",
+        "sr-Cyrl": "Корисно за модне дизајнере, каталоге (лоокбоок), малопродају и модне едиторијале («Модна фотографија»).",
+        "en": "Used by fashion designers, stylists, brands, and editorial teams (fashion photo)."
+      },
+      "example": "/fashioneditorial high-fashion architectural overcoat photographed on misty stone bridge at dawn",
+      "parameters": [
+        "/4:5",
+        "/editorialphotography"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/editorialphotography"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "FSH-FSH-004",
+      "domain_id": "24",
+      "domain_code": "FSH",
+      "domain": {
+        "ro": "Modă, beauty și lifestyle",
+        "sr-Latn": "Moda, lepota i stil života",
+        "sr-Cyrl": "Мода, лепота и стил живота",
+        "en": "AI Fashion, Beauty & Lifestyle"
+      },
+      "domain_group": "domain",
+      "category_id": "24.1",
+      "category": {
+        "ro": "Modă și vestimentație",
+        "sr-Latn": "Moda i odevanje",
+        "sr-Cyrl": "Мода и одевање",
+        "en": "Fashion"
+      },
+      "subcategory": {
+        "ro": "Schiță modă",
+        "sr-Latn": "Modna skica",
+        "sr-Cyrl": "Модна скица",
+        "en": "Fashion Sketch"
+      },
+      "specialization": {
+        "ro": "Ilustrație de modă",
+        "sr-Latn": "Modna ilustracija",
+        "sr-Cyrl": "Модна илустрација",
+        "en": "Fashion Illustration"
+      },
+      "command": "/fashionillustration",
+      "name": {
+        "ro": "Ilustrație de modă",
+        "sr-Latn": "Modna ilustracija",
+        "sr-Cyrl": "Модна илустрација",
+        "en": "Fashion Illustration"
+      },
+      "description": {
+        "ro": "Concepe colecții, siluete și vizualuri de modă prin ilustrație de modă, cu atenție la croială, materiale și tendințe.",
+        "sr-Latn": "Osmišljava kolekcije, siluete i modne vizuale kroz «Modna ilustracija», uz pažnju na kroj, tkanine i trendove.",
+        "sr-Cyrl": "Осмишљава колекције, силуете и модне визуале кроз «Модна илустрација», уз пажњу на крој, тканине и трендове.",
+        "en": "Conceptualizes collections, garments, and fashion visuals via fashion illustration, highlighting silhouette, textiles, and trends."
+      },
+      "purpose": {
+        "ro": "Util pentru designeri vestimentari, lookbook-uri, retail și editorial de modă (schiță modă).",
+        "sr-Latn": "Korisno za modne dizajnere, kataloge (lookbook), maloprodaju i modne editorijale («Modna skica»).",
+        "sr-Cyrl": "Корисно за модне дизајнере, каталоге (лоокбоок), малопродају и модне едиторијале («Модна скица»).",
+        "en": "Used by fashion designers, stylists, brands, and editorial teams (fashion sketch)."
+      },
+      "example": "/fashionillustration expressive watercolor and ink croquis sketch of flowing silk evening gown",
+      "parameters": [
+        "/4:5",
+        "/watercolor"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/editorialillustration"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "FSH-FSH-005",
+      "domain_id": "24",
+      "domain_code": "FSH",
+      "domain": {
+        "ro": "Modă, beauty și lifestyle",
+        "sr-Latn": "Moda, lepota i stil života",
+        "sr-Cyrl": "Мода, лепота и стил живота",
+        "en": "AI Fashion, Beauty & Lifestyle"
+      },
+      "domain_group": "domain",
+      "category_id": "24.1",
+      "category": {
+        "ro": "Modă și vestimentație",
+        "sr-Latn": "Moda i odevanje",
+        "sr-Cyrl": "Мода и одевање",
+        "en": "Fashion"
+      },
+      "subcategory": {
+        "ro": "Materiale",
+        "sr-Latn": "Materijali",
+        "sr-Cyrl": "Материјали",
+        "en": "Textiles"
+      },
+      "specialization": {
+        "ro": "Design textil / imprimeuri",
+        "sr-Latn": "Dizajn tekstila i dezena",
+        "sr-Cyrl": "Дизајн текстила и дезена",
+        "en": "Textile Design"
+      },
+      "command": "/textiledesign",
+      "name": {
+        "ro": "Design textil / imprimeuri",
+        "sr-Latn": "Dizajn tekstila i dezena",
+        "sr-Cyrl": "Дизајн текстила и дезена",
+        "en": "Textile Design"
+      },
+      "description": {
+        "ro": "Concepe colecții, siluete și vizualuri de modă prin design textil / imprimeuri, cu atenție la croială, materiale și tendințe.",
+        "sr-Latn": "Osmišljava kolekcije, siluete i modne vizuale kroz «Dizajn tekstila i dezena», uz pažnju na kroj, tkanine i trendove.",
+        "sr-Cyrl": "Осмишљава колекције, силуете и модне визуале кроз «Дизајн текстила и дезена», уз пажњу на крој, тканине и трендове.",
+        "en": "Conceptualizes collections, garments, and fashion visuals via textile design, highlighting silhouette, textiles, and trends."
+      },
+      "purpose": {
+        "ro": "Util pentru designeri vestimentari, lookbook-uri, retail și editorial de modă (materiale).",
+        "sr-Latn": "Korisno za modne dizajnere, kataloge (lookbook), maloprodaju i modne editorijale («Materijali»).",
+        "sr-Cyrl": "Корисно за модне дизајнере, каталоге (лоокбоок), малопродају и модне едиторијале («Материјали»).",
+        "en": "Used by fashion designers, stylists, brands, and editorial teams (textiles)."
+      },
+      "example": "/textiledesign seamless repeat botanical linen print inspired by traditional Balkan folk embroidery",
+      "parameters": [
+        "/1:1",
+        "/fabrictexture"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/fabrictexture"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "FSH-FSH-006",
+      "domain_id": "24",
+      "domain_code": "FSH",
+      "domain": {
+        "ro": "Modă, beauty și lifestyle",
+        "sr-Latn": "Moda, lepota i stil života",
+        "sr-Cyrl": "Мода, лепота и стил живота",
+        "en": "AI Fashion, Beauty & Lifestyle"
+      },
+      "domain_group": "domain",
+      "category_id": "24.1",
+      "category": {
+        "ro": "Modă și vestimentație",
+        "sr-Latn": "Moda i odevanje",
+        "sr-Cyrl": "Мода и одевање",
+        "en": "Fashion"
+      },
+      "subcategory": {
+        "ro": "Tendințe",
+        "sr-Latn": "Trendovi",
+        "sr-Cyrl": "Трендови",
+        "en": "Trends"
+      },
+      "specialization": {
+        "ro": "Analiză tendințe modă",
+        "sr-Latn": "Analiza modnih trendova",
+        "sr-Cyrl": "Анализа модних трендова",
+        "en": "Fashion Trend Analysis"
+      },
+      "command": "/fashiontrendanalysis",
+      "name": {
+        "ro": "Analiză tendințe modă",
+        "sr-Latn": "Analiza modnih trendova",
+        "sr-Cyrl": "Анализа модних трендова",
+        "en": "Fashion Trend Analysis"
+      },
+      "description": {
+        "ro": "Concepe colecții, siluete și vizualuri de modă prin analiză tendințe modă, cu atenție la croială, materiale și tendințe.",
+        "sr-Latn": "Osmišljava kolekcije, siluete i modne vizuale kroz «Analiza modnih trendova», uz pažnju na kroj, tkanine i trendove.",
+        "sr-Cyrl": "Осмишљава колекције, силуете и модне визуале кроз «Анализа модних трендова», уз пажњу на крој, тканине и трендове.",
+        "en": "Conceptualizes collections, garments, and fashion visuals via fashion trend analysis, highlighting silhouette, textiles, and trends."
+      },
+      "purpose": {
+        "ro": "Util pentru designeri vestimentari, lookbook-uri, retail și editorial de modă (tendințe).",
+        "sr-Latn": "Korisno za modne dizajnere, kataloge (lookbook), maloprodaju i modne editorijale («Trendovi»).",
+        "sr-Cyrl": "Корисно за модне дизајнере, каталоге (лоокбоок), малопродају и модне едиторијале («Трендови»).",
+        "en": "Used by fashion designers, stylists, brands, and editorial teams (trends)."
+      },
+      "example": "/fashiontrendanalysis synthesize emerging sustainable fabrics, color directions, and silhouettes for upcoming season",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/marketanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "FSH-BTY-001",
+      "domain_id": "24",
+      "domain_code": "FSH",
+      "domain": {
+        "ro": "Modă, beauty și lifestyle",
+        "sr-Latn": "Moda, lepota i stil života",
+        "sr-Cyrl": "Мода, лепота и стил живота",
+        "en": "AI Fashion, Beauty & Lifestyle"
+      },
+      "domain_group": "domain",
+      "category_id": "24.2",
+      "category": {
+        "ro": "Beauty și îngrijire",
+        "sr-Latn": "Lepota i nega (Beauty)",
+        "sr-Cyrl": "Лепота и нега (Beauty)",
+        "en": "Beauty"
+      },
+      "subcategory": {
+        "ro": "Estetică beauty",
+        "sr-Latn": "Estetika lepote",
+        "sr-Cyrl": "Естетика лепоте",
+        "en": "Beauty Aesthetics"
+      },
+      "specialization": {
+        "ro": "Design machiaj",
+        "sr-Latn": "Dizajn šminke",
+        "sr-Cyrl": "Дизајн шминке",
+        "en": "Makeup Design"
+      },
+      "command": "/makeupdesign",
+      "name": {
+        "ro": "Design machiaj",
+        "sr-Latn": "Dizajn šminke",
+        "sr-Cyrl": "Дизајн шминке",
+        "en": "Makeup Design"
+      },
+      "description": {
+        "ro": "Creează concepte vizuale și ghiduri informative de design machiaj, punând accent pe estetică curată și educație corectă.",
+        "sr-Latn": "Kreira vizuelne koncepte i edukativne vodiče za «Dizajn šminke», sa naglaskom na čistu estetiku i tačne informacije.",
+        "sr-Cyrl": "Креира визуелне концепте и едукативне водиче за «Дизајн шминке», са нагласком на чисту естетику и тачне информације.",
+        "en": "Creates aesthetic visual concepts and educational guides for makeup design with clean presentation."
+      },
+      "purpose": {
+        "ro": "Util pentru campanii beauty, editoriale, styling și informare cosmetică (estetică beauty).",
+        "sr-Latn": "Korisno za beauty kampanje, editorijale, stajling i informisanje o nezi («Estetika lepote»).",
+        "sr-Cyrl": "Корисно за беаутy кампање, едиторијале, стајлинг и информисање о нези («Естетика лепоте»).",
+        "en": "Used for beauty campaigns, editorial shoots, styling moodboards, and skincare literacy (beauty aesthetics)."
+      },
+      "example": "/makeupdesign editorial luminous monochrome pearl-and-terracotta makeup concept chart",
+      "parameters": [
+        "/4:5",
+        "/beautyportrait"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/beautyeditorial"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "FSH-BTY-002",
+      "domain_id": "24",
+      "domain_code": "FSH",
+      "domain": {
+        "ro": "Modă, beauty și lifestyle",
+        "sr-Latn": "Moda, lepota i stil života",
+        "sr-Cyrl": "Мода, лепота и стил живота",
+        "en": "AI Fashion, Beauty & Lifestyle"
+      },
+      "domain_group": "domain",
+      "category_id": "24.2",
+      "category": {
+        "ro": "Beauty și îngrijire",
+        "sr-Latn": "Lepota i nega (Beauty)",
+        "sr-Cyrl": "Лепота и нега (Beauty)",
+        "en": "Beauty"
+      },
+      "subcategory": {
+        "ro": "Styling",
+        "sr-Latn": "Stajling",
+        "sr-Cyrl": "Стајлинг",
+        "en": "Styling"
+      },
+      "specialization": {
+        "ro": "Design coafură",
+        "sr-Latn": "Dizajn frizure",
+        "sr-Cyrl": "Дизајн фризуре",
+        "en": "Hairstyle Design"
+      },
+      "command": "/hairstyledesign",
+      "name": {
+        "ro": "Design coafură",
+        "sr-Latn": "Dizajn frizure",
+        "sr-Cyrl": "Дизајн фризуре",
+        "en": "Hairstyle Design"
+      },
+      "description": {
+        "ro": "Creează concepte vizuale și ghiduri informative de design coafură, punând accent pe estetică curată și educație corectă.",
+        "sr-Latn": "Kreira vizuelne koncepte i edukativne vodiče za «Dizajn frizure», sa naglaskom na čistu estetiku i tačne informacije.",
+        "sr-Cyrl": "Креира визуелне концепте и едукативне водиче за «Дизајн фризуре», са нагласком на чисту естетику и тачне информације.",
+        "en": "Creates aesthetic visual concepts and educational guides for hairstyle design with clean presentation."
+      },
+      "purpose": {
+        "ro": "Util pentru campanii beauty, editoriale, styling și informare cosmetică (styling).",
+        "sr-Latn": "Korisno za beauty kampanje, editorijale, stajling i informisanje o nezi («Stajling»).",
+        "sr-Cyrl": "Корисно за беаутy кампање, едиторијале, стајлинг и информисање о нези («Стајлинг»).",
+        "en": "Used for beauty campaigns, editorial shoots, styling moodboards, and skincare literacy (styling)."
+      },
+      "example": "/hairstyledesign modern sculpted low-bun bridal hairstyle photographed in soft natural window light",
+      "parameters": [
+        "/4:5",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/portrait"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "FSH-BTY-003",
+      "domain_id": "24",
+      "domain_code": "FSH",
+      "domain": {
+        "ro": "Modă, beauty și lifestyle",
+        "sr-Latn": "Moda, lepota i stil života",
+        "sr-Cyrl": "Мода, лепота и стил живота",
+        "en": "AI Fashion, Beauty & Lifestyle"
+      },
+      "domain_group": "domain",
+      "category_id": "24.2",
+      "category": {
+        "ro": "Beauty și îngrijire",
+        "sr-Latn": "Lepota i nega (Beauty)",
+        "sr-Cyrl": "Лепота и нега (Beauty)",
+        "en": "Beauty"
+      },
+      "subcategory": {
+        "ro": "Fotografie beauty",
+        "sr-Latn": "Beauty fotografija",
+        "sr-Cyrl": "Beauty фотографија",
+        "en": "Beauty Photo"
+      },
+      "specialization": {
+        "ro": "Editorial beauty",
+        "sr-Latn": "Beauty editorijal",
+        "sr-Cyrl": "Beauty едиторијал",
+        "en": "Beauty Editorial"
+      },
+      "command": "/beautyeditorial",
+      "name": {
+        "ro": "Editorial beauty",
+        "sr-Latn": "Beauty editorijal",
+        "sr-Cyrl": "Beauty едиторијал",
+        "en": "Beauty Editorial"
+      },
+      "description": {
+        "ro": "Creează concepte vizuale și ghiduri informative de editorial beauty, punând accent pe estetică curată și educație corectă.",
+        "sr-Latn": "Kreira vizuelne koncepte i edukativne vodiče za «Beauty editorijal», sa naglaskom na čistu estetiku i tačne informacije.",
+        "sr-Cyrl": "Креира визуелне концепте и едукативне водиче за «Beauty едиторијал», са нагласком на чисту естетику и тачне информације.",
+        "en": "Creates aesthetic visual concepts and educational guides for beauty editorial with clean presentation."
+      },
+      "purpose": {
+        "ro": "Util pentru campanii beauty, editoriale, styling și informare cosmetică (fotografie beauty).",
+        "sr-Latn": "Korisno za beauty kampanje, editorijale, stajling i informisanje o nezi («Beauty fotografija»).",
+        "sr-Cyrl": "Корисно за беаутy кампање, едиторијале, стајлинг и информисање о нези («Beauty фотографија»).",
+        "en": "Used for beauty campaigns, editorial shoots, styling moodboards, and skincare literacy (beauty photo)."
+      },
+      "example": "/beautyeditorial high-detail studio campaign highlighting natural radiant skin and botanical glass dropper",
+      "parameters": [
+        "/4:5",
+        "/studiolighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/beautyportrait"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "FSH-BTY-004",
+      "domain_id": "24",
+      "domain_code": "FSH",
+      "domain": {
+        "ro": "Modă, beauty și lifestyle",
+        "sr-Latn": "Moda, lepota i stil života",
+        "sr-Cyrl": "Мода, лепота и стил живота",
+        "en": "AI Fashion, Beauty & Lifestyle"
+      },
+      "domain_group": "domain",
+      "category_id": "24.2",
+      "category": {
+        "ro": "Beauty și îngrijire",
+        "sr-Latn": "Lepota i nega (Beauty)",
+        "sr-Cyrl": "Лепота и нега (Beauty)",
+        "en": "Beauty"
+      },
+      "subcategory": {
+        "ro": "Îngrijire informativă",
+        "sr-Latn": "Informativna nega",
+        "sr-Cyrl": "Информативна нега",
+        "en": "Educational Care"
+      },
+      "specialization": {
+        "ro": "Educație îngrijire piele",
+        "sr-Latn": "Edukacija o nezi kože",
+        "sr-Cyrl": "Едукација о нези коже",
+        "en": "Skincare Education"
+      },
+      "command": "/skincareeducation",
+      "name": {
+        "ro": "Educație îngrijire piele",
+        "sr-Latn": "Edukacija o nezi kože",
+        "sr-Cyrl": "Едукација о нези коже",
+        "en": "Skincare Education"
+      },
+      "description": {
+        "ro": "Creează concepte vizuale și ghiduri informative de educație îngrijire piele, punând accent pe estetică curată și educație corectă.",
+        "sr-Latn": "Kreira vizuelne koncepte i edukativne vodiče za «Edukacija o nezi kože», sa naglaskom na čistu estetiku i tačne informacije.",
+        "sr-Cyrl": "Креира визуелне концепте и едукативне водиче за «Едукација о нези коже», са нагласком на чисту естетику и тачне информације.",
+        "en": "Creates aesthetic visual concepts and educational guides for skincare education with clean presentation."
+      },
+      "purpose": {
+        "ro": "Util pentru campanii beauty, editoriale, styling și informare cosmetică (îngrijire informativă).",
+        "sr-Latn": "Korisno za beauty kampanje, editorijale, stajling i informisanje o nezi («Informativna nega»).",
+        "sr-Cyrl": "Корисно за беаутy кампање, едиторијале, стајлинг и информисање о нези («Информативна нега»).",
+        "en": "Used for beauty campaigns, editorial shoots, styling moodboards, and skincare literacy (educational care)."
+      },
+      "example": "/skincareeducation explain general ingredient roles (ceramides, niacinamide, SPF) in an easy chart",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/healthliteracy"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "FSH-LIF-001",
+      "domain_id": "24",
+      "domain_code": "FSH",
+      "domain": {
+        "ro": "Modă, beauty și lifestyle",
+        "sr-Latn": "Moda, lepota i stil života",
+        "sr-Cyrl": "Мода, лепота и стил живота",
+        "en": "AI Fashion, Beauty & Lifestyle"
+      },
+      "domain_group": "domain",
+      "category_id": "24.3",
+      "category": {
+        "ro": "Lifestyle",
+        "sr-Latn": "Stil života (Lifestyle)",
+        "sr-Cyrl": "Стил живота (Lifestyle)",
+        "en": "Lifestyle"
+      },
+      "subcategory": {
+        "ro": "Fotografie",
+        "sr-Latn": "Fotografija",
+        "sr-Cyrl": "Фотографија",
+        "en": "Photography"
+      },
+      "specialization": {
+        "ro": "Fotografie lifestyle",
+        "sr-Latn": "Lifestyle fotografija",
+        "sr-Cyrl": "Lifestyle фотографија",
+        "en": "Lifestyle Photography"
+      },
+      "command": "/lifestylephotography",
+      "name": {
+        "ro": "Fotografie lifestyle",
+        "sr-Latn": "Lifestyle fotografija",
+        "sr-Cyrl": "Lifestyle фотографија",
+        "en": "Lifestyle Photography"
+      },
+      "description": {
+        "ro": "Surprinde și organizează estetici cotidiene autentice prin fotografie lifestyle.",
+        "sr-Latn": "Prikazuje i organizuje autentičnu estetiku svakodnevice kroz «Lifestyle fotografija».",
+        "sr-Cyrl": "Приказује и организује аутентичну естетику свакодневице кроз «Lifestyle фотографија».",
+        "en": "Captures and curates authentic everyday aesthetics through lifestyle photography."
+      },
+      "purpose": {
+        "ro": "Ideal pentru branduri lifestyle, bloguri, reviste și styling personal (fotografie).",
+        "sr-Latn": "Idealno za lifestyle brendove, blogove, časopise i lični stil («Fotografija»).",
+        "sr-Cyrl": "Идеално за лифестyле брендове, блогове, часописе и лични стил («Фотографија»).",
+        "en": "Ideal for lifestyle brands, editorial features, blogs, and personal curation (photography)."
+      },
+      "example": "/lifestylephotography candid morning ritual pouring pour-over coffee beside sunlit wooden bookshelf",
+      "parameters": [
+        "/3:2",
+        "/goldenhour"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/realisticphoto"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "FSH-LIF-002",
+      "domain_id": "24",
+      "domain_code": "FSH",
+      "domain": {
+        "ro": "Modă, beauty și lifestyle",
+        "sr-Latn": "Moda, lepota i stil života",
+        "sr-Cyrl": "Мода, лепота и стил живота",
+        "en": "AI Fashion, Beauty & Lifestyle"
+      },
+      "domain_group": "domain",
+      "category_id": "24.3",
+      "category": {
+        "ro": "Lifestyle",
+        "sr-Latn": "Stil života (Lifestyle)",
+        "sr-Cyrl": "Стил живота (Lifestyle)",
+        "en": "Lifestyle"
+      },
+      "subcategory": {
+        "ro": "Acasă",
+        "sr-Latn": "Dom",
+        "sr-Cyrl": "Дом",
+        "en": "Home"
+      },
+      "specialization": {
+        "ro": "Stil de viață și casă",
+        "sr-Latn": "Kućni lifestyle",
+        "sr-Cyrl": "Кућни лифестyле",
+        "en": "Interior Lifestyle"
+      },
+      "command": "/interiorlifestyle",
+      "name": {
+        "ro": "Stil de viață și casă",
+        "sr-Latn": "Kućni lifestyle",
+        "sr-Cyrl": "Кућни лифестyле",
+        "en": "Interior Lifestyle"
+      },
+      "description": {
+        "ro": "Surprinde și organizează estetici cotidiene autentice prin stil de viață și casă.",
+        "sr-Latn": "Prikazuje i organizuje autentičnu estetiku svakodnevice kroz «Kućni lifestyle».",
+        "sr-Cyrl": "Приказује и организује аутентичну естетику свакодневице кроз «Кућни лифестyле».",
+        "en": "Captures and curates authentic everyday aesthetics through interior lifestyle."
+      },
+      "purpose": {
+        "ro": "Ideal pentru branduri lifestyle, bloguri, reviste și styling personal (acasă).",
+        "sr-Latn": "Idealno za lifestyle brendove, blogove, časopise i lični stil («Dom»).",
+        "sr-Cyrl": "Идеално за лифестyле брендове, блогове, часописе и лични стил («Дом»).",
+        "en": "Ideal for lifestyle brands, editorial features, blogs, and personal curation (home)."
+      },
+      "example": "/interiorlifestyle cozy Sunday reading corner with linen curtains, ceramic mug, and open hardcover",
+      "parameters": [
+        "/4:5",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/interiordesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "FSH-LIF-003",
+      "domain_id": "24",
+      "domain_code": "FSH",
+      "domain": {
+        "ro": "Modă, beauty și lifestyle",
+        "sr-Latn": "Moda, lepota i stil života",
+        "sr-Cyrl": "Мода, лепота и стил живота",
+        "en": "AI Fashion, Beauty & Lifestyle"
+      },
+      "domain_group": "domain",
+      "category_id": "24.3",
+      "category": {
+        "ro": "Lifestyle",
+        "sr-Latn": "Stil života (Lifestyle)",
+        "sr-Cyrl": "Стил живота (Lifestyle)",
+        "en": "Lifestyle"
+      },
+      "subcategory": {
+        "ro": "Călătorii",
+        "sr-Latn": "Putovanja",
+        "sr-Cyrl": "Путовања",
+        "en": "Travel"
+      },
+      "specialization": {
+        "ro": "Stil de călătorie",
+        "sr-Latn": "Putni stil (Travel Style)",
+        "sr-Cyrl": "Путни стил (Travel Style)",
+        "en": "Travel Style"
+      },
+      "command": "/travelstyle",
+      "name": {
+        "ro": "Stil de călătorie",
+        "sr-Latn": "Putni stil (Travel Style)",
+        "sr-Cyrl": "Путни стил (Travel Style)",
+        "en": "Travel Style"
+      },
+      "description": {
+        "ro": "Surprinde și organizează estetici cotidiene autentice prin stil de călătorie.",
+        "sr-Latn": "Prikazuje i organizuje autentičnu estetiku svakodnevice kroz «Putni stil (Travel Style)».",
+        "sr-Cyrl": "Приказује и организује аутентичну естетику свакодневице кроз «Путни стил (Travel Style)».",
+        "en": "Captures and curates authentic everyday aesthetics through travel style."
+      },
+      "purpose": {
+        "ro": "Ideal pentru branduri lifestyle, bloguri, reviste și styling personal (călătorii).",
+        "sr-Latn": "Idealno za lifestyle brendove, blogove, časopise i lični stil («Putovanja»).",
+        "sr-Cyrl": "Идеално за лифестyле брендове, блогове, часописе и лични стил («Путовања»).",
+        "en": "Ideal for lifestyle brands, editorial features, blogs, and personal curation (travel)."
+      },
+      "example": "/travelstyle minimalist 7-day carry-on capsule wardrobe for Mediterranean spring weather",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/outfitdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "FSH-LIF-004",
+      "domain_id": "24",
+      "domain_code": "FSH",
+      "domain": {
+        "ro": "Modă, beauty și lifestyle",
+        "sr-Latn": "Moda, lepota i stil života",
+        "sr-Cyrl": "Мода, лепота и стил живота",
+        "en": "AI Fashion, Beauty & Lifestyle"
+      },
+      "domain_group": "domain",
+      "category_id": "24.3",
+      "category": {
+        "ro": "Lifestyle",
+        "sr-Latn": "Stil života (Lifestyle)",
+        "sr-Cyrl": "Стил живота (Lifestyle)",
+        "en": "Lifestyle"
+      },
+      "subcategory": {
+        "ro": "Styling",
+        "sr-Latn": "Stajling",
+        "sr-Cyrl": "Стајлинг",
+        "en": "Styling"
+      },
+      "specialization": {
+        "ro": "Stil personal",
+        "sr-Latn": "Lični stil",
+        "sr-Cyrl": "Лични стил",
+        "en": "Personal Style"
+      },
+      "command": "/personalstyle",
+      "name": {
+        "ro": "Stil personal",
+        "sr-Latn": "Lični stil",
+        "sr-Cyrl": "Лични стил",
+        "en": "Personal Style"
+      },
+      "description": {
+        "ro": "Surprinde și organizează estetici cotidiene autentice prin stil personal.",
+        "sr-Latn": "Prikazuje i organizuje autentičnu estetiku svakodnevice kroz «Lični stil».",
+        "sr-Cyrl": "Приказује и организује аутентичну естетику свакодневице кроз «Лични стил».",
+        "en": "Captures and curates authentic everyday aesthetics through personal style."
+      },
+      "purpose": {
+        "ro": "Ideal pentru branduri lifestyle, bloguri, reviste și styling personal (styling).",
+        "sr-Latn": "Idealno za lifestyle brendove, blogove, časopise i lični stil («Stajling»).",
+        "sr-Cyrl": "Идеално за лифестyле брендове, блогове, часописе и лични стил («Стајлинг»).",
+        "en": "Ideal for lifestyle brands, editorial features, blogs, and personal curation (styling)."
+      },
+      "example": "/personalstyle identify cohesive color palette, fabrics, and timeless staples fitting a minimalist wardrobe",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/outfitdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

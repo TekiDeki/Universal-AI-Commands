@@ -1,0 +1,816 @@
+{
+  "category_id": "01.7",
+  "count": 10,
+  "commands": [
+    {
+      "id": "IMG-MAT-001",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.7",
+      "category": {
+        "ro": "Materiale și texturi",
+        "sr-Latn": "Materijali i teksture",
+        "sr-Cyrl": "Материјали и текстуре",
+        "en": "Materials & Textures"
+      },
+      "subcategory": {
+        "ro": "Materiale industriale",
+        "sr-Latn": "Industrijski materijali",
+        "sr-Cyrl": "Индустријски материјали",
+        "en": "Industrial Materials"
+      },
+      "specialization": {
+        "ro": "Textură metalică",
+        "sr-Latn": "Metalna tekstura",
+        "sr-Cyrl": "Метална текстура",
+        "en": "Metal Texture"
+      },
+      "command": "/metaltexture",
+      "name": {
+        "ro": "Textură metalică",
+        "sr-Latn": "Metalna tekstura",
+        "sr-Cyrl": "Метална текстура",
+        "en": "Metal Texture"
+      },
+      "description": {
+        "ro": "Definește aspectul tactil, reflexia luminii și micro-detaliile suprafeței de textură metalică în imagini sau materiale 3D.",
+        "sr-Latn": "Definiše taktilni izgled, refleksiju svetlosti i mikro-detalje površine za «Metalna tekstura» na slikama ili u 3D materijalima.",
+        "sr-Cyrl": "Дефинише тактилни изглед, рефлексију светлости и микро-детаље површине за «Метална текстура» на сликама или у 3D материјалима.",
+        "en": "Defines tactile surface grain, light response, and realistic micro-details of Metal texture for images or 3D materials."
+      },
+      "purpose": {
+        "ro": "Folosit pentru randări de produs, fundaluri tactile, arhitectură și hărți de textură din materiale industriale.",
+        "sr-Latn": "Koristi se za rendere proizvoda, taktilne pozadine, arhitekturu i mape tekstura za «Industrijski materijali».",
+        "sr-Cyrl": "Користи се за рендере производа, тактилне позадине, архитектуру и мапе текстура за «Индустријски материјали».",
+        "en": "Used for product renders, tactile backgrounds, architectural surfaces, and industrial materials texture maps."
+      },
+      "example": "/metaltexture brushed titanium surface with subtle anodized sheen and fine machining marks",
+      "parameters": [
+        "/4k",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/pbr"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-MAT-002",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.7",
+      "category": {
+        "ro": "Materiale și texturi",
+        "sr-Latn": "Materijali i teksture",
+        "sr-Cyrl": "Материјали и текстуре",
+        "en": "Materials & Textures"
+      },
+      "subcategory": {
+        "ro": "Materiale naturale",
+        "sr-Latn": "Prirodni materijali",
+        "sr-Cyrl": "Природни материјали",
+        "en": "Natural Materials"
+      },
+      "specialization": {
+        "ro": "Textură de lemn",
+        "sr-Latn": "Tekstura drveta",
+        "sr-Cyrl": "Текстура дрвета",
+        "en": "Wood Texture"
+      },
+      "command": "/woodtexture",
+      "name": {
+        "ro": "Textură de lemn",
+        "sr-Latn": "Tekstura drveta",
+        "sr-Cyrl": "Текстура дрвета",
+        "en": "Wood Texture"
+      },
+      "description": {
+        "ro": "Definește aspectul tactil, reflexia luminii și micro-detaliile suprafeței de textură de lemn în imagini sau materiale 3D.",
+        "sr-Latn": "Definiše taktilni izgled, refleksiju svetlosti i mikro-detalje površine za «Tekstura drveta» na slikama ili u 3D materijalima.",
+        "sr-Cyrl": "Дефинише тактилни изглед, рефлексију светлости и микро-детаље површине за «Текстура дрвета» на сликама или у 3D материјалима.",
+        "en": "Defines tactile surface grain, light response, and realistic micro-details of wood texture for images or 3D materials."
+      },
+      "purpose": {
+        "ro": "Folosit pentru randări de produs, fundaluri tactile, arhitectură și hărți de textură din materiale naturale.",
+        "sr-Latn": "Koristi se za rendere proizvoda, taktilne pozadine, arhitekturu i mape tekstura za «Prirodni materijali».",
+        "sr-Cyrl": "Користи се за рендере производа, тактилне позадине, архитектуру и мапе текстура за «Природни материјали».",
+        "en": "Used for product renders, tactile backgrounds, architectural surfaces, and natural materials texture maps."
+      },
+      "example": "/woodtexture warm oiled walnut plank with rich organic grain rings and satin matte finish",
+      "parameters": [
+        "/4k",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/pbr"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-MAT-003",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.7",
+      "category": {
+        "ro": "Materiale și texturi",
+        "sr-Latn": "Materijali i teksture",
+        "sr-Cyrl": "Материјали и текстуре",
+        "en": "Materials & Textures"
+      },
+      "subcategory": {
+        "ro": "Materiale naturale",
+        "sr-Latn": "Prirodni materijali",
+        "sr-Cyrl": "Природни материјали",
+        "en": "Natural Materials"
+      },
+      "specialization": {
+        "ro": "Textură de marmură",
+        "sr-Latn": "Tekstura mermera",
+        "sr-Cyrl": "Текстура мермера",
+        "en": "Marble Texture"
+      },
+      "command": "/marbletexture",
+      "name": {
+        "ro": "Textură de marmură",
+        "sr-Latn": "Tekstura mermera",
+        "sr-Cyrl": "Текстура мермера",
+        "en": "Marble Texture"
+      },
+      "description": {
+        "ro": "Definește aspectul tactil, reflexia luminii și micro-detaliile suprafeței de textură de marmură în imagini sau materiale 3D.",
+        "sr-Latn": "Definiše taktilni izgled, refleksiju svetlosti i mikro-detalje površine za «Tekstura mermera» na slikama ili u 3D materijalima.",
+        "sr-Cyrl": "Дефинише тактилни изглед, рефлексију светлости и микро-детаље површине за «Текстура мермера» на сликама или у 3D материјалима.",
+        "en": "Defines tactile surface grain, light response, and realistic micro-details of marble texture for images or 3D materials."
+      },
+      "purpose": {
+        "ro": "Folosit pentru randări de produs, fundaluri tactile, arhitectură și hărți de textură din materiale naturale.",
+        "sr-Latn": "Koristi se za rendere proizvoda, taktilne pozadine, arhitekturu i mape tekstura za «Prirodni materijali».",
+        "sr-Cyrl": "Користи се за рендере производа, тактилне позадине, архитектуру и мапе текстура за «Природни материјали».",
+        "en": "Used for product renders, tactile backgrounds, architectural surfaces, and natural materials texture maps."
+      },
+      "example": "/marbletexture polished Carrara white marble slab with delicate soft gray and gold veining",
+      "parameters": [
+        "/4k",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/ceramictexture"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-MAT-004",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.7",
+      "category": {
+        "ro": "Materiale și texturi",
+        "sr-Latn": "Materijali i teksture",
+        "sr-Cyrl": "Материјали и текстуре",
+        "en": "Materials & Textures"
+      },
+      "subcategory": {
+        "ro": "Materiale transparente",
+        "sr-Latn": "Providni materijali",
+        "sr-Cyrl": "Провидни материјали",
+        "en": "Translucent Materials"
+      },
+      "specialization": {
+        "ro": "Material din sticlă",
+        "sr-Latn": "Stakleni materijal",
+        "sr-Cyrl": "Стаклени материјал",
+        "en": "Glass Material"
+      },
+      "command": "/glassmaterial",
+      "name": {
+        "ro": "Material din sticlă",
+        "sr-Latn": "Stakleni materijal",
+        "sr-Cyrl": "Стаклени материјал",
+        "en": "Glass Material"
+      },
+      "description": {
+        "ro": "Definește aspectul tactil, reflexia luminii și micro-detaliile suprafeței de Material din sticlă în imagini sau materiale 3D.",
+        "sr-Latn": "Definiše taktilni izgled, refleksiju svetlosti i mikro-detalje površine za «Stakleni materijal» na slikama ili u 3D materijalima.",
+        "sr-Cyrl": "Дефинише тактилни изглед, рефлексију светлости и микро-детаље површине за «Стаклени материјал» на сликама или у 3D материјалима.",
+        "en": "Defines tactile surface grain, light response, and realistic micro-details of glass Material for images or 3D materials."
+      },
+      "purpose": {
+        "ro": "Folosit pentru randări de produs, fundaluri tactile, arhitectură și hărți de textură din materiale transparente.",
+        "sr-Latn": "Koristi se za rendere proizvoda, taktilne pozadine, arhitekturu i mape tekstura za «Providni materijali».",
+        "sr-Cyrl": "Користи се за рендере производа, тактилне позадине, архитектуру и мапе текстура за «Провидни материјали».",
+        "en": "Used for product renders, tactile backgrounds, architectural surfaces, and translucent materials texture maps."
+      },
+      "example": "/glassmaterial fluted architectural frosted glass refracting soft morning sunbeams",
+      "parameters": [
+        "/4k",
+        "/raytracing"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/pbr"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-MAT-005",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.7",
+      "category": {
+        "ro": "Materiale și texturi",
+        "sr-Latn": "Materijali i teksture",
+        "sr-Cyrl": "Материјали и текстуре",
+        "en": "Materials & Textures"
+      },
+      "subcategory": {
+        "ro": "Materiale industriale",
+        "sr-Latn": "Industrijski materijali",
+        "sr-Cyrl": "Индустријски материјали",
+        "en": "Industrial Materials"
+      },
+      "specialization": {
+        "ro": "Textură de beton",
+        "sr-Latn": "Tekstura betona",
+        "sr-Cyrl": "Текстура бетона",
+        "en": "Concrete Texture"
+      },
+      "command": "/concretetexture",
+      "name": {
+        "ro": "Textură de beton",
+        "sr-Latn": "Tekstura betona",
+        "sr-Cyrl": "Текстура бетона",
+        "en": "Concrete Texture"
+      },
+      "description": {
+        "ro": "Definește aspectul tactil, reflexia luminii și micro-detaliile suprafeței de textură de beton în imagini sau materiale 3D.",
+        "sr-Latn": "Definiše taktilni izgled, refleksiju svetlosti i mikro-detalje površine za «Tekstura betona» na slikama ili u 3D materijalima.",
+        "sr-Cyrl": "Дефинише тактилни изглед, рефлексију светлости и микро-детаље површине за «Текстура бетона» на сликама или у 3D материјалима.",
+        "en": "Defines tactile surface grain, light response, and realistic micro-details of concrete texture for images or 3D materials."
+      },
+      "purpose": {
+        "ro": "Folosit pentru randări de produs, fundaluri tactile, arhitectură și hărți de textură din materiale industriale.",
+        "sr-Latn": "Koristi se za rendere proizvoda, taktilne pozadine, arhitekturu i mape tekstura za «Industrijski materijali».",
+        "sr-Cyrl": "Користи се за рендере производа, тактилне позадине, архитектуру и мапе текстура за «Индустријски материјали».",
+        "en": "Used for product renders, tactile backgrounds, architectural surfaces, and industrial materials texture maps."
+      },
+      "example": "/concretetexture raw board-formed architectural concrete wall with subtle aggregate pores",
+      "parameters": [
+        "/4k",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/brutalistarchitecture"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-MAT-006",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.7",
+      "category": {
+        "ro": "Materiale și texturi",
+        "sr-Latn": "Materijali i teksture",
+        "sr-Cyrl": "Материјали и текстуре",
+        "en": "Materials & Textures"
+      },
+      "subcategory": {
+        "ro": "Materiale organice",
+        "sr-Latn": "Organski materijali",
+        "sr-Cyrl": "Органски материјали",
+        "en": "Organic Materials"
+      },
+      "specialization": {
+        "ro": "Textură de piele",
+        "sr-Latn": "Tekstura kože",
+        "sr-Cyrl": "Текстура коже",
+        "en": "Leather Texture"
+      },
+      "command": "/leathertexture",
+      "name": {
+        "ro": "Textură de piele",
+        "sr-Latn": "Tekstura kože",
+        "sr-Cyrl": "Текстура коже",
+        "en": "Leather Texture"
+      },
+      "description": {
+        "ro": "Definește aspectul tactil, reflexia luminii și micro-detaliile suprafeței de textură de piele în imagini sau materiale 3D.",
+        "sr-Latn": "Definiše taktilni izgled, refleksiju svetlosti i mikro-detalje površine za «Tekstura kože» na slikama ili u 3D materijalima.",
+        "sr-Cyrl": "Дефинише тактилни изглед, рефлексију светлости и микро-детаље површине за «Текстура коже» на сликама или у 3D материјалима.",
+        "en": "Defines tactile surface grain, light response, and realistic micro-details of leather texture for images or 3D materials."
+      },
+      "purpose": {
+        "ro": "Folosit pentru randări de produs, fundaluri tactile, arhitectură și hărți de textură din materiale organice.",
+        "sr-Latn": "Koristi se za rendere proizvoda, taktilne pozadine, arhitekturu i mape tekstura za «Organski materijali».",
+        "sr-Cyrl": "Користи се за рендере производа, тактилне позадине, архитектуру и мапе текстура за «Органски материјали».",
+        "en": "Used for product renders, tactile backgrounds, architectural surfaces, and organic materials texture maps."
+      },
+      "example": "/leathertexture full-grain cognac saddle leather with natural pebble grain and hand-stitched seam",
+      "parameters": [
+        "/4k",
+        "/macro"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/fabrictexture"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-MAT-007",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.7",
+      "category": {
+        "ro": "Materiale și texturi",
+        "sr-Latn": "Materijali i teksture",
+        "sr-Cyrl": "Материјали и текстуре",
+        "en": "Materials & Textures"
+      },
+      "subcategory": {
+        "ro": "Materiale grafice",
+        "sr-Latn": "Grafički materijali",
+        "sr-Cyrl": "Графички материјали",
+        "en": "Graphic Materials"
+      },
+      "specialization": {
+        "ro": "Textură de hârtie",
+        "sr-Latn": "Tekstura papira",
+        "sr-Cyrl": "Текстура папира",
+        "en": "Paper Texture"
+      },
+      "command": "/papertexture",
+      "name": {
+        "ro": "Textură de hârtie",
+        "sr-Latn": "Tekstura papira",
+        "sr-Cyrl": "Текстура папира",
+        "en": "Paper Texture"
+      },
+      "description": {
+        "ro": "Definește aspectul tactil, reflexia luminii și micro-detaliile suprafeței de textură de hârtie în imagini sau materiale 3D.",
+        "sr-Latn": "Definiše taktilni izgled, refleksiju svetlosti i mikro-detalje površine za «Tekstura papira» na slikama ili u 3D materijalima.",
+        "sr-Cyrl": "Дефинише тактилни изглед, рефлексију светлости и микро-детаље површине за «Текстура папира» на сликама или у 3D материјалима.",
+        "en": "Defines tactile surface grain, light response, and realistic micro-details of paper texture for images or 3D materials."
+      },
+      "purpose": {
+        "ro": "Folosit pentru randări de produs, fundaluri tactile, arhitectură și hărți de textură din materiale grafice.",
+        "sr-Latn": "Koristi se za rendere proizvoda, taktilne pozadine, arhitekturu i mape tekstura za «Grafički materijali».",
+        "sr-Cyrl": "Користи се за рендере производа, тактилне позадине, архитектуру и мапе текстура за «Графички материјали».",
+        "en": "Used for product renders, tactile backgrounds, architectural surfaces, and graphic materials texture maps."
+      },
+      "example": "/papertexture handmade cotton watercolor paper with deckled edges and delicate fiber grain",
+      "parameters": [
+        "/4k",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/watercolor"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-MAT-008",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.7",
+      "category": {
+        "ro": "Materiale și texturi",
+        "sr-Latn": "Materijali i teksture",
+        "sr-Cyrl": "Материјали и текстуре",
+        "en": "Materials & Textures"
+      },
+      "subcategory": {
+        "ro": "Materiale organice",
+        "sr-Latn": "Organski materijali",
+        "sr-Cyrl": "Органски материјали",
+        "en": "Organic Materials"
+      },
+      "specialization": {
+        "ro": "Textură textilă",
+        "sr-Latn": "Tekstura tkanine",
+        "sr-Cyrl": "Текстура тканине",
+        "en": "Fabric Texture"
+      },
+      "command": "/fabrictexture",
+      "name": {
+        "ro": "Textură textilă",
+        "sr-Latn": "Tekstura tkanine",
+        "sr-Cyrl": "Текстура тканине",
+        "en": "Fabric Texture"
+      },
+      "description": {
+        "ro": "Definește aspectul tactil, reflexia luminii și micro-detaliile suprafeței de textură textilă în imagini sau materiale 3D.",
+        "sr-Latn": "Definiše taktilni izgled, refleksiju svetlosti i mikro-detalje površine za «Tekstura tkanine» na slikama ili u 3D materijalima.",
+        "sr-Cyrl": "Дефинише тактилни изглед, рефлексију светлости и микро-детаље површине за «Текстура тканине» на сликама или у 3D материјалима.",
+        "en": "Defines tactile surface grain, light response, and realistic micro-details of fabric texture for images or 3D materials."
+      },
+      "purpose": {
+        "ro": "Folosit pentru randări de produs, fundaluri tactile, arhitectură și hărți de textură din materiale organice.",
+        "sr-Latn": "Koristi se za rendere proizvoda, taktilne pozadine, arhitekturu i mape tekstura za «Organski materijali».",
+        "sr-Cyrl": "Користи се за рендере производа, тактилне позадине, архитектуру и мапе текстура за «Органски материјали».",
+        "en": "Used for product renders, tactile backgrounds, architectural surfaces, and organic materials texture maps."
+      },
+      "example": "/fabrictexture natural unbleached linen weave photographed at macro scale under raking light",
+      "parameters": [
+        "/4k",
+        "/macro"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/leathertexture"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-MAT-009",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.7",
+      "category": {
+        "ro": "Materiale și texturi",
+        "sr-Latn": "Materijali i teksture",
+        "sr-Cyrl": "Материјали и текстуре",
+        "en": "Materials & Textures"
+      },
+      "subcategory": {
+        "ro": "Materiale naturale",
+        "sr-Latn": "Prirodni materijali",
+        "sr-Cyrl": "Природни материјали",
+        "en": "Natural Materials"
+      },
+      "specialization": {
+        "ro": "Textură ceramică",
+        "sr-Latn": "Keramička tekstura",
+        "sr-Cyrl": "Керамичка текстура",
+        "en": "Ceramic Texture"
+      },
+      "command": "/ceramictexture",
+      "name": {
+        "ro": "Textură ceramică",
+        "sr-Latn": "Keramička tekstura",
+        "sr-Cyrl": "Керамичка текстура",
+        "en": "Ceramic Texture"
+      },
+      "description": {
+        "ro": "Definește aspectul tactil, reflexia luminii și micro-detaliile suprafeței de textură ceramică în imagini sau materiale 3D.",
+        "sr-Latn": "Definiše taktilni izgled, refleksiju svetlosti i mikro-detalje površine za «Keramička tekstura» na slikama ili u 3D materijalima.",
+        "sr-Cyrl": "Дефинише тактилни изглед, рефлексију светлости и микро-детаље површине за «Керамичка текстура» на сликама или у 3D материјалима.",
+        "en": "Defines tactile surface grain, light response, and realistic micro-details of ceramic texture for images or 3D materials."
+      },
+      "purpose": {
+        "ro": "Folosit pentru randări de produs, fundaluri tactile, arhitectură și hărți de textură din materiale naturale.",
+        "sr-Latn": "Koristi se za rendere proizvoda, taktilne pozadine, arhitekturu i mape tekstura za «Prirodni materijali».",
+        "sr-Cyrl": "Користи се за рендере производа, тактилне позадине, архитектуру и мапе текстура за «Природни материјали».",
+        "en": "Used for product renders, tactile backgrounds, architectural surfaces, and natural materials texture maps."
+      },
+      "example": "/ceramictexture handcrafted speckled stoneware ceramic glaze with subtle earthy kiln variations",
+      "parameters": [
+        "/4k",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/marbletexture"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-MAT-010",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.7",
+      "category": {
+        "ro": "Materiale și texturi",
+        "sr-Latn": "Materijali i teksture",
+        "sr-Cyrl": "Материјали и текстуре",
+        "en": "Materials & Textures"
+      },
+      "subcategory": {
+        "ro": "Materiale îmbătrânite",
+        "sr-Latn": "Ostareli materijali",
+        "sr-Cyrl": "Остарели материјали",
+        "en": "Weathered Materials"
+      },
+      "specialization": {
+        "ro": "Textură ruginită",
+        "sr-Latn": "Tekstura rđe",
+        "sr-Cyrl": "Текстура рђе",
+        "en": "Rust Texture"
+      },
+      "command": "/rusttexture",
+      "name": {
+        "ro": "Textură ruginită",
+        "sr-Latn": "Tekstura rđe",
+        "sr-Cyrl": "Текстура рђе",
+        "en": "Rust Texture"
+      },
+      "description": {
+        "ro": "Definește aspectul tactil, reflexia luminii și micro-detaliile suprafeței de textură ruginită în imagini sau materiale 3D.",
+        "sr-Latn": "Definiše taktilni izgled, refleksiju svetlosti i mikro-detalje površine za «Tekstura rđe» na slikama ili u 3D materijalima.",
+        "sr-Cyrl": "Дефинише тактилни изглед, рефлексију светлости и микро-детаље површине за «Текстура рђе» на сликама или у 3D материјалима.",
+        "en": "Defines tactile surface grain, light response, and realistic micro-details of Rust texture for images or 3D materials."
+      },
+      "purpose": {
+        "ro": "Folosit pentru randări de produs, fundaluri tactile, arhitectură și hărți de textură din materiale îmbătrânite.",
+        "sr-Latn": "Koristi se za rendere proizvoda, taktilne pozadine, arhitekturu i mape tekstura za «Ostareli materijali».",
+        "sr-Cyrl": "Користи се за рендере производа, тактилне позадине, архитектуру и мапе текстура за «Остарели материјали».",
+        "en": "Used for product renders, tactile backgrounds, architectural surfaces, and weathered materials texture maps."
+      },
+      "example": "/rusttexture weathered oxidized iron plate with layered burnt-orange patina and flaking paint",
+      "parameters": [
+        "/4k",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/metaltexture"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

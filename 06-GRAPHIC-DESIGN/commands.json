@@ -1,0 +1,2683 @@
+{
+  "domain": {
+    "num": "06",
+    "code": "GRF",
+    "folder": "06-GRAPHIC-DESIGN",
+    "group": "domain",
+    "name": {
+      "ro": "Design grafic AI",
+      "sr-Latn": "AI grafički dizajn",
+      "sr-Cyrl": "AI графички дизајн",
+      "en": "AI Graphic Design"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "Midjourney",
+      "Flux",
+      "DALL-E 3",
+      "Claude",
+      "ChatGPT"
+    ]
+  },
+  "count": 33,
+  "commands": [
+    {
+      "id": "GRF-BRD-001",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.1",
+      "category": {
+        "ro": "Branding",
+        "sr-Latn": "Brendiranje",
+        "sr-Cyrl": "Брендирање",
+        "en": "Branding"
+      },
+      "subcategory": {
+        "ro": "Identitate vizuală",
+        "sr-Latn": "Vizuelni identitet",
+        "sr-Cyrl": "Визуелни идентитет",
+        "en": "Visual Identity"
+      },
+      "specialization": {
+        "ro": "Identitate de brand",
+        "sr-Latn": "Identitet brenda",
+        "sr-Cyrl": "Идентитет бренда",
+        "en": "Brand Identity"
+      },
+      "command": "/brandidentity",
+      "name": {
+        "ro": "Identitate de brand",
+        "sr-Latn": "Identitet brenda",
+        "sr-Cyrl": "Идентитет бренда",
+        "en": "Brand Identity"
+      },
+      "description": {
+        "ro": "Definește și construiește elemente coerente de identitate de brand, aliniind estetica vizuală cu valorile și poziționarea brandului.",
+        "sr-Latn": "Definiše i gradi dosledne elemente za «Identitet brenda», usklađujući vizuelnu estetiku sa vrednostima i pozicioniranjem brenda.",
+        "sr-Cyrl": "Дефинише и гради доследне елементе за «Идентитет бренда», усклађујући визуелну естетику са вредностима и позиционирањем бренда.",
+        "en": "Defines and builds cohesive brand identity assets aligning visual aesthetics with brand positioning and values."
+      },
+      "purpose": {
+        "ro": "Baza identității vizuale profesionale pentru companii, produse și creatori (identitate vizuală).",
+        "sr-Latn": "Osnova profesionalnog vizuelnog identiteta za kompanije, proizvode i kreatore («Vizuelni identitet»).",
+        "sr-Cyrl": "Основа професионалног визуелног идентитета за компаније, производе и креаторе («Визуелни идентитет»).",
+        "en": "Foundation of professional visual identity for companies, products, and creators (visual identity)."
+      },
+      "example": "/brandidentity complete visual identity concept for an artisanal organic tea house",
+      "parameters": [
+        "/consistentstyle"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/visualidentity"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-BRD-002",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.1",
+      "category": {
+        "ro": "Branding",
+        "sr-Latn": "Brendiranje",
+        "sr-Cyrl": "Брендирање",
+        "en": "Branding"
+      },
+      "subcategory": {
+        "ro": "Simbol și marcă",
+        "sr-Latn": "Simbol i znak",
+        "sr-Cyrl": "Симбол и знак",
+        "en": "Brand Mark"
+      },
+      "specialization": {
+        "ro": "Design de logo",
+        "sr-Latn": "Dizajn logotipa",
+        "sr-Cyrl": "Дизајн логотипа",
+        "en": "Logo Design"
+      },
+      "command": "/logodesign",
+      "name": {
+        "ro": "Design de logo",
+        "sr-Latn": "Dizajn logotipa",
+        "sr-Cyrl": "Дизајн логотипа",
+        "en": "Logo Design"
+      },
+      "description": {
+        "ro": "Definește și construiește elemente coerente de design de logo, aliniind estetica vizuală cu valorile și poziționarea brandului.",
+        "sr-Latn": "Definiše i gradi dosledne elemente za «Dizajn logotipa», usklađujući vizuelnu estetiku sa vrednostima i pozicioniranjem brenda.",
+        "sr-Cyrl": "Дефинише и гради доследне елементе за «Дизајн логотипа», усклађујући визуелну естетику са вредностима и позиционирањем бренда.",
+        "en": "Defines and builds cohesive logo design assets aligning visual aesthetics with brand positioning and values."
+      },
+      "purpose": {
+        "ro": "Baza identității vizuale profesionale pentru companii, produse și creatori (simbol și marcă).",
+        "sr-Latn": "Osnova profesionalnog vizuelnog identiteta za kompanije, proizvode i kreatore («Simbol i znak»).",
+        "sr-Cyrl": "Основа професионалног визуелног идентитета за компаније, производе и креаторе («Симбол и знак»).",
+        "en": "Foundation of professional visual identity for companies, products, and creators (brand mark)."
+      },
+      "example": "/logodesign minimalist geometric hummingbird monogram logo, clean vector mark on pure white",
+      "parameters": [
+        "/1:1",
+        "/whitebackground"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/vectorart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-BRD-003",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.1",
+      "category": {
+        "ro": "Branding",
+        "sr-Latn": "Brendiranje",
+        "sr-Cyrl": "Брендирање",
+        "en": "Branding"
+      },
+      "subcategory": {
+        "ro": "Standarde brand",
+        "sr-Latn": "Standardi brenda",
+        "sr-Cyrl": "Стандарди бренда",
+        "en": "Brand Standards"
+      },
+      "specialization": {
+        "ro": "Manual de brand",
+        "sr-Latn": "Knjiga grafičkih standarda",
+        "sr-Cyrl": "Књига графичких стандарда",
+        "en": "Brand Guidelines"
+      },
+      "command": "/brandguidelines",
+      "name": {
+        "ro": "Manual de brand",
+        "sr-Latn": "Knjiga grafičkih standarda",
+        "sr-Cyrl": "Књига графичких стандарда",
+        "en": "Brand Guidelines"
+      },
+      "description": {
+        "ro": "Definește și construiește elemente coerente de manual de brand, aliniind estetica vizuală cu valorile și poziționarea brandului.",
+        "sr-Latn": "Definiše i gradi dosledne elemente za «Knjiga grafičkih standarda», usklađujući vizuelnu estetiku sa vrednostima i pozicioniranjem brenda.",
+        "sr-Cyrl": "Дефинише и гради доследне елементе за «Књига графичких стандарда», усклађујући визуелну естетику са вредностима и позиционирањем бренда.",
+        "en": "Defines and builds cohesive brand guidelines assets aligning visual aesthetics with brand positioning and values."
+      },
+      "purpose": {
+        "ro": "Baza identității vizuale profesionale pentru companii, produse și creatori (standarde brand).",
+        "sr-Latn": "Osnova profesionalnog vizuelnog identiteta za kompanije, proizvode i kreatore («Standardi brenda»).",
+        "sr-Cyrl": "Основа професионалног визуелног идентитета за компаније, производе и креаторе («Стандарди бренда»).",
+        "en": "Foundation of professional visual identity for companies, products, and creators (brand standards)."
+      },
+      "example": "/brandguidelines structured brand book covering logo clearspace, color codes, typography, and tone",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/brandvoice"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-BRD-004",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.1",
+      "category": {
+        "ro": "Branding",
+        "sr-Latn": "Brendiranje",
+        "sr-Cyrl": "Брендирање",
+        "en": "Branding"
+      },
+      "subcategory": {
+        "ro": "Poziționare",
+        "sr-Latn": "Pozicioniranje",
+        "sr-Cyrl": "Позиционирање",
+        "en": "Positioning"
+      },
+      "specialization": {
+        "ro": "Strategie de brand",
+        "sr-Latn": "Strategija brenda",
+        "sr-Cyrl": "Стратегија бренда",
+        "en": "Brand Strategy"
+      },
+      "command": "/brandstrategy",
+      "name": {
+        "ro": "Strategie de brand",
+        "sr-Latn": "Strategija brenda",
+        "sr-Cyrl": "Стратегија бренда",
+        "en": "Brand Strategy"
+      },
+      "description": {
+        "ro": "Definește și construiește elemente coerente de strategie de brand, aliniind estetica vizuală cu valorile și poziționarea brandului.",
+        "sr-Latn": "Definiše i gradi dosledne elemente za «Strategija brenda», usklađujući vizuelnu estetiku sa vrednostima i pozicioniranjem brenda.",
+        "sr-Cyrl": "Дефинише и гради доследне елементе за «Стратегија бренда», усклађујући визуелну естетику са вредностима и позиционирањем бренда.",
+        "en": "Defines and builds cohesive brand strategy assets aligning visual aesthetics with brand positioning and values."
+      },
+      "purpose": {
+        "ro": "Baza identității vizuale profesionale pentru companii, produse și creatori (poziționare).",
+        "sr-Latn": "Osnova profesionalnog vizuelnog identiteta za kompanije, proizvode i kreatore («Pozicioniranje»).",
+        "sr-Cyrl": "Основа професионалног визуелног идентитета за компаније, производе и креаторе («Позиционирање»).",
+        "en": "Foundation of professional visual identity for companies, products, and creators (positioning)."
+      },
+      "example": "/brandstrategy positioning statement, audience pillars, and competitive differentiation matrix",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/businessstrategy"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-BRD-005",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.1",
+      "category": {
+        "ro": "Branding",
+        "sr-Latn": "Brendiranje",
+        "sr-Cyrl": "Брендирање",
+        "en": "Branding"
+      },
+      "subcategory": {
+        "ro": "Identitate vizuală",
+        "sr-Latn": "Vizuelni identitet",
+        "sr-Cyrl": "Визуелни идентитет",
+        "en": "Visual Identity"
+      },
+      "specialization": {
+        "ro": "Sistem de identitate vizuală",
+        "sr-Latn": "Sistem vizuelnog identiteta",
+        "sr-Cyrl": "Систем визуелног идентитета",
+        "en": "Visual Identity"
+      },
+      "command": "/visualidentity",
+      "name": {
+        "ro": "Sistem de identitate vizuală",
+        "sr-Latn": "Sistem vizuelnog identiteta",
+        "sr-Cyrl": "Систем визуелног идентитета",
+        "en": "Visual Identity"
+      },
+      "description": {
+        "ro": "Definește și construiește elemente coerente de sistem de identitate vizuală, aliniind estetica vizuală cu valorile și poziționarea brandului.",
+        "sr-Latn": "Definiše i gradi dosledne elemente za «Sistem vizuelnog identiteta», usklađujući vizuelnu estetiku sa vrednostima i pozicioniranjem brenda.",
+        "sr-Cyrl": "Дефинише и гради доследне елементе за «Систем визуелног идентитета», усклађујући визуелну естетику са вредностима и позиционирањем бренда.",
+        "en": "Defines and builds cohesive visual identity assets aligning visual aesthetics with brand positioning and values."
+      },
+      "purpose": {
+        "ro": "Baza identității vizuale profesionale pentru companii, produse și creatori (identitate vizuală).",
+        "sr-Latn": "Osnova profesionalnog vizuelnog identiteta za kompanije, proizvode i kreatore («Vizuelni identitet»).",
+        "sr-Cyrl": "Основа професионалног визуелног идентитета за компаније, производе и креаторе («Визуелни идентитет»).",
+        "en": "Foundation of professional visual identity for companies, products, and creators (visual identity)."
+      },
+      "example": "/visualidentity cohesive visual system across stationery, website header, and social avatars",
+      "parameters": [
+        "/consistentstyle"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/brandidentity"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-BRD-006",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.1",
+      "category": {
+        "ro": "Branding",
+        "sr-Latn": "Brendiranje",
+        "sr-Cyrl": "Брендирање",
+        "en": "Branding"
+      },
+      "subcategory": {
+        "ro": "Culoare",
+        "sr-Latn": "Boje",
+        "sr-Cyrl": "Боје",
+        "en": "Color"
+      },
+      "specialization": {
+        "ro": "Paletă cromatică de brand",
+        "sr-Latn": "Paleta boja brenda",
+        "sr-Cyrl": "Палета боја бренда",
+        "en": "Brand Color Palette"
+      },
+      "command": "/brandpalette",
+      "name": {
+        "ro": "Paletă cromatică de brand",
+        "sr-Latn": "Paleta boja brenda",
+        "sr-Cyrl": "Палета боја бренда",
+        "en": "Brand Color Palette"
+      },
+      "description": {
+        "ro": "Definește și construiește elemente coerente de paletă cromatică de brand, aliniind estetica vizuală cu valorile și poziționarea brandului.",
+        "sr-Latn": "Definiše i gradi dosledne elemente za «Paleta boja brenda», usklađujući vizuelnu estetiku sa vrednostima i pozicioniranjem brenda.",
+        "sr-Cyrl": "Дефинише и гради доследне елементе за «Палета боја бренда», усклађујући визуелну естетику са вредностима и позиционирањем бренда.",
+        "en": "Defines and builds cohesive brand color palette assets aligning visual aesthetics with brand positioning and values."
+      },
+      "purpose": {
+        "ro": "Baza identității vizuale profesionale pentru companii, produse și creatori (culoare).",
+        "sr-Latn": "Osnova profesionalnog vizuelnog identiteta za kompanije, proizvode i kreatore («Boje»).",
+        "sr-Cyrl": "Основа професионалног визуелног идентитета за компаније, производе и креаторе («Боје»).",
+        "en": "Foundation of professional visual identity for companies, products, and creators (color)."
+      },
+      "example": "/brandpalette harmonious 5-color HEX/RGB palette with WCAG AA accessible text pairings",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/brandtypography"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-BRD-007",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.1",
+      "category": {
+        "ro": "Branding",
+        "sr-Latn": "Brendiranje",
+        "sr-Cyrl": "Брендирање",
+        "en": "Branding"
+      },
+      "subcategory": {
+        "ro": "Tipografie",
+        "sr-Latn": "Tipografija",
+        "sr-Cyrl": "Типографија",
+        "en": "Typography"
+      },
+      "specialization": {
+        "ro": "Tipografie de brand",
+        "sr-Latn": "Tipografija brenda",
+        "sr-Cyrl": "Типографија бренда",
+        "en": "Brand Typography"
+      },
+      "command": "/brandtypography",
+      "name": {
+        "ro": "Tipografie de brand",
+        "sr-Latn": "Tipografija brenda",
+        "sr-Cyrl": "Типографија бренда",
+        "en": "Brand Typography"
+      },
+      "description": {
+        "ro": "Definește și construiește elemente coerente de tipografie de brand, aliniind estetica vizuală cu valorile și poziționarea brandului.",
+        "sr-Latn": "Definiše i gradi dosledne elemente za «Tipografija brenda», usklađujući vizuelnu estetiku sa vrednostima i pozicioniranjem brenda.",
+        "sr-Cyrl": "Дефинише и гради доследне елементе за «Типографија бренда», усклађујући визуелну естетику са вредностима и позиционирањем бренда.",
+        "en": "Defines and builds cohesive brand typography assets aligning visual aesthetics with brand positioning and values."
+      },
+      "purpose": {
+        "ro": "Baza identității vizuale profesionale pentru companii, produse și creatori (tipografie).",
+        "sr-Latn": "Osnova profesionalnog vizuelnog identiteta za kompanije, proizvode i kreatore («Tipografija»).",
+        "sr-Cyrl": "Основа професионалног визуелног идентитета за компаније, производе и креаторе («Типографија»).",
+        "en": "Foundation of professional visual identity for companies, products, and creators (typography)."
+      },
+      "example": "/brandtypography pairing serif display headings with crisp sans-serif body and scale hierarchy",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/fontpairing"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-ADV-001",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.2",
+      "category": {
+        "ro": "Materiale publicitare",
+        "sr-Latn": "Reklamni materijali",
+        "sr-Cyrl": "Рекламни материјали",
+        "en": "Advertising Materials"
+      },
+      "subcategory": {
+        "ro": "Print",
+        "sr-Latn": "Štampa",
+        "sr-Cyrl": "Штампа",
+        "en": "Print"
+      },
+      "specialization": {
+        "ro": "Design de poster / afiș",
+        "sr-Latn": "Dizajn postera / plakata",
+        "sr-Cyrl": "Дизајн постера / плаката",
+        "en": "Poster Design"
+      },
+      "command": "/posterdesign",
+      "name": {
+        "ro": "Design de poster / afiș",
+        "sr-Latn": "Dizajn postera / plakata",
+        "sr-Cyrl": "Дизајн постера / плаката",
+        "en": "Poster Design"
+      },
+      "description": {
+        "ro": "Creează machete și concepte vizuale de impact pentru design de poster / afiș, cu ierarhie vizuală clară și mesaj memorabil.",
+        "sr-Latn": "Kreira upečatljiva vizuelna rešenja i nacrte za «Dizajn postera / plakata», sa jasnom vizuelnom hijerarhijom i pamtljivom porukom.",
+        "sr-Cyrl": "Креира упечатљива визуелна решења и нацрте за «Дизајн постера / плаката», са јасном визуелном хијерархијом и памтљивом поруком.",
+        "en": "Creates impactful visual layouts and concepts for poster design with clear visual hierarchy and memorable messaging."
+      },
+      "purpose": {
+        "ro": "Destinat campaniilor print, outdoor și digitale de promovare (print).",
+        "sr-Latn": "Namenjeno štampanim, spoljnim i digitalnim promotivnim kampanjama («Štampa»).",
+        "sr-Cyrl": "Намењено штампаним, спољним и дигиталним промотивним кампањама («Штампа»).",
+        "en": "Designed for print, out-of-home, and digital promotional campaigns (print)."
+      },
+      "example": "/posterdesign Swiss-style jazz festival poster with bold geometric saxophone silhouette",
+      "parameters": [
+        "/4:5",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/typographicposter"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-ADV-002",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.2",
+      "category": {
+        "ro": "Materiale publicitare",
+        "sr-Latn": "Reklamni materijali",
+        "sr-Cyrl": "Рекламни материјали",
+        "en": "Advertising Materials"
+      },
+      "subcategory": {
+        "ro": "Print",
+        "sr-Latn": "Štampa",
+        "sr-Cyrl": "Штампа",
+        "en": "Print"
+      },
+      "specialization": {
+        "ro": "Design de flyer",
+        "sr-Latn": "Dizajn flajera",
+        "sr-Cyrl": "Дизајн флајера",
+        "en": "Flyer Design"
+      },
+      "command": "/flyerdesign",
+      "name": {
+        "ro": "Design de flyer",
+        "sr-Latn": "Dizajn flajera",
+        "sr-Cyrl": "Дизајн флајера",
+        "en": "Flyer Design"
+      },
+      "description": {
+        "ro": "Creează machete și concepte vizuale de impact pentru design de flyer, cu ierarhie vizuală clară și mesaj memorabil.",
+        "sr-Latn": "Kreira upečatljiva vizuelna rešenja i nacrte za «Dizajn flajera», sa jasnom vizuelnom hijerarhijom i pamtljivom porukom.",
+        "sr-Cyrl": "Креира упечатљива визуелна решења и нацрте за «Дизајн флајера», са јасном визуелном хијерархијом и памтљивом поруком.",
+        "en": "Creates impactful visual layouts and concepts for flyer design with clear visual hierarchy and memorable messaging."
+      },
+      "purpose": {
+        "ro": "Destinat campaniilor print, outdoor și digitale de promovare (print).",
+        "sr-Latn": "Namenjeno štampanim, spoljnim i digitalnim promotivnim kampanjama («Štampa»).",
+        "sr-Cyrl": "Намењено штампаним, спољним и дигиталним промотивним кампањама («Штампа»).",
+        "en": "Designed for print, out-of-home, and digital promotional campaigns (print)."
+      },
+      "example": "/flyerdesign clean A5 community farmers market flyer layout with clear event schedule",
+      "parameters": [
+        "/4:5"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/brochuredesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-ADV-003",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.2",
+      "category": {
+        "ro": "Materiale publicitare",
+        "sr-Latn": "Reklamni materijali",
+        "sr-Cyrl": "Рекламни материјали",
+        "en": "Advertising Materials"
+      },
+      "subcategory": {
+        "ro": "Print",
+        "sr-Latn": "Štampa",
+        "sr-Cyrl": "Штампа",
+        "en": "Print"
+      },
+      "specialization": {
+        "ro": "Design de broșură",
+        "sr-Latn": "Dizajn brošure",
+        "sr-Cyrl": "Дизајн брошуре",
+        "en": "Brochure Design"
+      },
+      "command": "/brochuredesign",
+      "name": {
+        "ro": "Design de broșură",
+        "sr-Latn": "Dizajn brošure",
+        "sr-Cyrl": "Дизајн брошуре",
+        "en": "Brochure Design"
+      },
+      "description": {
+        "ro": "Creează machete și concepte vizuale de impact pentru design de broșură, cu ierarhie vizuală clară și mesaj memorabil.",
+        "sr-Latn": "Kreira upečatljiva vizuelna rešenja i nacrte za «Dizajn brošure», sa jasnom vizuelnom hijerarhijom i pamtljivom porukom.",
+        "sr-Cyrl": "Креира упечатљива визуелна решења и нацрте за «Дизајн брошуре», са јасном визуелном хијерархијом и памтљивом поруком.",
+        "en": "Creates impactful visual layouts and concepts for brochure design with clear visual hierarchy and memorable messaging."
+      },
+      "purpose": {
+        "ro": "Destinat campaniilor print, outdoor și digitale de promovare (print).",
+        "sr-Latn": "Namenjeno štampanim, spoljnim i digitalnim promotivnim kampanjama («Štampa»).",
+        "sr-Cyrl": "Намењено штампаним, спољним и дигиталним промотивним кампањама («Штампа»).",
+        "en": "Designed for print, out-of-home, and digital promotional campaigns (print)."
+      },
+      "example": "/brochuredesign tri-fold architectural studio brochure with balanced whitespace and imagery grid",
+      "parameters": [
+        "/16:9"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/flyerdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-ADV-004",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.2",
+      "category": {
+        "ro": "Materiale publicitare",
+        "sr-Latn": "Reklamni materijali",
+        "sr-Cyrl": "Рекламни материјали",
+        "en": "Advertising Materials"
+      },
+      "subcategory": {
+        "ro": "Digital & Web",
+        "sr-Latn": "Digitalno i veb",
+        "sr-Cyrl": "Дигитално и веб",
+        "en": "Digital & Web"
+      },
+      "specialization": {
+        "ro": "Design de banner",
+        "sr-Latn": "Dizajn banera",
+        "sr-Cyrl": "Дизајн банера",
+        "en": "Banner Design"
+      },
+      "command": "/bannerdesign",
+      "name": {
+        "ro": "Design de banner",
+        "sr-Latn": "Dizajn banera",
+        "sr-Cyrl": "Дизајн банера",
+        "en": "Banner Design"
+      },
+      "description": {
+        "ro": "Creează machete și concepte vizuale de impact pentru design de banner, cu ierarhie vizuală clară și mesaj memorabil.",
+        "sr-Latn": "Kreira upečatljiva vizuelna rešenja i nacrte za «Dizajn banera», sa jasnom vizuelnom hijerarhijom i pamtljivom porukom.",
+        "sr-Cyrl": "Креира упечатљива визуелна решења и нацрте за «Дизајн банера», са јасном визуелном хијерархијом и памтљивом поруком.",
+        "en": "Creates impactful visual layouts and concepts for banner design with clear visual hierarchy and memorable messaging."
+      },
+      "purpose": {
+        "ro": "Destinat campaniilor print, outdoor și digitale de promovare (digital & web).",
+        "sr-Latn": "Namenjeno štampanim, spoljnim i digitalnim promotivnim kampanjama («Digitalno i veb»).",
+        "sr-Cyrl": "Намењено штампаним, спољним и дигиталним промотивним кампањама («Дигитално и веб»).",
+        "en": "Designed for print, out-of-home, and digital promotional campaigns (digital & web)."
+      },
+      "example": "/bannerdesign crisp horizontal web hero banner for summer book fair with clear focal hierarchy",
+      "parameters": [
+        "/16:9"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/socialmediadesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-ADV-005",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.2",
+      "category": {
+        "ro": "Materiale publicitare",
+        "sr-Latn": "Reklamni materijali",
+        "sr-Cyrl": "Рекламни материјали",
+        "en": "Advertising Materials"
+      },
+      "subcategory": {
+        "ro": "Outdoor",
+        "sr-Latn": "Spoljno oglašavanje",
+        "sr-Cyrl": "Спољно оглашавање",
+        "en": "Out-of-Home"
+      },
+      "specialization": {
+        "ro": "Design de panou stradal",
+        "sr-Latn": "Dizajn bilborda",
+        "sr-Cyrl": "Дизајн билборда",
+        "en": "Billboard Design"
+      },
+      "command": "/billboarddesign",
+      "name": {
+        "ro": "Design de panou stradal",
+        "sr-Latn": "Dizajn bilborda",
+        "sr-Cyrl": "Дизајн билборда",
+        "en": "Billboard Design"
+      },
+      "description": {
+        "ro": "Creează machete și concepte vizuale de impact pentru design de panou stradal, cu ierarhie vizuală clară și mesaj memorabil.",
+        "sr-Latn": "Kreira upečatljiva vizuelna rešenja i nacrte za «Dizajn bilborda», sa jasnom vizuelnom hijerarhijom i pamtljivom porukom.",
+        "sr-Cyrl": "Креира упечатљива визуелна решења и нацрте за «Дизајн билборда», са јасном визуелном хијерархијом и памтљивом поруком.",
+        "en": "Creates impactful visual layouts and concepts for billboard design with clear visual hierarchy and memorable messaging."
+      },
+      "purpose": {
+        "ro": "Destinat campaniilor print, outdoor și digitale de promovare (outdoor).",
+        "sr-Latn": "Namenjeno štampanim, spoljnim i digitalnim promotivnim kampanjama («Spoljno oglašavanje»).",
+        "sr-Cyrl": "Намењено штампаним, спољним и дигиталним промотивним кампањама («Спољно оглашавање»).",
+        "en": "Designed for print, out-of-home, and digital promotional campaigns (Out-of-Home)."
+      },
+      "example": "/billboarddesign ultra-readable 5-word highway billboard with bold product focal point",
+      "parameters": [
+        "/16:9"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/advertisingdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-ADV-006",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.2",
+      "category": {
+        "ro": "Materiale publicitare",
+        "sr-Latn": "Reklamni materijali",
+        "sr-Cyrl": "Рекламни материјали",
+        "en": "Advertising Materials"
+      },
+      "subcategory": {
+        "ro": "Digital & Web",
+        "sr-Latn": "Digitalno i veb",
+        "sr-Cyrl": "Дигитално и веб",
+        "en": "Digital & Web"
+      },
+      "specialization": {
+        "ro": "Grafică Social Media",
+        "sr-Latn": "Grafika za društvene mreže",
+        "sr-Cyrl": "Графика за друштвене мреже",
+        "en": "Social Media Design"
+      },
+      "command": "/socialmediadesign",
+      "name": {
+        "ro": "Grafică Social Media",
+        "sr-Latn": "Grafika za društvene mreže",
+        "sr-Cyrl": "Графика за друштвене мреже",
+        "en": "Social Media Design"
+      },
+      "description": {
+        "ro": "Creează machete și concepte vizuale de impact pentru grafică social media, cu ierarhie vizuală clară și mesaj memorabil.",
+        "sr-Latn": "Kreira upečatljiva vizuelna rešenja i nacrte za «Grafika za društvene mreže», sa jasnom vizuelnom hijerarhijom i pamtljivom porukom.",
+        "sr-Cyrl": "Креира упечатљива визуелна решења и нацрте за «Графика за друштвене мреже», са јасном визуелном хијерархијом и памтљивом поруком.",
+        "en": "Creates impactful visual layouts and concepts for social media design with clear visual hierarchy and memorable messaging."
+      },
+      "purpose": {
+        "ro": "Destinat campaniilor print, outdoor și digitale de promovare (digital & web).",
+        "sr-Latn": "Namenjeno štampanim, spoljnim i digitalnim promotivnim kampanjama («Digitalno i veb»).",
+        "sr-Cyrl": "Намењено штампаним, спољним и дигиталним промотивним кампањама («Дигитално и веб»).",
+        "en": "Designed for print, out-of-home, and digital promotional campaigns (digital & web)."
+      },
+      "example": "/socialmediadesign cohesive 5-slide Instagram carousel template teaching productivity tips",
+      "parameters": [
+        "/4:5",
+        "/consistentstyle"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/instagramcontent"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-ADV-007",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.2",
+      "category": {
+        "ro": "Materiale publicitare",
+        "sr-Latn": "Reklamni materijali",
+        "sr-Cyrl": "Рекламни материјали",
+        "en": "Advertising Materials"
+      },
+      "subcategory": {
+        "ro": "Campanii",
+        "sr-Latn": "Kampanje",
+        "sr-Cyrl": "Кампање",
+        "en": "Campaigns"
+      },
+      "specialization": {
+        "ro": "Design publicitar integrat",
+        "sr-Latn": "Integrisani reklamni dizajn",
+        "sr-Cyrl": "Интегрисани рекламни дизајн",
+        "en": "Advertising Design"
+      },
+      "command": "/advertisingdesign",
+      "name": {
+        "ro": "Design publicitar integrat",
+        "sr-Latn": "Integrisani reklamni dizajn",
+        "sr-Cyrl": "Интегрисани рекламни дизајн",
+        "en": "Advertising Design"
+      },
+      "description": {
+        "ro": "Creează machete și concepte vizuale de impact pentru design publicitar integrat, cu ierarhie vizuală clară și mesaj memorabil.",
+        "sr-Latn": "Kreira upečatljiva vizuelna rešenja i nacrte za «Integrisani reklamni dizajn», sa jasnom vizuelnom hijerarhijom i pamtljivom porukom.",
+        "sr-Cyrl": "Креира упечатљива визуелна решења и нацрте за «Интегрисани рекламни дизајн», са јасном визуелном хијерархијом и памтљивом поруком.",
+        "en": "Creates impactful visual layouts and concepts for advertising design with clear visual hierarchy and memorable messaging."
+      },
+      "purpose": {
+        "ro": "Destinat campaniilor print, outdoor și digitale de promovare (campanii).",
+        "sr-Latn": "Namenjeno štampanim, spoljnim i digitalnim promotivnim kampanjama («Kampanje»).",
+        "sr-Cyrl": "Намењено штампаним, спољним и дигиталним промотивним кампањама («Кампање»).",
+        "en": "Designed for print, out-of-home, and digital promotional campaigns (campaigns)."
+      },
+      "example": "/advertisingdesign unified key visual concept adaptable across print, web banner, and mobile",
+      "parameters": [
+        "/16:9",
+        "/consistentstyle"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/commercialphoto"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-TYP-001",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.3",
+      "category": {
+        "ro": "Tipografie",
+        "sr-Latn": "Tipografija",
+        "sr-Cyrl": "Типографија",
+        "en": "Typography"
+      },
+      "subcategory": {
+        "ro": "Sisteme tipografice",
+        "sr-Latn": "Tipografski sistemi",
+        "sr-Cyrl": "Типографски системи",
+        "en": "Type Systems"
+      },
+      "specialization": {
+        "ro": "Tipografie generală",
+        "sr-Latn": "Opšta tipografija",
+        "sr-Cyrl": "Општа типографија",
+        "en": "Typography"
+      },
+      "command": "/typography",
+      "name": {
+        "ro": "Tipografie generală",
+        "sr-Latn": "Opšta tipografija",
+        "sr-Cyrl": "Општа типографија",
+        "en": "Typography"
+      },
+      "description": {
+        "ro": "Explorează forma literelor, ritmul textual și estetica tipografică prin tipografie generală.",
+        "sr-Latn": "Istražuje oblik slova, tekstualni ritam i tipografsku estetiku kroz «Opšta tipografija».",
+        "sr-Cyrl": "Истражује облик слова, текстуални ритам и типографску естетику кроз «Општа типографија».",
+        "en": "Explores letterforms, textual rhythm, and typographic craft through typography."
+      },
+      "purpose": {
+        "ro": "Essential pentru design editorial, identitate vizuală și afișe expresive (sisteme tipografice).",
+        "sr-Latn": "Ključno za uređivački dizajn, vizuelni identitet i izražajne plakate («Tipografski sistemi»).",
+        "sr-Cyrl": "Кључно за уређивачки дизајн, визуелни идентитет и изражајне плакате («Типографски системи»).",
+        "en": "Essential for editorial design, visual identity, and expressive graphic posters (type systems)."
+      },
+      "example": "/typography establish modular typographic scale (H1–H6, body, caption) for editorial web magazine",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/fontpairing"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-TYP-002",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.3",
+      "category": {
+        "ro": "Tipografie",
+        "sr-Latn": "Tipografija",
+        "sr-Cyrl": "Типографија",
+        "en": "Typography"
+      },
+      "subcategory": {
+        "ro": "Litere desenate",
+        "sr-Latn": "Crtana slova",
+        "sr-Cyrl": "Цртана слова",
+        "en": "Hand-Drawn Type"
+      },
+      "specialization": {
+        "ro": "Lettering ilustrativ",
+        "sr-Latn": "Ilustrativni letering",
+        "sr-Cyrl": "Илустративни летеринг",
+        "en": "Lettering"
+      },
+      "command": "/lettering",
+      "name": {
+        "ro": "Lettering ilustrativ",
+        "sr-Latn": "Ilustrativni letering",
+        "sr-Cyrl": "Илустративни летеринг",
+        "en": "Lettering"
+      },
+      "description": {
+        "ro": "Explorează forma literelor, ritmul textual și estetica tipografică prin lettering ilustrativ.",
+        "sr-Latn": "Istražuje oblik slova, tekstualni ritam i tipografsku estetiku kroz «Ilustrativni letering».",
+        "sr-Cyrl": "Истражује облик слова, текстуални ритам и типографску естетику кроз «Илустративни летеринг».",
+        "en": "Explores letterforms, textual rhythm, and typographic craft through lettering."
+      },
+      "purpose": {
+        "ro": "Essential pentru design editorial, identitate vizuală și afișe expresive (litere desenate).",
+        "sr-Latn": "Ključno za uređivački dizajn, vizuelni identitet i izražajne plakate («Crtana slova»).",
+        "sr-Cyrl": "Кључно за уређивачки дизајн, визуелни идентитет и изражајне плакате («Цртана слова»).",
+        "en": "Essential for editorial design, visual identity, and expressive graphic posters (Hand-Drawn type)."
+      },
+      "example": "/lettering custom vintage script brush lettering reading 'Artisan Roast' on dark espresso backdrop",
+      "parameters": [
+        "/1:1",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/calligraphy"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-TYP-003",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.3",
+      "category": {
+        "ro": "Tipografie",
+        "sr-Latn": "Tipografija",
+        "sr-Cyrl": "Типографија",
+        "en": "Typography"
+      },
+      "subcategory": {
+        "ro": "Litere desenate",
+        "sr-Latn": "Crtana slova",
+        "sr-Cyrl": "Цртана слова",
+        "en": "Hand-Drawn Type"
+      },
+      "specialization": {
+        "ro": "Caligrafie",
+        "sr-Latn": "Kaligrafija",
+        "sr-Cyrl": "Калиграфија",
+        "en": "Calligraphy"
+      },
+      "command": "/calligraphy",
+      "name": {
+        "ro": "Caligrafie",
+        "sr-Latn": "Kaligrafija",
+        "sr-Cyrl": "Калиграфија",
+        "en": "Calligraphy"
+      },
+      "description": {
+        "ro": "Explorează forma literelor, ritmul textual și estetica tipografică prin caligrafie.",
+        "sr-Latn": "Istražuje oblik slova, tekstualni ritam i tipografsku estetiku kroz «Kaligrafija».",
+        "sr-Cyrl": "Истражује облик слова, текстуални ритам и типографску естетику кроз «Калиграфија».",
+        "en": "Explores letterforms, textual rhythm, and typographic craft through calligraphy."
+      },
+      "purpose": {
+        "ro": "Essential pentru design editorial, identitate vizuală și afișe expresive (litere desenate).",
+        "sr-Latn": "Ključno za uređivački dizajn, vizuelni identitet i izražajne plakate («Crtana slova»).",
+        "sr-Cyrl": "Кључно за уређивачки дизајн, визуелни идентитет и изражајне плакате («Цртана слова»).",
+        "en": "Essential for editorial design, visual identity, and expressive graphic posters (Hand-Drawn type)."
+      },
+      "example": "/calligraphy elegant pointed-pen copperplate calligraphy quote in deep walnut ink on ivory paper",
+      "parameters": [
+        "/4:5",
+        "/papertexture"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/lettering"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-TYP-004",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.3",
+      "category": {
+        "ro": "Tipografie",
+        "sr-Latn": "Tipografija",
+        "sr-Cyrl": "Типографија",
+        "en": "Typography"
+      },
+      "subcategory": {
+        "ro": "Sisteme tipografice",
+        "sr-Latn": "Tipografski sistemi",
+        "sr-Cyrl": "Типографски системи",
+        "en": "Type Systems"
+      },
+      "specialization": {
+        "ro": "Asociere de fonturi",
+        "sr-Latn": "Uparivanje fontova",
+        "sr-Cyrl": "Упаривање фонтова",
+        "en": "Font Pairing"
+      },
+      "command": "/fontpairing",
+      "name": {
+        "ro": "Asociere de fonturi",
+        "sr-Latn": "Uparivanje fontova",
+        "sr-Cyrl": "Упаривање фонтова",
+        "en": "Font Pairing"
+      },
+      "description": {
+        "ro": "Explorează forma literelor, ritmul textual și estetica tipografică prin asociere de fonturi.",
+        "sr-Latn": "Istražuje oblik slova, tekstualni ritam i tipografsku estetiku kroz «Uparivanje fontova».",
+        "sr-Cyrl": "Истражује облик слова, текстуални ритам и типографску естетику кроз «Упаривање фонтова».",
+        "en": "Explores letterforms, textual rhythm, and typographic craft through font pairing."
+      },
+      "purpose": {
+        "ro": "Essential pentru design editorial, identitate vizuală și afișe expresive (sisteme tipografice).",
+        "sr-Latn": "Ključno za uređivački dizajn, vizuelni identitet i izražajne plakate («Tipografski sistemi»).",
+        "sr-Cyrl": "Кључно за уређивачки дизајн, визуелни идентитет и изражајне плакате («Типографски системи»).",
+        "en": "Essential for editorial design, visual identity, and expressive graphic posters (type systems)."
+      },
+      "example": "/fontpairing recommend 4 high-contrast Google/system font pairings supporting Romanian and Serbian Cyrillic",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/brandtypography"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-TYP-005",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.3",
+      "category": {
+        "ro": "Tipografie",
+        "sr-Latn": "Tipografija",
+        "sr-Cyrl": "Типографија",
+        "en": "Typography"
+      },
+      "subcategory": {
+        "ro": "Stiluri literă",
+        "sr-Latn": "Stilovi slova",
+        "sr-Cyrl": "Стилови слова",
+        "en": "Type Styles"
+      },
+      "specialization": {
+        "ro": "Font de afișaj (Display)",
+        "sr-Latn": "Dekorativni naslovni font",
+        "sr-Cyrl": "Декоративни насловни фонт",
+        "en": "Display Font"
+      },
+      "command": "/displayfont",
+      "name": {
+        "ro": "Font de afișaj (Display)",
+        "sr-Latn": "Dekorativni naslovni font",
+        "sr-Cyrl": "Декоративни насловни фонт",
+        "en": "Display Font"
+      },
+      "description": {
+        "ro": "Explorează forma literelor, ritmul textual și estetica tipografică prin font de afișaj (Display).",
+        "sr-Latn": "Istražuje oblik slova, tekstualni ritam i tipografsku estetiku kroz «Dekorativni naslovni font».",
+        "sr-Cyrl": "Истражује облик слова, текстуални ритам и типографску естетику кроз «Декоративни насловни фонт».",
+        "en": "Explores letterforms, textual rhythm, and typographic craft through display font."
+      },
+      "purpose": {
+        "ro": "Essential pentru design editorial, identitate vizuală și afișe expresive (stiluri literă).",
+        "sr-Latn": "Ključno za uređivački dizajn, vizuelni identitet i izražajne plakate («Stilovi slova»).",
+        "sr-Cyrl": "Кључно за уређивачки дизајн, визуелни идентитет и изражајне плакате («Стилови слова»).",
+        "en": "Essential for editorial design, visual identity, and expressive graphic posters (type styles)."
+      },
+      "example": "/displayfont bold sculpted geometric display headline concept for contemporary museum exhibit",
+      "parameters": [
+        "/16:9"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/typographicposter"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-TYP-006",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.3",
+      "category": {
+        "ro": "Tipografie",
+        "sr-Latn": "Tipografija",
+        "sr-Cyrl": "Типографија",
+        "en": "Typography"
+      },
+      "subcategory": {
+        "ro": "Tipografie dinamică",
+        "sr-Latn": "Dinamična tipografija",
+        "sr-Cyrl": "Динамична типографија",
+        "en": "Motion Type"
+      },
+      "specialization": {
+        "ro": "Tipografie cinetică grafică",
+        "sr-Latn": "Grafička kinetička tipografija",
+        "sr-Cyrl": "Графичка кинетичка типографија",
+        "en": "Kinetic Type"
+      },
+      "command": "/kinetictype",
+      "name": {
+        "ro": "Tipografie cinetică grafică",
+        "sr-Latn": "Grafička kinetička tipografija",
+        "sr-Cyrl": "Графичка кинетичка типографија",
+        "en": "Kinetic Type"
+      },
+      "description": {
+        "ro": "Explorează forma literelor, ritmul textual și estetica tipografică prin tipografie cinetică grafică.",
+        "sr-Latn": "Istražuje oblik slova, tekstualni ritam i tipografsku estetiku kroz «Grafička kinetička tipografija».",
+        "sr-Cyrl": "Истражује облик слова, текстуални ритам и типографску естетику кроз «Графичка кинетичка типографија».",
+        "en": "Explores letterforms, textual rhythm, and typographic craft through kinetic type."
+      },
+      "purpose": {
+        "ro": "Essential pentru design editorial, identitate vizuală și afișe expresive (tipografie dinamică).",
+        "sr-Latn": "Ključno za uređivački dizajn, vizuelni identitet i izražajne plakate («Dinamična tipografija»).",
+        "sr-Cyrl": "Кључно за уређивачки дизајн, визуелни идентитет и изражајне плакате («Динамична типографија»).",
+        "en": "Essential for editorial design, visual identity, and expressive graphic posters (motion type)."
+      },
+      "example": "/kinetictype storyboard 4-frame expressive kinetic typography sequence for brand manifesto",
+      "parameters": [
+        "/16:9"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/kinetictypography"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-TYP-007",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.3",
+      "category": {
+        "ro": "Tipografie",
+        "sr-Latn": "Tipografija",
+        "sr-Cyrl": "Типографија",
+        "en": "Typography"
+      },
+      "subcategory": {
+        "ro": "Afiș",
+        "sr-Latn": "Plakat",
+        "sr-Cyrl": "Плакат",
+        "en": "Poster"
+      },
+      "specialization": {
+        "ro": "Poster tipografic",
+        "sr-Latn": "Tipografski poster",
+        "sr-Cyrl": "Типографски постер",
+        "en": "Typographic Poster"
+      },
+      "command": "/typographicposter",
+      "name": {
+        "ro": "Poster tipografic",
+        "sr-Latn": "Tipografski poster",
+        "sr-Cyrl": "Типографски постер",
+        "en": "Typographic Poster"
+      },
+      "description": {
+        "ro": "Explorează forma literelor, ritmul textual și estetica tipografică prin poster tipografic.",
+        "sr-Latn": "Istražuje oblik slova, tekstualni ritam i tipografsku estetiku kroz «Tipografski poster».",
+        "sr-Cyrl": "Истражује облик слова, текстуални ритам и типографску естетику кроз «Типографски постер».",
+        "en": "Explores letterforms, textual rhythm, and typographic craft through typographic poster."
+      },
+      "purpose": {
+        "ro": "Essential pentru design editorial, identitate vizuală și afișe expresive (afiș).",
+        "sr-Latn": "Ključno za uređivački dizajn, vizuelni identitet i izražajne plakate («Plakat»).",
+        "sr-Cyrl": "Кључно за уређивачки дизајн, визуелни идентитет и изражајне плакате («Плакат»).",
+        "en": "Essential for editorial design, visual identity, and expressive graphic posters (poster)."
+      },
+      "example": "/typographicposter modernist black-and-vermilion Swiss typographic poster using only type and grid",
+      "parameters": [
+        "/4:5",
+        "/symmetrical"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/posterdesign",
+        "/bauhaus"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-EDT-001",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.4",
+      "category": {
+        "ro": "Design editorial",
+        "sr-Latn": "Uređivački dizajn",
+        "sr-Cyrl": "Уређивачки дизајн",
+        "en": "Editorial Design"
+      },
+      "subcategory": {
+        "ro": "Publicații",
+        "sr-Latn": "Publikacije",
+        "sr-Cyrl": "Публикације",
+        "en": "Publications"
+      },
+      "specialization": {
+        "ro": "Design editorial general",
+        "sr-Latn": "Opšti uređivački dizajn",
+        "sr-Cyrl": "Општи уређивачки дизајн",
+        "en": "Editorial Design"
+      },
+      "command": "/editorialdesign",
+      "name": {
+        "ro": "Design editorial general",
+        "sr-Latn": "Opšti uređivački dizajn",
+        "sr-Cyrl": "Општи уређивачки дизајн",
+        "en": "Editorial Design"
+      },
+      "description": {
+        "ro": "Structurează publicații și compoziții informative prin design editorial general, echilibrând textul, imaginile și grila tipografică.",
+        "sr-Latn": "Strukturira publikacije i informativne kompozicije pomoću «Opšti uređivački dizajn», usklađujući tekst, slike i tipografsku mrežu.",
+        "sr-Cyrl": "Структурира публикације и информативне композиције помоћу «Општи уређивачки дизајн», усклађујући текст, слике и типографску мрежу.",
+        "en": "Structures publications and informative layouts via editorial design, balancing typography, imagery, and grid harmony."
+      },
+      "purpose": {
+        "ro": "Ideal pentru cărți, reviste, rapoarte vizuale și infografice (publicații).",
+        "sr-Latn": "Idealno za knjige, časopise, vizuelne izveštaje i infografike («Publikacije»).",
+        "sr-Cyrl": "Идеално за књиге, часописе, визуелне извештаје и инфографике («Публикације»).",
+        "en": "Ideal for books, magazines, annual reports, and visual journalism (publications)."
+      },
+      "example": "/editorialdesign refined 12-column editorial grid layout for culture and design quarterly",
+      "parameters": [
+        "/16:9"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/magazinelayout"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-EDT-002",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.4",
+      "category": {
+        "ro": "Design editorial",
+        "sr-Latn": "Uređivački dizajn",
+        "sr-Cyrl": "Уређивачки дизајн",
+        "en": "Editorial Design"
+      },
+      "subcategory": {
+        "ro": "Publicații",
+        "sr-Latn": "Publikacije",
+        "sr-Cyrl": "Публикације",
+        "en": "Publications"
+      },
+      "specialization": {
+        "ro": "Machetă de revistă",
+        "sr-Latn": "Prelom časopisa",
+        "sr-Cyrl": "Прелом часописа",
+        "en": "Magazine Layout"
+      },
+      "command": "/magazinelayout",
+      "name": {
+        "ro": "Machetă de revistă",
+        "sr-Latn": "Prelom časopisa",
+        "sr-Cyrl": "Прелом часописа",
+        "en": "Magazine Layout"
+      },
+      "description": {
+        "ro": "Structurează publicații și compoziții informative prin machetă de revistă, echilibrând textul, imaginile și grila tipografică.",
+        "sr-Latn": "Strukturira publikacije i informativne kompozicije pomoću «Prelom časopisa», usklađujući tekst, slike i tipografsku mrežu.",
+        "sr-Cyrl": "Структурира публикације и информативне композиције помоћу «Прелом часописа», усклађујући текст, слике и типографску мрежу.",
+        "en": "Structures publications and informative layouts via magazine layout, balancing typography, imagery, and grid harmony."
+      },
+      "purpose": {
+        "ro": "Ideal pentru cărți, reviste, rapoarte vizuale și infografice (publicații).",
+        "sr-Latn": "Idealno za knjige, časopise, vizuelne izveštaje i infografike («Publikacije»).",
+        "sr-Cyrl": "Идеално за књиге, часописе, визуелне извештаје и инфографике («Публикације»).",
+        "en": "Ideal for books, magazines, annual reports, and visual journalism (publications)."
+      },
+      "example": "/magazinelayout double-page feature spread combining full-bleed photography with pull quotes",
+      "parameters": [
+        "/16:9"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/editorialdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-EDT-003",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.4",
+      "category": {
+        "ro": "Design editorial",
+        "sr-Latn": "Uređivački dizajn",
+        "sr-Cyrl": "Уређивачки дизајн",
+        "en": "Editorial Design"
+      },
+      "subcategory": {
+        "ro": "Carte",
+        "sr-Latn": "Knjiga",
+        "sr-Cyrl": "Књига",
+        "en": "Books"
+      },
+      "specialization": {
+        "ro": "Copertă de carte",
+        "sr-Latn": "Naslovna strana knjige",
+        "sr-Cyrl": "Насловна страна књиге",
+        "en": "Book Cover"
+      },
+      "command": "/bookcover",
+      "name": {
+        "ro": "Copertă de carte",
+        "sr-Latn": "Naslovna strana knjige",
+        "sr-Cyrl": "Насловна страна књиге",
+        "en": "Book Cover"
+      },
+      "description": {
+        "ro": "Structurează publicații și compoziții informative prin copertă de carte, echilibrând textul, imaginile și grila tipografică.",
+        "sr-Latn": "Strukturira publikacije i informativne kompozicije pomoću «Naslovna strana knjige», usklađujući tekst, slike i tipografsku mrežu.",
+        "sr-Cyrl": "Структурира публикације и информативне композиције помоћу «Насловна страна књиге», усклађујући текст, слике и типографску мрежу.",
+        "en": "Structures publications and informative layouts via book cover, balancing typography, imagery, and grid harmony."
+      },
+      "purpose": {
+        "ro": "Ideal pentru cărți, reviste, rapoarte vizuale și infografice (carte).",
+        "sr-Latn": "Idealno za knjige, časopise, vizuelne izveštaje i infografike («Knjiga»).",
+        "sr-Cyrl": "Идеално за књиге, часописе, визуелне извештаје и инфографике («Књига»).",
+        "en": "Ideal for books, magazines, annual reports, and visual journalism (books)."
+      },
+      "example": "/bookcover atmospheric literary fiction cover featuring minimalist lighthouse etching and crisp serif title",
+      "parameters": [
+        "/4:5",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/booklayout"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-EDT-004",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.4",
+      "category": {
+        "ro": "Design editorial",
+        "sr-Latn": "Uređivački dizajn",
+        "sr-Cyrl": "Уређивачки дизајн",
+        "en": "Editorial Design"
+      },
+      "subcategory": {
+        "ro": "Carte",
+        "sr-Latn": "Knjiga",
+        "sr-Cyrl": "Књига",
+        "en": "Books"
+      },
+      "specialization": {
+        "ro": "Tehnoredactare carte",
+        "sr-Latn": "Prelom knjige",
+        "sr-Cyrl": "Прелом књиге",
+        "en": "Book Layout"
+      },
+      "command": "/booklayout",
+      "name": {
+        "ro": "Tehnoredactare carte",
+        "sr-Latn": "Prelom knjige",
+        "sr-Cyrl": "Прелом књиге",
+        "en": "Book Layout"
+      },
+      "description": {
+        "ro": "Structurează publicații și compoziții informative prin tehnoredactare carte, echilibrând textul, imaginile și grila tipografică.",
+        "sr-Latn": "Strukturira publikacije i informativne kompozicije pomoću «Prelom knjige», usklađujući tekst, slike i tipografsku mrežu.",
+        "sr-Cyrl": "Структурира публикације и информативне композиције помоћу «Прелом књиге», усклађујући текст, слике и типографску мрежу.",
+        "en": "Structures publications and informative layouts via book layout, balancing typography, imagery, and grid harmony."
+      },
+      "purpose": {
+        "ro": "Ideal pentru cărți, reviste, rapoarte vizuale și infografice (carte).",
+        "sr-Latn": "Idealno za knjige, časopise, vizuelne izveštaje i infografike («Knjiga»).",
+        "sr-Cyrl": "Идеално за књиге, часописе, визуелне извештаје и инфографике («Књига»).",
+        "en": "Ideal for books, magazines, annual reports, and visual journalism (books)."
+      },
+      "example": "/booklayout chapter opener design, running headers, margins, and footnote hierarchy for non-fiction book",
+      "parameters": [
+        "/4:5"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/bookcover"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-EDT-005",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.4",
+      "category": {
+        "ro": "Design editorial",
+        "sr-Latn": "Uređivački dizajn",
+        "sr-Cyrl": "Уређивачки дизајн",
+        "en": "Editorial Design"
+      },
+      "subcategory": {
+        "ro": "Comunicare vizuală",
+        "sr-Latn": "Vizuelna komunikacija",
+        "sr-Cyrl": "Визуелна комуникација",
+        "en": "Visual Communication"
+      },
+      "specialization": {
+        "ro": "Infografic",
+        "sr-Latn": "Infografika",
+        "sr-Cyrl": "Инфографика",
+        "en": "Infographic"
+      },
+      "command": "/infographic",
+      "name": {
+        "ro": "Infografic",
+        "sr-Latn": "Infografika",
+        "sr-Cyrl": "Инфографика",
+        "en": "Infographic"
+      },
+      "description": {
+        "ro": "Structurează publicații și compoziții informative prin infografic, echilibrând textul, imaginile și grila tipografică.",
+        "sr-Latn": "Strukturira publikacije i informativne kompozicije pomoću «Infografika», usklađujući tekst, slike i tipografsku mrežu.",
+        "sr-Cyrl": "Структурира публикације и информативне композиције помоћу «Инфографика», усклађујући текст, слике и типографску мрежу.",
+        "en": "Structures publications and informative layouts via infographic, balancing typography, imagery, and grid harmony."
+      },
+      "purpose": {
+        "ro": "Ideal pentru cărți, reviste, rapoarte vizuale și infografice (comunicare vizuală).",
+        "sr-Latn": "Idealno za knjige, časopise, vizuelne izveštaje i infografike («Vizuelna komunikacija»).",
+        "sr-Cyrl": "Идеално за књиге, часописе, визуелне извештаје и инфографике («Визуелна комуникација»).",
+        "en": "Ideal for books, magazines, annual reports, and visual journalism (visual communication)."
+      },
+      "example": "/infographic clean vertical visual diagram explaining circular recycling lifecycle in 5 numbered steps",
+      "parameters": [
+        "/9:16",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/editorialdataviz"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-EDT-006",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.4",
+      "category": {
+        "ro": "Design editorial",
+        "sr-Latn": "Uređivački dizajn",
+        "sr-Cyrl": "Уређивачки дизајн",
+        "en": "Editorial Design"
+      },
+      "subcategory": {
+        "ro": "Comunicare vizuală",
+        "sr-Latn": "Vizuelna komunikacija",
+        "sr-Cyrl": "Визуелна комуникација",
+        "en": "Visual Communication"
+      },
+      "specialization": {
+        "ro": "Vizualizare editorială de date",
+        "sr-Latn": "Uređivačka vizuelizacija podataka",
+        "sr-Cyrl": "Уређивачка визуелизација података",
+        "en": "Editorial Data Visual"
+      },
+      "command": "/editorialdataviz",
+      "name": {
+        "ro": "Vizualizare editorială de date",
+        "sr-Latn": "Uređivačka vizuelizacija podataka",
+        "sr-Cyrl": "Уређивачка визуелизација података",
+        "en": "Editorial Data Visual"
+      },
+      "description": {
+        "ro": "Structurează publicații și compoziții informative prin vizualizare editorială de date, echilibrând textul, imaginile și grila tipografică.",
+        "sr-Latn": "Strukturira publikacije i informativne kompozicije pomoću «Uređivačka vizuelizacija podataka», usklađujući tekst, slike i tipografsku mrežu.",
+        "sr-Cyrl": "Структурира публикације и информативне композиције помоћу «Уређивачка визуелизација података», усклађујући текст, слике и типографску мрежу.",
+        "en": "Structures publications and informative layouts via editorial data visual, balancing typography, imagery, and grid harmony."
+      },
+      "purpose": {
+        "ro": "Ideal pentru cărți, reviste, rapoarte vizuale și infografice (comunicare vizuală).",
+        "sr-Latn": "Idealno za knjige, časopise, vizuelne izveštaje i infografike («Vizuelna komunikacija»).",
+        "sr-Cyrl": "Идеално за књиге, часописе, визуелне извештаје и инфографике («Визуелна комуникација»).",
+        "en": "Ideal for books, magazines, annual reports, and visual journalism (visual communication)."
+      },
+      "example": "/editorialdataviz newspaper-grade annotated chart narrative comparing renewable energy growth",
+      "parameters": [
+        "/16:9"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/datavisualization",
+        "/infographic"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-PKG-001",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.5",
+      "category": {
+        "ro": "Ambalaje și produse",
+        "sr-Latn": "Ambalaža i proizvodi",
+        "sr-Cyrl": "Амбалажа и производи",
+        "en": "Packaging & Products"
+      },
+      "subcategory": {
+        "ro": "Ambalaje",
+        "sr-Latn": "Ambalaža",
+        "sr-Cyrl": "Амбалажа",
+        "en": "Packaging"
+      },
+      "specialization": {
+        "ro": "Design de ambalaj",
+        "sr-Latn": "Dizajn ambalaže",
+        "sr-Cyrl": "Дизајн амбалаже",
+        "en": "Packaging Design"
+      },
+      "command": "/packagingdesign",
+      "name": {
+        "ro": "Design de ambalaj",
+        "sr-Latn": "Dizajn ambalaže",
+        "sr-Cyrl": "Дизајн амбалаже",
+        "en": "Packaging Design"
+      },
+      "description": {
+        "ro": "Proiectează soluții comerciale de design de ambalaj, combinând identitatea vizuală cu forma fizică și prezentarea realistă.",
+        "sr-Latn": "Dizajnira komercijalna rešenja za «Dizajn ambalaže», spajajući vizuelni identitet sa fizičkim oblikom i realističnim prikazom.",
+        "sr-Cyrl": "Дизајнира комерцијална решења за «Дизајн амбалаже», спајајући визуелни идентитет са физичким обликом и реалистичним приказом.",
+        "en": "Designs commercial packaging design solutions combining brand identity with physical form and realistic presentation."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru lansări de produse fizice, prototipuri de ambalaj și cataloage (ambalaje).",
+        "sr-Latn": "Koristi se za lansiranje fizičkih proizvoda, prototipove ambalaže i kataloge («Ambalaža»).",
+        "sr-Cyrl": "Користи се за лансирање физичких производа, прототипове амбалаже и каталоге («Амбалажа»).",
+        "en": "Used for physical product launches, packaging prototypes, and retail catalogs (packaging)."
+      },
+      "example": "/packagingdesign sustainable kraft paper specialty coffee bag with botanical minimalist illustration",
+      "parameters": [
+        "/4:5",
+        "/studiolighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/boxdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-PKG-002",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.5",
+      "category": {
+        "ro": "Ambalaje și produse",
+        "sr-Latn": "Ambalaža i proizvodi",
+        "sr-Cyrl": "Амбалажа и производи",
+        "en": "Packaging & Products"
+      },
+      "subcategory": {
+        "ro": "Etichete",
+        "sr-Latn": "Etikete",
+        "sr-Cyrl": "Етикете",
+        "en": "Labels"
+      },
+      "specialization": {
+        "ro": "Design de etichetă",
+        "sr-Latn": "Dizajn etikete",
+        "sr-Cyrl": "Дизајн етикете",
+        "en": "Label Design"
+      },
+      "command": "/labeldesign",
+      "name": {
+        "ro": "Design de etichetă",
+        "sr-Latn": "Dizajn etikete",
+        "sr-Cyrl": "Дизајн етикете",
+        "en": "Label Design"
+      },
+      "description": {
+        "ro": "Proiectează soluții comerciale de design de etichetă, combinând identitatea vizuală cu forma fizică și prezentarea realistă.",
+        "sr-Latn": "Dizajnira komercijalna rešenja za «Dizajn etikete», spajajući vizuelni identitet sa fizičkim oblikom i realističnim prikazom.",
+        "sr-Cyrl": "Дизајнира комерцијална решења за «Дизајн етикете», спајајући визуелни идентитет са физичким обликом и реалистичним приказом.",
+        "en": "Designs commercial label design solutions combining brand identity with physical form and realistic presentation."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru lansări de produse fizice, prototipuri de ambalaj și cataloage (etichete).",
+        "sr-Latn": "Koristi se za lansiranje fizičkih proizvoda, prototipove ambalaže i kataloge («Etikete»).",
+        "sr-Cyrl": "Користи се за лансирање физичких производа, прототипове амбалаже и каталоге («Етикете»).",
+        "en": "Used for physical product launches, packaging prototypes, and retail catalogs (labels)."
+      },
+      "example": "/labeldesign artisanal honey jar label with gold foil emblem and crisp origin typography",
+      "parameters": [
+        "/1:1",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/bottlelabel"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-PKG-003",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.5",
+      "category": {
+        "ro": "Ambalaje și produse",
+        "sr-Latn": "Ambalaža i proizvodi",
+        "sr-Cyrl": "Амбалажа и производи",
+        "en": "Packaging & Products"
+      },
+      "subcategory": {
+        "ro": "Prezentare",
+        "sr-Latn": "Prezentacija",
+        "sr-Cyrl": "Презентација",
+        "en": "Presentation"
+      },
+      "specialization": {
+        "ro": "Mockup de produs",
+        "sr-Latn": "Mockup proizvoda",
+        "sr-Cyrl": "Mockup производа",
+        "en": "Product Mockup"
+      },
+      "command": "/productmockup",
+      "name": {
+        "ro": "Mockup de produs",
+        "sr-Latn": "Mockup proizvoda",
+        "sr-Cyrl": "Mockup производа",
+        "en": "Product Mockup"
+      },
+      "description": {
+        "ro": "Proiectează soluții comerciale de mockup de produs, combinând identitatea vizuală cu forma fizică și prezentarea realistă.",
+        "sr-Latn": "Dizajnira komercijalna rešenja za «Mockup proizvoda», spajajući vizuelni identitet sa fizičkim oblikom i realističnim prikazom.",
+        "sr-Cyrl": "Дизајнира комерцијална решења за «Mockup производа», спајајући визуелни идентитет са физичким обликом и реалистичним приказом.",
+        "en": "Designs commercial product mockup solutions combining brand identity with physical form and realistic presentation."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru lansări de produse fizice, prototipuri de ambalaj și cataloage (prezentare).",
+        "sr-Latn": "Koristi se za lansiranje fizičkih proizvoda, prototipove ambalaže i kataloge («Prezentacija»).",
+        "sr-Cyrl": "Користи се за лансирање физичких производа, прототипове амбалаже и каталоге («Презентација»).",
+        "en": "Used for physical product launches, packaging prototypes, and retail catalogs (presentation)."
+      },
+      "example": "/productmockup clean studio mockup of matte black insulated thermos on light stone plinth",
+      "parameters": [
+        "/4:5",
+        "/studiolighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/productphotography"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-PKG-004",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.5",
+      "category": {
+        "ro": "Ambalaje și produse",
+        "sr-Latn": "Ambalaža i proizvodi",
+        "sr-Cyrl": "Амбалажа и производи",
+        "en": "Packaging & Products"
+      },
+      "subcategory": {
+        "ro": "Etichete",
+        "sr-Latn": "Etikete",
+        "sr-Cyrl": "Етикете",
+        "en": "Labels"
+      },
+      "specialization": {
+        "ro": "Etichetă de sticlă",
+        "sr-Latn": "Etiketa za bocu",
+        "sr-Cyrl": "Етикета за боцу",
+        "en": "Bottle Label"
+      },
+      "command": "/bottlelabel",
+      "name": {
+        "ro": "Etichetă de sticlă",
+        "sr-Latn": "Etiketa za bocu",
+        "sr-Cyrl": "Етикета за боцу",
+        "en": "Bottle Label"
+      },
+      "description": {
+        "ro": "Proiectează soluții comerciale de etichetă de sticlă, combinând identitatea vizuală cu forma fizică și prezentarea realistă.",
+        "sr-Latn": "Dizajnira komercijalna rešenja za «Etiketa za bocu», spajajući vizuelni identitet sa fizičkim oblikom i realističnim prikazom.",
+        "sr-Cyrl": "Дизајнира комерцијална решења за «Етикета за боцу», спајајући визуелни идентитет са физичким обликом и реалистичним приказом.",
+        "en": "Designs commercial bottle label solutions combining brand identity with physical form and realistic presentation."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru lansări de produse fizice, prototipuri de ambalaj și cataloage (etichete).",
+        "sr-Latn": "Koristi se za lansiranje fizičkih proizvoda, prototipove ambalaže i kataloge («Etikete»).",
+        "sr-Cyrl": "Користи се за лансирање физичких производа, прототипове амбалаже и каталоге («Етикете»).",
+        "en": "Used for physical product launches, packaging prototypes, and retail catalogs (labels)."
+      },
+      "example": "/bottlelabel refined Balkan vineyard reserve wine bottle label on textured linen stock",
+      "parameters": [
+        "/4:5",
+        "/papertexture"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/labeldesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-PKG-005",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.5",
+      "category": {
+        "ro": "Ambalaje și produse",
+        "sr-Latn": "Ambalaža i proizvodi",
+        "sr-Cyrl": "Амбалажа и производи",
+        "en": "Packaging & Products"
+      },
+      "subcategory": {
+        "ro": "Ambalaje",
+        "sr-Latn": "Ambalaža",
+        "sr-Cyrl": "Амбалажа",
+        "en": "Packaging"
+      },
+      "specialization": {
+        "ro": "Design de cutie",
+        "sr-Latn": "Dizajn kutije",
+        "sr-Cyrl": "Дизајн кутије",
+        "en": "Box Design"
+      },
+      "command": "/boxdesign",
+      "name": {
+        "ro": "Design de cutie",
+        "sr-Latn": "Dizajn kutije",
+        "sr-Cyrl": "Дизајн кутије",
+        "en": "Box Design"
+      },
+      "description": {
+        "ro": "Proiectează soluții comerciale de design de cutie, combinând identitatea vizuală cu forma fizică și prezentarea realistă.",
+        "sr-Latn": "Dizajnira komercijalna rešenja za «Dizajn kutije», spajajući vizuelni identitet sa fizičkim oblikom i realističnim prikazom.",
+        "sr-Cyrl": "Дизајнира комерцијална решења за «Дизајн кутије», спајајући визуелни идентитет са физичким обликом и реалистичним приказом.",
+        "en": "Designs commercial box design solutions combining brand identity with physical form and realistic presentation."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru lansări de produse fizice, prototipuri de ambalaj și cataloage (ambalaje).",
+        "sr-Latn": "Koristi se za lansiranje fizičkih proizvoda, prototipove ambalaže i kataloge («Ambalaža»).",
+        "sr-Cyrl": "Користи се за лансирање физичких производа, прототипове амбалаже и каталоге («Амбалажа»).",
+        "en": "Used for physical product launches, packaging prototypes, and retail catalogs (packaging)."
+      },
+      "example": "/boxdesign rigid magnetic gift box packaging for handmade ceramic tea set",
+      "parameters": [
+        "/4:5",
+        "/studiolighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/packagingdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "GRF-PKG-006",
+      "domain_id": "06",
+      "domain_code": "GRF",
+      "domain": {
+        "ro": "Design grafic AI",
+        "sr-Latn": "AI grafički dizajn",
+        "sr-Cyrl": "AI графички дизајн",
+        "en": "AI Graphic Design"
+      },
+      "domain_group": "domain",
+      "category_id": "06.5",
+      "category": {
+        "ro": "Ambalaje și produse",
+        "sr-Latn": "Ambalaža i proizvodi",
+        "sr-Cyrl": "Амбалажа и производи",
+        "en": "Packaging & Products"
+      },
+      "subcategory": {
+        "ro": "Prezentare",
+        "sr-Latn": "Prezentacija",
+        "sr-Cyrl": "Презентација",
+        "en": "Presentation"
+      },
+      "specialization": {
+        "ro": "Ambalaj 3D randat",
+        "sr-Latn": "3D render ambalaže",
+        "sr-Cyrl": "3D рендер амбалаже",
+        "en": "3D Packaging"
+      },
+      "command": "/3dpackaging",
+      "name": {
+        "ro": "Ambalaj 3D randat",
+        "sr-Latn": "3D render ambalaže",
+        "sr-Cyrl": "3D рендер амбалаже",
+        "en": "3D Packaging"
+      },
+      "description": {
+        "ro": "Proiectează soluții comerciale de ambalaj 3D randat, combinând identitatea vizuală cu forma fizică și prezentarea realistă.",
+        "sr-Latn": "Dizajnira komercijalna rešenja za «3D render ambalaže», spajajući vizuelni identitet sa fizičkim oblikom i realističnim prikazom.",
+        "sr-Cyrl": "Дизајнира комерцијална решења за «3D рендер амбалаже», спајајући визуелни идентитет са физичким обликом и реалистичним приказом.",
+        "en": "Designs commercial 3D packaging solutions combining brand identity with physical form and realistic presentation."
+      },
+      "purpose": {
+        "ro": "Utilizat pentru lansări de produse fizice, prototipuri de ambalaj și cataloage (prezentare).",
+        "sr-Latn": "Koristi se za lansiranje fizičkih proizvoda, prototipove ambalaže i kataloge («Prezentacija»).",
+        "sr-Cyrl": "Користи се за лансирање физичких производа, прототипове амбалаже и каталоге («Презентација»).",
+        "en": "Used for physical product launches, packaging prototypes, and retail catalogs (presentation)."
+      },
+      "example": "/3dpackaging photorealistic 3D studio render of organic skincare dropper bottle and outer carton",
+      "parameters": [
+        "/4:5",
+        "/3drender",
+        "/studiolighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "Flux",
+        "DALL-E 3",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/productmockup"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

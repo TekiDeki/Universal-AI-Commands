@@ -1,0 +1,1941 @@
+{
+  "domain": {
+    "num": "08",
+    "code": "3DS",
+    "folder": "08-3D-SPATIAL-DESIGN",
+    "group": "domain",
+    "name": {
+      "ro": "Modelare 3D și design spațial",
+      "sr-Latn": "3D modelovanje i prostorni dizajn",
+      "sr-Cyrl": "3D моделовање и просторни дизајн",
+      "en": "AI 3D Modeling & Spatial Design"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "Blender",
+      "Unreal Engine",
+      "Midjourney",
+      "Claude",
+      "ChatGPT"
+    ]
+  },
+  "count": 24,
+  "commands": [
+    {
+      "id": "3DS-MOD-001",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.1",
+      "category": {
+        "ro": "Modelare 3D",
+        "sr-Latn": "3D modelovanje",
+        "sr-Cyrl": "3D моделовање",
+        "en": "3D Modeling"
+      },
+      "subcategory": {
+        "ro": "Geometrie 3D",
+        "sr-Latn": "3D geometrija",
+        "sr-Cyrl": "3D геометрија",
+        "en": "3D Geometry"
+      },
+      "specialization": {
+        "ro": "Modelare 3D generală",
+        "sr-Latn": "Opšte 3D modelovanje",
+        "sr-Cyrl": "Опште 3D моделовање",
+        "en": "3D Modeling"
+      },
+      "command": "/3dmodeling",
+      "name": {
+        "ro": "Modelare 3D generală",
+        "sr-Latn": "Opšte 3D modelovanje",
+        "sr-Cyrl": "Опште 3D моделовање",
+        "en": "3D Modeling"
+      },
+      "description": {
+        "ro": "Definește tehnica de modelare tridimensională modelare 3D generală, optimizând topologia, proporțiile și detaliul geometric.",
+        "sr-Latn": "Definiše tehniku trodimenzionalnog modelovanja «Opšte 3D modelovanje», optimizujući topologiju, proporcije i geometrijske detalje.",
+        "sr-Cyrl": "Дефинише технику тродимензионалног моделовања «Опште 3D моделовање», оптимизујући топологију, пропорције и геометријске детаље.",
+        "en": "Defines the 3D modeling 3D modeling workflow, optimizing topology, proportions, and geometric fidelity."
+      },
+      "purpose": {
+        "ro": "Folosit în jocuri, animație 3D, randare de produs și printare 3D (geometrie 3D).",
+        "sr-Latn": "Koristi se u igrama, 3D animaciji, renderovanju proizvoda i 3D štampi («3D geometrija»).",
+        "sr-Cyrl": "Користи се у играма, 3D анимацији, рендеровању производа и 3D штампи («3D геометрија»).",
+        "en": "Used across games, 3D animation, industrial visualization, and 3D printing (3D geometry)."
+      },
+      "example": "/3dmodeling clean quad-topology model of minimalist Scandinavian desk lamp ready for subdivision",
+      "parameters": [
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/3drender"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-MOD-002",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.1",
+      "category": {
+        "ro": "Modelare 3D",
+        "sr-Latn": "3D modelovanje",
+        "sr-Cyrl": "3D моделовање",
+        "en": "3D Modeling"
+      },
+      "subcategory": {
+        "ro": "Obiecte rigide",
+        "sr-Latn": "Tvrde površine",
+        "sr-Cyrl": "Тврде површине",
+        "en": "Mechanical Forms"
+      },
+      "specialization": {
+        "ro": "Modelare Hard-Surface",
+        "sr-Latn": "Hard-Surface modelovanje",
+        "sr-Cyrl": "Хард-Сурфаце моделовање",
+        "en": "Hard-Surface Modeling"
+      },
+      "command": "/hardsurface",
+      "name": {
+        "ro": "Modelare Hard-Surface",
+        "sr-Latn": "Hard-Surface modelovanje",
+        "sr-Cyrl": "Хард-Сурфаце моделовање",
+        "en": "Hard-Surface Modeling"
+      },
+      "description": {
+        "ro": "Definește tehnica de modelare tridimensională modelare Hard-Surface, optimizând topologia, proporțiile și detaliul geometric.",
+        "sr-Latn": "Definiše tehniku trodimenzionalnog modelovanja «Hard-Surface modelovanje», optimizujući topologiju, proporcije i geometrijske detalje.",
+        "sr-Cyrl": "Дефинише технику тродимензионалног моделовања «Хард-Сурфаце моделовање», оптимизујући топологију, пропорције и геометријске детаље.",
+        "en": "Defines the Hard-Surface modeling 3D modeling workflow, optimizing topology, proportions, and geometric fidelity."
+      },
+      "purpose": {
+        "ro": "Folosit în jocuri, animație 3D, randare de produs și printare 3D (obiecte rigide).",
+        "sr-Latn": "Koristi se u igrama, 3D animaciji, renderovanju proizvoda i 3D štampi («Tvrde površine»).",
+        "sr-Cyrl": "Користи се у играма, 3D анимацији, рендеровању производа и 3D штампи («Тврде површине»).",
+        "en": "Used across games, 3D animation, industrial visualization, and 3D printing (mechanical forms)."
+      },
+      "example": "/hardsurface precision beveled sci-fi drone chassis with clean panel seams and mechanical hinges",
+      "parameters": [
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "hardSurface",
+        "/cadmodeling"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-MOD-003",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.1",
+      "category": {
+        "ro": "Modelare 3D",
+        "sr-Latn": "3D modelovanje",
+        "sr-Cyrl": "3D моделовање",
+        "en": "3D Modeling"
+      },
+      "subcategory": {
+        "ro": "Forme organice",
+        "sr-Latn": "Organski oblici",
+        "sr-Cyrl": "Органски облици",
+        "en": "Organic Forms"
+      },
+      "specialization": {
+        "ro": "Modelare organică",
+        "sr-Latn": "Organsko modelovanje",
+        "sr-Cyrl": "Органско моделовање",
+        "en": "Organic Modeling"
+      },
+      "command": "/organicmodeling",
+      "name": {
+        "ro": "Modelare organică",
+        "sr-Latn": "Organsko modelovanje",
+        "sr-Cyrl": "Органско моделовање",
+        "en": "Organic Modeling"
+      },
+      "description": {
+        "ro": "Definește tehnica de modelare tridimensională modelare organică, optimizând topologia, proporțiile și detaliul geometric.",
+        "sr-Latn": "Definiše tehniku trodimenzionalnog modelovanja «Organsko modelovanje», optimizujući topologiju, proporcije i geometrijske detalje.",
+        "sr-Cyrl": "Дефинише технику тродимензионалног моделовања «Органско моделовање», оптимизујући топологију, пропорције и геометријске детаље.",
+        "en": "Defines the organic modeling 3D modeling workflow, optimizing topology, proportions, and geometric fidelity."
+      },
+      "purpose": {
+        "ro": "Folosit în jocuri, animație 3D, randare de produs și printare 3D (forme organice).",
+        "sr-Latn": "Koristi se u igrama, 3D animaciji, renderovanju proizvoda i 3D štampi («Organski oblici»).",
+        "sr-Cyrl": "Користи се у играма, 3D анимацији, рендеровању производа и 3D штампи («Органски облици»).",
+        "en": "Used across games, 3D animation, industrial visualization, and 3D printing (organic forms)."
+      },
+      "example": "/organicmodeling sculpted ancient gnarled olive tree trunk with natural bark flow",
+      "parameters": [
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/charactermodeling"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-MOD-004",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.1",
+      "category": {
+        "ro": "Modelare 3D",
+        "sr-Latn": "3D modelovanje",
+        "sr-Cyrl": "3D моделовање",
+        "en": "3D Modeling"
+      },
+      "subcategory": {
+        "ro": "Personaje 3D",
+        "sr-Latn": "3D likovi",
+        "sr-Cyrl": "3D ликови",
+        "en": "3D Characters"
+      },
+      "specialization": {
+        "ro": "Modelare de personaje 3D",
+        "sr-Latn": "3D modelovanje likova",
+        "sr-Cyrl": "3D моделовање ликова",
+        "en": "Character Modeling"
+      },
+      "command": "/charactermodeling",
+      "name": {
+        "ro": "Modelare de personaje 3D",
+        "sr-Latn": "3D modelovanje likova",
+        "sr-Cyrl": "3D моделовање ликова",
+        "en": "Character Modeling"
+      },
+      "description": {
+        "ro": "Definește tehnica de modelare tridimensională modelare de personaje 3D, optimizând topologia, proporțiile și detaliul geometric.",
+        "sr-Latn": "Definiše tehniku trodimenzionalnog modelovanja «3D modelovanje likova», optimizujući topologiju, proporcije i geometrijske detalje.",
+        "sr-Cyrl": "Дефинише технику тродимензионалног моделовања «3D моделовање ликова», оптимизујући топологију, пропорције и геометријске детаље.",
+        "en": "Defines the character modeling 3D modeling workflow, optimizing topology, proportions, and geometric fidelity."
+      },
+      "purpose": {
+        "ro": "Folosit în jocuri, animație 3D, randare de produs și printare 3D (personaje 3D).",
+        "sr-Latn": "Koristi se u igrama, 3D animaciji, renderovanju proizvoda i 3D štampi («3D likovi»).",
+        "sr-Cyrl": "Користи се у играма, 3D анимацији, рендеровању производа и 3D штампи («3D ликови»).",
+        "en": "Used across games, 3D animation, industrial visualization, and 3D printing (3D characters)."
+      },
+      "example": "/charactermodeling animation-ready stylized explorer character in clean A-pose with edge loops",
+      "parameters": [
+        "/consistentcharacter"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/characterart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-MOD-005",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.1",
+      "category": {
+        "ro": "Modelare 3D",
+        "sr-Latn": "3D modelovanje",
+        "sr-Cyrl": "3D моделовање",
+        "en": "3D Modeling"
+      },
+      "subcategory": {
+        "ro": "Medii 3D",
+        "sr-Latn": "3D okruženja",
+        "sr-Cyrl": "3D окружења",
+        "en": "3D Environments"
+      },
+      "specialization": {
+        "ro": "Modelare de medii 3D",
+        "sr-Latn": "3D modelovanje okruženja",
+        "sr-Cyrl": "3D моделовање окружења",
+        "en": "Environment Modeling"
+      },
+      "command": "/environmentmodeling",
+      "name": {
+        "ro": "Modelare de medii 3D",
+        "sr-Latn": "3D modelovanje okruženja",
+        "sr-Cyrl": "3D моделовање окружења",
+        "en": "Environment Modeling"
+      },
+      "description": {
+        "ro": "Definește tehnica de modelare tridimensională modelare de medii 3D, optimizând topologia, proporțiile și detaliul geometric.",
+        "sr-Latn": "Definiše tehniku trodimenzionalnog modelovanja «3D modelovanje okruženja», optimizujući topologiju, proporcije i geometrijske detalje.",
+        "sr-Cyrl": "Дефинише технику тродимензионалног моделовања «3D моделовање окружења», оптимизујући топологију, пропорције и геометријске детаље.",
+        "en": "Defines the environment modeling 3D modeling workflow, optimizing topology, proportions, and geometric fidelity."
+      },
+      "purpose": {
+        "ro": "Folosit în jocuri, animație 3D, randare de produs și printare 3D (medii 3D).",
+        "sr-Latn": "Koristi se u igrama, 3D animaciji, renderovanju proizvoda i 3D štampi («3D okruženja»).",
+        "sr-Cyrl": "Користи се у играма, 3D анимацији, рендеровању производа и 3D штампи («3D окружења»).",
+        "en": "Used across games, 3D animation, industrial visualization, and 3D printing (3D environments)."
+      },
+      "example": "/environmentmodeling modular Venetian canal bridge kit designed for real-time game engine",
+      "parameters": [
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/environmentart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-MOD-006",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.1",
+      "category": {
+        "ro": "Modelare 3D",
+        "sr-Latn": "3D modelovanje",
+        "sr-Cyrl": "3D моделовање",
+        "en": "3D Modeling"
+      },
+      "subcategory": {
+        "ro": "Generativ 3D",
+        "sr-Latn": "Generativno 3D",
+        "sr-Cyrl": "Генеративно 3D",
+        "en": "Generative 3D"
+      },
+      "specialization": {
+        "ro": "Modelare procedurală",
+        "sr-Latn": "Proceduralno modelovanje",
+        "sr-Cyrl": "Процедурално моделовање",
+        "en": "Procedural Modeling"
+      },
+      "command": "/proceduralmodeling",
+      "name": {
+        "ro": "Modelare procedurală",
+        "sr-Latn": "Proceduralno modelovanje",
+        "sr-Cyrl": "Процедурално моделовање",
+        "en": "Procedural Modeling"
+      },
+      "description": {
+        "ro": "Definește tehnica de modelare tridimensională modelare procedurală, optimizând topologia, proporțiile și detaliul geometric.",
+        "sr-Latn": "Definiše tehniku trodimenzionalnog modelovanja «Proceduralno modelovanje», optimizujući topologiju, proporcije i geometrijske detalje.",
+        "sr-Cyrl": "Дефинише технику тродимензионалног моделовања «Процедурално моделовање», оптимизујући топологију, пропорције и геометријске детаље.",
+        "en": "Defines the procedural modeling 3D modeling workflow, optimizing topology, proportions, and geometric fidelity."
+      },
+      "purpose": {
+        "ro": "Folosit în jocuri, animație 3D, randare de produs și printare 3D (generativ 3D).",
+        "sr-Latn": "Koristi se u igrama, 3D animaciji, renderovanju proizvoda i 3D štampi («Generativno 3D»).",
+        "sr-Cyrl": "Користи се у играма, 3D анимацији, рендеровању производа и 3D штампи («Генеративно 3D»).",
+        "en": "Used across games, 3D animation, industrial visualization, and 3D printing (generative 3D)."
+      },
+      "example": "/proceduralmodeling Blender Geometry Nodes setup generating customizable timber pergolas",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/parametricarchitecture"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-RND-001",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.2",
+      "category": {
+        "ro": "Randare 3D",
+        "sr-Latn": "3D renderovanje",
+        "sr-Cyrl": "3D рендеровање",
+        "en": "3D Rendering"
+      },
+      "subcategory": {
+        "ro": "Randare",
+        "sr-Latn": "Renderovanje",
+        "sr-Cyrl": "Рендеровање",
+        "en": "Rendering"
+      },
+      "specialization": {
+        "ro": "Randare 3D generală",
+        "sr-Latn": "Opšti 3D render",
+        "sr-Cyrl": "Општи 3D рендер",
+        "en": "3D Render"
+      },
+      "command": "/3drender",
+      "name": {
+        "ro": "Randare 3D generală",
+        "sr-Latn": "Opšti 3D render",
+        "sr-Cyrl": "Општи 3D рендер",
+        "en": "3D Render"
+      },
+      "description": {
+        "ro": "Configurează motorul și stilul de randare randare 3D generală pentru iluminare fizic realistă, reflexii și claritate vizuală.",
+        "sr-Latn": "Podešava režim i stil renderovanja «Opšti 3D render» za fizički realistično osvetljenje, refleksije i vizuelnu oštrinu.",
+        "sr-Cyrl": "Подешава режим и стил рендеровања «Општи 3D рендер» за физички реалистично осветљење, рефлексије и визуелну оштрину.",
+        "en": "Configures 3D render rendering style for physically accurate lighting, reflections, and final image fidelity."
+      },
+      "purpose": {
+        "ro": "Util pentru vizualizări de produs, arhitectură și portofolii 3D (randare).",
+        "sr-Latn": "Korisno za vizuelizaciju proizvoda, arhitekturu i 3D portfolije («Renderovanje»).",
+        "sr-Cyrl": "Корисно за визуелизацију производа, архитектуру и 3D портфолије («Рендеровање»).",
+        "en": "Used for product visualization, architectural stills, and 3D look-development (rendering)."
+      },
+      "example": "/3drender Octane-style studio 3D render of sleek ceramic headphones on soft pastel plinth",
+      "parameters": [
+        "/4k",
+        "/studiolighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/photorealisticrender"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-RND-002",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.2",
+      "category": {
+        "ro": "Randare 3D",
+        "sr-Latn": "3D renderovanje",
+        "sr-Cyrl": "3D рендеровање",
+        "en": "3D Rendering"
+      },
+      "subcategory": {
+        "ro": "Simulare lumină",
+        "sr-Latn": "Simulacija svetlosti",
+        "sr-Cyrl": "Симулација светлости",
+        "en": "Light Transport"
+      },
+      "specialization": {
+        "ro": "Ray Tracing",
+        "sr-Latn": "Ray Tracing",
+        "sr-Cyrl": "Ray Tracing",
+        "en": "Ray Tracing"
+      },
+      "command": "/raytracing",
+      "name": {
+        "ro": "Ray Tracing",
+        "sr-Latn": "Ray Tracing",
+        "sr-Cyrl": "Ray Tracing",
+        "en": "Ray Tracing"
+      },
+      "description": {
+        "ro": "Configurează motorul și stilul de randare ray tracing pentru iluminare fizic realistă, reflexii și claritate vizuală.",
+        "sr-Latn": "Podešava režim i stil renderovanja «Ray Tracing» za fizički realistično osvetljenje, refleksije i vizuelnu oštrinu.",
+        "sr-Cyrl": "Подешава режим и стил рендеровања «Ray Tracing» за физички реалистично осветљење, рефлексије и визуелну оштрину.",
+        "en": "Configures ray tracing rendering style for physically accurate lighting, reflections, and final image fidelity."
+      },
+      "purpose": {
+        "ro": "Util pentru vizualizări de produs, arhitectură și portofolii 3D (simulare lumină).",
+        "sr-Latn": "Korisno za vizuelizaciju proizvoda, arhitekturu i 3D portfolije («Simulacija svetlosti»).",
+        "sr-Cyrl": "Корисно за визуелизацију производа, архитектуру и 3D портфолије («Симулација светлости»).",
+        "en": "Used for product visualization, architectural stills, and 3D look-development (light transport)."
+      },
+      "example": "/raytracing crystal perfume bottle casting sharp real-time caustic reflections on marble",
+      "parameters": [
+        "/4k",
+        "/glassmaterial"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/pathtracing"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-RND-003",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.2",
+      "category": {
+        "ro": "Randare 3D",
+        "sr-Latn": "3D renderovanje",
+        "sr-Cyrl": "3D рендеровање",
+        "en": "3D Rendering"
+      },
+      "subcategory": {
+        "ro": "Simulare lumină",
+        "sr-Latn": "Simulacija svetlosti",
+        "sr-Cyrl": "Симулација светлости",
+        "en": "Light Transport"
+      },
+      "specialization": {
+        "ro": "Path Tracing",
+        "sr-Latn": "Path Tracing",
+        "sr-Cyrl": "Path Tracing",
+        "en": "Path Tracing"
+      },
+      "command": "/pathtracing",
+      "name": {
+        "ro": "Path Tracing",
+        "sr-Latn": "Path Tracing",
+        "sr-Cyrl": "Path Tracing",
+        "en": "Path Tracing"
+      },
+      "description": {
+        "ro": "Configurează motorul și stilul de randare path tracing pentru iluminare fizic realistă, reflexii și claritate vizuală.",
+        "sr-Latn": "Podešava režim i stil renderovanja «Path Tracing» za fizički realistično osvetljenje, refleksije i vizuelnu oštrinu.",
+        "sr-Cyrl": "Подешава режим и стил рендеровања «Path Tracing» за физички реалистично осветљење, рефлексије и визуелну оштрину.",
+        "en": "Configures path tracing rendering style for physically accurate lighting, reflections, and final image fidelity."
+      },
+      "purpose": {
+        "ro": "Util pentru vizualizări de produs, arhitectură și portofolii 3D (simulare lumină).",
+        "sr-Latn": "Korisno za vizuelizaciju proizvoda, arhitekturu i 3D portfolije («Simulacija svetlosti»).",
+        "sr-Cyrl": "Корисно за визуелизацију производа, архитектуру и 3D портфолије («Симулација светлости»).",
+        "en": "Used for product visualization, architectural stills, and 3D look-development (light transport)."
+      },
+      "example": "/pathtracing unbiased physically accurate sunlit atrium with soft indirect bounce light",
+      "parameters": [
+        "/8k",
+        "/globalillumination"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/raytracing"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-RND-004",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.2",
+      "category": {
+        "ro": "Randare 3D",
+        "sr-Latn": "3D renderovanje",
+        "sr-Cyrl": "3D рендеровање",
+        "en": "3D Rendering"
+      },
+      "subcategory": {
+        "ro": "Simulare lumină",
+        "sr-Latn": "Simulacija svetlosti",
+        "sr-Cyrl": "Симулација светлости",
+        "en": "Light Transport"
+      },
+      "specialization": {
+        "ro": "Iluminare globală (GI)",
+        "sr-Latn": "Globalno osvetljenje (GI)",
+        "sr-Cyrl": "Глобално осветљење (ГИ)",
+        "en": "Global Illumination"
+      },
+      "command": "/globalillumination",
+      "name": {
+        "ro": "Iluminare globală (GI)",
+        "sr-Latn": "Globalno osvetljenje (GI)",
+        "sr-Cyrl": "Глобално осветљење (ГИ)",
+        "en": "Global Illumination"
+      },
+      "description": {
+        "ro": "Configurează motorul și stilul de randare iluminare globală (GI) pentru iluminare fizic realistă, reflexii și claritate vizuală.",
+        "sr-Latn": "Podešava režim i stil renderovanja «Globalno osvetljenje (GI)» za fizički realistično osvetljenje, refleksije i vizuelnu oštrinu.",
+        "sr-Cyrl": "Подешава режим и стил рендеровања «Глобално осветљење (ГИ)» за физички реалистично осветљење, рефлексије и визуелну оштрину.",
+        "en": "Configures global illumination rendering style for physically accurate lighting, reflections, and final image fidelity."
+      },
+      "purpose": {
+        "ro": "Util pentru vizualizări de produs, arhitectură și portofolii 3D (simulare lumină).",
+        "sr-Latn": "Korisno za vizuelizaciju proizvoda, arhitekturu i 3D portfolije («Simulacija svetlosti»).",
+        "sr-Cyrl": "Корисно за визуелизацију производа, архитектуру и 3D портфолије («Симулација светлости»).",
+        "en": "Used for product visualization, architectural stills, and 3D look-development (light transport)."
+      },
+      "example": "/globalillumination realistic warm color bleed bouncing from terracotta floor onto white walls",
+      "parameters": [
+        "/4k",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/pathtracing"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-RND-005",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.2",
+      "category": {
+        "ro": "Randare 3D",
+        "sr-Latn": "3D renderovanje",
+        "sr-Cyrl": "3D рендеровање",
+        "en": "3D Rendering"
+      },
+      "subcategory": {
+        "ro": "Randare",
+        "sr-Latn": "Renderovanje",
+        "sr-Cyrl": "Рендеровање",
+        "en": "Rendering"
+      },
+      "specialization": {
+        "ro": "Randare fotorealistă",
+        "sr-Latn": "Fotorealistični render",
+        "sr-Cyrl": "Фотореалистични рендер",
+        "en": "Photorealistic Render"
+      },
+      "command": "/photorealisticrender",
+      "name": {
+        "ro": "Randare fotorealistă",
+        "sr-Latn": "Fotorealistični render",
+        "sr-Cyrl": "Фотореалистични рендер",
+        "en": "Photorealistic Render"
+      },
+      "description": {
+        "ro": "Configurează motorul și stilul de randare randare fotorealistă pentru iluminare fizic realistă, reflexii și claritate vizuală.",
+        "sr-Latn": "Podešava režim i stil renderovanja «Fotorealistični render» za fizički realistično osvetljenje, refleksije i vizuelnu oštrinu.",
+        "sr-Cyrl": "Подешава режим и стил рендеровања «Фотореалистични рендер» за физички реалистично осветљење, рефлексије и визуелну оштрину.",
+        "en": "Configures photorealistic render rendering style for physically accurate lighting, reflections, and final image fidelity."
+      },
+      "purpose": {
+        "ro": "Util pentru vizualizări de produs, arhitectură și portofolii 3D (randare).",
+        "sr-Latn": "Korisno za vizuelizaciju proizvoda, arhitekturu i 3D portfolije («Renderovanje»).",
+        "sr-Cyrl": "Корисно за визуелизацију производа, архитектуру и 3D портфолије («Рендеровање»).",
+        "en": "Used for product visualization, architectural stills, and 3D look-development (rendering)."
+      },
+      "example": "/photorealisticrender indistinguishable-from-photo industrial watch showcase on dark slate",
+      "parameters": [
+        "/8k",
+        "/sharpfocus"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/3drender",
+        "/photorealistic"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-RND-006",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.2",
+      "category": {
+        "ro": "Randare 3D",
+        "sr-Latn": "3D renderovanje",
+        "sr-Cyrl": "3D рендеровање",
+        "en": "3D Rendering"
+      },
+      "subcategory": {
+        "ro": "Evaluare formă",
+        "sr-Latn": "Procena forme",
+        "sr-Cyrl": "Процена форме",
+        "en": "Form Study"
+      },
+      "specialization": {
+        "ro": "Randare tip lut (Clay Render)",
+        "sr-Latn": "Glina render (Clay Render)",
+        "sr-Cyrl": "Глина рендер (Clay Render)",
+        "en": "Clay Render"
+      },
+      "command": "/clayrender",
+      "name": {
+        "ro": "Randare tip lut (Clay Render)",
+        "sr-Latn": "Glina render (Clay Render)",
+        "sr-Cyrl": "Глина рендер (Clay Render)",
+        "en": "Clay Render"
+      },
+      "description": {
+        "ro": "Configurează motorul și stilul de randare randare tip lut (Clay Render) pentru iluminare fizic realistă, reflexii și claritate vizuală.",
+        "sr-Latn": "Podešava režim i stil renderovanja «Glina render (Clay Render)» za fizički realistično osvetljenje, refleksije i vizuelnu oštrinu.",
+        "sr-Cyrl": "Подешава режим и стил рендеровања «Глина рендер (Clay Render)» за физички реалистично осветљење, рефлексије и визуелну оштрину.",
+        "en": "Configures clay render rendering style for physically accurate lighting, reflections, and final image fidelity."
+      },
+      "purpose": {
+        "ro": "Util pentru vizualizări de produs, arhitectură și portofolii 3D (evaluare formă).",
+        "sr-Latn": "Korisno za vizuelizaciju proizvoda, arhitekturu i 3D portfolije («Procena forme»).",
+        "sr-Cyrl": "Корисно за визуелизацију производа, архитектуру и 3D портфолије («Процена форме»).",
+        "en": "Used for product visualization, architectural stills, and 3D look-development (form study)."
+      },
+      "example": "/clayrender matte neutral gray clay render highlighting architectural massing and pure shadows",
+      "parameters": [
+        "/4k",
+        "/ambientocclusion"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/3dmodeling"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-TEX-001",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.3",
+      "category": {
+        "ro": "Texturare 3D",
+        "sr-Latn": "3D teksturisanje",
+        "sr-Cyrl": "3D текстурисање",
+        "en": "3D Texturing"
+      },
+      "subcategory": {
+        "ro": "Shading fizic",
+        "sr-Latn": "Fizičko senčenje",
+        "sr-Cyrl": "Физичко сенчење",
+        "en": "Physically Based Shading"
+      },
+      "specialization": {
+        "ro": "Materiale PBR",
+        "sr-Latn": "PBR materijali",
+        "sr-Cyrl": "PBR материјали",
+        "en": "PBR Materials"
+      },
+      "command": "/pbr",
+      "name": {
+        "ro": "Materiale PBR",
+        "sr-Latn": "PBR materijali",
+        "sr-Cyrl": "PBR материјали",
+        "en": "PBR Materials"
+      },
+      "description": {
+        "ro": "Specifică și generează hărți și materiale 3D prin materiale PBR pentru răspuns fizic realist la lumină.",
+        "sr-Latn": "Specifikuje i generiše 3D mape i materijale pomoću «PBR materijali» za fizički veran odziv na svetlo.",
+        "sr-Cyrl": "Спецификује и генерише 3D мапе и материјале помоћу «PBR материјали» за физички веран одзив на светло.",
+        "en": "Specifies and generates 3D material maps via PBR materials for physically accurate surface shading."
+      },
+      "purpose": {
+        "ro": "Esential în fluxurile PBR pentru jocuri, VFX și vizualizări real-time (shading fizic).",
+        "sr-Latn": "Ključno u PBR tokovima za igre, VFX i vizuelizacije u realnom vremenu («Fizičko senčenje»).",
+        "sr-Cyrl": "Кључно у PBR токовима за игре, ВФX и визуелизације у реалном времену («Физичко сенчење»).",
+        "en": "Essential in PBR pipelines for real-time games, VFX, and product rendering (physically based shading)."
+      },
+      "example": "/pbr complete seamless 4K PBR texture set for weathered copper roof panels",
+      "parameters": [
+        "/4k"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/roughnessmap",
+        "/normalmap"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-TEX-002",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.3",
+      "category": {
+        "ro": "Texturare 3D",
+        "sr-Latn": "3D teksturisanje",
+        "sr-Cyrl": "3D текстурисање",
+        "en": "3D Texturing"
+      },
+      "subcategory": {
+        "ro": "Pregătire textură",
+        "sr-Latn": "Priprema teksture",
+        "sr-Cyrl": "Припрема текстуре",
+        "en": "Texture Prep"
+      },
+      "specialization": {
+        "ro": "Desfășurare UV (UV Mapping)",
+        "sr-Latn": "UV mapiranje",
+        "sr-Cyrl": "UV мапирање",
+        "en": "UV Mapping"
+      },
+      "command": "/uvmapping",
+      "name": {
+        "ro": "Desfășurare UV (UV Mapping)",
+        "sr-Latn": "UV mapiranje",
+        "sr-Cyrl": "UV мапирање",
+        "en": "UV Mapping"
+      },
+      "description": {
+        "ro": "Specifică și generează hărți și materiale 3D prin desfășurare UV (UV Mapping) pentru răspuns fizic realist la lumină.",
+        "sr-Latn": "Specifikuje i generiše 3D mape i materijale pomoću «UV mapiranje» za fizički veran odziv na svetlo.",
+        "sr-Cyrl": "Спецификује и генерише 3D мапе и материјале помоћу «UV мапирање» за физички веран одзив на светло.",
+        "en": "Specifies and generates 3D material maps via UV mapping for physically accurate surface shading."
+      },
+      "purpose": {
+        "ro": "Esential în fluxurile PBR pentru jocuri, VFX și vizualizări real-time (pregătire textură).",
+        "sr-Latn": "Ključno u PBR tokovima za igre, VFX i vizuelizacije u realnom vremenu («Priprema teksture»).",
+        "sr-Cyrl": "Кључно у PBR токовима за игре, ВФX и визуелизације у реалном времену («Припрема текстуре»).",
+        "en": "Essential in PBR pipelines for real-time games, VFX, and product rendering (texture prep)."
+      },
+      "example": "/uvmapping guidelines for clean low-distortion UV islands and optimal texel density",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/pbr"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-TEX-003",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.3",
+      "category": {
+        "ro": "Texturare 3D",
+        "sr-Latn": "3D teksturisanje",
+        "sr-Cyrl": "3D текстурисање",
+        "en": "3D Texturing"
+      },
+      "subcategory": {
+        "ro": "Hărți de detaliu",
+        "sr-Latn": "Mape detalja",
+        "sr-Cyrl": "Мапе детаља",
+        "en": "Detail Maps"
+      },
+      "specialization": {
+        "ro": "Hartă Normal Map",
+        "sr-Latn": "Normalna mapa (Normal Map)",
+        "sr-Cyrl": "Нормална мапа (Normal Map)",
+        "en": "Normal Map"
+      },
+      "command": "/normalmap",
+      "name": {
+        "ro": "Hartă Normal Map",
+        "sr-Latn": "Normalna mapa (Normal Map)",
+        "sr-Cyrl": "Нормална мапа (Normal Map)",
+        "en": "Normal Map"
+      },
+      "description": {
+        "ro": "Specifică și generează hărți și materiale 3D prin hartă normal map pentru răspuns fizic realist la lumină.",
+        "sr-Latn": "Specifikuje i generiše 3D mape i materijale pomoću «Normalna mapa (Normal Map)» za fizički veran odziv na svetlo.",
+        "sr-Cyrl": "Спецификује и генерише 3D мапе и материјале помоћу «Нормална мапа (Normal Map)» за физички веран одзив на светло.",
+        "en": "Specifies and generates 3D material maps via normal map for physically accurate surface shading."
+      },
+      "purpose": {
+        "ro": "Esential în fluxurile PBR pentru jocuri, VFX și vizualizări real-time (hărți de detaliu).",
+        "sr-Latn": "Ključno u PBR tokovima za igre, VFX i vizuelizacije u realnom vremenu («Mape detalja»).",
+        "sr-Cyrl": "Кључно у PBR токовима за игре, ВФX и визуелизације у реалном времену («Мапе детаља»).",
+        "en": "Essential in PBR pipelines for real-time games, VFX, and product rendering (detail maps)."
+      },
+      "example": "/normalmap seamless tangent-space normal map encoding fine hand-carved stone relief",
+      "parameters": [
+        "/4k"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/displacementmap"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-TEX-004",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.3",
+      "category": {
+        "ro": "Texturare 3D",
+        "sr-Latn": "3D teksturisanje",
+        "sr-Cyrl": "3D текстурисање",
+        "en": "3D Texturing"
+      },
+      "subcategory": {
+        "ro": "Hărți de detaliu",
+        "sr-Latn": "Mape detalja",
+        "sr-Cyrl": "Мапе детаља",
+        "en": "Detail Maps"
+      },
+      "specialization": {
+        "ro": "Hartă Displacement",
+        "sr-Latn": "Mapa pomeraja (Displacement)",
+        "sr-Cyrl": "Мапа помераја (Displacement)",
+        "en": "Displacement Map"
+      },
+      "command": "/displacementmap",
+      "name": {
+        "ro": "Hartă Displacement",
+        "sr-Latn": "Mapa pomeraja (Displacement)",
+        "sr-Cyrl": "Мапа помераја (Displacement)",
+        "en": "Displacement Map"
+      },
+      "description": {
+        "ro": "Specifică și generează hărți și materiale 3D prin hartă displacement pentru răspuns fizic realist la lumină.",
+        "sr-Latn": "Specifikuje i generiše 3D mape i materijale pomoću «Mapa pomeraja (Displacement)» za fizički veran odziv na svetlo.",
+        "sr-Cyrl": "Спецификује и генерише 3D мапе и материјале помоћу «Мапа помераја (Displacement)» за физички веран одзив на светло.",
+        "en": "Specifies and generates 3D material maps via displacement map for physically accurate surface shading."
+      },
+      "purpose": {
+        "ro": "Esential în fluxurile PBR pentru jocuri, VFX și vizualizări real-time (hărți de detaliu).",
+        "sr-Latn": "Ključno u PBR tokovima za igre, VFX i vizuelizacije u realnom vremenu («Mape detalja»).",
+        "sr-Cyrl": "Кључно у PBR токовима за игре, ВФX и визуелизације у реалном времену («Мапе детаља»).",
+        "en": "Essential in PBR pipelines for real-time games, VFX, and product rendering (detail maps)."
+      },
+      "example": "/displacementmap 16-bit grayscale height map for realistic cobblestone street geometry",
+      "parameters": [
+        "/4k"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/normalmap"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-TEX-005",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.3",
+      "category": {
+        "ro": "Texturare 3D",
+        "sr-Latn": "3D teksturisanje",
+        "sr-Cyrl": "3D текстурисање",
+        "en": "3D Texturing"
+      },
+      "subcategory": {
+        "ro": "Hărți de suprafață",
+        "sr-Latn": "Mape površine",
+        "sr-Cyrl": "Мапе површине",
+        "en": "Surface Maps"
+      },
+      "specialization": {
+        "ro": "Hartă Roughness",
+        "sr-Latn": "Mapa hrapavosti (Roughness)",
+        "sr-Cyrl": "Мапа храпавости (Роугхнесс)",
+        "en": "Roughness Map"
+      },
+      "command": "/roughnessmap",
+      "name": {
+        "ro": "Hartă Roughness",
+        "sr-Latn": "Mapa hrapavosti (Roughness)",
+        "sr-Cyrl": "Мапа храпавости (Роугхнесс)",
+        "en": "Roughness Map"
+      },
+      "description": {
+        "ro": "Specifică și generează hărți și materiale 3D prin hartă roughness pentru răspuns fizic realist la lumină.",
+        "sr-Latn": "Specifikuje i generiše 3D mape i materijale pomoću «Mapa hrapavosti (Roughness)» za fizički veran odziv na svetlo.",
+        "sr-Cyrl": "Спецификује и генерише 3D мапе и материјале помоћу «Мапа храпавости (Роугхнесс)» за физички веран одзив на светло.",
+        "en": "Specifies and generates 3D material maps via roughness map for physically accurate surface shading."
+      },
+      "purpose": {
+        "ro": "Esential în fluxurile PBR pentru jocuri, VFX și vizualizări real-time (hărți de suprafață).",
+        "sr-Latn": "Ključno u PBR tokovima za igre, VFX i vizuelizacije u realnom vremenu («Mape površine»).",
+        "sr-Cyrl": "Кључно у PBR токовима за игре, ВФX и визуелизације у реалном времену («Мапе површине»).",
+        "en": "Essential in PBR pipelines for real-time games, VFX, and product rendering (surface maps)."
+      },
+      "example": "/roughnessmap varied micro-roughness map with subtle smudges on satin brushed metal",
+      "parameters": [
+        "/4k"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/pbr"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-TEX-006",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.3",
+      "category": {
+        "ro": "Texturare 3D",
+        "sr-Latn": "3D teksturisanje",
+        "sr-Cyrl": "3D текстурисање",
+        "en": "3D Texturing"
+      },
+      "subcategory": {
+        "ro": "Hărți de umbrire",
+        "sr-Latn": "Mape senčenja",
+        "sr-Cyrl": "Мапе сенчења",
+        "en": "Shading Maps"
+      },
+      "specialization": {
+        "ro": "Ocluzie ambientală (AO)",
+        "sr-Latn": "Ambijentalna okluzija (AO)",
+        "sr-Cyrl": "Амбијентална оклузија (АО)",
+        "en": "Ambient Occlusion"
+      },
+      "command": "/ambientocclusion",
+      "name": {
+        "ro": "Ocluzie ambientală (AO)",
+        "sr-Latn": "Ambijentalna okluzija (AO)",
+        "sr-Cyrl": "Амбијентална оклузија (АО)",
+        "en": "Ambient Occlusion"
+      },
+      "description": {
+        "ro": "Specifică și generează hărți și materiale 3D prin ocluzie ambientală (AO) pentru răspuns fizic realist la lumină.",
+        "sr-Latn": "Specifikuje i generiše 3D mape i materijale pomoću «Ambijentalna okluzija (AO)» za fizički veran odziv na svetlo.",
+        "sr-Cyrl": "Спецификује и генерише 3D мапе и материјале помоћу «Амбијентална оклузија (АО)» за физички веран одзив на светло.",
+        "en": "Specifies and generates 3D material maps via ambient occlusion for physically accurate surface shading."
+      },
+      "purpose": {
+        "ro": "Esential în fluxurile PBR pentru jocuri, VFX și vizualizări real-time (hărți de umbrire).",
+        "sr-Latn": "Ključno u PBR tokovima za igre, VFX i vizuelizacije u realnom vremenu («Mape senčenja»).",
+        "sr-Cyrl": "Кључно у PBR токовима за игре, ВФX и визуелизације у реалном времену («Мапе сенчења»).",
+        "en": "Essential in PBR pipelines for real-time games, VFX, and product rendering (shading maps)."
+      },
+      "example": "/ambientocclusion soft crevice contact shadow pass grounding intricate mechanical assemblies",
+      "parameters": [
+        "/4k"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/clayrender"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-SPA-001",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.4",
+      "category": {
+        "ro": "Modelare spațială și XR",
+        "sr-Latn": "Prostorno modelovanje i XR",
+        "sr-Cyrl": "Просторно моделовање и XR",
+        "en": "Spatial Design & XR"
+      },
+      "subcategory": {
+        "ro": "Medii imersive",
+        "sr-Latn": "Imerzivna okruženja",
+        "sr-Cyrl": "Имерзивна окружења",
+        "en": "Immersive Worlds"
+      },
+      "specialization": {
+        "ro": "Design Realitate Virtuală (VR)",
+        "sr-Latn": "Dizajn virtuelne realnosti (VR)",
+        "sr-Cyrl": "Дизајн виртуелне реалности (VR)",
+        "en": "VR Design"
+      },
+      "command": "/vrdesign",
+      "name": {
+        "ro": "Design Realitate Virtuală (VR)",
+        "sr-Latn": "Dizajn virtuelne realnosti (VR)",
+        "sr-Cyrl": "Дизајн виртуелне реалности (VR)",
+        "en": "VR Design"
+      },
+      "description": {
+        "ro": "Proiectează experiențe imersive și reprezentări spațiale digitale prin design realitate virtuală (VR).",
+        "sr-Latn": "Projektuje imerzivna iskustva i digitalne prostorne prikaze kroz «Dizajn virtuelne realnosti (VR)».",
+        "sr-Cyrl": "Пројектује имерзивна искуства и дигиталне просторне приказе кроз «Дизајн виртуелне реалности (VR)».",
+        "en": "Designs immersive spatial experiences and digital 3D representations via VR design."
+      },
+      "purpose": {
+        "ro": "Utilizat în aplicații VR/AR, simulări industriale și replici digitale (medii imersive).",
+        "sr-Latn": "Koristi se u VR/AR aplikacijama, industrijskim simulacijama i digitalnim blizancima («Imerzivna okruženja»).",
+        "sr-Cyrl": "Користи се у VR/AR апликацијама, индустријским симулацијама и дигиталним близанцима («Имерзивна окружења»).",
+        "en": "Used in VR/AR applications, industrial simulations, and spatial computing (immersive worlds)."
+      },
+      "example": "/vrdesign comfort-first VR museum gallery layout with ergonomic teleport waypoints",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/xrdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-SPA-002",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.4",
+      "category": {
+        "ro": "Modelare spațială și XR",
+        "sr-Latn": "Prostorno modelovanje i XR",
+        "sr-Cyrl": "Просторно моделовање и XR",
+        "en": "Spatial Design & XR"
+      },
+      "subcategory": {
+        "ro": "Medii hibride",
+        "sr-Latn": "Hibridna okruženja",
+        "sr-Cyrl": "Хибридна окружења",
+        "en": "Augmented Worlds"
+      },
+      "specialization": {
+        "ro": "Conținut Realitate Augmentată (AR)",
+        "sr-Latn": "Sadržaj proširene realnosti (AR)",
+        "sr-Cyrl": "Садржај проширене реалности (AR)",
+        "en": "AR Content"
+      },
+      "command": "/arcontent",
+      "name": {
+        "ro": "Conținut Realitate Augmentată (AR)",
+        "sr-Latn": "Sadržaj proširene realnosti (AR)",
+        "sr-Cyrl": "Садржај проширене реалности (AR)",
+        "en": "AR Content"
+      },
+      "description": {
+        "ro": "Proiectează experiențe imersive și reprezentări spațiale digitale prin conținut realitate augmentată (AR).",
+        "sr-Latn": "Projektuje imerzivna iskustva i digitalne prostorne prikaze kroz «Sadržaj proširene realnosti (AR)».",
+        "sr-Cyrl": "Пројектује имерзивна искуства и дигиталне просторне приказе кроз «Садржај проширене реалности (AR)».",
+        "en": "Designs immersive spatial experiences and digital 3D representations via AR content."
+      },
+      "purpose": {
+        "ro": "Utilizat în aplicații VR/AR, simulări industriale și replici digitale (medii hibride).",
+        "sr-Latn": "Koristi se u VR/AR aplikacijama, industrijskim simulacijama i digitalnim blizancima («Hibridna okruženja»).",
+        "sr-Cyrl": "Користи се у VR/AR апликацијама, индустријским симулацијама и дигиталним близанцима («Хибридна окружења»).",
+        "en": "Used in VR/AR applications, industrial simulations, and spatial computing (augmented worlds)."
+      },
+      "example": "/arcontent lightweight real-scale AR furniture preview model with anchor placement UX",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/xrdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-SPA-003",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.4",
+      "category": {
+        "ro": "Modelare spațială și XR",
+        "sr-Latn": "Prostorno modelovanje i XR",
+        "sr-Cyrl": "Просторно моделовање и XR",
+        "en": "Spatial Design & XR"
+      },
+      "subcategory": {
+        "ro": "Medii imersive",
+        "sr-Latn": "Imerzivna okruženja",
+        "sr-Cyrl": "Имерзивна окружења",
+        "en": "Immersive Worlds"
+      },
+      "specialization": {
+        "ro": "Design XR (Extended Reality)",
+        "sr-Latn": "XR dizajn (Proširena realnost)",
+        "sr-Cyrl": "XR дизајн (Проширена реалност)",
+        "en": "XR Design"
+      },
+      "command": "/xrdesign",
+      "name": {
+        "ro": "Design XR (Extended Reality)",
+        "sr-Latn": "XR dizajn (Proširena realnost)",
+        "sr-Cyrl": "XR дизајн (Проширена реалност)",
+        "en": "XR Design"
+      },
+      "description": {
+        "ro": "Proiectează experiențe imersive și reprezentări spațiale digitale prin design XR (Extended Reality).",
+        "sr-Latn": "Projektuje imerzivna iskustva i digitalne prostorne prikaze kroz «XR dizajn (Proširena realnost)».",
+        "sr-Cyrl": "Пројектује имерзивна искуства и дигиталне просторне приказе кроз «XR дизајн (Проширена реалност)».",
+        "en": "Designs immersive spatial experiences and digital 3D representations via XR design."
+      },
+      "purpose": {
+        "ro": "Utilizat în aplicații VR/AR, simulări industriale și replici digitale (medii imersive).",
+        "sr-Latn": "Koristi se u VR/AR aplikacijama, industrijskim simulacijama i digitalnim blizancima («Imerzivna okruženja»).",
+        "sr-Cyrl": "Користи се у VR/AR апликацијама, индустријским симулацијама и дигиталним близанцима («Имерзивна окружења»).",
+        "en": "Used in VR/AR applications, industrial simulations, and spatial computing (immersive worlds)."
+      },
+      "example": "/xrdesign spatial interaction principles for gaze, pinch, and floating UI panels",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/vrdesign",
+        "/spatialcomputing"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-SPA-004",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.4",
+      "category": {
+        "ro": "Modelare spațială și XR",
+        "sr-Latn": "Prostorno modelovanje i XR",
+        "sr-Cyrl": "Просторно моделовање и XR",
+        "en": "Spatial Design & XR"
+      },
+      "subcategory": {
+        "ro": "Interfețe spațiale",
+        "sr-Latn": "Prostorni interfejsi",
+        "sr-Cyrl": "Просторни интерфејси",
+        "en": "Spatial UI"
+      },
+      "specialization": {
+        "ro": "Spatial Computing",
+        "sr-Latn": "Prostorno računarstvo (Spatial Computing)",
+        "sr-Cyrl": "Просторно рачунарство (Спатиал Цомпутинг)",
+        "en": "Spatial Computing"
+      },
+      "command": "/spatialcomputing",
+      "name": {
+        "ro": "Spatial Computing",
+        "sr-Latn": "Prostorno računarstvo (Spatial Computing)",
+        "sr-Cyrl": "Просторно рачунарство (Спатиал Цомпутинг)",
+        "en": "Spatial Computing"
+      },
+      "description": {
+        "ro": "Proiectează experiențe imersive și reprezentări spațiale digitale prin spatial computing.",
+        "sr-Latn": "Projektuje imerzivna iskustva i digitalne prostorne prikaze kroz «Prostorno računarstvo (Spatial Computing)».",
+        "sr-Cyrl": "Пројектује имерзивна искуства и дигиталне просторне приказе кроз «Просторно рачунарство (Спатиал Цомпутинг)».",
+        "en": "Designs immersive spatial experiences and digital 3D representations via spatial computing."
+      },
+      "purpose": {
+        "ro": "Utilizat în aplicații VR/AR, simulări industriale și replici digitale (interfețe spațiale).",
+        "sr-Latn": "Koristi se u VR/AR aplikacijama, industrijskim simulacijama i digitalnim blizancima («Prostorni interfejsi»).",
+        "sr-Cyrl": "Користи се у VR/AR апликацијама, индустријским симулацијама и дигиталним близанцима («Просторни интерфејси»).",
+        "en": "Used in VR/AR applications, industrial simulations, and spatial computing (spatial UI)."
+      },
+      "example": "/spatialcomputing multi-window mixed-reality productivity workspace respecting physical depth",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/xrdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-SPA-005",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.4",
+      "category": {
+        "ro": "Modelare spațială și XR",
+        "sr-Latn": "Prostorno modelovanje i XR",
+        "sr-Cyrl": "Просторно моделовање и XR",
+        "en": "Spatial Design & XR"
+      },
+      "subcategory": {
+        "ro": "Simulare reală",
+        "sr-Latn": "Realna simulacija",
+        "sr-Cyrl": "Реална симулација",
+        "en": "Real-World Simulation"
+      },
+      "specialization": {
+        "ro": "Geamăn digital (Digital Twin)",
+        "sr-Latn": "Digitalni blizanac (Digital Twin)",
+        "sr-Cyrl": "Дигитални близанац (Digital Twin)",
+        "en": "Digital Twin"
+      },
+      "command": "/digitaltwin",
+      "name": {
+        "ro": "Geamăn digital (Digital Twin)",
+        "sr-Latn": "Digitalni blizanac (Digital Twin)",
+        "sr-Cyrl": "Дигитални близанац (Digital Twin)",
+        "en": "Digital Twin"
+      },
+      "description": {
+        "ro": "Proiectează experiențe imersive și reprezentări spațiale digitale prin geamăn digital (Digital Twin).",
+        "sr-Latn": "Projektuje imerzivna iskustva i digitalne prostorne prikaze kroz «Digitalni blizanac (Digital Twin)».",
+        "sr-Cyrl": "Пројектује имерзивна искуства и дигиталне просторне приказе кроз «Дигитални близанац (Digital Twin)».",
+        "en": "Designs immersive spatial experiences and digital 3D representations via digital twin."
+      },
+      "purpose": {
+        "ro": "Utilizat în aplicații VR/AR, simulări industriale și replici digitale (simulare reală).",
+        "sr-Latn": "Koristi se u VR/AR aplikacijama, industrijskim simulacijama i digitalnim blizancima («Realna simulacija»).",
+        "sr-Cyrl": "Користи се у VR/AR апликацијама, индустријским симулацијама и дигиталним близанцима («Реална симулација»).",
+        "en": "Used in VR/AR applications, industrial simulations, and spatial computing (Real-World simulation)."
+      },
+      "example": "/digitaltwin architecture for real-time IoT factory floor digital twin with sensor telemetry",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/pointcloud"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "3DS-SPA-006",
+      "domain_id": "08",
+      "domain_code": "3DS",
+      "domain": {
+        "ro": "Modelare 3D și design spațial",
+        "sr-Latn": "3D modelovanje i prostorni dizajn",
+        "sr-Cyrl": "3D моделовање и просторни дизајн",
+        "en": "AI 3D Modeling & Spatial Design"
+      },
+      "domain_group": "domain",
+      "category_id": "08.4",
+      "category": {
+        "ro": "Modelare spațială și XR",
+        "sr-Latn": "Prostorno modelovanje i XR",
+        "sr-Cyrl": "Просторно моделовање и XR",
+        "en": "Spatial Design & XR"
+      },
+      "subcategory": {
+        "ro": "Scanare 3D",
+        "sr-Latn": "3D skeniranje",
+        "sr-Cyrl": "3D скенирање",
+        "en": "3D Scanning"
+      },
+      "specialization": {
+        "ro": "Nor de puncte (Point Cloud)",
+        "sr-Latn": "Oblak tačaka (Point Cloud)",
+        "sr-Cyrl": "Облак тачака (Point Cloud)",
+        "en": "Point Cloud"
+      },
+      "command": "/pointcloud",
+      "name": {
+        "ro": "Nor de puncte (Point Cloud)",
+        "sr-Latn": "Oblak tačaka (Point Cloud)",
+        "sr-Cyrl": "Облак тачака (Point Cloud)",
+        "en": "Point Cloud"
+      },
+      "description": {
+        "ro": "Proiectează experiențe imersive și reprezentări spațiale digitale prin nor de puncte (Point Cloud).",
+        "sr-Latn": "Projektuje imerzivna iskustva i digitalne prostorne prikaze kroz «Oblak tačaka (Point Cloud)».",
+        "sr-Cyrl": "Пројектује имерзивна искуства и дигиталне просторне приказе кроз «Облак тачака (Point Cloud)».",
+        "en": "Designs immersive spatial experiences and digital 3D representations via point cloud."
+      },
+      "purpose": {
+        "ro": "Utilizat în aplicații VR/AR, simulări industriale și replici digitale (scanare 3D).",
+        "sr-Latn": "Koristi se u VR/AR aplikacijama, industrijskim simulacijama i digitalnim blizancima («3D skeniranje»).",
+        "sr-Cyrl": "Користи се у VR/AR апликацијама, индустријским симулацијама и дигиталним близанцима («3D скенирање»).",
+        "en": "Used in VR/AR applications, industrial simulations, and spatial computing (3D scanning)."
+      },
+      "example": "/pointcloud workflow for cleaning LiDAR building scan point clouds and meshing surfaces",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Blender",
+        "Unreal Engine",
+        "Midjourney",
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/digitaltwin"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

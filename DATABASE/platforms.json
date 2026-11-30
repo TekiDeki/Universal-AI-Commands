@@ -1,0 +1,214 @@
+{
+  "version": "1.1.0",
+  "verified_date": "2026-11-30",
+  "platforms": [
+    {
+      "id": "midjourney",
+      "name": "Midjourney",
+      "category": "Image Generation",
+      "website": "https://docs.midjourney.com",
+      "native_syntax": "/imagine, --ar, --v, --stylize, --chaos, --no, --seed, --cref, --sref, --tile, --raw",
+      "notes": {
+        "ro": "Recunoaște comenzi slash native (/imagine, /blend) și parametri precedați de --.",
+        "sr-Latn": "Prepoznaje izvorne slash komande (/imagine, /blend) i parametre sa prefiksom --.",
+        "sr-Cyrl": "Препознаје изворне сласх команде (/imagine, /blend) и параметре са префиксом --.",
+        "en": "Supports native slash commands (/imagine, /blend) and double-dash parameters (--ar, --v, etc.)."
+      }
+    },
+    {
+      "id": "stable-diffusion",
+      "name": "Stable Diffusion",
+      "category": "Image Generation",
+      "website": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+      "native_syntax": "(token:1.3), negative_prompt, cfg_scale, steps, sampler, <lora:name:0.8>",
+      "notes": {
+        "ro": "Folosește ponderare cu paranteze, prompt negativ separat, LoRA și parametri de eșantionare.",
+        "sr-Latn": "Koristi težinske zagrade, odvojen negativni prompt, LoRA module i parametre uzorkovanja.",
+        "sr-Cyrl": "Користи тежинске заграде, одвојен негативни промпт, LoRA модуле и параметре узорковања.",
+        "en": "Uses weighted parentheses, dedicated negative prompts, LoRA tags, and sampler controls."
+      }
+    },
+    {
+      "id": "flux",
+      "name": "Flux",
+      "category": "Image Generation",
+      "website": "https://blackforestlabs.ai",
+      "native_syntax": "Natural language descriptive prompting + guidance/steps parameters",
+      "notes": {
+        "ro": "Excelent la prompturi descriptive în limbaj natural și randare precisă a textului în imagini.",
+        "sr-Latn": "Izuzetan za opisne promptove na prirodnom jeziku i precizan prikaz teksta na slikama.",
+        "sr-Cyrl": "Изузетан за описне промптове на природном језику и прецизан приказ текста на сликама.",
+        "en": "Excels at rich natural-language descriptive prompts and accurate in-image typography."
+      }
+    },
+    {
+      "id": "dalle3",
+      "name": "DALL-E 3",
+      "category": "Image Generation",
+      "website": "https://openai.com",
+      "native_syntax": "Natural language descriptive prompts (integrated in ChatGPT)",
+      "notes": {
+        "ro": "Interpretează direct instrucțiuni descriptive bogate fără parametri tehnici de tip --.",
+        "sr-Latn": "Direktno tumači bogate opisne instrukcije bez tehničkih parametara tipa --.",
+        "sr-Cyrl": "Директно тумачи богате описне инструкције без техничких параметара типа --.",
+        "en": "Directly interprets rich descriptive instructions without CLI-style flag parameters."
+      }
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "category": "LLM / Multimodal",
+      "website": "https://help.openai.com",
+      "native_syntax": "/search, /canvas, /reason, @gpt, API: temperature, top_p, max_tokens, response_format",
+      "notes": {
+        "ro": "Suportă comenzi rapide în interfață (/search, /canvas) și parametri API documentați.",
+        "sr-Latn": "Podržava brze komande u interfejsu (/search, /canvas) i dokumentovane API parametre.",
+        "sr-Cyrl": "Подржава брзе команде у интерфејсу (/search, /canvas) и документоване API параметре.",
+        "en": "Supports interface shortcuts (/search, /canvas) and documented OpenAI API parameters."
+      }
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "category": "LLM / Coding",
+      "website": "https://docs.anthropic.com",
+      "native_syntax": "Claude Code: /help, /clear, /compact, /init, /review, /model; Prompting: <xml_tags>, extended_thinking",
+      "notes": {
+        "ro": "Excelent cu etichete XML structurate; Claude Code oferă comenzi slash native în terminal.",
+        "sr-Latn": "Izuzetan sa strukturisanim XML oznakama; Claude Code nudi izvorne slash komande u terminalu.",
+        "sr-Cyrl": "Изузетан са структурисаним XML ознакама; Claude Code нуди изворне сласх команде у терминалу.",
+        "en": "Excels with structured XML tags; Claude Code provides native terminal slash commands."
+      }
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "category": "LLM / Multimodal",
+      "website": "https://ai.google.dev",
+      "native_syntax": "Natural language multimodal prompts, Workspace extensions (@Google Drive, @Docs)",
+      "notes": {
+        "ro": "Procesare multimodală nativă (text, cod, imagine, audio, video) și context extins.",
+        "sr-Latn": "Izvorna multimodalna obrada (tekst, kod, slika, audio, video) i prošireni kontekst.",
+        "sr-Cyrl": "Изворна мултимодална обрада (текст, код, слика, аудио, видео) и проширени контекст.",
+        "en": "Native multimodal processing (text, code, image, audio, video) with long context window."
+      }
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "category": "AI Coding IDE",
+      "website": "https://docs.cursor.com",
+      "native_syntax": "@codebase, @files, @docs, @web, @git",
+      "notes": {
+        "ro": "Folosește mențiuni @ pentru a injecta context din cod, fișiere sau documentație.",
+        "sr-Latn": "Koristi @ oznake za ubacivanje konteksta iz koda, fajlova ili dokumentacije.",
+        "sr-Cyrl": "Користи @ ознаке за убацивање контекста из кода, фајлова или документације.",
+        "en": "Uses @ context mentions to reference codebase, specific files, docs, or web results."
+      }
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot",
+      "category": "AI Coding IDE",
+      "website": "https://docs.github.com/copilot",
+      "native_syntax": "/fix, /tests, /doc, /new, #file, @workspace",
+      "notes": {
+        "ro": "Comenzi slash native în Copilot Chat pentru depanare, generare teste și documentare.",
+        "sr-Latn": "Izvorne slash komande u Copilot Chat okruženju za otklanjanje grešaka, testove i dokumentaciju.",
+        "sr-Cyrl": "Изворне сласх команде у Copilot Цхат окружењу за отклањање грешака, тестове и документацију.",
+        "en": "Native slash commands in Copilot Chat for fixing code, writing unit tests, and docs."
+      }
+    },
+    {
+      "id": "suno",
+      "name": "Suno",
+      "category": "AI Audio & Music",
+      "website": "https://suno.com",
+      "native_syntax": "[Verse], [Chorus], [Bridge], [Drop], [Instrumental], [Outro]",
+      "notes": {
+        "ro": "Folosește meta-etichete între paranteze pătrate pentru structura melodiilor în modul Custom.",
+        "sr-Latn": "Koristi meta-oznake u uglastim zagradama za strukturu pesme u Custom režimu.",
+        "sr-Cyrl": "Користи мета-ознаке у угластим заградама за структуру песме у Цустом режиму.",
+        "en": "Uses bracketed structural metatags inside lyrics in Custom Mode to steer arrangement."
+      }
+    },
+    {
+      "id": "udio",
+      "name": "Udio",
+      "category": "AI Audio & Music",
+      "website": "https://udio.com",
+      "native_syntax": "[Verse], [Chorus], [Bridge], [Instrumental], [Outro]",
+      "notes": {
+        "ro": "Suportă etichete structurale între paranteze pătrate și control detaliat al genurilor muzicale.",
+        "sr-Latn": "Podržava strukturne oznake u uglastim zagradama i detaljnu kontrolu muzičkih žanrova.",
+        "sr-Cyrl": "Подржава структурне ознаке у угластим заградама и детаљну контролу музичких жанрова.",
+        "en": "Supports bracketed structural tags and granular genre/production descriptors."
+      }
+    },
+    {
+      "id": "runway",
+      "name": "Runway",
+      "category": "AI Video",
+      "website": "https://help.runwayml.com",
+      "native_syntax": "motion_brush, camera_control, first_frame_lock, extend_video",
+      "notes": {
+        "ro": "Oferă control vizual al camerei, Motion Brush și extindere temporală a clipurilor.",
+        "sr-Latn": "Nudi vizuelnu kontrolu kamere, Motion Brush i vremensko produžavanje video klipova.",
+        "sr-Cyrl": "Нуди визуелну контролу камере, Motion Brush и временско продужавање видео клипова.",
+        "en": "Provides dedicated camera controls, Motion Brush region animation, and clip extension."
+      }
+    },
+    {
+      "id": "sora",
+      "name": "Sora",
+      "category": "AI Video",
+      "website": "https://openai.com/sora",
+      "native_syntax": "Descriptive cinematic prompts, storyboard timeline, aspect ratio & duration presets",
+      "notes": {
+        "ro": "Generează secvențe video cinematografice din descrieri detaliate și storyboard-uri.",
+        "sr-Latn": "Generiše kinematografske video sekvence iz detaljnih opisa i storibordova.",
+        "sr-Cyrl": "Генерише кинематографске видео секвенце из детаљних описа и сторибордова.",
+        "en": "Generates cinematic video clips from detailed scene descriptions and storyboards."
+      }
+    },
+    {
+      "id": "kling",
+      "name": "Kling",
+      "category": "AI Video",
+      "website": "https://klingai.com",
+      "native_syntax": "camera_control, motion_brush, start/end keyframe interpolation",
+      "notes": {
+        "ro": "Suportă control parametric al mișcărilor camerei și interpolare între cadre-cheie.",
+        "sr-Latn": "Podržava parametarsku kontrolu pokreta kamere i interpolaciju ključnih kadrova.",
+        "sr-Cyrl": "Подржава параметарску контролу покрета камере и интерполацију кључних кадрова.",
+        "en": "Supports parametric camera motion controls and start/end keyframe interpolation."
+      }
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "category": "AI Search & Research",
+      "website": "https://docs.perplexity.ai",
+      "native_syntax": "focus:academic, focus:writing, site:domain.com, filetype:pdf",
+      "notes": {
+        "ro": "Căutare AI cu surse citate, moduri Focus (Academic/Writing) și operatori de căutare.",
+        "sr-Latn": "AI pretraga sa citiranim izvorima, Focus režimima (Academic/Writing) i operatorima pretrage.",
+        "sr-Cyrl": "AI претрага са цитираним изворима, Focus режимима (Ацадемиц/Wритинг) и операторима претраге.",
+        "en": "Citation-backed AI search supporting Focus modes and standard web search operators."
+      }
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "category": "AI Voice & Audio",
+      "website": "https://elevenlabs.io/docs",
+      "native_syntax": "stability, similarity_boost, style, speaker_boost",
+      "notes": {
+        "ro": "Sinteză vocală realistă, clonare vocală și efecte sonore controlate prin parametri API.",
+        "sr-Latn": "Realistična sinteza glasa, kloniranje glasa i zvučni efekti kontrolisani API parametrima.",
+        "sr-Cyrl": "Реалистична синтеза гласа, клонирање гласа и звучни ефекти контролисани API параметрима.",
+        "en": "Realistic voice synthesis, dubbing, and sound effects controlled via voice parameters."
+      }
+    }
+  ]
+}

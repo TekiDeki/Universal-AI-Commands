@@ -1,0 +1,1666 @@
+{
+  "domain": {
+    "num": "19",
+    "code": "ECM",
+    "folder": "19-ECOMMERCE",
+    "group": "domain",
+    "name": {
+      "ro": "E-Commerce și retail",
+      "sr-Latn": "E-commerce i maloprodaja",
+      "sr-Cyrl": "E-commerce и малопродаја",
+      "en": "AI E-Commerce & Retail"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "ChatGPT",
+      "Claude",
+      "Gemini"
+    ]
+  },
+  "count": 21,
+  "commands": [
+    {
+      "id": "ECM-STR-001",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.1",
+      "category": {
+        "ro": "Magazine online",
+        "sr-Latn": "Onlajn prodavnice",
+        "sr-Cyrl": "Онлајн продавнице",
+        "en": "Online Stores"
+      },
+      "subcategory": {
+        "ro": "Magazin",
+        "sr-Latn": "Prodavnica",
+        "sr-Cyrl": "Продавница",
+        "en": "Storefront"
+      },
+      "specialization": {
+        "ro": "Design magazin online",
+        "sr-Latn": "Dizajn onlajn prodavnice",
+        "sr-Cyrl": "Дизајн онлајн продавнице",
+        "en": "E-Commerce Design"
+      },
+      "command": "/ecommercedesign",
+      "name": {
+        "ro": "Design magazin online",
+        "sr-Latn": "Dizajn onlajn prodavnice",
+        "sr-Cyrl": "Дизајн онлајн продавнице",
+        "en": "E-Commerce Design"
+      },
+      "description": {
+        "ro": "Construiește și optimizează conținutul și experiența de catalog în comerțul electronic prin design magazin online.",
+        "sr-Latn": "Gradi i optimizuje katalog i iskustvo kupovine u elektronskoj trgovini pomoću «Dizajn onlajn prodavnice».",
+        "sr-Cyrl": "Гради и оптимизује каталог и искуство куповине у електронској трговини помоћу «Дизајн онлајн продавнице».",
+        "en": "Builds and optimizes e-commerce storefronts and product catalogs via E-Commerce design."
+      },
+      "purpose": {
+        "ro": "Crește claritatea produselor, descoperirea în căutări și rata de adăugare în coș (magazin).",
+        "sr-Latn": "Povećava jasnoću ponude, vidljivost u pretrazi i stopu dodavanja u korpu («Prodavnica»).",
+        "sr-Cyrl": "Повећава јасноћу понуде, видљивост у претрази и стопу додавања у корпу («Продавница»).",
+        "en": "Increases product clarity, search discoverability, and add-to-cart conversion (storefront)."
+      },
+      "example": "/ecommercedesign structure high-trust product page wireframe with sticky buy box and size guide",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/websitedesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-STR-002",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.1",
+      "category": {
+        "ro": "Magazine online",
+        "sr-Latn": "Onlajn prodavnice",
+        "sr-Cyrl": "Онлајн продавнице",
+        "en": "Online Stores"
+      },
+      "subcategory": {
+        "ro": "Catalog",
+        "sr-Latn": "Katalog",
+        "sr-Cyrl": "Каталог",
+        "en": "Catalog"
+      },
+      "specialization": {
+        "ro": "Listare produs (Marketplace)",
+        "sr-Latn": "Listing proizvoda (Marketplace)",
+        "sr-Cyrl": "Листинг производа (Маркетплаце)",
+        "en": "Product Listing"
+      },
+      "command": "/productlisting",
+      "name": {
+        "ro": "Listare produs (Marketplace)",
+        "sr-Latn": "Listing proizvoda (Marketplace)",
+        "sr-Cyrl": "Листинг производа (Маркетплаце)",
+        "en": "Product Listing"
+      },
+      "description": {
+        "ro": "Construiește și optimizează conținutul și experiența de catalog în comerțul electronic prin listare produs (Marketplace).",
+        "sr-Latn": "Gradi i optimizuje katalog i iskustvo kupovine u elektronskoj trgovini pomoću «Listing proizvoda (Marketplace)».",
+        "sr-Cyrl": "Гради и оптимизује каталог и искуство куповине у електронској трговини помоћу «Листинг производа (Маркетплаце)».",
+        "en": "Builds and optimizes e-commerce storefronts and product catalogs via product listing."
+      },
+      "purpose": {
+        "ro": "Crește claritatea produselor, descoperirea în căutări și rata de adăugare în coș (catalog).",
+        "sr-Latn": "Povećava jasnoću ponude, vidljivost u pretrazi i stopu dodavanja u korpu («Katalog»).",
+        "sr-Cyrl": "Повећава јасноћу понуде, видљивост у претрази и стопу додавања у корпу («Каталог»).",
+        "en": "Increases product clarity, search discoverability, and add-to-cart conversion (catalog)."
+      },
+      "example": "/productlisting optimize marketplace title, 5 benefit bullets, and backend search terms for ceramic pour-over",
+      "parameters": [
+        "/bulletpoints"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/productdescription"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-STR-003",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.1",
+      "category": {
+        "ro": "Magazine online",
+        "sr-Latn": "Onlajn prodavnice",
+        "sr-Cyrl": "Онлајн продавнице",
+        "en": "Online Stores"
+      },
+      "subcategory": {
+        "ro": "Catalog",
+        "sr-Latn": "Katalog",
+        "sr-Cyrl": "Каталог",
+        "en": "Catalog"
+      },
+      "specialization": {
+        "ro": "Structurare catalog produse",
+        "sr-Latn": "Strukturisanje kataloga proizvoda",
+        "sr-Cyrl": "Структурисање каталога производа",
+        "en": "Product Catalog"
+      },
+      "command": "/productcatalog",
+      "name": {
+        "ro": "Structurare catalog produse",
+        "sr-Latn": "Strukturisanje kataloga proizvoda",
+        "sr-Cyrl": "Структурисање каталога производа",
+        "en": "Product Catalog"
+      },
+      "description": {
+        "ro": "Construiește și optimizează conținutul și experiența de catalog în comerțul electronic prin structurare catalog produse.",
+        "sr-Latn": "Gradi i optimizuje katalog i iskustvo kupovine u elektronskoj trgovini pomoću «Strukturisanje kataloga proizvoda».",
+        "sr-Cyrl": "Гради и оптимизује каталог и искуство куповине у електронској трговини помоћу «Структурисање каталога производа».",
+        "en": "Builds and optimizes e-commerce storefronts and product catalogs via product catalog."
+      },
+      "purpose": {
+        "ro": "Crește claritatea produselor, descoperirea în căutări și rata de adăugare în coș (catalog).",
+        "sr-Latn": "Povećava jasnoću ponude, vidljivost u pretrazi i stopu dodavanja u korpu («Katalog»).",
+        "sr-Cyrl": "Повећава јасноћу понуде, видљивост у претрази и стопу додавања у корпу («Каталог»).",
+        "en": "Increases product clarity, search discoverability, and add-to-cart conversion (catalog)."
+      },
+      "example": "/productcatalog normalize attributes, SKU taxonomy, and filter facets for a 500-item store",
+      "parameters": [
+        "/json",
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/taxonomy"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-STR-004",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.1",
+      "category": {
+        "ro": "Magazine online",
+        "sr-Latn": "Onlajn prodavnice",
+        "sr-Cyrl": "Онлајн продавнице",
+        "en": "Online Stores"
+      },
+      "subcategory": {
+        "ro": "Catalog",
+        "sr-Latn": "Katalog",
+        "sr-Cyrl": "Каталог",
+        "en": "Catalog"
+      },
+      "specialization": {
+        "ro": "Descriere produs e-commerce",
+        "sr-Latn": "Opis proizvoda za e-trgovinu",
+        "sr-Cyrl": "Опис производа за е-трговину",
+        "en": "Product Description"
+      },
+      "command": "/productdescription",
+      "name": {
+        "ro": "Descriere produs e-commerce",
+        "sr-Latn": "Opis proizvoda za e-trgovinu",
+        "sr-Cyrl": "Опис производа за е-трговину",
+        "en": "Product Description"
+      },
+      "description": {
+        "ro": "Construiește și optimizează conținutul și experiența de catalog în comerțul electronic prin descriere produs e-commerce.",
+        "sr-Latn": "Gradi i optimizuje katalog i iskustvo kupovine u elektronskoj trgovini pomoću «Opis proizvoda za e-trgovinu».",
+        "sr-Cyrl": "Гради и оптимизује каталог и искуство куповине у електронској трговини помоћу «Опис производа за е-трговину».",
+        "en": "Builds and optimizes e-commerce storefronts and product catalogs via product description."
+      },
+      "purpose": {
+        "ro": "Crește claritatea produselor, descoperirea în căutări și rata de adăugare în coș (catalog).",
+        "sr-Latn": "Povećava jasnoću ponude, vidljivost u pretrazi i stopu dodavanja u korpu («Katalog»).",
+        "sr-Cyrl": "Повећава јасноћу понуде, видљивост у претрази и стопу додавања у корпу («Каталог»).",
+        "en": "Increases product clarity, search discoverability, and add-to-cart conversion (catalog)."
+      },
+      "example": "/productdescription write clear, scannable e-commerce description with specs table and care instructions",
+      "parameters": [
+        "/table",
+        "/bulletpoints"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/productcopy"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-STR-005",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.1",
+      "category": {
+        "ro": "Magazine online",
+        "sr-Latn": "Onlajn prodavnice",
+        "sr-Cyrl": "Онлајн продавнице",
+        "en": "Online Stores"
+      },
+      "subcategory": {
+        "ro": "Asistență decizie",
+        "sr-Latn": "Pomoć pri izboru",
+        "sr-Cyrl": "Помоћ при избору",
+        "en": "Decision Aid"
+      },
+      "specialization": {
+        "ro": "Comparație produse",
+        "sr-Latn": "Poređenje proizvoda",
+        "sr-Cyrl": "Поређење производа",
+        "en": "Product Comparison"
+      },
+      "command": "/productcomparison",
+      "name": {
+        "ro": "Comparație produse",
+        "sr-Latn": "Poređenje proizvoda",
+        "sr-Cyrl": "Поређење производа",
+        "en": "Product Comparison"
+      },
+      "description": {
+        "ro": "Construiește și optimizează conținutul și experiența de catalog în comerțul electronic prin comparație produse.",
+        "sr-Latn": "Gradi i optimizuje katalog i iskustvo kupovine u elektronskoj trgovini pomoću «Poređenje proizvoda».",
+        "sr-Cyrl": "Гради и оптимизује каталог и искуство куповине у електронској трговини помоћу «Поређење производа».",
+        "en": "Builds and optimizes e-commerce storefronts and product catalogs via product comparison."
+      },
+      "purpose": {
+        "ro": "Crește claritatea produselor, descoperirea în căutări și rata de adăugare în coș (asistență decizie).",
+        "sr-Latn": "Povećava jasnoću ponude, vidljivost u pretrazi i stopu dodavanja u korpu («Pomoć pri izboru»).",
+        "sr-Cyrl": "Повећава јасноћу понуде, видљивост у претрази и стопу додавања у корпу («Помоћ при избору»).",
+        "en": "Increases product clarity, search discoverability, and add-to-cart conversion (decision aid)."
+      },
+      "example": "/productcomparison side-by-side matrix comparing 3 espresso grinders across burrs, noise, and warranty",
+      "parameters": [
+        "/table",
+        "/comparison"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/compare"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-STR-006",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.1",
+      "category": {
+        "ro": "Magazine online",
+        "sr-Latn": "Onlajn prodavnice",
+        "sr-Cyrl": "Онлајн продавнице",
+        "en": "Online Stores"
+      },
+      "subcategory": {
+        "ro": "Conversațional",
+        "sr-Latn": "Razgovorni asistent",
+        "sr-Cyrl": "Разговорни асистент",
+        "en": "Conversational"
+      },
+      "specialization": {
+        "ro": "Asistent de cumpărături",
+        "sr-Latn": "Asistent za kupovinu",
+        "sr-Cyrl": "Асистент за куповину",
+        "en": "Shopping Assistant"
+      },
+      "command": "/shoppingassistant",
+      "name": {
+        "ro": "Asistent de cumpărături",
+        "sr-Latn": "Asistent za kupovinu",
+        "sr-Cyrl": "Асистент за куповину",
+        "en": "Shopping Assistant"
+      },
+      "description": {
+        "ro": "Construiește și optimizează conținutul și experiența de catalog în comerțul electronic prin asistent de cumpărături.",
+        "sr-Latn": "Gradi i optimizuje katalog i iskustvo kupovine u elektronskoj trgovini pomoću «Asistent za kupovinu».",
+        "sr-Cyrl": "Гради и оптимизује каталог и искуство куповине у електронској трговини помоћу «Асистент за куповину».",
+        "en": "Builds and optimizes e-commerce storefronts and product catalogs via shopping assistant."
+      },
+      "purpose": {
+        "ro": "Crește claritatea produselor, descoperirea în căutări și rata de adăugare în coș (conversațional).",
+        "sr-Latn": "Povećava jasnoću ponude, vidljivost u pretrazi i stopu dodavanja u korpu («Razgovorni asistent»).",
+        "sr-Cyrl": "Повећава јасноћу понуде, видљивост у претрази и стопу додавања у корпу («Разговорни асистент»).",
+        "en": "Increases product clarity, search discoverability, and add-to-cart conversion (conversational)."
+      },
+      "example": "/shoppingassistant design 4-question guided product finder matching runners to shoe cushioning",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/productrecommendation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-PRC-001",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.2",
+      "category": {
+        "ro": "Prețuri și vânzări retail",
+        "sr-Latn": "Cene i prodaja u maloprodaji",
+        "sr-Cyrl": "Цене и продаја у малопродаји",
+        "en": "Pricing & Retail Sales"
+      },
+      "subcategory": {
+        "ro": "Analiză",
+        "sr-Latn": "Analiza",
+        "sr-Cyrl": "Анализа",
+        "en": "Analysis"
+      },
+      "specialization": {
+        "ro": "Analiză de preț",
+        "sr-Latn": "Analiza cena",
+        "sr-Cyrl": "Анализа цена",
+        "en": "Price Analysis"
+      },
+      "command": "/priceanalysis",
+      "name": {
+        "ro": "Analiză de preț",
+        "sr-Latn": "Analiza cena",
+        "sr-Cyrl": "Анализа цена",
+        "en": "Price Analysis"
+      },
+      "description": {
+        "ro": "Fundamentează deciziile comerciale de preț, promoții și cerere prin analiză de preț.",
+        "sr-Latn": "Zasniva komercijalne odluke o cenama, popustima i potražnji pomoću «Analiza cena».",
+        "sr-Cyrl": "Заснива комерцијалне одлуке о ценама, попустима и потражњи помоћу «Анализа цена».",
+        "en": "Grounds retail pricing, promotions, and demand decisions through price analysis."
+      },
+      "purpose": {
+        "ro": "Protejează marjele și maximizează veniturile sezoniere (analiză).",
+        "sr-Latn": "Štiti marže i maksimizuje sezonske prihode («Analiza»).",
+        "sr-Cyrl": "Штити марже и максимизује сезонске приходе («Анализа»).",
+        "en": "Protects profit margins while optimizing promotional velocity (analysis)."
+      },
+      "example": "/priceanalysis evaluate price elasticity and margin impact across three subscription tiers",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/pricingstrategy"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-PRC-002",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.2",
+      "category": {
+        "ro": "Prețuri și vânzări retail",
+        "sr-Latn": "Cene i prodaja u maloprodaji",
+        "sr-Cyrl": "Цене и продаја у малопродаји",
+        "en": "Pricing & Retail Sales"
+      },
+      "subcategory": {
+        "ro": "Strategie",
+        "sr-Latn": "Strategija",
+        "sr-Cyrl": "Стратегија",
+        "en": "Strategy"
+      },
+      "specialization": {
+        "ro": "Strategie de preț",
+        "sr-Latn": "Strategija formiranja cena",
+        "sr-Cyrl": "Стратегија формирања цена",
+        "en": "Pricing Strategy"
+      },
+      "command": "/pricingstrategy",
+      "name": {
+        "ro": "Strategie de preț",
+        "sr-Latn": "Strategija formiranja cena",
+        "sr-Cyrl": "Стратегија формирања цена",
+        "en": "Pricing Strategy"
+      },
+      "description": {
+        "ro": "Fundamentează deciziile comerciale de preț, promoții și cerere prin strategie de preț.",
+        "sr-Latn": "Zasniva komercijalne odluke o cenama, popustima i potražnji pomoću «Strategija formiranja cena».",
+        "sr-Cyrl": "Заснива комерцијалне одлуке о ценама, попустима и потражњи помоћу «Стратегија формирања цена».",
+        "en": "Grounds retail pricing, promotions, and demand decisions through pricing strategy."
+      },
+      "purpose": {
+        "ro": "Protejează marjele și maximizează veniturile sezoniere (strategie).",
+        "sr-Latn": "Štiti marže i maksimizuje sezonske prihode («Strategija»).",
+        "sr-Cyrl": "Штити марже и максимизује сезонске приходе («Стратегија»).",
+        "en": "Protects profit margins while optimizing promotional velocity (strategy)."
+      },
+      "example": "/pricingstrategy compare value-based, tiered bundle, and penetration pricing for a new hardware gadget",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/priceanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-PRC-003",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.2",
+      "category": {
+        "ro": "Prețuri și vânzări retail",
+        "sr-Latn": "Cene i prodaja u maloprodaji",
+        "sr-Cyrl": "Цене и продаја у малопродаји",
+        "en": "Pricing & Retail Sales"
+      },
+      "subcategory": {
+        "ro": "Piață",
+        "sr-Latn": "Tržište",
+        "sr-Cyrl": "Тржиште",
+        "en": "Market"
+      },
+      "specialization": {
+        "ro": "Monitorizare prețuri competitori",
+        "sr-Latn": "Analiza cena konkurencije",
+        "sr-Cyrl": "Анализа цена конкуренције",
+        "en": "Competitor Pricing"
+      },
+      "command": "/competitorpricing",
+      "name": {
+        "ro": "Monitorizare prețuri competitori",
+        "sr-Latn": "Analiza cena konkurencije",
+        "sr-Cyrl": "Анализа цена конкуренције",
+        "en": "Competitor Pricing"
+      },
+      "description": {
+        "ro": "Fundamentează deciziile comerciale de preț, promoții și cerere prin monitorizare prețuri competitori.",
+        "sr-Latn": "Zasniva komercijalne odluke o cenama, popustima i potražnji pomoću «Analiza cena konkurencije».",
+        "sr-Cyrl": "Заснива комерцијалне одлуке о ценама, попустима и потражњи помоћу «Анализа цена конкуренције».",
+        "en": "Grounds retail pricing, promotions, and demand decisions through competitor pricing."
+      },
+      "purpose": {
+        "ro": "Protejează marjele și maximizează veniturile sezoniere (piață).",
+        "sr-Latn": "Štiti marže i maksimizuje sezonske prihode («Tržište»).",
+        "sr-Cyrl": "Штити марже и максимизује сезонске приходе («Тржиште»).",
+        "en": "Protects profit margins while optimizing promotional velocity (market)."
+      },
+      "example": "/competitorpricing benchmark SKU price positioning against 4 regional retail competitors",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/competitoranalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-PRC-004",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.2",
+      "category": {
+        "ro": "Prețuri și vânzări retail",
+        "sr-Latn": "Cene i prodaja u maloprodaji",
+        "sr-Cyrl": "Цене и продаја у малопродаји",
+        "en": "Pricing & Retail Sales"
+      },
+      "subcategory": {
+        "ro": "Promoții",
+        "sr-Latn": "Promocije",
+        "sr-Cyrl": "Промоције",
+        "en": "Promotions"
+      },
+      "specialization": {
+        "ro": "Strategie de reduceri",
+        "sr-Latn": "Strategija popusta",
+        "sr-Cyrl": "Стратегија попуста",
+        "en": "Discount Strategy"
+      },
+      "command": "/discountstrategy",
+      "name": {
+        "ro": "Strategie de reduceri",
+        "sr-Latn": "Strategija popusta",
+        "sr-Cyrl": "Стратегија попуста",
+        "en": "Discount Strategy"
+      },
+      "description": {
+        "ro": "Fundamentează deciziile comerciale de preț, promoții și cerere prin strategie de reduceri.",
+        "sr-Latn": "Zasniva komercijalne odluke o cenama, popustima i potražnji pomoću «Strategija popusta».",
+        "sr-Cyrl": "Заснива комерцијалне одлуке о ценама, попустима и потражњи помоћу «Стратегија попуста».",
+        "en": "Grounds retail pricing, promotions, and demand decisions through discount strategy."
+      },
+      "purpose": {
+        "ro": "Protejează marjele și maximizează veniturile sezoniere (promoții).",
+        "sr-Latn": "Štiti marže i maksimizuje sezonske prihode («Promocije»).",
+        "sr-Cyrl": "Штити марже и максимизује сезонске приходе («Промоције»).",
+        "en": "Protects profit margins while optimizing promotional velocity (promotions)."
+      },
+      "example": "/discountstrategy design Black Friday bundle discounts that boost AOV without eroding brand equity",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/pricingstrategy"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-PRC-005",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.2",
+      "category": {
+        "ro": "Prețuri și vânzări retail",
+        "sr-Latn": "Cene i prodaja u maloprodaji",
+        "sr-Cyrl": "Цене и продаја у малопродаји",
+        "en": "Pricing & Retail Sales"
+      },
+      "subcategory": {
+        "ro": "Cerere",
+        "sr-Latn": "Potražnja",
+        "sr-Cyrl": "Потражња",
+        "en": "Demand"
+      },
+      "specialization": {
+        "ro": "Prognoză cerere retail",
+        "sr-Latn": "Prognoza potražnje",
+        "sr-Cyrl": "Прогноза потражње",
+        "en": "Demand Forecast"
+      },
+      "command": "/demandforecast",
+      "name": {
+        "ro": "Prognoză cerere retail",
+        "sr-Latn": "Prognoza potražnje",
+        "sr-Cyrl": "Прогноза потражње",
+        "en": "Demand Forecast"
+      },
+      "description": {
+        "ro": "Fundamentează deciziile comerciale de preț, promoții și cerere prin prognoză cerere retail.",
+        "sr-Latn": "Zasniva komercijalne odluke o cenama, popustima i potražnji pomoću «Prognoza potražnje».",
+        "sr-Cyrl": "Заснива комерцијалне одлуке о ценама, попустима и потражњи помоћу «Прогноза потражње».",
+        "en": "Grounds retail pricing, promotions, and demand decisions through demand forecast."
+      },
+      "purpose": {
+        "ro": "Protejează marjele și maximizează veniturile sezoniere (cerere).",
+        "sr-Latn": "Štiti marže i maksimizuje sezonske prihode («Potražnja»).",
+        "sr-Cyrl": "Штити марже и максимизује сезонске приходе («Потражња»).",
+        "en": "Protects profit margins while optimizing promotional velocity (demand)."
+      },
+      "example": "/demandforecast estimate holiday seasonal SKU demand factoring lead times and promotions",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/forecasting",
+        "/stockforecast"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-CXP-001",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.3",
+      "category": {
+        "ro": "Experiența cumpărătorului",
+        "sr-Latn": "Iskustvo kupca",
+        "sr-Cyrl": "Искуство купца",
+        "en": "Customer Experience"
+      },
+      "subcategory": {
+        "ro": "Personalizare",
+        "sr-Latn": "Personalizacija",
+        "sr-Cyrl": "Персонализација",
+        "en": "Personalization"
+      },
+      "specialization": {
+        "ro": "Recomandări produse",
+        "sr-Latn": "Preporuke proizvoda",
+        "sr-Cyrl": "Препоруке производа",
+        "en": "Product Recommendation"
+      },
+      "command": "/productrecommendation",
+      "name": {
+        "ro": "Recomandări produse",
+        "sr-Latn": "Preporuke proizvoda",
+        "sr-Cyrl": "Препоруке производа",
+        "en": "Product Recommendation"
+      },
+      "description": {
+        "ro": "Îmbunătățește satisfacția și loialitatea clienților din retail prin recomandări produse.",
+        "sr-Latn": "Unapređuje zadovoljstvo i lojalnost kupaca u maloprodaji kroz «Preporuke proizvoda».",
+        "sr-Cyrl": "Унапређује задовољство и лојалност купаца у малопродаји кроз «Препоруке производа».",
+        "en": "Enhances shopper trust, satisfaction, and repeat loyalty via product recommendation."
+      },
+      "purpose": {
+        "ro": "Transformă suportul și recenziile într-un avantaj competitiv durabil (personalizare).",
+        "sr-Latn": "Pretvara podršku i recenzije u dugoročnu konkurentsku prednost («Personalizacija»).",
+        "sr-Cyrl": "Претвара подршку и рецензије у дугорочну конкурентску предност («Персонализација»).",
+        "en": "Turns customer support, reviews, and policies into durable retention drivers (personalization)."
+      },
+      "example": "/productrecommendation design complementary cross-sell bundles based on cart items",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/shoppingassistant"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-CXP-002",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.3",
+      "category": {
+        "ro": "Experiența cumpărătorului",
+        "sr-Latn": "Iskustvo kupca",
+        "sr-Cyrl": "Искуство купца",
+        "en": "Customer Experience"
+      },
+      "subcategory": {
+        "ro": "Suport",
+        "sr-Latn": "Podrška",
+        "sr-Cyrl": "Подршка",
+        "en": "Support"
+      },
+      "specialization": {
+        "ro": "Suport clienți",
+        "sr-Latn": "Korisnička podrška",
+        "sr-Cyrl": "Корисничка подршка",
+        "en": "Customer Support"
+      },
+      "command": "/customersupport",
+      "name": {
+        "ro": "Suport clienți",
+        "sr-Latn": "Korisnička podrška",
+        "sr-Cyrl": "Корисничка подршка",
+        "en": "Customer Support"
+      },
+      "description": {
+        "ro": "Îmbunătățește satisfacția și loialitatea clienților din retail prin suport clienți.",
+        "sr-Latn": "Unapređuje zadovoljstvo i lojalnost kupaca u maloprodaji kroz «Korisnička podrška».",
+        "sr-Cyrl": "Унапређује задовољство и лојалност купаца у малопродаји кроз «Корисничка подршка».",
+        "en": "Enhances shopper trust, satisfaction, and repeat loyalty via customer support."
+      },
+      "purpose": {
+        "ro": "Transformă suportul și recenziile într-un avantaj competitiv durabil (suport).",
+        "sr-Latn": "Pretvara podršku i recenzije u dugoročnu konkurentsku prednost («Podrška»).",
+        "sr-Cyrl": "Претвара подршку и рецензије у дугорочну конкурентску предност («Подршка»).",
+        "en": "Turns customer support, reviews, and policies into durable retention drivers (support)."
+      },
+      "example": "/customersupport draft empathetic, clear response templates for delayed shipments and damaged items",
+      "parameters": [
+        "/friendly",
+        "/short"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/emailreply"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-CXP-003",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.3",
+      "category": {
+        "ro": "Experiența cumpărătorului",
+        "sr-Latn": "Iskustvo kupca",
+        "sr-Cyrl": "Искуство купца",
+        "en": "Customer Experience"
+      },
+      "subcategory": {
+        "ro": "Educație cumpărător",
+        "sr-Latn": "Edukacija kupca",
+        "sr-Cyrl": "Едукација купца",
+        "en": "Buyer Education"
+      },
+      "specialization": {
+        "ro": "Ghid de cumpărare",
+        "sr-Latn": "Vodič za kupovinu",
+        "sr-Cyrl": "Водич за куповину",
+        "en": "Shopping Guide"
+      },
+      "command": "/shoppingguide",
+      "name": {
+        "ro": "Ghid de cumpărare",
+        "sr-Latn": "Vodič za kupovinu",
+        "sr-Cyrl": "Водич за куповину",
+        "en": "Shopping Guide"
+      },
+      "description": {
+        "ro": "Îmbunătățește satisfacția și loialitatea clienților din retail prin ghid de cumpărare.",
+        "sr-Latn": "Unapređuje zadovoljstvo i lojalnost kupaca u maloprodaji kroz «Vodič za kupovinu».",
+        "sr-Cyrl": "Унапређује задовољство и лојалност купаца у малопродаји кроз «Водич за куповину».",
+        "en": "Enhances shopper trust, satisfaction, and repeat loyalty via shopping guide."
+      },
+      "purpose": {
+        "ro": "Transformă suportul și recenziile într-un avantaj competitiv durabil (educație cumpărător).",
+        "sr-Latn": "Pretvara podršku i recenzije u dugoročnu konkurentsku prednost («Edukacija kupca»).",
+        "sr-Cyrl": "Претвара подршку и рецензије у дугорочну конкурентску предност («Едукација купца»).",
+        "en": "Turns customer support, reviews, and policies into durable retention drivers (buyer education)."
+      },
+      "example": "/shoppingguide write an unbiased buyer's guide explaining how to pick an ergonomic office chair",
+      "parameters": [
+        "/withheadings"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/productcomparison"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-CXP-004",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.3",
+      "category": {
+        "ro": "Experiența cumpărătorului",
+        "sr-Latn": "Iskustvo kupca",
+        "sr-Cyrl": "Искуство купца",
+        "en": "Customer Experience"
+      },
+      "subcategory": {
+        "ro": "Feedback",
+        "sr-Latn": "Povratne informacije",
+        "sr-Cyrl": "Повратне информације",
+        "en": "Feedback"
+      },
+      "specialization": {
+        "ro": "Analiză recenzii",
+        "sr-Latn": "Analiza recenzija",
+        "sr-Cyrl": "Анализа рецензија",
+        "en": "Review Analysis"
+      },
+      "command": "/reviewanalysis",
+      "name": {
+        "ro": "Analiză recenzii",
+        "sr-Latn": "Analiza recenzija",
+        "sr-Cyrl": "Анализа рецензија",
+        "en": "Review Analysis"
+      },
+      "description": {
+        "ro": "Îmbunătățește satisfacția și loialitatea clienților din retail prin analiză recenzii.",
+        "sr-Latn": "Unapređuje zadovoljstvo i lojalnost kupaca u maloprodaji kroz «Analiza recenzija».",
+        "sr-Cyrl": "Унапређује задовољство и лојалност купаца у малопродаји кроз «Анализа рецензија».",
+        "en": "Enhances shopper trust, satisfaction, and repeat loyalty via review analysis."
+      },
+      "purpose": {
+        "ro": "Transformă suportul și recenziile într-un avantaj competitiv durabil (feedback).",
+        "sr-Latn": "Pretvara podršku i recenzije u dugoročnu konkurentsku prednost («Povratne informacije»).",
+        "sr-Cyrl": "Претвара подршку и рецензије у дугорочну конкурентску предност («Повратне информације»).",
+        "en": "Turns customer support, reviews, and policies into durable retention drivers (feedback)."
+      },
+      "example": "/reviewanalysis cluster 200 verified buyer reviews into top praises, defect patterns, and FAQ gaps",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/sentimentanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-CXP-005",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.3",
+      "category": {
+        "ro": "Experiența cumpărătorului",
+        "sr-Latn": "Iskustvo kupca",
+        "sr-Cyrl": "Искуство купца",
+        "en": "Customer Experience"
+      },
+      "subcategory": {
+        "ro": "Politici magazin",
+        "sr-Latn": "Politike prodavnice",
+        "sr-Cyrl": "Политике продавнице",
+        "en": "Store Policies"
+      },
+      "specialization": {
+        "ro": "Politică de retur",
+        "sr-Latn": "Politika povrata robe",
+        "sr-Cyrl": "Политика поврата робе",
+        "en": "Return Policy"
+      },
+      "command": "/returnpolicy",
+      "name": {
+        "ro": "Politică de retur",
+        "sr-Latn": "Politika povrata robe",
+        "sr-Cyrl": "Политика поврата робе",
+        "en": "Return Policy"
+      },
+      "description": {
+        "ro": "Îmbunătățește satisfacția și loialitatea clienților din retail prin politică de retur.",
+        "sr-Latn": "Unapređuje zadovoljstvo i lojalnost kupaca u maloprodaji kroz «Politika povrata robe».",
+        "sr-Cyrl": "Унапређује задовољство и лојалност купаца у малопродаји кроз «Политика поврата робе».",
+        "en": "Enhances shopper trust, satisfaction, and repeat loyalty via return policy."
+      },
+      "purpose": {
+        "ro": "Transformă suportul și recenziile într-un avantaj competitiv durabil (politici magazin).",
+        "sr-Latn": "Pretvara podršku i recenzije u dugoročnu konkurentsku prednost («Politike prodavnice»).",
+        "sr-Cyrl": "Претвара подршку и рецензије у дугорочну конкурентску предност («Политике продавнице»).",
+        "en": "Turns customer support, reviews, and policies into durable retention drivers (store policies)."
+      },
+      "example": "/returnpolicy draft clear, customer-friendly 30-day return & exchange policy aligned with EU rights",
+      "parameters": [
+        "/withheadings"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/policyreview"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-OPS-001",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.4",
+      "category": {
+        "ro": "Operațiuni e-commerce",
+        "sr-Latn": "E-commerce operacije",
+        "sr-Cyrl": "E-commerce операције",
+        "en": "E-Commerce Operations"
+      },
+      "subcategory": {
+        "ro": "Stocuri",
+        "sr-Latn": "Zalihe",
+        "sr-Cyrl": "Залихе",
+        "en": "Inventory"
+      },
+      "specialization": {
+        "ro": "Management stocuri",
+        "sr-Latn": "Upravljanje zalihama",
+        "sr-Cyrl": "Управљање залихама",
+        "en": "Inventory Management"
+      },
+      "command": "/inventorymanagement",
+      "name": {
+        "ro": "Management stocuri",
+        "sr-Latn": "Upravljanje zalihama",
+        "sr-Cyrl": "Управљање залихама",
+        "en": "Inventory Management"
+      },
+      "description": {
+        "ro": "Optimizează lanțul logistic, stocurile și procesarea comenzilor prin management stocuri.",
+        "sr-Latn": "Optimizuje lanac snabdevanja, zalihe i obradu porudžbina pomoću «Upravljanje zalihama».",
+        "sr-Cyrl": "Оптимизује ланац снабдевања, залихе и обраду поруџбина помоћу «Управљање залихама».",
+        "en": "Optimizes inventory flow, fulfillment, and supply-chain operations via inventory management."
+      },
+      "purpose": {
+        "ro": "Reduce rupturile de stoc, costurile de livrare și întârzierile operaționale (stocuri).",
+        "sr-Latn": "Smanjuje nestašice zaliha, troškove isporuke i operativna kašnjenja («Zalihe»).",
+        "sr-Cyrl": "Смањује несташице залиха, трошкове испоруке и оперативна кашњења («Залихе»).",
+        "en": "Reduces stockouts, fulfillment costs, and delivery bottlenecks (inventory)."
+      },
+      "example": "/inventorymanagement apply ABC classification and reorder-point formulas across active SKUs",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/stockforecast"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-OPS-002",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.4",
+      "category": {
+        "ro": "Operațiuni e-commerce",
+        "sr-Latn": "E-commerce operacije",
+        "sr-Cyrl": "E-commerce операције",
+        "en": "E-Commerce Operations"
+      },
+      "subcategory": {
+        "ro": "Stocuri",
+        "sr-Latn": "Zalihe",
+        "sr-Cyrl": "Залихе",
+        "en": "Inventory"
+      },
+      "specialization": {
+        "ro": "Prognoză stocuri",
+        "sr-Latn": "Prognoza zaliha",
+        "sr-Cyrl": "Прогноза залиха",
+        "en": "Stock Forecast"
+      },
+      "command": "/stockforecast",
+      "name": {
+        "ro": "Prognoză stocuri",
+        "sr-Latn": "Prognoza zaliha",
+        "sr-Cyrl": "Прогноза залиха",
+        "en": "Stock Forecast"
+      },
+      "description": {
+        "ro": "Optimizează lanțul logistic, stocurile și procesarea comenzilor prin prognoză stocuri.",
+        "sr-Latn": "Optimizuje lanac snabdevanja, zalihe i obradu porudžbina pomoću «Prognoza zaliha».",
+        "sr-Cyrl": "Оптимизује ланац снабдевања, залихе и обраду поруџбина помоћу «Прогноза залиха».",
+        "en": "Optimizes inventory flow, fulfillment, and supply-chain operations via stock forecast."
+      },
+      "purpose": {
+        "ro": "Reduce rupturile de stoc, costurile de livrare și întârzierile operaționale (stocuri).",
+        "sr-Latn": "Smanjuje nestašice zaliha, troškove isporuke i operativna kašnjenja («Zalihe»).",
+        "sr-Cyrl": "Смањује несташице залиха, трошкове испоруке и оперативна кашњења («Залихе»).",
+        "en": "Reduces stockouts, fulfillment costs, and delivery bottlenecks (inventory)."
+      },
+      "example": "/stockforecast compute safety stock buffers accounting for supplier lead-time variability",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/demandforecast"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-OPS-003",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.4",
+      "category": {
+        "ro": "Operațiuni e-commerce",
+        "sr-Latn": "E-commerce operacije",
+        "sr-Cyrl": "E-commerce операције",
+        "en": "E-Commerce Operations"
+      },
+      "subcategory": {
+        "ro": "Fulfillment",
+        "sr-Latn": "Isporuka",
+        "sr-Cyrl": "Испорука",
+        "en": "Fulfillment"
+      },
+      "specialization": {
+        "ro": "Procesare comenzi",
+        "sr-Latn": "Obrada porudžbina",
+        "sr-Cyrl": "Обрада поруџбина",
+        "en": "Order Processing"
+      },
+      "command": "/orderprocessing",
+      "name": {
+        "ro": "Procesare comenzi",
+        "sr-Latn": "Obrada porudžbina",
+        "sr-Cyrl": "Обрада поруџбина",
+        "en": "Order Processing"
+      },
+      "description": {
+        "ro": "Optimizează lanțul logistic, stocurile și procesarea comenzilor prin procesare comenzi.",
+        "sr-Latn": "Optimizuje lanac snabdevanja, zalihe i obradu porudžbina pomoću «Obrada porudžbina».",
+        "sr-Cyrl": "Оптимизује ланац снабдевања, залихе и обраду поруџбина помоћу «Обрада поруџбина».",
+        "en": "Optimizes inventory flow, fulfillment, and supply-chain operations via order processing."
+      },
+      "purpose": {
+        "ro": "Reduce rupturile de stoc, costurile de livrare și întârzierile operaționale (fulfillment).",
+        "sr-Latn": "Smanjuje nestašice zaliha, troškove isporuke i operativna kašnjenja («Isporuka»).",
+        "sr-Cyrl": "Смањује несташице залиха, трошкове испоруке и оперативна кашњења («Испорука»).",
+        "en": "Reduces stockouts, fulfillment costs, and delivery bottlenecks (fulfillment)."
+      },
+      "example": "/orderprocessing design automated pick-pack-ship workflow minimizing mis-ship errors",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/workflow"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-OPS-004",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.4",
+      "category": {
+        "ro": "Operațiuni e-commerce",
+        "sr-Latn": "E-commerce operacije",
+        "sr-Cyrl": "E-commerce операције",
+        "en": "E-Commerce Operations"
+      },
+      "subcategory": {
+        "ro": "Aprovizionare",
+        "sr-Latn": "Nabavka",
+        "sr-Cyrl": "Набавка",
+        "en": "Procurement"
+      },
+      "specialization": {
+        "ro": "Analiză furnizori",
+        "sr-Latn": "Analiza dobavljača",
+        "sr-Cyrl": "Анализа добављача",
+        "en": "Supplier Analysis"
+      },
+      "command": "/supplieranalysis",
+      "name": {
+        "ro": "Analiză furnizori",
+        "sr-Latn": "Analiza dobavljača",
+        "sr-Cyrl": "Анализа добављача",
+        "en": "Supplier Analysis"
+      },
+      "description": {
+        "ro": "Optimizează lanțul logistic, stocurile și procesarea comenzilor prin analiză furnizori.",
+        "sr-Latn": "Optimizuje lanac snabdevanja, zalihe i obradu porudžbina pomoću «Analiza dobavljača».",
+        "sr-Cyrl": "Оптимизује ланац снабдевања, залихе и обраду поруџбина помоћу «Анализа добављача».",
+        "en": "Optimizes inventory flow, fulfillment, and supply-chain operations via supplier analysis."
+      },
+      "purpose": {
+        "ro": "Reduce rupturile de stoc, costurile de livrare și întârzierile operaționale (aprovizionare).",
+        "sr-Latn": "Smanjuje nestašice zaliha, troškove isporuke i operativna kašnjenja («Nabavka»).",
+        "sr-Cyrl": "Смањује несташице залиха, трошкове испоруке и оперативна кашњења («Набавка»).",
+        "en": "Reduces stockouts, fulfillment costs, and delivery bottlenecks (procurement)."
+      },
+      "example": "/supplieranalysis build supplier scorecard grading lead time, defect rate, MOQ, and unit cost",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/decisionmatrix"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "ECM-OPS-005",
+      "domain_id": "19",
+      "domain_code": "ECM",
+      "domain": {
+        "ro": "E-Commerce și retail",
+        "sr-Latn": "E-commerce i maloprodaja",
+        "sr-Cyrl": "E-commerce и малопродаја",
+        "en": "AI E-Commerce & Retail"
+      },
+      "domain_group": "domain",
+      "category_id": "19.4",
+      "category": {
+        "ro": "Operațiuni e-commerce",
+        "sr-Latn": "E-commerce operacije",
+        "sr-Cyrl": "E-commerce операције",
+        "en": "E-Commerce Operations"
+      },
+      "subcategory": {
+        "ro": "Transport",
+        "sr-Latn": "Transport",
+        "sr-Cyrl": "Транспорт",
+        "en": "Shipping"
+      },
+      "specialization": {
+        "ro": "Optimizare logistică",
+        "sr-Latn": "Optimizacija logistike",
+        "sr-Cyrl": "Оптимизација логистике",
+        "en": "Logistics Optimization"
+      },
+      "command": "/logisticsoptimization",
+      "name": {
+        "ro": "Optimizare logistică",
+        "sr-Latn": "Optimizacija logistike",
+        "sr-Cyrl": "Оптимизација логистике",
+        "en": "Logistics Optimization"
+      },
+      "description": {
+        "ro": "Optimizează lanțul logistic, stocurile și procesarea comenzilor prin optimizare logistică.",
+        "sr-Latn": "Optimizuje lanac snabdevanja, zalihe i obradu porudžbina pomoću «Optimizacija logistike».",
+        "sr-Cyrl": "Оптимизује ланац снабдевања, залихе и обраду поруџбина помоћу «Оптимизација логистике».",
+        "en": "Optimizes inventory flow, fulfillment, and supply-chain operations via logistics optimization."
+      },
+      "purpose": {
+        "ro": "Reduce rupturile de stoc, costurile de livrare și întârzierile operaționale (transport).",
+        "sr-Latn": "Smanjuje nestašice zaliha, troškove isporuke i operativna kašnjenja («Transport»).",
+        "sr-Cyrl": "Смањује несташице залиха, трошкове испоруке и оперативна кашњења («Транспорт»).",
+        "en": "Reduces stockouts, fulfillment costs, and delivery bottlenecks (shipping)."
+      },
+      "example": "/logisticsoptimization evaluate regional courier zones, parcel consolidation, and packaging dimensions",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/optimization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

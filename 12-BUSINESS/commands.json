@@ -1,0 +1,2640 @@
+{
+  "domain": {
+    "num": "12",
+    "code": "BIZ",
+    "folder": "12-BUSINESS",
+    "group": "domain",
+    "name": {
+      "ro": "Afaceri și management",
+      "sr-Latn": "Biznis i menadžment",
+      "sr-Cyrl": "Бизнис и менаџмент",
+      "en": "AI Business & Management"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Notion"
+    ]
+  },
+  "count": 33,
+  "commands": [
+    {
+      "id": "BIZ-STR-001",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.1",
+      "category": {
+        "ro": "Strategie de afaceri",
+        "sr-Latn": "Poslovna strategija",
+        "sr-Cyrl": "Пословна стратегија",
+        "en": "Business Strategy"
+      },
+      "subcategory": {
+        "ro": "Planificare strategică",
+        "sr-Latn": "Strateško planiranje",
+        "sr-Cyrl": "Стратешко планирање",
+        "en": "Strategic Planning"
+      },
+      "specialization": {
+        "ro": "Strategie de afaceri",
+        "sr-Latn": "Poslovna strategija",
+        "sr-Cyrl": "Пословна стратегија",
+        "en": "Business Strategy"
+      },
+      "command": "/businessstrategy",
+      "name": {
+        "ro": "Strategie de afaceri",
+        "sr-Latn": "Poslovna strategija",
+        "sr-Cyrl": "Пословна стратегија",
+        "en": "Business Strategy"
+      },
+      "description": {
+        "ro": "Elaborează analize și cadre decizionale de strategie de afaceri pentru poziționare competitivă și creștere sustenabilă.",
+        "sr-Latn": "Izrađuje analize i okvire odlučivanja za «Poslovna strategija» radi konkurentskog pozicioniranja i održivog rasta.",
+        "sr-Cyrl": "Израђује анализе и оквире одлучивања за «Пословна стратегија» ради конкурентског позиционирања и одрживог раста.",
+        "en": "Develops business strategy frameworks and strategic assessments for competitive positioning and sustainable growth."
+      },
+      "purpose": {
+        "ro": "Sprijină fondatorii, managerii și consultanții în decizii strategice majore (planificare strategică).",
+        "sr-Latn": "Pomaže osnivačima, menadžerima i konsultantima u ključnim strateškim odlukama («Strateško planiranje»).",
+        "sr-Cyrl": "Помаже оснивачима, менаџерима и консултантима у кључним стратешким одлукама («Стратешко планирање»).",
+        "en": "Supports founders, executives, and consultants in high-impact strategic planning (strategic planning)."
+      },
+      "example": "/businessstrategy craft 18-month expansion strategy for a regional specialty food brand",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/growthstrategy"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-STR-002",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.1",
+      "category": {
+        "ro": "Strategie de afaceri",
+        "sr-Latn": "Poslovna strategija",
+        "sr-Cyrl": "Пословна стратегија",
+        "en": "Business Strategy"
+      },
+      "subcategory": {
+        "ro": "Planificare strategică",
+        "sr-Latn": "Strateško planiranje",
+        "sr-Cyrl": "Стратешко планирање",
+        "en": "Strategic Planning"
+      },
+      "specialization": {
+        "ro": "Plan de afaceri",
+        "sr-Latn": "Biznis plan",
+        "sr-Cyrl": "Бизнис план",
+        "en": "Business Plan"
+      },
+      "command": "/businessplan",
+      "name": {
+        "ro": "Plan de afaceri",
+        "sr-Latn": "Biznis plan",
+        "sr-Cyrl": "Бизнис план",
+        "en": "Business Plan"
+      },
+      "description": {
+        "ro": "Elaborează analize și cadre decizionale de plan de afaceri pentru poziționare competitivă și creștere sustenabilă.",
+        "sr-Latn": "Izrađuje analize i okvire odlučivanja za «Biznis plan» radi konkurentskog pozicioniranja i održivog rasta.",
+        "sr-Cyrl": "Израђује анализе и оквире одлучивања за «Бизнис план» ради конкурентског позиционирања и одрживог раста.",
+        "en": "Develops business plan frameworks and strategic assessments for competitive positioning and sustainable growth."
+      },
+      "purpose": {
+        "ro": "Sprijină fondatorii, managerii și consultanții în decizii strategice majore (planificare strategică).",
+        "sr-Latn": "Pomaže osnivačima, menadžerima i konsultantima u ključnim strateškim odlukama («Strateško planiranje»).",
+        "sr-Cyrl": "Помаже оснивачима, менаџерима и консултантима у кључним стратешким одлукама («Стратешко планирање»).",
+        "en": "Supports founders, executives, and consultants in high-impact strategic planning (strategic planning)."
+      },
+      "example": "/businessplan outline executive summary, market opportunity, unit economics, and 3-year milestones",
+      "parameters": [
+        "/comprehensive",
+        "/withheadings"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/proposalwriting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-STR-003",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.1",
+      "category": {
+        "ro": "Strategie de afaceri",
+        "sr-Latn": "Poslovna strategija",
+        "sr-Cyrl": "Пословна стратегија",
+        "en": "Business Strategy"
+      },
+      "subcategory": {
+        "ro": "Diagnostic",
+        "sr-Latn": "Dijagnostika",
+        "sr-Cyrl": "Дијагностика",
+        "en": "Diagnostics"
+      },
+      "specialization": {
+        "ro": "Analiză SWOT",
+        "sr-Latn": "SWOT analiza",
+        "sr-Cyrl": "SWOT анализа",
+        "en": "SWOT Analysis"
+      },
+      "command": "/swotanalysis",
+      "name": {
+        "ro": "Analiză SWOT",
+        "sr-Latn": "SWOT analiza",
+        "sr-Cyrl": "SWOT анализа",
+        "en": "SWOT Analysis"
+      },
+      "description": {
+        "ro": "Elaborează analize și cadre decizionale de analiză SWOT pentru poziționare competitivă și creștere sustenabilă.",
+        "sr-Latn": "Izrađuje analize i okvire odlučivanja za «SWOT analiza» radi konkurentskog pozicioniranja i održivog rasta.",
+        "sr-Cyrl": "Израђује анализе и оквире одлучивања за «SWOT анализа» ради конкурентског позиционирања и одрживог раста.",
+        "en": "Develops SWOT analysis frameworks and strategic assessments for competitive positioning and sustainable growth."
+      },
+      "purpose": {
+        "ro": "Sprijină fondatorii, managerii și consultanții în decizii strategice majore (diagnostic).",
+        "sr-Latn": "Pomaže osnivačima, menadžerima i konsultantima u ključnim strateškim odlukama («Dijagnostika»).",
+        "sr-Cyrl": "Помаже оснивачима, менаџерима и консултантима у кључним стратешким одлукама («Дијагностика»).",
+        "en": "Supports founders, executives, and consultants in high-impact strategic planning (diagnostics)."
+      },
+      "example": "/swotanalysis structured SWOT matrix for launching a B2B document automation SaaS in Europe",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/competitoranalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-STR-004",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.1",
+      "category": {
+        "ro": "Strategie de afaceri",
+        "sr-Latn": "Poslovna strategija",
+        "sr-Cyrl": "Пословна стратегија",
+        "en": "Business Strategy"
+      },
+      "subcategory": {
+        "ro": "Piață",
+        "sr-Latn": "Tržište",
+        "sr-Cyrl": "Тржиште",
+        "en": "Market"
+      },
+      "specialization": {
+        "ro": "Analiză de piață",
+        "sr-Latn": "Analiza tržišta",
+        "sr-Cyrl": "Анализа тржишта",
+        "en": "Market Analysis"
+      },
+      "command": "/marketanalysis",
+      "name": {
+        "ro": "Analiză de piață",
+        "sr-Latn": "Analiza tržišta",
+        "sr-Cyrl": "Анализа тржишта",
+        "en": "Market Analysis"
+      },
+      "description": {
+        "ro": "Elaborează analize și cadre decizionale de analiză de piață pentru poziționare competitivă și creștere sustenabilă.",
+        "sr-Latn": "Izrađuje analize i okvire odlučivanja za «Analiza tržišta» radi konkurentskog pozicioniranja i održivog rasta.",
+        "sr-Cyrl": "Израђује анализе и оквире одлучивања за «Анализа тржишта» ради конкурентског позиционирања и одрживог раста.",
+        "en": "Develops market analysis frameworks and strategic assessments for competitive positioning and sustainable growth."
+      },
+      "purpose": {
+        "ro": "Sprijină fondatorii, managerii și consultanții în decizii strategice majore (piață).",
+        "sr-Latn": "Pomaže osnivačima, menadžerima i konsultantima u ključnim strateškim odlukama («Tržište»).",
+        "sr-Cyrl": "Помаже оснивачима, менаџерима и консултантима у кључним стратешким одлукама («Тржиште»).",
+        "en": "Supports founders, executives, and consultants in high-impact strategic planning (market)."
+      },
+      "example": "/marketanalysis estimate TAM/SAM/SOM and key buyer trends for electric micro-mobility",
+      "parameters": [
+        "/structuredreport",
+        "/noinventedfacts"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/competitoranalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-STR-005",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.1",
+      "category": {
+        "ro": "Strategie de afaceri",
+        "sr-Latn": "Poslovna strategija",
+        "sr-Cyrl": "Пословна стратегија",
+        "en": "Business Strategy"
+      },
+      "subcategory": {
+        "ro": "Piață",
+        "sr-Latn": "Tržište",
+        "sr-Cyrl": "Тржиште",
+        "en": "Market"
+      },
+      "specialization": {
+        "ro": "Analiză competitori",
+        "sr-Latn": "Analiza konkurencije",
+        "sr-Cyrl": "Анализа конкуренције",
+        "en": "Competitor Analysis"
+      },
+      "command": "/competitoranalysis",
+      "name": {
+        "ro": "Analiză competitori",
+        "sr-Latn": "Analiza konkurencije",
+        "sr-Cyrl": "Анализа конкуренције",
+        "en": "Competitor Analysis"
+      },
+      "description": {
+        "ro": "Elaborează analize și cadre decizionale de analiză competitori pentru poziționare competitivă și creștere sustenabilă.",
+        "sr-Latn": "Izrađuje analize i okvire odlučivanja za «Analiza konkurencije» radi konkurentskog pozicioniranja i održivog rasta.",
+        "sr-Cyrl": "Израђује анализе и оквире одлучивања за «Анализа конкуренције» ради конкурентског позиционирања и одрживог раста.",
+        "en": "Develops competitor analysis frameworks and strategic assessments for competitive positioning and sustainable growth."
+      },
+      "purpose": {
+        "ro": "Sprijină fondatorii, managerii și consultanții în decizii strategice majore (piață).",
+        "sr-Latn": "Pomaže osnivačima, menadžerima i konsultantima u ključnim strateškim odlukama («Tržište»).",
+        "sr-Cyrl": "Помаже оснивачима, менаџерима и консултантима у кључним стратешким одлукама («Тржиште»).",
+        "en": "Supports founders, executives, and consultants in high-impact strategic planning (market)."
+      },
+      "example": "/competitoranalysis feature, pricing, and positioning comparison table across top 5 competitors",
+      "parameters": [
+        "/table",
+        "/comparison"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/swotanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-STR-006",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.1",
+      "category": {
+        "ro": "Strategie de afaceri",
+        "sr-Latn": "Poslovna strategija",
+        "sr-Cyrl": "Пословна стратегија",
+        "en": "Business Strategy"
+      },
+      "subcategory": {
+        "ro": "Dezvoltare",
+        "sr-Latn": "Razvoj",
+        "sr-Cyrl": "Развој",
+        "en": "Growth"
+      },
+      "specialization": {
+        "ro": "Strategie de creștere",
+        "sr-Latn": "Strategija rasta",
+        "sr-Cyrl": "Стратегија раста",
+        "en": "Growth Strategy"
+      },
+      "command": "/growthstrategy",
+      "name": {
+        "ro": "Strategie de creștere",
+        "sr-Latn": "Strategija rasta",
+        "sr-Cyrl": "Стратегија раста",
+        "en": "Growth Strategy"
+      },
+      "description": {
+        "ro": "Elaborează analize și cadre decizionale de strategie de creștere pentru poziționare competitivă și creștere sustenabilă.",
+        "sr-Latn": "Izrađuje analize i okvire odlučivanja za «Strategija rasta» radi konkurentskog pozicioniranja i održivog rasta.",
+        "sr-Cyrl": "Израђује анализе и оквире одлучивања за «Стратегија раста» ради конкурентског позиционирања и одрживог раста.",
+        "en": "Develops growth strategy frameworks and strategic assessments for competitive positioning and sustainable growth."
+      },
+      "purpose": {
+        "ro": "Sprijină fondatorii, managerii și consultanții în decizii strategice majore (dezvoltare).",
+        "sr-Latn": "Pomaže osnivačima, menadžerima i konsultantima u ključnim strateškim odlukama («Razvoj»).",
+        "sr-Cyrl": "Помаже оснивачима, менаџерима и консултантима у кључним стратешким одлукама («Развој»).",
+        "en": "Supports founders, executives, and consultants in high-impact strategic planning (growth)."
+      },
+      "example": "/growthstrategy identify acquisition, activation, and referral loops for a freemium web tool",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/businessstrategy"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-STR-007",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.1",
+      "category": {
+        "ro": "Strategie de afaceri",
+        "sr-Latn": "Poslovna strategija",
+        "sr-Cyrl": "Пословна стратегија",
+        "en": "Business Strategy"
+      },
+      "subcategory": {
+        "ro": "Arhitectură business",
+        "sr-Latn": "Arhitektura biznisa",
+        "sr-Cyrl": "Архитектура бизниса",
+        "en": "Business Design"
+      },
+      "specialization": {
+        "ro": "Model de afaceri",
+        "sr-Latn": "Poslovni model",
+        "sr-Cyrl": "Пословни модел",
+        "en": "Business Model"
+      },
+      "command": "/businessmodel",
+      "name": {
+        "ro": "Model de afaceri",
+        "sr-Latn": "Poslovni model",
+        "sr-Cyrl": "Пословни модел",
+        "en": "Business Model"
+      },
+      "description": {
+        "ro": "Elaborează analize și cadre decizionale de model de afaceri pentru poziționare competitivă și creștere sustenabilă.",
+        "sr-Latn": "Izrađuje analize i okvire odlučivanja za «Poslovni model» radi konkurentskog pozicioniranja i održivog rasta.",
+        "sr-Cyrl": "Израђује анализе и оквире одлучивања за «Пословни модел» ради конкурентског позиционирања и одрживог раста.",
+        "en": "Develops business model frameworks and strategic assessments for competitive positioning and sustainable growth."
+      },
+      "purpose": {
+        "ro": "Sprijină fondatorii, managerii și consultanții în decizii strategice majore (arhitectură business).",
+        "sr-Latn": "Pomaže osnivačima, menadžerima i konsultantima u ključnim strateškim odlukama («Arhitektura biznisa»).",
+        "sr-Cyrl": "Помаже оснивачима, менаџерима и консултантима у кључним стратешким одлукама («Архитектура бизниса»).",
+        "en": "Supports founders, executives, and consultants in high-impact strategic planning (business design)."
+      },
+      "example": "/businessmodel populate a complete Business Model Canvas for an AI-assisted localization agency",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/businessplan"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-MGT-001",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.2",
+      "category": {
+        "ro": "Management și operațiuni",
+        "sr-Latn": "Menadžment i operacije",
+        "sr-Cyrl": "Менаџмент и операције",
+        "en": "Management & Operations"
+      },
+      "subcategory": {
+        "ro": "Proiecte",
+        "sr-Latn": "Projekti",
+        "sr-Cyrl": "Пројекти",
+        "en": "Projects"
+      },
+      "specialization": {
+        "ro": "Management de proiect",
+        "sr-Latn": "Upravljanje projektima",
+        "sr-Cyrl": "Управљање пројектима",
+        "en": "Project Management"
+      },
+      "command": "/projectmanagement",
+      "name": {
+        "ro": "Management de proiect",
+        "sr-Latn": "Upravljanje projektima",
+        "sr-Cyrl": "Управљање пројектима",
+        "en": "Project Management"
+      },
+      "description": {
+        "ro": "Organizează proiecte, echipe și procese prin management de proiect, clarificând responsabilitățile, termenele și riscurile.",
+        "sr-Latn": "Organizuje projekte, timove i procese kroz «Upravljanje projektima», definišući odgovornosti, rokove i rizike.",
+        "sr-Cyrl": "Организује пројекте, тимове и процесе кроз «Управљање пројектима», дефинишући одговорности, рокове и ризике.",
+        "en": "Organizes projects, teams, and workflows via project management, clarifying ownership, timelines, and operational risks."
+      },
+      "purpose": {
+        "ro": "Crește predictibilitatea execuției în echipe agile și organizații (proiecte).",
+        "sr-Latn": "Povećava predvidivost izvršenja u agilnim timovima i organizacijama («Projekti»).",
+        "sr-Cyrl": "Повећава предвидивост извршења у агилним тимовима и организацијама («Пројекти»).",
+        "en": "Improves execution predictability across agile teams and organizations (projects)."
+      },
+      "example": "/projectmanagement build phased launch plan with milestones, dependencies, and RACI matrix",
+      "parameters": [
+        "/table",
+        "/withheadings"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/taskplanning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-MGT-002",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.2",
+      "category": {
+        "ro": "Management și operațiuni",
+        "sr-Latn": "Menadžment i operacije",
+        "sr-Cyrl": "Менаџмент и операције",
+        "en": "Management & Operations"
+      },
+      "subcategory": {
+        "ro": "Execuție",
+        "sr-Latn": "Izvršenje",
+        "sr-Cyrl": "Извршење",
+        "en": "Execution"
+      },
+      "specialization": {
+        "ro": "Planificare sarcini",
+        "sr-Latn": "Planiranje zadataka",
+        "sr-Cyrl": "Планирање задатака",
+        "en": "Task Planning"
+      },
+      "command": "/taskplanning",
+      "name": {
+        "ro": "Planificare sarcini",
+        "sr-Latn": "Planiranje zadataka",
+        "sr-Cyrl": "Планирање задатака",
+        "en": "Task Planning"
+      },
+      "description": {
+        "ro": "Organizează proiecte, echipe și procese prin planificare sarcini, clarificând responsabilitățile, termenele și riscurile.",
+        "sr-Latn": "Organizuje projekte, timove i procese kroz «Planiranje zadataka», definišući odgovornosti, rokove i rizike.",
+        "sr-Cyrl": "Организује пројекте, тимове и процесе кроз «Планирање задатака», дефинишући одговорности, рокове и ризике.",
+        "en": "Organizes projects, teams, and workflows via task planning, clarifying ownership, timelines, and operational risks."
+      },
+      "purpose": {
+        "ro": "Crește predictibilitatea execuției în echipe agile și organizații (execuție).",
+        "sr-Latn": "Povećava predvidivost izvršenja u agilnim timovima i organizacijama («Izvršenje»).",
+        "sr-Cyrl": "Повећава предвидивост извршења у агилним тимовима и организацијама («Извршење»).",
+        "en": "Improves execution predictability across agile teams and organizations (execution)."
+      },
+      "example": "/taskplanning decompose website redesign into sprint-sized tasks with effort estimates",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/projectmanagement"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-MGT-003",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.2",
+      "category": {
+        "ro": "Management și operațiuni",
+        "sr-Latn": "Menadžment i operacije",
+        "sr-Cyrl": "Менаџмент и операције",
+        "en": "Management & Operations"
+      },
+      "subcategory": {
+        "ro": "Procese",
+        "sr-Latn": "Procesi",
+        "sr-Cyrl": "Процеси",
+        "en": "Processes"
+      },
+      "specialization": {
+        "ro": "Proiectare flux de lucru",
+        "sr-Latn": "Dizajn radnog toka (Workflow)",
+        "sr-Cyrl": "Дизајн радног тока (Wоркфлоw)",
+        "en": "Workflow Design"
+      },
+      "command": "/workflow",
+      "name": {
+        "ro": "Proiectare flux de lucru",
+        "sr-Latn": "Dizajn radnog toka (Workflow)",
+        "sr-Cyrl": "Дизајн радног тока (Wоркфлоw)",
+        "en": "Workflow Design"
+      },
+      "description": {
+        "ro": "Organizează proiecte, echipe și procese prin proiectare flux de lucru, clarificând responsabilitățile, termenele și riscurile.",
+        "sr-Latn": "Organizuje projekte, timove i procese kroz «Dizajn radnog toka (Workflow)», definišući odgovornosti, rokove i rizike.",
+        "sr-Cyrl": "Организује пројекте, тимове и процесе кроз «Дизајн радног тока (Wоркфлоw)», дефинишући одговорности, рокове и ризике.",
+        "en": "Organizes projects, teams, and workflows via workflow design, clarifying ownership, timelines, and operational risks."
+      },
+      "purpose": {
+        "ro": "Crește predictibilitatea execuției în echipe agile și organizații (procese).",
+        "sr-Latn": "Povećava predvidivost izvršenja u agilnim timovima i organizacijama («Procesi»).",
+        "sr-Cyrl": "Повећава предвидивост извршења у агилним тимовима и организацијама («Процеси»).",
+        "en": "Improves execution predictability across agile teams and organizations (processes)."
+      },
+      "example": "/workflow map end-to-end editorial publishing workflow from pitch to post-launch audit",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/processoptimization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-MGT-004",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.2",
+      "category": {
+        "ro": "Management și operațiuni",
+        "sr-Latn": "Menadžment i operacije",
+        "sr-Cyrl": "Менаџмент и операције",
+        "en": "Management & Operations"
+      },
+      "subcategory": {
+        "ro": "Procese",
+        "sr-Latn": "Procesi",
+        "sr-Cyrl": "Процеси",
+        "en": "Processes"
+      },
+      "specialization": {
+        "ro": "Optimizare procese",
+        "sr-Latn": "Optimizacija procesa",
+        "sr-Cyrl": "Оптимизација процеса",
+        "en": "Process Optimization"
+      },
+      "command": "/processoptimization",
+      "name": {
+        "ro": "Optimizare procese",
+        "sr-Latn": "Optimizacija procesa",
+        "sr-Cyrl": "Оптимизација процеса",
+        "en": "Process Optimization"
+      },
+      "description": {
+        "ro": "Organizează proiecte, echipe și procese prin optimizare procese, clarificând responsabilitățile, termenele și riscurile.",
+        "sr-Latn": "Organizuje projekte, timove i procese kroz «Optimizacija procesa», definišući odgovornosti, rokove i rizike.",
+        "sr-Cyrl": "Организује пројекте, тимове и процесе кроз «Оптимизација процеса», дефинишући одговорности, рокове и ризике.",
+        "en": "Organizes projects, teams, and workflows via process optimization, clarifying ownership, timelines, and operational risks."
+      },
+      "purpose": {
+        "ro": "Crește predictibilitatea execuției în echipe agile și organizații (procese).",
+        "sr-Latn": "Povećava predvidivost izvršenja u agilnim timovima i organizacijama («Procesi»).",
+        "sr-Cyrl": "Повећава предвидивост извршења у агилним тимовима и организацијама («Процеси»).",
+        "en": "Improves execution predictability across agile teams and organizations (processes)."
+      },
+      "example": "/processoptimization spot bottlenecks in customer onboarding and propose lean cycle-time reductions",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/workflow"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-MGT-005",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.2",
+      "category": {
+        "ro": "Management și operațiuni",
+        "sr-Latn": "Menadžment i operacije",
+        "sr-Cyrl": "Менаџмент и операције",
+        "en": "Management & Operations"
+      },
+      "subcategory": {
+        "ro": "Risc operațional",
+        "sr-Latn": "Operativni rizik",
+        "sr-Cyrl": "Оперативни ризик",
+        "en": "Operational Risk"
+      },
+      "specialization": {
+        "ro": "Tratarea riscurilor",
+        "sr-Latn": "Upravljanje rizicima",
+        "sr-Cyrl": "Управљање ризицима",
+        "en": "Risk Treatment"
+      },
+      "command": "/risktreatment",
+      "name": {
+        "ro": "Tratarea riscurilor",
+        "sr-Latn": "Upravljanje rizicima",
+        "sr-Cyrl": "Управљање ризицима",
+        "en": "Risk Treatment"
+      },
+      "description": {
+        "ro": "Organizează proiecte, echipe și procese prin tratarea riscurilor, clarificând responsabilitățile, termenele și riscurile.",
+        "sr-Latn": "Organizuje projekte, timove i procese kroz «Upravljanje rizicima», definišući odgovornosti, rokove i rizike.",
+        "sr-Cyrl": "Организује пројекте, тимове и процесе кроз «Управљање ризицима», дефинишући одговорности, рокове и ризике.",
+        "en": "Organizes projects, teams, and workflows via risk treatment, clarifying ownership, timelines, and operational risks."
+      },
+      "purpose": {
+        "ro": "Crește predictibilitatea execuției în echipe agile și organizații (risc operațional).",
+        "sr-Latn": "Povećava predvidivost izvršenja u agilnim timovima i organizacijama («Operativni rizik»).",
+        "sr-Cyrl": "Повећава предвидивост извршења у агилним тимовима и организацијама («Оперативни ризик»).",
+        "en": "Improves execution predictability across agile teams and organizations (operational risk)."
+      },
+      "example": "/risktreatment create risk register with likelihood, impact, mitigation owners, and fallback plans",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/riskmodeling"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-MGT-006",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.2",
+      "category": {
+        "ro": "Management și operațiuni",
+        "sr-Latn": "Menadžment i operacije",
+        "sr-Cyrl": "Менаџмент и операције",
+        "en": "Management & Operations"
+      },
+      "subcategory": {
+        "ro": "Decizie",
+        "sr-Latn": "Odlučivanje",
+        "sr-Cyrl": "Одлучивање",
+        "en": "Decision Making"
+      },
+      "specialization": {
+        "ro": "Matrice de decizie",
+        "sr-Latn": "Matrica odlučivanja",
+        "sr-Cyrl": "Матрица одлучивања",
+        "en": "Decision Matrix"
+      },
+      "command": "/decisionmatrix",
+      "name": {
+        "ro": "Matrice de decizie",
+        "sr-Latn": "Matrica odlučivanja",
+        "sr-Cyrl": "Матрица одлучивања",
+        "en": "Decision Matrix"
+      },
+      "description": {
+        "ro": "Organizează proiecte, echipe și procese prin matrice de decizie, clarificând responsabilitățile, termenele și riscurile.",
+        "sr-Latn": "Organizuje projekte, timove i procese kroz «Matrica odlučivanja», definišući odgovornosti, rokove i rizike.",
+        "sr-Cyrl": "Организује пројекте, тимове и процесе кроз «Матрица одлучивања», дефинишући одговорности, рокове и ризике.",
+        "en": "Organizes projects, teams, and workflows via decision matrix, clarifying ownership, timelines, and operational risks."
+      },
+      "purpose": {
+        "ro": "Crește predictibilitatea execuției în echipe agile și organizații (decizie).",
+        "sr-Latn": "Povećava predvidivost izvršenja u agilnim timovima i organizacijama («Odlučivanje»).",
+        "sr-Cyrl": "Повећава предвидивост извршења у агилним тимовима и организацијама («Одлучивање»).",
+        "en": "Improves execution predictability across agile teams and organizations (decision making)."
+      },
+      "example": "/decisionmatrix weighted scoring matrix evaluating 4 cloud database vendors across 6 criteria",
+      "parameters": [
+        "/table",
+        "/comparison"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/decisionassistant"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-MGT-007",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.2",
+      "category": {
+        "ro": "Management și operațiuni",
+        "sr-Latn": "Menadžment i operacije",
+        "sr-Cyrl": "Менаџмент и операције",
+        "en": "Management & Operations"
+      },
+      "subcategory": {
+        "ro": "Performanță",
+        "sr-Latn": "Performanse",
+        "sr-Cyrl": "Перформансе",
+        "en": "Performance"
+      },
+      "specialization": {
+        "ro": "Obiective și Rezultate Cheie (OKR)",
+        "sr-Latn": "Ciljevi i ključni rezultati (OKR)",
+        "sr-Cyrl": "Циљеви и кључни резултати (OKR)",
+        "en": "OKRs"
+      },
+      "command": "/okr",
+      "name": {
+        "ro": "Obiective și Rezultate Cheie (OKR)",
+        "sr-Latn": "Ciljevi i ključni rezultati (OKR)",
+        "sr-Cyrl": "Циљеви и кључни резултати (OKR)",
+        "en": "OKRs"
+      },
+      "description": {
+        "ro": "Organizează proiecte, echipe și procese prin obiective și rezultate cheie (OKR), clarificând responsabilitățile, termenele și riscurile.",
+        "sr-Latn": "Organizuje projekte, timove i procese kroz «Ciljevi i ključni rezultati (OKR)», definišući odgovornosti, rokove i rizike.",
+        "sr-Cyrl": "Организује пројекте, тимове и процесе кроз «Циљеви и кључни резултати (OKR)», дефинишући одговорности, рокове и ризике.",
+        "en": "Organizes projects, teams, and workflows via OKRs, clarifying ownership, timelines, and operational risks."
+      },
+      "purpose": {
+        "ro": "Crește predictibilitatea execuției în echipe agile și organizații (performanță).",
+        "sr-Latn": "Povećava predvidivost izvršenja u agilnim timovima i organizacijama («Performanse»).",
+        "sr-Cyrl": "Повећава предвидивост извршења у агилним тимовима и организацијама («Перформансе»).",
+        "en": "Improves execution predictability across agile teams and organizations (performance)."
+      },
+      "example": "/okr draft 3 ambitious quarterly Objectives with measurable, outcome-focused Key Results",
+      "parameters": [
+        "/numberedlist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/goalsetting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-FIN-001",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.3",
+      "category": {
+        "ro": "Finanțe",
+        "sr-Latn": "Finansije",
+        "sr-Cyrl": "Финансије",
+        "en": "Finance"
+      },
+      "subcategory": {
+        "ro": "Analiză",
+        "sr-Latn": "Analiza",
+        "sr-Cyrl": "Анализа",
+        "en": "Analysis"
+      },
+      "specialization": {
+        "ro": "Analiză financiară",
+        "sr-Latn": "Finansijska analiza",
+        "sr-Cyrl": "Финансијска анализа",
+        "en": "Financial Analysis"
+      },
+      "command": "/financialanalysis",
+      "name": {
+        "ro": "Analiză financiară",
+        "sr-Latn": "Finansijska analiza",
+        "sr-Cyrl": "Финансијска анализа",
+        "en": "Financial Analysis"
+      },
+      "description": {
+        "ro": "Structurează modele și evaluări financiare prin analiză financiară, oferind vizibilitate asupra costurilor, marjelor și rentabilității.",
+        "sr-Latn": "Strukturira finansijske modele i procene kroz «Finansijska analiza», pružajući uvid u troškove, marže i isplativost.",
+        "sr-Cyrl": "Структурира финансијске моделе и процене кроз «Финансијска анализа», пружајући увид у трошкове, марже и исплативост.",
+        "en": "Structures financial analyses and models via financial analysis, illuminating costs, margins, and investment returns."
+      },
+      "purpose": {
+        "ro": "Sprijină bugetarea, evaluarea investițiilor și controlul financiar (analiză).",
+        "sr-Latn": "Podržava budžetiranje, procenu investicija i finansijsku kontrolu («Analiza»).",
+        "sr-Cyrl": "Подржава буџетирање, процену инвестиција и финансијску контролу («Анализа»).",
+        "en": "Supports budgeting, investment appraisal, and financial planning (analysis)."
+      },
+      "example": "/financialanalysis compute gross margin, operating margin, and burn-rate trends from P&L summary",
+      "parameters": [
+        "/table",
+        "/noassumptions"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/profitability"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-FIN-002",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.3",
+      "category": {
+        "ro": "Finanțe",
+        "sr-Latn": "Finansije",
+        "sr-Cyrl": "Финансије",
+        "en": "Finance"
+      },
+      "subcategory": {
+        "ro": "Buget",
+        "sr-Latn": "Budžet",
+        "sr-Cyrl": "Буџет",
+        "en": "Budgeting"
+      },
+      "specialization": {
+        "ro": "Planificare bugetară",
+        "sr-Latn": "Planiranje budžeta",
+        "sr-Cyrl": "Планирање буџета",
+        "en": "Budget Planning"
+      },
+      "command": "/budgetplanning",
+      "name": {
+        "ro": "Planificare bugetară",
+        "sr-Latn": "Planiranje budžeta",
+        "sr-Cyrl": "Планирање буџета",
+        "en": "Budget Planning"
+      },
+      "description": {
+        "ro": "Structurează modele și evaluări financiare prin planificare bugetară, oferind vizibilitate asupra costurilor, marjelor și rentabilității.",
+        "sr-Latn": "Strukturira finansijske modele i procene kroz «Planiranje budžeta», pružajući uvid u troškove, marže i isplativost.",
+        "sr-Cyrl": "Структурира финансијске моделе и процене кроз «Планирање буџета», пружајући увид у трошкове, марже и исплативост.",
+        "en": "Structures financial analyses and models via budget planning, illuminating costs, margins, and investment returns."
+      },
+      "purpose": {
+        "ro": "Sprijină bugetarea, evaluarea investițiilor și controlul financiar (buget).",
+        "sr-Latn": "Podržava budžetiranje, procenu investicija i finansijsku kontrolu («Budžet»).",
+        "sr-Cyrl": "Подржава буџетирање, процену инвестиција и финансијску контролу («Буџет»).",
+        "en": "Supports budgeting, investment appraisal, and financial planning (budgeting)."
+      },
+      "example": "/budgetplanning build 12-month departmental operating budget with 10% contingency reserve",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/costanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-FIN-003",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.3",
+      "category": {
+        "ro": "Finanțe",
+        "sr-Latn": "Finansije",
+        "sr-Cyrl": "Финансије",
+        "en": "Finance"
+      },
+      "subcategory": {
+        "ro": "Lichiditate",
+        "sr-Latn": "Likvidnost",
+        "sr-Cyrl": "Ликвидност",
+        "en": "Liquidity"
+      },
+      "specialization": {
+        "ro": "Flux de numerar (Cash Flow)",
+        "sr-Latn": "Tok novca (Cash Flow)",
+        "sr-Cyrl": "Ток новца (Cash Flow)",
+        "en": "Cash Flow"
+      },
+      "command": "/cashflow",
+      "name": {
+        "ro": "Flux de numerar (Cash Flow)",
+        "sr-Latn": "Tok novca (Cash Flow)",
+        "sr-Cyrl": "Ток новца (Cash Flow)",
+        "en": "Cash Flow"
+      },
+      "description": {
+        "ro": "Structurează modele și evaluări financiare prin Flux de numerar (Cash Flow), oferind vizibilitate asupra costurilor, marjelor și rentabilității.",
+        "sr-Latn": "Strukturira finansijske modele i procene kroz «Tok novca (Cash Flow)», pružajući uvid u troškove, marže i isplativost.",
+        "sr-Cyrl": "Структурира финансијске моделе и процене кроз «Ток новца (Cash Flow)», пружајући увид у трошкове, марже и исплативост.",
+        "en": "Structures financial analyses and models via cash flow, illuminating costs, margins, and investment returns."
+      },
+      "purpose": {
+        "ro": "Sprijină bugetarea, evaluarea investițiilor și controlul financiar (lichiditate).",
+        "sr-Latn": "Podržava budžetiranje, procenu investicija i finansijsku kontrolu («Likvidnost»).",
+        "sr-Cyrl": "Подржава буџетирање, процену инвестиција и финансијску контролу («Ликвидност»).",
+        "en": "Supports budgeting, investment appraisal, and financial planning (liquidity)."
+      },
+      "example": "/cashflow project monthly operating inflows, outflows, and net cash runway under 3 scenarios",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/financialforecast"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-FIN-004",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.3",
+      "category": {
+        "ro": "Finanțe",
+        "sr-Latn": "Finansije",
+        "sr-Cyrl": "Финансије",
+        "en": "Finance"
+      },
+      "subcategory": {
+        "ro": "Costuri",
+        "sr-Latn": "Troškovi",
+        "sr-Cyrl": "Трошкови",
+        "en": "Costs"
+      },
+      "specialization": {
+        "ro": "Analiză de costuri",
+        "sr-Latn": "Analiza troškova",
+        "sr-Cyrl": "Анализа трошкова",
+        "en": "Cost Analysis"
+      },
+      "command": "/costanalysis",
+      "name": {
+        "ro": "Analiză de costuri",
+        "sr-Latn": "Analiza troškova",
+        "sr-Cyrl": "Анализа трошкова",
+        "en": "Cost Analysis"
+      },
+      "description": {
+        "ro": "Structurează modele și evaluări financiare prin analiză de costuri, oferind vizibilitate asupra costurilor, marjelor și rentabilității.",
+        "sr-Latn": "Strukturira finansijske modele i procene kroz «Analiza troškova», pružajući uvid u troškove, marže i isplativost.",
+        "sr-Cyrl": "Структурира финансијске моделе и процене кроз «Анализа трошкова», пружајући увид у трошкове, марже и исплативост.",
+        "en": "Structures financial analyses and models via cost analysis, illuminating costs, margins, and investment returns."
+      },
+      "purpose": {
+        "ro": "Sprijină bugetarea, evaluarea investițiilor și controlul financiar (costuri).",
+        "sr-Latn": "Podržava budžetiranje, procenu investicija i finansijsku kontrolu («Troškovi»).",
+        "sr-Cyrl": "Подржава буџетирање, процену инвестиција и финансијску контролу («Трошкови»).",
+        "en": "Supports budgeting, investment appraisal, and financial planning (costs)."
+      },
+      "example": "/costanalysis separate fixed vs variable unit costs and calculate break-even sales volume",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/budgetplanning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-FIN-005",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.3",
+      "category": {
+        "ro": "Finanțe",
+        "sr-Latn": "Finansije",
+        "sr-Cyrl": "Финансије",
+        "en": "Finance"
+      },
+      "subcategory": {
+        "ro": "Prognoză",
+        "sr-Latn": "Prognoza",
+        "sr-Cyrl": "Прогноза",
+        "en": "Forecasting"
+      },
+      "specialization": {
+        "ro": "Prognoză financiară",
+        "sr-Latn": "Finansijska prognoza",
+        "sr-Cyrl": "Финансијска прогноза",
+        "en": "Financial Forecast"
+      },
+      "command": "/financialforecast",
+      "name": {
+        "ro": "Prognoză financiară",
+        "sr-Latn": "Finansijska prognoza",
+        "sr-Cyrl": "Финансијска прогноза",
+        "en": "Financial Forecast"
+      },
+      "description": {
+        "ro": "Structurează modele și evaluări financiare prin prognoză financiară, oferind vizibilitate asupra costurilor, marjelor și rentabilității.",
+        "sr-Latn": "Strukturira finansijske modele i procene kroz «Finansijska prognoza», pružajući uvid u troškove, marže i isplativost.",
+        "sr-Cyrl": "Структурира финансијске моделе и процене кроз «Финансијска прогноза», пружајући увид у трошкове, марже и исплативост.",
+        "en": "Structures financial analyses and models via financial forecast, illuminating costs, margins, and investment returns."
+      },
+      "purpose": {
+        "ro": "Sprijină bugetarea, evaluarea investițiilor și controlul financiar (prognoză).",
+        "sr-Latn": "Podržava budžetiranje, procenu investicija i finansijsku kontrolu («Prognoza»).",
+        "sr-Cyrl": "Подржава буџетирање, процену инвестиција и финансијску контролу («Прогноза»).",
+        "en": "Supports budgeting, investment appraisal, and financial planning (forecasting)."
+      },
+      "example": "/financialforecast create conservative, base, and upside 3-year revenue projections with explicit assumptions",
+      "parameters": [
+        "/table",
+        "/noassumptions"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/cashflow"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-FIN-006",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.3",
+      "category": {
+        "ro": "Finanțe",
+        "sr-Latn": "Finansije",
+        "sr-Cyrl": "Финансије",
+        "en": "Finance"
+      },
+      "subcategory": {
+        "ro": "Rentabilitate",
+        "sr-Latn": "Profitabilnost",
+        "sr-Cyrl": "Профитабилност",
+        "en": "Profitability"
+      },
+      "specialization": {
+        "ro": "Analiză profitabilitate",
+        "sr-Latn": "Analiza profitabilnosti",
+        "sr-Cyrl": "Анализа профитабилности",
+        "en": "Profitability Analysis"
+      },
+      "command": "/profitability",
+      "name": {
+        "ro": "Analiză profitabilitate",
+        "sr-Latn": "Analiza profitabilnosti",
+        "sr-Cyrl": "Анализа профитабилности",
+        "en": "Profitability Analysis"
+      },
+      "description": {
+        "ro": "Structurează modele și evaluări financiare prin analiză profitabilitate, oferind vizibilitate asupra costurilor, marjelor și rentabilității.",
+        "sr-Latn": "Strukturira finansijske modele i procene kroz «Analiza profitabilnosti», pružajući uvid u troškove, marže i isplativost.",
+        "sr-Cyrl": "Структурира финансијске моделе и процене кроз «Анализа профитабилности», пружајући увид у трошкове, марже и исплативост.",
+        "en": "Structures financial analyses and models via profitability analysis, illuminating costs, margins, and investment returns."
+      },
+      "purpose": {
+        "ro": "Sprijină bugetarea, evaluarea investițiilor și controlul financiar (rentabilitate).",
+        "sr-Latn": "Podržava budžetiranje, procenu investicija i finansijsku kontrolu («Profitabilnost»).",
+        "sr-Cyrl": "Подржава буџетирање, процену инвестиција и финансијску контролу («Профитабилност»).",
+        "en": "Supports budgeting, investment appraisal, and financial planning (profitability)."
+      },
+      "example": "/profitability evaluate contribution margin per product line to identify highest-leverage SKUs",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/financialanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-FIN-007",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.3",
+      "category": {
+        "ro": "Finanțe",
+        "sr-Latn": "Finansije",
+        "sr-Cyrl": "Финансије",
+        "en": "Finance"
+      },
+      "subcategory": {
+        "ro": "Investiții",
+        "sr-Latn": "Investicije",
+        "sr-Cyrl": "Инвестиције",
+        "en": "Investments"
+      },
+      "specialization": {
+        "ro": "Calcul rentabilitate investiție (ROI)",
+        "sr-Latn": "Proračun povrata investicije (ROI)",
+        "sr-Cyrl": "Прорачун поврата инвестиције (ROI)",
+        "en": "ROI Calculation"
+      },
+      "command": "/roi",
+      "name": {
+        "ro": "Calcul rentabilitate investiție (ROI)",
+        "sr-Latn": "Proračun povrata investicije (ROI)",
+        "sr-Cyrl": "Прорачун поврата инвестиције (ROI)",
+        "en": "ROI Calculation"
+      },
+      "description": {
+        "ro": "Structurează modele și evaluări financiare prin calcul rentabilitate investiție (ROI), oferind vizibilitate asupra costurilor, marjelor și rentabilității.",
+        "sr-Latn": "Strukturira finansijske modele i procene kroz «Proračun povrata investicije (ROI)», pružajući uvid u troškove, marže i isplativost.",
+        "sr-Cyrl": "Структурира финансијске моделе и процене кроз «Прорачун поврата инвестиције (ROI)», пружајући увид у трошкове, марже и исплативост.",
+        "en": "Structures financial analyses and models via ROI calculation, illuminating costs, margins, and investment returns."
+      },
+      "purpose": {
+        "ro": "Sprijină bugetarea, evaluarea investițiilor și controlul financiar (investiții).",
+        "sr-Latn": "Podržava budžetiranje, procenu investicija i finansijsku kontrolu («Investicije»).",
+        "sr-Cyrl": "Подржава буџетирање, процену инвестиција и финансијску контролу («Инвестиције»).",
+        "en": "Supports budgeting, investment appraisal, and financial planning (investments)."
+      },
+      "example": "/roi calculate payback period, net benefit, and 24-month ROI of automating invoice processing",
+      "parameters": [
+        "/stepbystep",
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/costanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-HRM-001",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.4",
+      "category": {
+        "ro": "Resurse umane",
+        "sr-Latn": "Ljudski resursi (HR)",
+        "sr-Cyrl": "Људски ресурси (ХР)",
+        "en": "Human Resources"
+      },
+      "subcategory": {
+        "ro": "Atragere talente",
+        "sr-Latn": "Privlačenje talenata",
+        "sr-Cyrl": "Привлачење талената",
+        "en": "Talent Acquisition"
+      },
+      "specialization": {
+        "ro": "Strategie recrutare",
+        "sr-Latn": "Strategija zapošljavanja",
+        "sr-Cyrl": "Стратегија запошљавања",
+        "en": "Recruitment"
+      },
+      "command": "/recruitment",
+      "name": {
+        "ro": "Strategie recrutare",
+        "sr-Latn": "Strategija zapošljavanja",
+        "sr-Cyrl": "Стратегија запошљавања",
+        "en": "Recruitment"
+      },
+      "description": {
+        "ro": "Optimizează procesele de recrutare, integrare și dezvoltare a echipei prin strategie recrutare.",
+        "sr-Latn": "Optimizuje procese zapošljavanja, uvođenja u posao i razvoja tima pomoću «Strategija zapošljavanja».",
+        "sr-Cyrl": "Оптимизује процесе запошљавања, увођења у посао и развоја тима помоћу «Стратегија запошљавања».",
+        "en": "Streamlines hiring, onboarding, and talent development processes through recruitment."
+      },
+      "purpose": {
+        "ro": "Util pentru lideri de echipă și specialiști HR în definirea rolurilor și evaluare echitabilă (atragere talente).",
+        "sr-Latn": "Korisno za vođe timova i HR stručnjake u definisanju uloga i objektivnoj proceni («Privlačenje talenata»).",
+        "sr-Cyrl": "Корисно за вође тимова и ХР стручњаке у дефинисању улога и објективној процени («Привлачење талената»).",
+        "en": "Used by hiring managers and HR teams for clear role design and structured evaluations (talent acquisition)."
+      },
+      "example": "/recruitment design structured 4-stage hiring funnel with scorecards and turnaround SLAs",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/jobdescription"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-HRM-002",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.4",
+      "category": {
+        "ro": "Resurse umane",
+        "sr-Latn": "Ljudski resursi (HR)",
+        "sr-Cyrl": "Људски ресурси (ХР)",
+        "en": "Human Resources"
+      },
+      "subcategory": {
+        "ro": "Atragere talente",
+        "sr-Latn": "Privlačenje talenata",
+        "sr-Cyrl": "Привлачење талената",
+        "en": "Talent Acquisition"
+      },
+      "specialization": {
+        "ro": "Fișă de post (Job Description)",
+        "sr-Latn": "Opis radnog mesta",
+        "sr-Cyrl": "Опис радног места",
+        "en": "Job Description"
+      },
+      "command": "/jobdescription",
+      "name": {
+        "ro": "Fișă de post (Job Description)",
+        "sr-Latn": "Opis radnog mesta",
+        "sr-Cyrl": "Опис радног места",
+        "en": "Job Description"
+      },
+      "description": {
+        "ro": "Optimizează procesele de recrutare, integrare și dezvoltare a echipei prin fișă de post (Job Description).",
+        "sr-Latn": "Optimizuje procese zapošljavanja, uvođenja u posao i razvoja tima pomoću «Opis radnog mesta».",
+        "sr-Cyrl": "Оптимизује процесе запошљавања, увођења у посао и развоја тима помоћу «Опис радног места».",
+        "en": "Streamlines hiring, onboarding, and talent development processes through job description."
+      },
+      "purpose": {
+        "ro": "Util pentru lideri de echipă și specialiști HR în definirea rolurilor și evaluare echitabilă (atragere talente).",
+        "sr-Latn": "Korisno za vođe timova i HR stručnjake u definisanju uloga i objektivnoj proceni («Privlačenje talenata»).",
+        "sr-Cyrl": "Корисно за вође тимова и ХР стручњаке у дефинисању улога и објективној процени («Привлачење талената»).",
+        "en": "Used by hiring managers and HR teams for clear role design and structured evaluations (talent acquisition)."
+      },
+      "example": "/jobdescription write inclusive role description detailing 90-day impact goals and must-have skills",
+      "parameters": [
+        "/withheadings",
+        "/bulletpoints"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/recruitment"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-HRM-003",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.4",
+      "category": {
+        "ro": "Resurse umane",
+        "sr-Latn": "Ljudski resursi (HR)",
+        "sr-Cyrl": "Људски ресурси (ХР)",
+        "en": "Human Resources"
+      },
+      "subcategory": {
+        "ro": "Selecție",
+        "sr-Latn": "Selekcija",
+        "sr-Cyrl": "Селекција",
+        "en": "Selection"
+      },
+      "specialization": {
+        "ro": "Evaluare candidați",
+        "sr-Latn": "Procena kandidata",
+        "sr-Cyrl": "Процена кандидата",
+        "en": "Candidate Evaluation"
+      },
+      "command": "/candidateevaluation",
+      "name": {
+        "ro": "Evaluare candidați",
+        "sr-Latn": "Procena kandidata",
+        "sr-Cyrl": "Процена кандидата",
+        "en": "Candidate Evaluation"
+      },
+      "description": {
+        "ro": "Optimizează procesele de recrutare, integrare și dezvoltare a echipei prin evaluare candidați.",
+        "sr-Latn": "Optimizuje procese zapošljavanja, uvođenja u posao i razvoja tima pomoću «Procena kandidata».",
+        "sr-Cyrl": "Оптимизује процесе запошљавања, увођења у посао и развоја тима помоћу «Процена кандидата».",
+        "en": "Streamlines hiring, onboarding, and talent development processes through candidate evaluation."
+      },
+      "purpose": {
+        "ro": "Util pentru lideri de echipă și specialiști HR în definirea rolurilor și evaluare echitabilă (selecție).",
+        "sr-Latn": "Korisno za vođe timova i HR stručnjake u definisanju uloga i objektivnoj proceni («Selekcija»).",
+        "sr-Cyrl": "Корисно за вође тимова и ХР стручњаке у дефинисању улога и објективној процени («Селекција»).",
+        "en": "Used by hiring managers and HR teams for clear role design and structured evaluations (selection)."
+      },
+      "example": "/candidateevaluation create objective 1–5 behavioral rubric anchored to observable interview signals",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/interviewquestions"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-HRM-004",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.4",
+      "category": {
+        "ro": "Resurse umane",
+        "sr-Latn": "Ljudski resursi (HR)",
+        "sr-Cyrl": "Људски ресурси (ХР)",
+        "en": "Human Resources"
+      },
+      "subcategory": {
+        "ro": "Selecție",
+        "sr-Latn": "Selekcija",
+        "sr-Cyrl": "Селекција",
+        "en": "Selection"
+      },
+      "specialization": {
+        "ro": "Întrebări de interviu",
+        "sr-Latn": "Pitanja za intervju",
+        "sr-Cyrl": "Питања за интервју",
+        "en": "Interview Questions"
+      },
+      "command": "/interviewquestions",
+      "name": {
+        "ro": "Întrebări de interviu",
+        "sr-Latn": "Pitanja za intervju",
+        "sr-Cyrl": "Питања за интервју",
+        "en": "Interview Questions"
+      },
+      "description": {
+        "ro": "Optimizează procesele de recrutare, integrare și dezvoltare a echipei prin întrebări de interviu.",
+        "sr-Latn": "Optimizuje procese zapošljavanja, uvođenja u posao i razvoja tima pomoću «Pitanja za intervju».",
+        "sr-Cyrl": "Оптимизује процесе запошљавања, увођења у посао и развоја тима помоћу «Питања за интервју».",
+        "en": "Streamlines hiring, onboarding, and talent development processes through interview questions."
+      },
+      "purpose": {
+        "ro": "Util pentru lideri de echipă și specialiști HR în definirea rolurilor și evaluare echitabilă (selecție).",
+        "sr-Latn": "Korisno za vođe timova i HR stručnjake u definisanju uloga i objektivnoj proceni («Selekcija»).",
+        "sr-Cyrl": "Корисно за вође тимова и ХР стручњаке у дефинисању улога и објективној процени («Селекција»).",
+        "en": "Used by hiring managers and HR teams for clear role design and structured evaluations (selection)."
+      },
+      "example": "/interviewquestions generate 10 role-specific scenario questions with strong vs weak answer indicators",
+      "parameters": [
+        "/numberedlist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/candidateevaluation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-HRM-005",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.4",
+      "category": {
+        "ro": "Resurse umane",
+        "sr-Latn": "Ljudski resursi (HR)",
+        "sr-Cyrl": "Људски ресурси (ХР)",
+        "en": "Human Resources"
+      },
+      "subcategory": {
+        "ro": "Integrare",
+        "sr-Latn": "Integracija",
+        "sr-Cyrl": "Интеграција",
+        "en": "Integration"
+      },
+      "specialization": {
+        "ro": "Plan integrare (Onboarding)",
+        "sr-Latn": "Plan uvođenja u posao (Onboarding)",
+        "sr-Cyrl": "План увођења у посао (Onboarding)",
+        "en": "Onboarding Plan"
+      },
+      "command": "/onboarding",
+      "name": {
+        "ro": "Plan integrare (Onboarding)",
+        "sr-Latn": "Plan uvođenja u posao (Onboarding)",
+        "sr-Cyrl": "План увођења у посао (Onboarding)",
+        "en": "Onboarding Plan"
+      },
+      "description": {
+        "ro": "Optimizează procesele de recrutare, integrare și dezvoltare a echipei prin plan integrare (Onboarding).",
+        "sr-Latn": "Optimizuje procese zapošljavanja, uvođenja u posao i razvoja tima pomoću «Plan uvođenja u posao (Onboarding)».",
+        "sr-Cyrl": "Оптимизује процесе запошљавања, увођења у посао и развоја тима помоћу «План увођења у посао (Onboarding)».",
+        "en": "Streamlines hiring, onboarding, and talent development processes through onboarding plan."
+      },
+      "purpose": {
+        "ro": "Util pentru lideri de echipă și specialiști HR în definirea rolurilor și evaluare echitabilă (integrare).",
+        "sr-Latn": "Korisno za vođe timova i HR stručnjake u definisanju uloga i objektivnoj proceni («Integracija»).",
+        "sr-Cyrl": "Корисно за вође тимова и ХР стручњаке у дефинисању улога и објективној процени («Интеграција»).",
+        "en": "Used by hiring managers and HR teams for clear role design and structured evaluations (integration)."
+      },
+      "example": "/onboarding create 30-60-90 day onboarding roadmap with buddy check-ins and first-week milestones",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/traininganalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-HRM-006",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.4",
+      "category": {
+        "ro": "Resurse umane",
+        "sr-Latn": "Ljudski resursi (HR)",
+        "sr-Cyrl": "Људски ресурси (ХР)",
+        "en": "Human Resources"
+      },
+      "subcategory": {
+        "ro": "Dezvoltare echipă",
+        "sr-Latn": "Razvoj tima",
+        "sr-Cyrl": "Развој тима",
+        "en": "Team Growth"
+      },
+      "specialization": {
+        "ro": "Evaluare performanță",
+        "sr-Latn": "Procena radnog učinka",
+        "sr-Cyrl": "Процена радног учинка",
+        "en": "Performance Evaluation"
+      },
+      "command": "/performanceevaluation",
+      "name": {
+        "ro": "Evaluare performanță",
+        "sr-Latn": "Procena radnog učinka",
+        "sr-Cyrl": "Процена радног учинка",
+        "en": "Performance Evaluation"
+      },
+      "description": {
+        "ro": "Optimizează procesele de recrutare, integrare și dezvoltare a echipei prin evaluare performanță.",
+        "sr-Latn": "Optimizuje procese zapošljavanja, uvođenja u posao i razvoja tima pomoću «Procena radnog učinka».",
+        "sr-Cyrl": "Оптимизује процесе запошљавања, увођења у посао и развоја тима помоћу «Процена радног учинка».",
+        "en": "Streamlines hiring, onboarding, and talent development processes through performance evaluation."
+      },
+      "purpose": {
+        "ro": "Util pentru lideri de echipă și specialiști HR în definirea rolurilor și evaluare echitabilă (dezvoltare echipă).",
+        "sr-Latn": "Korisno za vođe timova i HR stručnjake u definisanju uloga i objektivnoj proceni («Razvoj tima»).",
+        "sr-Cyrl": "Корисно за вође тимова и ХР стручњаке у дефинисању улога и објективној процени («Развој тима»).",
+        "en": "Used by hiring managers and HR teams for clear role design and structured evaluations (team growth)."
+      },
+      "example": "/performanceevaluation structure balanced annual review highlighting strengths, impact, and growth plan",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/okr"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-SLS-001",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.5",
+      "category": {
+        "ro": "Vânzări",
+        "sr-Latn": "Prodaja",
+        "sr-Cyrl": "Продаја",
+        "en": "Sales"
+      },
+      "subcategory": {
+        "ro": "Strategie comercială",
+        "sr-Latn": "Prodajna strategija",
+        "sr-Cyrl": "Продајна стратегија",
+        "en": "Commercial Strategy"
+      },
+      "specialization": {
+        "ro": "Strategie de vânzări",
+        "sr-Latn": "Strategija prodaje",
+        "sr-Cyrl": "Стратегија продаје",
+        "en": "Sales Strategy"
+      },
+      "command": "/salesstrategy",
+      "name": {
+        "ro": "Strategie de vânzări",
+        "sr-Latn": "Strategija prodaje",
+        "sr-Cyrl": "Стратегија продаје",
+        "en": "Sales Strategy"
+      },
+      "description": {
+        "ro": "Structurează procese comerciale scalabile prin strategie de vânzări, de la prospectare până la estimarea veniturilor.",
+        "sr-Latn": "Strukturira skalabilne prodajne procese kroz «Strategija prodaje», od pronalaska klijenata do prognoze prihoda.",
+        "sr-Cyrl": "Структурира скалабилне продајне процесе кроз «Стратегија продаје», од проналаска клијената до прогнозе прихода.",
+        "en": "Structures repeatable commercial processes via sales strategy, from lead generation through revenue forecasting."
+      },
+      "purpose": {
+        "ro": "Crește rata de conversie și claritatea pipeline-ului comercial (strategie comercială).",
+        "sr-Latn": "Povećava stopu konverzije i preglednost prodajnog levka («Prodajna strategija»).",
+        "sr-Cyrl": "Повећава стопу конверзије и прегледност продајног левка («Продајна стратегија»).",
+        "en": "Improves conversion rates and commercial pipeline visibility (commercial strategy)."
+      },
+      "example": "/salesstrategy build consultative B2B outbound and inbound playbook for mid-market accounts",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/salesfunnel"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-SLS-002",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.5",
+      "category": {
+        "ro": "Vânzări",
+        "sr-Latn": "Prodaja",
+        "sr-Cyrl": "Продаја",
+        "en": "Sales"
+      },
+      "subcategory": {
+        "ro": "Prospectare",
+        "sr-Latn": "Prospektiranje",
+        "sr-Cyrl": "Проспектирање",
+        "en": "Prospecting"
+      },
+      "specialization": {
+        "ro": "Generare lead-uri",
+        "sr-Latn": "Generisanje potencijalnih klijenata",
+        "sr-Cyrl": "Генерисање потенцијалних клијената",
+        "en": "Lead Generation"
+      },
+      "command": "/leadgeneration",
+      "name": {
+        "ro": "Generare lead-uri",
+        "sr-Latn": "Generisanje potencijalnih klijenata",
+        "sr-Cyrl": "Генерисање потенцијалних клијената",
+        "en": "Lead Generation"
+      },
+      "description": {
+        "ro": "Structurează procese comerciale scalabile prin generare lead-uri, de la prospectare până la estimarea veniturilor.",
+        "sr-Latn": "Strukturira skalabilne prodajne procese kroz «Generisanje potencijalnih klijenata», od pronalaska klijenata do prognoze prihoda.",
+        "sr-Cyrl": "Структурира скалабилне продајне процесе кроз «Генерисање потенцијалних клијената», од проналаска клијената до прогнозе прихода.",
+        "en": "Structures repeatable commercial processes via lead generation, from lead generation through revenue forecasting."
+      },
+      "purpose": {
+        "ro": "Crește rata de conversie și claritatea pipeline-ului comercial (prospectare).",
+        "sr-Latn": "Povećava stopu konverzije i preglednost prodajnog levka («Prospektiranje»).",
+        "sr-Cyrl": "Повећава стопу конверзије и прегледност продајног левка («Проспектирање»).",
+        "en": "Improves conversion rates and commercial pipeline visibility (prospecting)."
+      },
+      "example": "/leadgeneration define ICP qualification checklist and 3 value-first outreach angles",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/customersegmentation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-SLS-003",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.5",
+      "category": {
+        "ro": "Vânzări",
+        "sr-Latn": "Prodaja",
+        "sr-Cyrl": "Продаја",
+        "en": "Sales"
+      },
+      "subcategory": {
+        "ro": "Conversie",
+        "sr-Latn": "Konverzija",
+        "sr-Cyrl": "Конверзија",
+        "en": "Conversion"
+      },
+      "specialization": {
+        "ro": "Pâlnie de vânzări (Sales Funnel)",
+        "sr-Latn": "Prodajni levak (Sales Funnel)",
+        "sr-Cyrl": "Продајни левак (Sales Funnel)",
+        "en": "Sales Funnel"
+      },
+      "command": "/salesfunnel",
+      "name": {
+        "ro": "Pâlnie de vânzări (Sales Funnel)",
+        "sr-Latn": "Prodajni levak (Sales Funnel)",
+        "sr-Cyrl": "Продајни левак (Sales Funnel)",
+        "en": "Sales Funnel"
+      },
+      "description": {
+        "ro": "Structurează procese comerciale scalabile prin pâlnie de vânzări (Sales Funnel), de la prospectare până la estimarea veniturilor.",
+        "sr-Latn": "Strukturira skalabilne prodajne procese kroz «Prodajni levak (Sales Funnel)», od pronalaska klijenata do prognoze prihoda.",
+        "sr-Cyrl": "Структурира скалабилне продајне процесе кроз «Продајни левак (Sales Funnel)», од проналаска клијената до прогнозе прихода.",
+        "en": "Structures repeatable commercial processes via sales funnel, from lead generation through revenue forecasting."
+      },
+      "purpose": {
+        "ro": "Crește rata de conversie și claritatea pipeline-ului comercial (conversie).",
+        "sr-Latn": "Povećava stopu konverzije i preglednost prodajnog levka («Konverzija»).",
+        "sr-Cyrl": "Повећава стопу конверзије и прегледност продајног левка («Конверзија»).",
+        "en": "Improves conversion rates and commercial pipeline visibility (conversion)."
+      },
+      "example": "/salesfunnel map awareness, discovery, demo, proposal, and close stages with conversion benchmarks",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/conversionanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-SLS-004",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.5",
+      "category": {
+        "ro": "Vânzări",
+        "sr-Latn": "Prodaja",
+        "sr-Cyrl": "Продаја",
+        "en": "Sales"
+      },
+      "subcategory": {
+        "ro": "Audiență",
+        "sr-Latn": "Publika",
+        "sr-Cyrl": "Публика",
+        "en": "Audience"
+      },
+      "specialization": {
+        "ro": "Segmentare clienți",
+        "sr-Latn": "Segmentacija kupaca",
+        "sr-Cyrl": "Сегментација купаца",
+        "en": "Customer Segmentation"
+      },
+      "command": "/customersegmentation",
+      "name": {
+        "ro": "Segmentare clienți",
+        "sr-Latn": "Segmentacija kupaca",
+        "sr-Cyrl": "Сегментација купаца",
+        "en": "Customer Segmentation"
+      },
+      "description": {
+        "ro": "Structurează procese comerciale scalabile prin segmentare clienți, de la prospectare până la estimarea veniturilor.",
+        "sr-Latn": "Strukturira skalabilne prodajne procese kroz «Segmentacija kupaca», od pronalaska klijenata do prognoze prihoda.",
+        "sr-Cyrl": "Структурира скалабилне продајне процесе кроз «Сегментација купаца», од проналаска клијената до прогнозе прихода.",
+        "en": "Structures repeatable commercial processes via customer segmentation, from lead generation through revenue forecasting."
+      },
+      "purpose": {
+        "ro": "Crește rata de conversie și claritatea pipeline-ului comercial (audiență).",
+        "sr-Latn": "Povećava stopu konverzije i preglednost prodajnog levka («Publika»).",
+        "sr-Cyrl": "Повећава стопу конверзије и прегледност продајног левка («Публика»).",
+        "en": "Improves conversion rates and commercial pipeline visibility (audience)."
+      },
+      "example": "/customersegmentation segment customer base by RFM (Recency, Frequency, Monetary) tiers with action plans",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/clustering"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-SLS-005",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.5",
+      "category": {
+        "ro": "Vânzări",
+        "sr-Latn": "Prodaja",
+        "sr-Cyrl": "Продаја",
+        "en": "Sales"
+      },
+      "subcategory": {
+        "ro": "Relații clienți",
+        "sr-Latn": "Odnosi sa klijentima",
+        "sr-Cyrl": "Односи са клијентима",
+        "en": "Customer Relations"
+      },
+      "specialization": {
+        "ro": "Strategie CRM",
+        "sr-Latn": "CRM strategija",
+        "sr-Cyrl": "CRM стратегија",
+        "en": "CRM Strategy"
+      },
+      "command": "/crmstrategy",
+      "name": {
+        "ro": "Strategie CRM",
+        "sr-Latn": "CRM strategija",
+        "sr-Cyrl": "CRM стратегија",
+        "en": "CRM Strategy"
+      },
+      "description": {
+        "ro": "Structurează procese comerciale scalabile prin strategie CRM, de la prospectare până la estimarea veniturilor.",
+        "sr-Latn": "Strukturira skalabilne prodajne procese kroz «CRM strategija», od pronalaska klijenata do prognoze prihoda.",
+        "sr-Cyrl": "Структурира скалабилне продајне процесе кроз «CRM стратегија», од проналаска клијената до прогнозе прихода.",
+        "en": "Structures repeatable commercial processes via CRM strategy, from lead generation through revenue forecasting."
+      },
+      "purpose": {
+        "ro": "Crește rata de conversie și claritatea pipeline-ului comercial (relații clienți).",
+        "sr-Latn": "Povećava stopu konverzije i preglednost prodajnog levka («Odnosi sa klijentima»).",
+        "sr-Cyrl": "Повећава стопу конверзије и прегледност продајног левка («Односи са клијентима»).",
+        "en": "Improves conversion rates and commercial pipeline visibility (customer relations)."
+      },
+      "example": "/crmstrategy define clean pipeline stages, required deal fields, and automated follow-up reminders",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/workflow"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "BIZ-SLS-006",
+      "domain_id": "12",
+      "domain_code": "BIZ",
+      "domain": {
+        "ro": "Afaceri și management",
+        "sr-Latn": "Biznis i menadžment",
+        "sr-Cyrl": "Бизнис и менаџмент",
+        "en": "AI Business & Management"
+      },
+      "domain_group": "domain",
+      "category_id": "12.5",
+      "category": {
+        "ro": "Vânzări",
+        "sr-Latn": "Prodaja",
+        "sr-Cyrl": "Продаја",
+        "en": "Sales"
+      },
+      "subcategory": {
+        "ro": "Prognoză",
+        "sr-Latn": "Prognoza",
+        "sr-Cyrl": "Прогноза",
+        "en": "Forecasting"
+      },
+      "specialization": {
+        "ro": "Prognoză de vânzări",
+        "sr-Latn": "Prognoza prodaje",
+        "sr-Cyrl": "Прогноза продаје",
+        "en": "Sales Forecast"
+      },
+      "command": "/salesforecast",
+      "name": {
+        "ro": "Prognoză de vânzări",
+        "sr-Latn": "Prognoza prodaje",
+        "sr-Cyrl": "Прогноза продаје",
+        "en": "Sales Forecast"
+      },
+      "description": {
+        "ro": "Structurează procese comerciale scalabile prin prognoză de vânzări, de la prospectare până la estimarea veniturilor.",
+        "sr-Latn": "Strukturira skalabilne prodajne procese kroz «Prognoza prodaje», od pronalaska klijenata do prognoze prihoda.",
+        "sr-Cyrl": "Структурира скалабилне продајне процесе кроз «Прогноза продаје», од проналаска клијената до прогнозе прихода.",
+        "en": "Structures repeatable commercial processes via sales forecast, from lead generation through revenue forecasting."
+      },
+      "purpose": {
+        "ro": "Crește rata de conversie și claritatea pipeline-ului comercial (prognoză).",
+        "sr-Latn": "Povećava stopu konverzije i preglednost prodajnog levka («Prognoza»).",
+        "sr-Cyrl": "Повећава стопу конверзије и прегледност продајног левка («Прогноза»).",
+        "en": "Improves conversion rates and commercial pipeline visibility (forecasting)."
+      },
+      "example": "/salesforecast build weighted pipeline revenue forecast categorized into commit, best-case, and upside",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion"
+      ],
+      "synonyms": [
+        "/forecasting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

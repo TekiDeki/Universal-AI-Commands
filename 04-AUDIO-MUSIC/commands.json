@@ -1,0 +1,3762 @@
+{
+  "domain": {
+    "num": "04",
+    "code": "AUD",
+    "folder": "04-AUDIO-MUSIC",
+    "group": "domain",
+    "name": {
+      "ro": "Audio și muzică AI",
+      "sr-Latn": "AI audio i muzika",
+      "sr-Cyrl": "AI аудио и музика",
+      "en": "AI Audio & Music"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "Suno",
+      "Udio",
+      "ElevenLabs",
+      "ChatGPT"
+    ]
+  },
+  "count": 49,
+  "commands": [
+    {
+      "id": "AUD-MUS-001",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.1",
+      "category": {
+        "ro": "Generare muzicală",
+        "sr-Latn": "Generisanje muzike",
+        "sr-Cyrl": "Генерисање музике",
+        "en": "Music Generation"
+      },
+      "subcategory": {
+        "ro": "General",
+        "sr-Latn": "Opšte",
+        "sr-Cyrl": "Опште",
+        "en": "General"
+      },
+      "specialization": {
+        "ro": "Generare muzică generală",
+        "sr-Latn": "Opšte generisanje muzike",
+        "sr-Cyrl": "Опште генерисање музике",
+        "en": "Music Generation"
+      },
+      "command": "/musicgeneration",
+      "name": {
+        "ro": "Generare muzică generală",
+        "sr-Latn": "Opšte generisanje muzike",
+        "sr-Cyrl": "Опште генерисање музике",
+        "en": "Music Generation"
+      },
+      "description": {
+        "ro": "Ghidează generarea unei piese în stilul generare muzică generală, definind instrumentația, tempoul, energia și atmosfera sonoră.",
+        "sr-Latn": "Usmerava generisanje kompozicije u stilu «Opšte generisanje muzike», određujući instrumentaciju, tempo, energiju i zvučnu atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање композиције у стилу «Опште генерисање музике», одређујући инструментацију, темпо, енергију и звучну атмосферу.",
+        "en": "Guides AI music generation in music generation style, specifying instrumentation, tempo, energy, and sonic atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru coloane sonore, fundaluri video, prototipare muzicală și creație audio (general).",
+        "sr-Latn": "Idealno za filmsku muziku, video pozadine, muzičke prototipove i audio produkciju («Opšte»).",
+        "sr-Cyrl": "Идеално за филмску музику, видео позадине, музичке прототипове и аудио продукцију («Опште»).",
+        "en": "Ideal for soundtracks, video beds, musical prototyping, and creative audio production (general)."
+      },
+      "example": "/musicgeneration uplifting acoustic folk instrumental, 108 BPM, warm acoustic guitar and cello",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/soundtrack"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-MUS-002",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.1",
+      "category": {
+        "ro": "Generare muzicală",
+        "sr-Latn": "Generisanje muzike",
+        "sr-Cyrl": "Генерисање музике",
+        "en": "Music Generation"
+      },
+      "subcategory": {
+        "ro": "Coloană sonoră",
+        "sr-Latn": "Filmska muzika",
+        "sr-Cyrl": "Филмска музика",
+        "en": "Soundtrack"
+      },
+      "specialization": {
+        "ro": "Muzică cinematografică",
+        "sr-Latn": "Filmska muzika",
+        "sr-Cyrl": "Филмска музика",
+        "en": "Cinematic Music"
+      },
+      "command": "/cinematicmusic",
+      "name": {
+        "ro": "Muzică cinematografică",
+        "sr-Latn": "Filmska muzika",
+        "sr-Cyrl": "Филмска музика",
+        "en": "Cinematic Music"
+      },
+      "description": {
+        "ro": "Ghidează generarea unei piese în stilul muzică cinematografică, definind instrumentația, tempoul, energia și atmosfera sonoră.",
+        "sr-Latn": "Usmerava generisanje kompozicije u stilu «Filmska muzika», određujući instrumentaciju, tempo, energiju i zvučnu atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање композиције у стилу «Филмска музика», одређујући инструментацију, темпо, енергију и звучну атмосферу.",
+        "en": "Guides AI music generation in cinematic music style, specifying instrumentation, tempo, energy, and sonic atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru coloane sonore, fundaluri video, prototipare muzicală și creație audio (coloană sonoră).",
+        "sr-Latn": "Idealno za filmsku muziku, video pozadine, muzičke prototipove i audio produkciju («Filmska muzika»).",
+        "sr-Cyrl": "Идеално за филмску музику, видео позадине, музичке прототипове и аудио продукцију («Филмска музика»).",
+        "en": "Ideal for soundtracks, video beds, musical prototyping, and creative audio production (soundtrack)."
+      },
+      "example": "/cinematicmusic sweeping emotional string crescendo with subtle French horns and timpani",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/orchestral",
+        "/soundtrack"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-MUS-003",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.1",
+      "category": {
+        "ro": "Generare muzicală",
+        "sr-Latn": "Generisanje muzike",
+        "sr-Cyrl": "Генерисање музике",
+        "en": "Music Generation"
+      },
+      "subcategory": {
+        "ro": "Atmosferic",
+        "sr-Latn": "Atmosferska",
+        "sr-Cyrl": "Атмосферска",
+        "en": "Atmospheric"
+      },
+      "specialization": {
+        "ro": "Muzică ambient",
+        "sr-Latn": "Ambijentalna muzika",
+        "sr-Cyrl": "Амбијентална музика",
+        "en": "Ambient Music"
+      },
+      "command": "/ambientmusic",
+      "name": {
+        "ro": "Muzică ambient",
+        "sr-Latn": "Ambijentalna muzika",
+        "sr-Cyrl": "Амбијентална музика",
+        "en": "Ambient Music"
+      },
+      "description": {
+        "ro": "Ghidează generarea unei piese în stilul muzică ambient, definind instrumentația, tempoul, energia și atmosfera sonoră.",
+        "sr-Latn": "Usmerava generisanje kompozicije u stilu «Ambijentalna muzika», određujući instrumentaciju, tempo, energiju i zvučnu atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање композиције у стилу «Амбијентална музика», одређујући инструментацију, темпо, енергију и звучну атмосферу.",
+        "en": "Guides AI music generation in ambient music style, specifying instrumentation, tempo, energy, and sonic atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru coloane sonore, fundaluri video, prototipare muzicală și creație audio (atmosferic).",
+        "sr-Latn": "Idealno za filmsku muziku, video pozadine, muzičke prototipove i audio produkciju («Atmosferska»).",
+        "sr-Cyrl": "Идеално за филмску музику, видео позадине, музичке прототипове и аудио продукцију («Атмосферска»).",
+        "en": "Ideal for soundtracks, video beds, musical prototyping, and creative audio production (atmospheric)."
+      },
+      "example": "/ambientmusic tranquil ethereal synth pads with distant rain texture for deep focus",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/lofi",
+        "/soundscape"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-MUS-004",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.1",
+      "category": {
+        "ro": "Generare muzicală",
+        "sr-Latn": "Generisanje muzike",
+        "sr-Cyrl": "Генерисање музике",
+        "en": "Music Generation"
+      },
+      "subcategory": {
+        "ro": "Clasic",
+        "sr-Latn": "Klasična",
+        "sr-Cyrl": "Класична",
+        "en": "Classical"
+      },
+      "specialization": {
+        "ro": "Muzică clasică",
+        "sr-Latn": "Klasična muzika",
+        "sr-Cyrl": "Класична музика",
+        "en": "Classical Music"
+      },
+      "command": "/classicalmusic",
+      "name": {
+        "ro": "Muzică clasică",
+        "sr-Latn": "Klasična muzika",
+        "sr-Cyrl": "Класична музика",
+        "en": "Classical Music"
+      },
+      "description": {
+        "ro": "Ghidează generarea unei piese în stilul muzică clasică, definind instrumentația, tempoul, energia și atmosfera sonoră.",
+        "sr-Latn": "Usmerava generisanje kompozicije u stilu «Klasična muzika», određujući instrumentaciju, tempo, energiju i zvučnu atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање композиције у стилу «Класична музика», одређујући инструментацију, темпо, енергију и звучну атмосферу.",
+        "en": "Guides AI music generation in classical music style, specifying instrumentation, tempo, energy, and sonic atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru coloane sonore, fundaluri video, prototipare muzicală și creație audio (clasic).",
+        "sr-Latn": "Idealno za filmsku muziku, video pozadine, muzičke prototipove i audio produkciju («Klasična»).",
+        "sr-Cyrl": "Идеално за филмску музику, видео позадине, музичке прототипове и аудио продукцију («Класична»).",
+        "en": "Ideal for soundtracks, video beds, musical prototyping, and creative audio production (classical)."
+      },
+      "example": "/classicalmusic delicate solo piano nocturne in D minor with expressive rubato dynamics",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/orchestral"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-MUS-005",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.1",
+      "category": {
+        "ro": "Generare muzicală",
+        "sr-Latn": "Generisanje muzike",
+        "sr-Cyrl": "Генерисање музике",
+        "en": "Music Generation"
+      },
+      "subcategory": {
+        "ro": "Electronic",
+        "sr-Latn": "Elektronska",
+        "sr-Cyrl": "Електронска",
+        "en": "Electronic"
+      },
+      "specialization": {
+        "ro": "Muzică electronică",
+        "sr-Latn": "Elektronska muzika",
+        "sr-Cyrl": "Електронска музика",
+        "en": "Electronic Music"
+      },
+      "command": "/electronicmusic",
+      "name": {
+        "ro": "Muzică electronică",
+        "sr-Latn": "Elektronska muzika",
+        "sr-Cyrl": "Електронска музика",
+        "en": "Electronic Music"
+      },
+      "description": {
+        "ro": "Ghidează generarea unei piese în stilul muzică electronică, definind instrumentația, tempoul, energia și atmosfera sonoră.",
+        "sr-Latn": "Usmerava generisanje kompozicije u stilu «Elektronska muzika», određujući instrumentaciju, tempo, energiju i zvučnu atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање композиције у стилу «Електронска музика», одређујући инструментацију, темпо, енергију и звучну атмосферу.",
+        "en": "Guides AI music generation in electronic music style, specifying instrumentation, tempo, energy, and sonic atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru coloane sonore, fundaluri video, prototipare muzicală și creație audio (electronic).",
+        "sr-Latn": "Idealno za filmsku muziku, video pozadine, muzičke prototipove i audio produkciju («Elektronska»).",
+        "sr-Cyrl": "Идеално за филмску музику, видео позадине, музичке прототипове и аудио продукцију («Електронска»).",
+        "en": "Ideal for soundtracks, video beds, musical prototyping, and creative audio production (electronic)."
+      },
+      "example": "/electronicmusic crisp melodic downtempo track with warm analog arpeggios and clean sub-bass",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/technomusic",
+        "/housemusic"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-MUS-006",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.1",
+      "category": {
+        "ro": "Generare muzicală",
+        "sr-Latn": "Generisanje muzike",
+        "sr-Cyrl": "Генерисање музике",
+        "en": "Music Generation"
+      },
+      "subcategory": {
+        "ro": "Coloană sonoră",
+        "sr-Latn": "Filmska muzika",
+        "sr-Cyrl": "Филмска музика",
+        "en": "Soundtrack"
+      },
+      "specialization": {
+        "ro": "Muzică orchestrală",
+        "sr-Latn": "Orkestarska muzika",
+        "sr-Cyrl": "Оркестарска музика",
+        "en": "Orchestral"
+      },
+      "command": "/orchestral",
+      "name": {
+        "ro": "Muzică orchestrală",
+        "sr-Latn": "Orkestarska muzika",
+        "sr-Cyrl": "Оркестарска музика",
+        "en": "Orchestral"
+      },
+      "description": {
+        "ro": "Ghidează generarea unei piese în stilul muzică orchestrală, definind instrumentația, tempoul, energia și atmosfera sonoră.",
+        "sr-Latn": "Usmerava generisanje kompozicije u stilu «Orkestarska muzika», određujući instrumentaciju, tempo, energiju i zvučnu atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање композиције у стилу «Оркестарска музика», одређујући инструментацију, темпо, енергију и звучну атмосферу.",
+        "en": "Guides AI music generation in orchestral style, specifying instrumentation, tempo, energy, and sonic atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru coloane sonore, fundaluri video, prototipare muzicală și creație audio (coloană sonoră).",
+        "sr-Latn": "Idealno za filmsku muziku, video pozadine, muzičke prototipove i audio produkciju («Filmska muzika»).",
+        "sr-Cyrl": "Идеално за филмску музику, видео позадине, музичке прототипове и аудио продукцију («Филмска музика»).",
+        "en": "Ideal for soundtracks, video beds, musical prototyping, and creative audio production (soundtrack)."
+      },
+      "example": "/orchestral heroic full symphony brass fanfare and soaring violin ostinato",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/cinematicmusic"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-MUS-007",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.1",
+      "category": {
+        "ro": "Generare muzicală",
+        "sr-Latn": "Generisanje muzike",
+        "sr-Cyrl": "Генерисање музике",
+        "en": "Music Generation"
+      },
+      "subcategory": {
+        "ro": "Genuri moderne",
+        "sr-Latn": "Moderni žanrovi",
+        "sr-Cyrl": "Модерни жанрови",
+        "en": "Modern Genres"
+      },
+      "specialization": {
+        "ro": "Jazz",
+        "sr-Latn": "Džez (Jazz)",
+        "sr-Cyrl": "Џез (Јазз)",
+        "en": "Jazz"
+      },
+      "command": "/jazz",
+      "name": {
+        "ro": "Jazz",
+        "sr-Latn": "Džez (Jazz)",
+        "sr-Cyrl": "Џез (Јазз)",
+        "en": "Jazz"
+      },
+      "description": {
+        "ro": "Ghidează generarea unei piese în stilul Jazz, definind instrumentația, tempoul, energia și atmosfera sonoră.",
+        "sr-Latn": "Usmerava generisanje kompozicije u stilu «Džez (Jazz)», određujući instrumentaciju, tempo, energiju i zvučnu atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање композиције у стилу «Џез (Јазз)», одређујући инструментацију, темпо, енергију и звучну атмосферу.",
+        "en": "Guides AI music generation in Jazz style, specifying instrumentation, tempo, energy, and sonic atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru coloane sonore, fundaluri video, prototipare muzicală și creație audio (genuri moderne).",
+        "sr-Latn": "Idealno za filmsku muziku, video pozadine, muzičke prototipove i audio produkciju («Moderni žanrovi»).",
+        "sr-Cyrl": "Идеално за филмску музику, видео позадине, музичке прототипове и аудио продукцију («Модерни жанрови»).",
+        "en": "Ideal for soundtracks, video beds, musical prototyping, and creative audio production (modern genres)."
+      },
+      "example": "/jazz smoky late-night quartet with upright bass walking line, brushed snare, and warm tenor sax",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/blues"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-MUS-008",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.1",
+      "category": {
+        "ro": "Generare muzicală",
+        "sr-Latn": "Generisanje muzike",
+        "sr-Cyrl": "Генерисање музике",
+        "en": "Music Generation"
+      },
+      "subcategory": {
+        "ro": "Genuri moderne",
+        "sr-Latn": "Moderni žanrovi",
+        "sr-Cyrl": "Модерни жанрови",
+        "en": "Modern Genres"
+      },
+      "specialization": {
+        "ro": "Blues",
+        "sr-Latn": "Bluz (Blues)",
+        "sr-Cyrl": "Блуз (Блуес)",
+        "en": "Blues"
+      },
+      "command": "/blues",
+      "name": {
+        "ro": "Blues",
+        "sr-Latn": "Bluz (Blues)",
+        "sr-Cyrl": "Блуз (Блуес)",
+        "en": "Blues"
+      },
+      "description": {
+        "ro": "Ghidează generarea unei piese în stilul Blues, definind instrumentația, tempoul, energia și atmosfera sonoră.",
+        "sr-Latn": "Usmerava generisanje kompozicije u stilu «Bluz (Blues)», određujući instrumentaciju, tempo, energiju i zvučnu atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање композиције у стилу «Блуз (Блуес)», одређујући инструментацију, темпо, енергију и звучну атмосферу.",
+        "en": "Guides AI music generation in Blues style, specifying instrumentation, tempo, energy, and sonic atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru coloane sonore, fundaluri video, prototipare muzicală și creație audio (genuri moderne).",
+        "sr-Latn": "Idealno za filmsku muziku, video pozadine, muzičke prototipove i audio produkciju («Moderni žanrovi»).",
+        "sr-Cyrl": "Идеално за филмску музику, видео позадине, музичке прототипове и аудио продукцију («Модерни жанрови»).",
+        "en": "Ideal for soundtracks, video beds, musical prototyping, and creative audio production (modern genres)."
+      },
+      "example": "/blues slow 12-bar electric guitar blues with soulful tube-amp overdrive and shuffle groove",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/jazz"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-MUS-009",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.1",
+      "category": {
+        "ro": "Generare muzicală",
+        "sr-Latn": "Generisanje muzike",
+        "sr-Cyrl": "Генерисање музике",
+        "en": "Music Generation"
+      },
+      "subcategory": {
+        "ro": "Genuri moderne",
+        "sr-Latn": "Moderni žanrovi",
+        "sr-Cyrl": "Модерни жанрови",
+        "en": "Modern Genres"
+      },
+      "specialization": {
+        "ro": "Rock",
+        "sr-Latn": "Rok (Rock)",
+        "sr-Cyrl": "Рок (Роцк)",
+        "en": "Rock"
+      },
+      "command": "/rock",
+      "name": {
+        "ro": "Rock",
+        "sr-Latn": "Rok (Rock)",
+        "sr-Cyrl": "Рок (Роцк)",
+        "en": "Rock"
+      },
+      "description": {
+        "ro": "Ghidează generarea unei piese în stilul Rock, definind instrumentația, tempoul, energia și atmosfera sonoră.",
+        "sr-Latn": "Usmerava generisanje kompozicije u stilu «Rok (Rock)», određujući instrumentaciju, tempo, energiju i zvučnu atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање композиције у стилу «Рок (Роцк)», одређујући инструментацију, темпо, енергију и звучну атмосферу.",
+        "en": "Guides AI music generation in Rock style, specifying instrumentation, tempo, energy, and sonic atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru coloane sonore, fundaluri video, prototipare muzicală și creație audio (genuri moderne).",
+        "sr-Latn": "Idealno za filmsku muziku, video pozadine, muzičke prototipove i audio produkciju («Moderni žanrovi»).",
+        "sr-Cyrl": "Идеално за филмску музику, видео позадине, музичке прототипове и аудио продукцију («Модерни жанрови»).",
+        "en": "Ideal for soundtracks, video beds, musical prototyping, and creative audio production (modern genres)."
+      },
+      "example": "/rock driving indie rock anthem with chiming overdrive guitars and punchy acoustic drums",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/metal"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-MUS-010",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.1",
+      "category": {
+        "ro": "Generare muzicală",
+        "sr-Latn": "Generisanje muzike",
+        "sr-Cyrl": "Генерисање музике",
+        "en": "Music Generation"
+      },
+      "subcategory": {
+        "ro": "Genuri moderne",
+        "sr-Latn": "Moderni žanrovi",
+        "sr-Cyrl": "Модерни жанрови",
+        "en": "Modern Genres"
+      },
+      "specialization": {
+        "ro": "Metal",
+        "sr-Latn": "Metal",
+        "sr-Cyrl": "Метал",
+        "en": "Metal"
+      },
+      "command": "/metal",
+      "name": {
+        "ro": "Metal",
+        "sr-Latn": "Metal",
+        "sr-Cyrl": "Метал",
+        "en": "Metal"
+      },
+      "description": {
+        "ro": "Ghidează generarea unei piese în stilul Metal, definind instrumentația, tempoul, energia și atmosfera sonoră.",
+        "sr-Latn": "Usmerava generisanje kompozicije u stilu «Metal», određujući instrumentaciju, tempo, energiju i zvučnu atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање композиције у стилу «Метал», одређујући инструментацију, темпо, енергију и звучну атмосферу.",
+        "en": "Guides AI music generation in Metal style, specifying instrumentation, tempo, energy, and sonic atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru coloane sonore, fundaluri video, prototipare muzicală și creație audio (genuri moderne).",
+        "sr-Latn": "Idealno za filmsku muziku, video pozadine, muzičke prototipove i audio produkciju («Moderni žanrovi»).",
+        "sr-Cyrl": "Идеално за филмску музику, видео позадине, музичке прототипове и аудио продукцију («Модерни жанрови»).",
+        "en": "Ideal for soundtracks, video beds, musical prototyping, and creative audio production (modern genres)."
+      },
+      "example": "/metal progressive melodic metal riff with tight double-kick drums and dramatic harmonies",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/rock"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-MUS-011",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.1",
+      "category": {
+        "ro": "Generare muzicală",
+        "sr-Latn": "Generisanje muzike",
+        "sr-Cyrl": "Генерисање музике",
+        "en": "Music Generation"
+      },
+      "subcategory": {
+        "ro": "Genuri moderne",
+        "sr-Latn": "Moderni žanrovi",
+        "sr-Cyrl": "Модерни жанрови",
+        "en": "Modern Genres"
+      },
+      "specialization": {
+        "ro": "Pop",
+        "sr-Latn": "Pop",
+        "sr-Cyrl": "Поп",
+        "en": "Pop"
+      },
+      "command": "/pop",
+      "name": {
+        "ro": "Pop",
+        "sr-Latn": "Pop",
+        "sr-Cyrl": "Поп",
+        "en": "Pop"
+      },
+      "description": {
+        "ro": "Ghidează generarea unei piese în stilul Pop, definind instrumentația, tempoul, energia și atmosfera sonoră.",
+        "sr-Latn": "Usmerava generisanje kompozicije u stilu «Pop», određujući instrumentaciju, tempo, energiju i zvučnu atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање композиције у стилу «Поп», одређујући инструментацију, темпо, енергију и звучну атмосферу.",
+        "en": "Guides AI music generation in Pop style, specifying instrumentation, tempo, energy, and sonic atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru coloane sonore, fundaluri video, prototipare muzicală și creație audio (genuri moderne).",
+        "sr-Latn": "Idealno za filmsku muziku, video pozadine, muzičke prototipove i audio produkciju («Moderni žanrovi»).",
+        "sr-Cyrl": "Идеално за филмску музику, видео позадине, музичке прототипове и аудио продукцију («Модерни жанрови»).",
+        "en": "Ideal for soundtracks, video beds, musical prototyping, and creative audio production (modern genres)."
+      },
+      "example": "/pop catchy upbeat synth-pop chorus with bright layered hooks and crisp 120 BPM groove",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/electronicmusic"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-MUS-012",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.1",
+      "category": {
+        "ro": "Generare muzicală",
+        "sr-Latn": "Generisanje muzike",
+        "sr-Cyrl": "Генерисање музике",
+        "en": "Music Generation"
+      },
+      "subcategory": {
+        "ro": "Genuri moderne",
+        "sr-Latn": "Moderni žanrovi",
+        "sr-Cyrl": "Модерни жанрови",
+        "en": "Modern Genres"
+      },
+      "specialization": {
+        "ro": "Hip-Hop",
+        "sr-Latn": "Hip-Hop",
+        "sr-Cyrl": "Хип-Хоп",
+        "en": "Hip-Hop"
+      },
+      "command": "/hiphop",
+      "name": {
+        "ro": "Hip-Hop",
+        "sr-Latn": "Hip-Hop",
+        "sr-Cyrl": "Хип-Хоп",
+        "en": "Hip-Hop"
+      },
+      "description": {
+        "ro": "Ghidează generarea unei piese în stilul Hip-Hop, definind instrumentația, tempoul, energia și atmosfera sonoră.",
+        "sr-Latn": "Usmerava generisanje kompozicije u stilu «Hip-Hop», određujući instrumentaciju, tempo, energiju i zvučnu atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање композиције у стилу «Хип-Хоп», одређујући инструментацију, темпо, енергију и звучну атмосферу.",
+        "en": "Guides AI music generation in Hip-Hop style, specifying instrumentation, tempo, energy, and sonic atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru coloane sonore, fundaluri video, prototipare muzicală și creație audio (genuri moderne).",
+        "sr-Latn": "Idealno za filmsku muziku, video pozadine, muzičke prototipove i audio produkciju («Moderni žanrovi»).",
+        "sr-Cyrl": "Идеално за филмску музику, видео позадине, музичке прототипове и аудио продукцију («Модерни жанрови»).",
+        "en": "Ideal for soundtracks, video beds, musical prototyping, and creative audio production (modern genres)."
+      },
+      "example": "/hiphop golden-era boom-bap instrumental with dusty Rhodes chords and punchy vinyl drum break",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/lofi"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-MUS-013",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.1",
+      "category": {
+        "ro": "Generare muzicală",
+        "sr-Latn": "Generisanje muzike",
+        "sr-Cyrl": "Генерисање музике",
+        "en": "Music Generation"
+      },
+      "subcategory": {
+        "ro": "Focus și chill",
+        "sr-Latn": "Fokus i opuštanje",
+        "sr-Cyrl": "Фокус и опуштање",
+        "en": "Focus & Chill"
+      },
+      "specialization": {
+        "ro": "Lo-Fi Beats",
+        "sr-Latn": "Lo-Fi bitovi",
+        "sr-Cyrl": "Lo-Fi битови",
+        "en": "Lo-Fi"
+      },
+      "command": "/lofi",
+      "name": {
+        "ro": "Lo-Fi Beats",
+        "sr-Latn": "Lo-Fi bitovi",
+        "sr-Cyrl": "Lo-Fi битови",
+        "en": "Lo-Fi"
+      },
+      "description": {
+        "ro": "Ghidează generarea unei piese în stilul Lo-Fi beats, definind instrumentația, tempoul, energia și atmosfera sonoră.",
+        "sr-Latn": "Usmerava generisanje kompozicije u stilu «Lo-Fi bitovi», određujući instrumentaciju, tempo, energiju i zvučnu atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање композиције у стилу «Lo-Fi битови», одређујући инструментацију, темпо, енергију и звучну атмосферу.",
+        "en": "Guides AI music generation in Lo-Fi style, specifying instrumentation, tempo, energy, and sonic atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru coloane sonore, fundaluri video, prototipare muzicală și creație audio (focus și chill).",
+        "sr-Latn": "Idealno za filmsku muziku, video pozadine, muzičke prototipove i audio produkciju («Fokus i opuštanje»).",
+        "sr-Cyrl": "Идеално за филмску музику, видео позадине, музичке прототипове и аудио продукцију («Фокус и опуштање»).",
+        "en": "Ideal for soundtracks, video beds, musical prototyping, and creative audio production (focus & chill)."
+      },
+      "example": "/lofi mellow 78 BPM study beat, gentle vinyl crackle, warm electric piano chords",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/ambientmusic",
+        "/hiphop"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-MUS-014",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.1",
+      "category": {
+        "ro": "Generare muzicală",
+        "sr-Latn": "Generisanje muzike",
+        "sr-Cyrl": "Генерисање музике",
+        "en": "Music Generation"
+      },
+      "subcategory": {
+        "ro": "Electronic",
+        "sr-Latn": "Elektronska",
+        "sr-Cyrl": "Електронска",
+        "en": "Electronic"
+      },
+      "specialization": {
+        "ro": "Muzică Techno",
+        "sr-Latn": "Tehno muzika",
+        "sr-Cyrl": "Техно музика",
+        "en": "Techno Music"
+      },
+      "command": "/technomusic",
+      "name": {
+        "ro": "Muzică Techno",
+        "sr-Latn": "Tehno muzika",
+        "sr-Cyrl": "Техно музика",
+        "en": "Techno Music"
+      },
+      "description": {
+        "ro": "Ghidează generarea unei piese în stilul muzică Techno, definind instrumentația, tempoul, energia și atmosfera sonoră.",
+        "sr-Latn": "Usmerava generisanje kompozicije u stilu «Tehno muzika», određujući instrumentaciju, tempo, energiju i zvučnu atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање композиције у стилу «Техно музика», одређујући инструментацију, темпо, енергију и звучну атмосферу.",
+        "en": "Guides AI music generation in Techno music style, specifying instrumentation, tempo, energy, and sonic atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru coloane sonore, fundaluri video, prototipare muzicală și creație audio (electronic).",
+        "sr-Latn": "Idealno za filmsku muziku, video pozadine, muzičke prototipove i audio produkciju («Elektronska»).",
+        "sr-Cyrl": "Идеално за филмску музику, видео позадине, музичке прототипове и аудио продукцију («Електронска»).",
+        "en": "Ideal for soundtracks, video beds, musical prototyping, and creative audio production (electronic)."
+      },
+      "example": "/technomusic hypnotic 132 BPM Berlin minimal techno with rolling modular bassline",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/housemusic",
+        "/electronicmusic"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-MUS-015",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.1",
+      "category": {
+        "ro": "Generare muzicală",
+        "sr-Latn": "Generisanje muzike",
+        "sr-Cyrl": "Генерисање музике",
+        "en": "Music Generation"
+      },
+      "subcategory": {
+        "ro": "Electronic",
+        "sr-Latn": "Elektronska",
+        "sr-Cyrl": "Електронска",
+        "en": "Electronic"
+      },
+      "specialization": {
+        "ro": "Muzică House",
+        "sr-Latn": "Haus muzika",
+        "sr-Cyrl": "Хаус музика",
+        "en": "House Music"
+      },
+      "command": "/housemusic",
+      "name": {
+        "ro": "Muzică House",
+        "sr-Latn": "Haus muzika",
+        "sr-Cyrl": "Хаус музика",
+        "en": "House Music"
+      },
+      "description": {
+        "ro": "Ghidează generarea unei piese în stilul muzică House, definind instrumentația, tempoul, energia și atmosfera sonoră.",
+        "sr-Latn": "Usmerava generisanje kompozicije u stilu «Haus muzika», određujući instrumentaciju, tempo, energiju i zvučnu atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање композиције у стилу «Хаус музика», одређујући инструментацију, темпо, енергију и звучну атмосферу.",
+        "en": "Guides AI music generation in House music style, specifying instrumentation, tempo, energy, and sonic atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru coloane sonore, fundaluri video, prototipare muzicală și creație audio (electronic).",
+        "sr-Latn": "Idealno za filmsku muziku, video pozadine, muzičke prototipove i audio produkciju («Elektronska»).",
+        "sr-Cyrl": "Идеално за филмску музику, видео позадине, музичке прототипове и аудио продукцију («Електронска»).",
+        "en": "Ideal for soundtracks, video beds, musical prototyping, and creative audio production (electronic)."
+      },
+      "example": "/housemusic warm deep house sunset groove, 122 BPM four-on-the-floor kick and soulful chords",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/technomusic",
+        "/electronicmusic"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-MUS-016",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.1",
+      "category": {
+        "ro": "Generare muzicală",
+        "sr-Latn": "Generisanje muzike",
+        "sr-Cyrl": "Генерисање музике",
+        "en": "Music Generation"
+      },
+      "subcategory": {
+        "ro": "Coloană sonoră",
+        "sr-Latn": "Filmska muzika",
+        "sr-Cyrl": "Филмска музика",
+        "en": "Soundtrack"
+      },
+      "specialization": {
+        "ro": "Coloană sonoră (Soundtrack)",
+        "sr-Latn": "Zvučna podloga (Soundtrack)",
+        "sr-Cyrl": "Звучна подлога (Soundtrack)",
+        "en": "Soundtrack"
+      },
+      "command": "/soundtrack",
+      "name": {
+        "ro": "Coloană sonoră (Soundtrack)",
+        "sr-Latn": "Zvučna podloga (Soundtrack)",
+        "sr-Cyrl": "Звучна подлога (Soundtrack)",
+        "en": "Soundtrack"
+      },
+      "description": {
+        "ro": "Ghidează generarea unei piese în stilul coloană sonoră (Soundtrack), definind instrumentația, tempoul, energia și atmosfera sonoră.",
+        "sr-Latn": "Usmerava generisanje kompozicije u stilu «Zvučna podloga (Soundtrack)», određujući instrumentaciju, tempo, energiju i zvučnu atmosferu.",
+        "sr-Cyrl": "Усмерава генерисање композиције у стилу «Звучна подлога (Soundtrack)», одређујући инструментацију, темпо, енергију и звучну атмосферу.",
+        "en": "Guides AI music generation in soundtrack style, specifying instrumentation, tempo, energy, and sonic atmosphere."
+      },
+      "purpose": {
+        "ro": "Ideal pentru coloane sonore, fundaluri video, prototipare muzicală și creație audio (coloană sonoră).",
+        "sr-Latn": "Idealno za filmsku muziku, video pozadine, muzičke prototipove i audio produkciju («Filmska muzika»).",
+        "sr-Cyrl": "Идеално за филмску музику, видео позадине, музичке прототипове и аудио продукцију («Филмска музика»).",
+        "en": "Ideal for soundtracks, video beds, musical prototyping, and creative audio production (soundtrack)."
+      },
+      "example": "/soundtrack mysterious RPG forest exploration theme using harp, woodwinds, and soft strings",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/cinematicmusic"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-CMP-001",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.2",
+      "category": {
+        "ro": "Compoziție muzicală",
+        "sr-Latn": "Muzička kompozicija",
+        "sr-Cyrl": "Музичка композиција",
+        "en": "Music Composition"
+      },
+      "subcategory": {
+        "ro": "Structură muzicală",
+        "sr-Latn": "Muzička struktura",
+        "sr-Cyrl": "Музичка структура",
+        "en": "Musical Structure"
+      },
+      "specialization": {
+        "ro": "Linie melodică",
+        "sr-Latn": "Melodijska linija",
+        "sr-Cyrl": "Мелодијска линија",
+        "en": "Melody"
+      },
+      "command": "/melody",
+      "name": {
+        "ro": "Linie melodică",
+        "sr-Latn": "Melodijska linija",
+        "sr-Cyrl": "Мелодијска линија",
+        "en": "Melody"
+      },
+      "description": {
+        "ro": "Asistă procesul creativ muzical prin linie melodică, structurând progresii, linii melodice, versuri sau aranjamente.",
+        "sr-Latn": "Pomaže muzičko stvaralaštvo kroz «Melodijska linija», strukturirajući progresije, melodije, tekstove ili aranžmane.",
+        "sr-Cyrl": "Помаже музичко стваралаштво кроз «Мелодијска линија», структурирајући прогресије, мелодије, текстове или аранжмане.",
+        "en": "Assists music creation via melody, structuring progressions, melodies, lyrics, or instrumental arrangements."
+      },
+      "purpose": {
+        "ro": "Folosit de compozitori, producători și creatori pentru a structura piese originale (structură muzicală).",
+        "sr-Latn": "Koriste kompozitori, producenti i autori za strukturisanje originalnih pesama («Muzička struktura»).",
+        "sr-Cyrl": "Користе композитори, продуценти и аутори за структурисање оригиналних песама («Музичка структура»).",
+        "en": "Used by songwriters, composers, and producers to structure original tracks (musical structure)."
+      },
+      "example": "/melody compose a memorable 8-bar Dorian vocal melody with phrasing notes in C minor",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/harmony"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-CMP-002",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.2",
+      "category": {
+        "ro": "Compoziție muzicală",
+        "sr-Latn": "Muzička kompozicija",
+        "sr-Cyrl": "Музичка композиција",
+        "en": "Music Composition"
+      },
+      "subcategory": {
+        "ro": "Structură muzicală",
+        "sr-Latn": "Muzička struktura",
+        "sr-Cyrl": "Музичка структура",
+        "en": "Musical Structure"
+      },
+      "specialization": {
+        "ro": "Armonie muzicală",
+        "sr-Latn": "Muzička harmonija",
+        "sr-Cyrl": "Музичка хармонија",
+        "en": "Harmony"
+      },
+      "command": "/harmony",
+      "name": {
+        "ro": "Armonie muzicală",
+        "sr-Latn": "Muzička harmonija",
+        "sr-Cyrl": "Музичка хармонија",
+        "en": "Harmony"
+      },
+      "description": {
+        "ro": "Asistă procesul creativ muzical prin armonie muzicală, structurând progresii, linii melodice, versuri sau aranjamente.",
+        "sr-Latn": "Pomaže muzičko stvaralaštvo kroz «Muzička harmonija», strukturirajući progresije, melodije, tekstove ili aranžmane.",
+        "sr-Cyrl": "Помаже музичко стваралаштво кроз «Музичка хармонија», структурирајући прогресије, мелодије, текстове или аранжмане.",
+        "en": "Assists music creation via harmony, structuring progressions, melodies, lyrics, or instrumental arrangements."
+      },
+      "purpose": {
+        "ro": "Folosit de compozitori, producători și creatori pentru a structura piese originale (structură muzicală).",
+        "sr-Latn": "Koriste kompozitori, producenti i autori za strukturisanje originalnih pesama («Muzička struktura»).",
+        "sr-Cyrl": "Користе композитори, продуценти и аутори за структурисање оригиналних песама («Музичка структура»).",
+        "en": "Used by songwriters, composers, and producers to structure original tracks (musical structure)."
+      },
+      "example": "/harmony design 4-part vocal harmony voicings supporting an uplifting acoustic chorus",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/chordprogression"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-CMP-003",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.2",
+      "category": {
+        "ro": "Compoziție muzicală",
+        "sr-Latn": "Muzička kompozicija",
+        "sr-Cyrl": "Музичка композиција",
+        "en": "Music Composition"
+      },
+      "subcategory": {
+        "ro": "Structură muzicală",
+        "sr-Latn": "Muzička struktura",
+        "sr-Cyrl": "Музичка структура",
+        "en": "Musical Structure"
+      },
+      "specialization": {
+        "ro": "Progresie de acorduri",
+        "sr-Latn": "Progresija akorada",
+        "sr-Cyrl": "Прогресија акорада",
+        "en": "Chord Progression"
+      },
+      "command": "/chordprogression",
+      "name": {
+        "ro": "Progresie de acorduri",
+        "sr-Latn": "Progresija akorada",
+        "sr-Cyrl": "Прогресија акорада",
+        "en": "Chord Progression"
+      },
+      "description": {
+        "ro": "Asistă procesul creativ muzical prin progresie de acorduri, structurând progresii, linii melodice, versuri sau aranjamente.",
+        "sr-Latn": "Pomaže muzičko stvaralaštvo kroz «Progresija akorada», strukturirajući progresije, melodije, tekstove ili aranžmane.",
+        "sr-Cyrl": "Помаже музичко стваралаштво кроз «Прогресија акорада», структурирајући прогресије, мелодије, текстове или аранжмане.",
+        "en": "Assists music creation via chord progression, structuring progressions, melodies, lyrics, or instrumental arrangements."
+      },
+      "purpose": {
+        "ro": "Folosit de compozitori, producători și creatori pentru a structura piese originale (structură muzicală).",
+        "sr-Latn": "Koriste kompozitori, producenti i autori za strukturisanje originalnih pesama («Muzička struktura»).",
+        "sr-Cyrl": "Користе композитори, продуценти и аутори за структурисање оригиналних песама («Музичка структура»).",
+        "en": "Used by songwriters, composers, and producers to structure original tracks (musical structure)."
+      },
+      "example": "/chordprogression suggest 3 soulful neo-soul chord progressions with 7th and 9th extensions",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/harmony"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-CMP-004",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.2",
+      "category": {
+        "ro": "Compoziție muzicală",
+        "sr-Latn": "Muzička kompozicija",
+        "sr-Cyrl": "Музичка композиција",
+        "en": "Music Composition"
+      },
+      "subcategory": {
+        "ro": "Aranjament",
+        "sr-Latn": "Aranžiranje",
+        "sr-Cyrl": "Аранжирање",
+        "en": "Arrangement"
+      },
+      "specialization": {
+        "ro": "Aranjament muzical",
+        "sr-Latn": "Muzički aranžman",
+        "sr-Cyrl": "Музички аранжман",
+        "en": "Music Arrangement"
+      },
+      "command": "/musicarrangement",
+      "name": {
+        "ro": "Aranjament muzical",
+        "sr-Latn": "Muzički aranžman",
+        "sr-Cyrl": "Музички аранжман",
+        "en": "Music Arrangement"
+      },
+      "description": {
+        "ro": "Asistă procesul creativ muzical prin aranjament muzical, structurând progresii, linii melodice, versuri sau aranjamente.",
+        "sr-Latn": "Pomaže muzičko stvaralaštvo kroz «Muzički aranžman», strukturirajući progresije, melodije, tekstove ili aranžmane.",
+        "sr-Cyrl": "Помаже музичко стваралаштво кроз «Музички аранжман», структурирајући прогресије, мелодије, текстове или аранжмане.",
+        "en": "Assists music creation via music arrangement, structuring progressions, melodies, lyrics, or instrumental arrangements."
+      },
+      "purpose": {
+        "ro": "Folosit de compozitori, producători și creatori pentru a structura piese originale (aranjament).",
+        "sr-Latn": "Koriste kompozitori, producenti i autori za strukturisanje originalnih pesama («Aranžiranje»).",
+        "sr-Cyrl": "Користе композитори, продуценти и аутори за структурисање оригиналних песама («Аранжирање»).",
+        "en": "Used by songwriters, composers, and producers to structure original tracks (arrangement)."
+      },
+      "example": "/musicarrangement map intro, verse, pre-chorus, drop, and bridge instrument layers for pop track",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/musicorchestration"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-CMP-005",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.2",
+      "category": {
+        "ro": "Compoziție muzicală",
+        "sr-Latn": "Muzička kompozicija",
+        "sr-Cyrl": "Музичка композиција",
+        "en": "Music Composition"
+      },
+      "subcategory": {
+        "ro": "Aranjament",
+        "sr-Latn": "Aranžiranje",
+        "sr-Cyrl": "Аранжирање",
+        "en": "Arrangement"
+      },
+      "specialization": {
+        "ro": "Orchestrație muzicală",
+        "sr-Latn": "Muzička orkestracija",
+        "sr-Cyrl": "Музичка оркестрација",
+        "en": "Music Orchestration"
+      },
+      "command": "/musicorchestration",
+      "name": {
+        "ro": "Orchestrație muzicală",
+        "sr-Latn": "Muzička orkestracija",
+        "sr-Cyrl": "Музичка оркестрација",
+        "en": "Music Orchestration"
+      },
+      "description": {
+        "ro": "Asistă procesul creativ muzical prin orchestrație muzicală, structurând progresii, linii melodice, versuri sau aranjamente.",
+        "sr-Latn": "Pomaže muzičko stvaralaštvo kroz «Muzička orkestracija», strukturirajući progresije, melodije, tekstove ili aranžmane.",
+        "sr-Cyrl": "Помаже музичко стваралаштво кроз «Музичка оркестрација», структурирајући прогресије, мелодије, текстове или аранжмане.",
+        "en": "Assists music creation via music orchestration, structuring progressions, melodies, lyrics, or instrumental arrangements."
+      },
+      "purpose": {
+        "ro": "Folosit de compozitori, producători și creatori pentru a structura piese originale (aranjament).",
+        "sr-Latn": "Koriste kompozitori, producenti i autori za strukturisanje originalnih pesama («Aranžiranje»).",
+        "sr-Cyrl": "Користе композитори, продуценти и аутори за структурисање оригиналних песама («Аранжирање»).",
+        "en": "Used by songwriters, composers, and producers to structure original tracks (arrangement)."
+      },
+      "example": "/musicorchestration distribute piano sketch across strings, woodwinds, and brass with dynamic markings",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/orchestration",
+        "/orchestral"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-CMP-006",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.2",
+      "category": {
+        "ro": "Compoziție muzicală",
+        "sr-Latn": "Muzička kompozicija",
+        "sr-Cyrl": "Музичка композиција",
+        "en": "Music Composition"
+      },
+      "subcategory": {
+        "ro": "Scriere piese",
+        "sr-Latn": "Pisanje pesama",
+        "sr-Cyrl": "Писање песама",
+        "en": "Songcraft"
+      },
+      "specialization": {
+        "ro": "Compoziție de cântec",
+        "sr-Latn": "Komponovanje pesme",
+        "sr-Cyrl": "Компоновање песме",
+        "en": "Songwriting"
+      },
+      "command": "/songwriting",
+      "name": {
+        "ro": "Compoziție de cântec",
+        "sr-Latn": "Komponovanje pesme",
+        "sr-Cyrl": "Компоновање песме",
+        "en": "Songwriting"
+      },
+      "description": {
+        "ro": "Asistă procesul creativ muzical prin compoziție de cântec, structurând progresii, linii melodice, versuri sau aranjamente.",
+        "sr-Latn": "Pomaže muzičko stvaralaštvo kroz «Komponovanje pesme», strukturirajući progresije, melodije, tekstove ili aranžmane.",
+        "sr-Cyrl": "Помаже музичко стваралаштво кроз «Компоновање песме», структурирајући прогресије, мелодије, текстове или аранжмане.",
+        "en": "Assists music creation via songwriting, structuring progressions, melodies, lyrics, or instrumental arrangements."
+      },
+      "purpose": {
+        "ro": "Folosit de compozitori, producători și creatori pentru a structura piese originale (scriere piese).",
+        "sr-Latn": "Koriste kompozitori, producenti i autori za strukturisanje originalnih pesama («Pisanje pesama»).",
+        "sr-Cyrl": "Користе композитори, продуценти и аутори за структурисање оригиналних песама («Писање песама»).",
+        "en": "Used by songwriters, composers, and producers to structure original tracks (songcraft)."
+      },
+      "example": "/songwriting structure an indie folk song with hook concept, tempo, key, and verse-chorus draft",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/lyricswriting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-CMP-007",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.2",
+      "category": {
+        "ro": "Compoziție muzicală",
+        "sr-Latn": "Muzička kompozicija",
+        "sr-Cyrl": "Музичка композиција",
+        "en": "Music Composition"
+      },
+      "subcategory": {
+        "ro": "Scriere piese",
+        "sr-Latn": "Pisanje pesama",
+        "sr-Cyrl": "Писање песама",
+        "en": "Songcraft"
+      },
+      "specialization": {
+        "ro": "Scriere de versuri",
+        "sr-Latn": "Pisanje tekstova pesama",
+        "sr-Cyrl": "Писање текстова песама",
+        "en": "Lyrics Writing"
+      },
+      "command": "/lyricswriting",
+      "name": {
+        "ro": "Scriere de versuri",
+        "sr-Latn": "Pisanje tekstova pesama",
+        "sr-Cyrl": "Писање текстова песама",
+        "en": "Lyrics Writing"
+      },
+      "description": {
+        "ro": "Asistă procesul creativ muzical prin scriere de versuri, structurând progresii, linii melodice, versuri sau aranjamente.",
+        "sr-Latn": "Pomaže muzičko stvaralaštvo kroz «Pisanje tekstova pesama», strukturirajući progresije, melodije, tekstove ili aranžmane.",
+        "sr-Cyrl": "Помаже музичко стваралаштво кроз «Писање текстова песама», структурирајући прогресије, мелодије, текстове или аранжмане.",
+        "en": "Assists music creation via lyrics writing, structuring progressions, melodies, lyrics, or instrumental arrangements."
+      },
+      "purpose": {
+        "ro": "Folosit de compozitori, producători și creatori pentru a structura piese originale (scriere piese).",
+        "sr-Latn": "Koriste kompozitori, producenti i autori za strukturisanje originalnih pesama («Pisanje pesama»).",
+        "sr-Cyrl": "Користе композитори, продуценти и аутори за структурисање оригиналних песама («Писање песама»).",
+        "en": "Used by songwriters, composers, and producers to structure original tracks (songcraft)."
+      },
+      "example": "/lyricswriting write rhythmic evocative lyrics about midnight road trips ready for [Verse]/[Chorus] tags",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/songwriting",
+        "/poetry"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-CMP-008",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.2",
+      "category": {
+        "ro": "Compoziție muzicală",
+        "sr-Latn": "Muzička kompozicija",
+        "sr-Cyrl": "Музичка композиција",
+        "en": "Music Composition"
+      },
+      "subcategory": {
+        "ro": "Notație",
+        "sr-Latn": "Notacija",
+        "sr-Cyrl": "Нотација",
+        "en": "Notation"
+      },
+      "specialization": {
+        "ro": "Notație muzicală",
+        "sr-Latn": "Muzička notacija",
+        "sr-Cyrl": "Музичка нотација",
+        "en": "Music Notation"
+      },
+      "command": "/musicnotation",
+      "name": {
+        "ro": "Notație muzicală",
+        "sr-Latn": "Muzička notacija",
+        "sr-Cyrl": "Музичка нотација",
+        "en": "Music Notation"
+      },
+      "description": {
+        "ro": "Asistă procesul creativ muzical prin notație muzicală, structurând progresii, linii melodice, versuri sau aranjamente.",
+        "sr-Latn": "Pomaže muzičko stvaralaštvo kroz «Muzička notacija», strukturirajući progresije, melodije, tekstove ili aranžmane.",
+        "sr-Cyrl": "Помаже музичко стваралаштво кроз «Музичка нотација», структурирајући прогресије, мелодије, текстове или аранжмане.",
+        "en": "Assists music creation via music notation, structuring progressions, melodies, lyrics, or instrumental arrangements."
+      },
+      "purpose": {
+        "ro": "Folosit de compozitori, producători și creatori pentru a structura piese originale (notație).",
+        "sr-Latn": "Koriste kompozitori, producenti i autori za strukturisanje originalnih pesama («Notacija»).",
+        "sr-Cyrl": "Користе композитори, продуценти и аутори за структурисање оригиналних песама («Нотација»).",
+        "en": "Used by songwriters, composers, and producers to structure original tracks (notation)."
+      },
+      "example": "/musicnotation output this melody as clean ABC notation and LilyPond snippet",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/musictranscription"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-CMP-009",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.2",
+      "category": {
+        "ro": "Compoziție muzicală",
+        "sr-Latn": "Muzička kompozicija",
+        "sr-Cyrl": "Музичка композиција",
+        "en": "Music Composition"
+      },
+      "subcategory": {
+        "ro": "Notație",
+        "sr-Latn": "Notacija",
+        "sr-Cyrl": "Нотација",
+        "en": "Notation"
+      },
+      "specialization": {
+        "ro": "Transcriere muzicală",
+        "sr-Latn": "Muzička transkripcija",
+        "sr-Cyrl": "Музичка транскрипција",
+        "en": "Music Transcription"
+      },
+      "command": "/musictranscription",
+      "name": {
+        "ro": "Transcriere muzicală",
+        "sr-Latn": "Muzička transkripcija",
+        "sr-Cyrl": "Музичка транскрипција",
+        "en": "Music Transcription"
+      },
+      "description": {
+        "ro": "Asistă procesul creativ muzical prin transcriere muzicală, structurând progresii, linii melodice, versuri sau aranjamente.",
+        "sr-Latn": "Pomaže muzičko stvaralaštvo kroz «Muzička transkripcija», strukturirajući progresije, melodije, tekstove ili aranžmane.",
+        "sr-Cyrl": "Помаже музичко стваралаштво кроз «Музичка транскрипција», структурирајући прогресије, мелодије, текстове или аранжмане.",
+        "en": "Assists music creation via music transcription, structuring progressions, melodies, lyrics, or instrumental arrangements."
+      },
+      "purpose": {
+        "ro": "Folosit de compozitori, producători și creatori pentru a structura piese originale (notație).",
+        "sr-Latn": "Koriste kompozitori, producenti i autori za strukturisanje originalnih pesama («Notacija»).",
+        "sr-Cyrl": "Користе композитори, продуценти и аутори за структурисање оригиналних песама («Нотација»).",
+        "en": "Used by songwriters, composers, and producers to structure original tracks (notation)."
+      },
+      "example": "/musictranscription convert chord chart and melody notes into clean guitar tablature and lead sheet",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/musicnotation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-VOC-001",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.3",
+      "category": {
+        "ro": "Voce și vorbire",
+        "sr-Latn": "Glas i govor",
+        "sr-Cyrl": "Глас и говор",
+        "en": "Voice & Speech"
+      },
+      "subcategory": {
+        "ro": "Sinteză vocală",
+        "sr-Latn": "Sinteza glasa",
+        "sr-Cyrl": "Синтеза гласа",
+        "en": "Voice Synthesis"
+      },
+      "specialization": {
+        "ro": "Voice-over",
+        "sr-Latn": "Naracija (Voice-over)",
+        "sr-Cyrl": "Нарација (Voice-over)",
+        "en": "Voiceover"
+      },
+      "command": "/voiceover",
+      "name": {
+        "ro": "Voice-over",
+        "sr-Latn": "Naracija (Voice-over)",
+        "sr-Cyrl": "Нарација (Voice-over)",
+        "en": "Voiceover"
+      },
+      "description": {
+        "ro": "Produce sau procesează conținut vocal prin voice-over, controlând dicția, ritmul, expresivitatea și fidelitatea transcrierii.",
+        "sr-Latn": "Stvara ili obrađuje glasovni sadržaj pomoću «Naracija (Voice-over)», kontrolišući dikciju, ritam, izražajnost i tačnost transkripcije.",
+        "sr-Cyrl": "Ствара или обрађује гласовни садржај помоћу «Нарација (Voice-over)», контролишући дикцију, ритам, изражајност и тачност транскрипције.",
+        "en": "Produces or processes spoken audio via voiceover, controlling diction, pacing, expression, and transcription fidelity."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru podcasturi, cursuri video, cărți audio și accesibilitate (sinteză vocală).",
+        "sr-Latn": "Preporučeno za podkaste, video kurseve, audio knjige i pristupačnost («Sinteza glasa»).",
+        "sr-Cyrl": "Препоручено за подкасте, видео курсеве, аудио књиге и приступачност («Синтеза гласа»).",
+        "en": "Recommended for podcasts, e-learning, audiobooks, dubbing, and accessibility (voice synthesis)."
+      },
+      "example": "/voiceover warm confident commercial voiceover script timed for a 30-second product launch",
+      "parameters": [
+        "/short"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/narration"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-VOC-002",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.3",
+      "category": {
+        "ro": "Voce și vorbire",
+        "sr-Latn": "Glas i govor",
+        "sr-Cyrl": "Глас и говор",
+        "en": "Voice & Speech"
+      },
+      "subcategory": {
+        "ro": "Sinteză vocală",
+        "sr-Latn": "Sinteza glasa",
+        "sr-Cyrl": "Синтеза гласа",
+        "en": "Voice Synthesis"
+      },
+      "specialization": {
+        "ro": "Narațiune",
+        "sr-Latn": "Naracija",
+        "sr-Cyrl": "Нарација",
+        "en": "Narration"
+      },
+      "command": "/narration",
+      "name": {
+        "ro": "Narațiune",
+        "sr-Latn": "Naracija",
+        "sr-Cyrl": "Нарација",
+        "en": "Narration"
+      },
+      "description": {
+        "ro": "Produce sau procesează conținut vocal prin narațiune, controlând dicția, ritmul, expresivitatea și fidelitatea transcrierii.",
+        "sr-Latn": "Stvara ili obrađuje glasovni sadržaj pomoću «Naracija», kontrolišući dikciju, ritam, izražajnost i tačnost transkripcije.",
+        "sr-Cyrl": "Ствара или обрађује гласовни садржај помоћу «Нарација», контролишући дикцију, ритам, изражајност и тачност транскрипције.",
+        "en": "Produces or processes spoken audio via narration, controlling diction, pacing, expression, and transcription fidelity."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru podcasturi, cursuri video, cărți audio și accesibilitate (sinteză vocală).",
+        "sr-Latn": "Preporučeno za podkaste, video kurseve, audio knjige i pristupačnost («Sinteza glasa»).",
+        "sr-Cyrl": "Препоручено за подкасте, видео курсеве, аудио књиге и приступачност («Синтеза гласа»).",
+        "en": "Recommended for podcasts, e-learning, audiobooks, dubbing, and accessibility (voice synthesis)."
+      },
+      "example": "/narration calm documentary narration with natural breathing pauses and clear pacing",
+      "parameters": [
+        "/medium"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/voiceover",
+        "/audiobook"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-VOC-003",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.3",
+      "category": {
+        "ro": "Voce și vorbire",
+        "sr-Latn": "Glas i govor",
+        "sr-Cyrl": "Глас и говор",
+        "en": "Voice & Speech"
+      },
+      "subcategory": {
+        "ro": "Sinteză vocală",
+        "sr-Latn": "Sinteza glasa",
+        "sr-Cyrl": "Синтеза гласа",
+        "en": "Voice Synthesis"
+      },
+      "specialization": {
+        "ro": "Sinteză vocală (TTS)",
+        "sr-Latn": "Sinteza govora (TTS)",
+        "sr-Cyrl": "Синтеза говора (TTS)",
+        "en": "Speech Synthesis"
+      },
+      "command": "/speechsynthesis",
+      "name": {
+        "ro": "Sinteză vocală (TTS)",
+        "sr-Latn": "Sinteza govora (TTS)",
+        "sr-Cyrl": "Синтеза говора (TTS)",
+        "en": "Speech Synthesis"
+      },
+      "description": {
+        "ro": "Produce sau procesează conținut vocal prin sinteză vocală (TTS), controlând dicția, ritmul, expresivitatea și fidelitatea transcrierii.",
+        "sr-Latn": "Stvara ili obrađuje glasovni sadržaj pomoću «Sinteza govora (TTS)», kontrolišući dikciju, ritam, izražajnost i tačnost transkripcije.",
+        "sr-Cyrl": "Ствара или обрађује гласовни садржај помоћу «Синтеза говора (TTS)», контролишући дикцију, ритам, изражајност и тачност транскрипције.",
+        "en": "Produces or processes spoken audio via speech synthesis, controlling diction, pacing, expression, and transcription fidelity."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru podcasturi, cursuri video, cărți audio și accesibilitate (sinteză vocală).",
+        "sr-Latn": "Preporučeno za podkaste, video kurseve, audio knjige i pristupačnost («Sinteza glasa»).",
+        "sr-Cyrl": "Препоручено за подкасте, видео курсеве, аудио књиге и приступачност («Синтеза гласа»).",
+        "en": "Recommended for podcasts, e-learning, audiobooks, dubbing, and accessibility (voice synthesis)."
+      },
+      "example": "/speechsynthesis prepare clean phonetic text optimized for natural text-to-speech playback",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/voiceover"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-VOC-004",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.3",
+      "category": {
+        "ro": "Voce și vorbire",
+        "sr-Latn": "Glas i govor",
+        "sr-Cyrl": "Глас и говор",
+        "en": "Voice & Speech"
+      },
+      "subcategory": {
+        "ro": "Producție lungă",
+        "sr-Latn": "Duga produkcija",
+        "sr-Cyrl": "Дуга продукција",
+        "en": "Long-Form Audio"
+      },
+      "specialization": {
+        "ro": "Carte audio (Audiobook)",
+        "sr-Latn": "Audio knjiga",
+        "sr-Cyrl": "Аудио књига",
+        "en": "Audiobook"
+      },
+      "command": "/audiobook",
+      "name": {
+        "ro": "Carte audio (Audiobook)",
+        "sr-Latn": "Audio knjiga",
+        "sr-Cyrl": "Аудио књига",
+        "en": "Audiobook"
+      },
+      "description": {
+        "ro": "Produce sau procesează conținut vocal prin carte audio (Audiobook), controlând dicția, ritmul, expresivitatea și fidelitatea transcrierii.",
+        "sr-Latn": "Stvara ili obrađuje glasovni sadržaj pomoću «Audio knjiga», kontrolišući dikciju, ritam, izražajnost i tačnost transkripcije.",
+        "sr-Cyrl": "Ствара или обрађује гласовни садржај помоћу «Аудио књига», контролишући дикцију, ритам, изражајност и тачност транскрипције.",
+        "en": "Produces or processes spoken audio via audiobook, controlling diction, pacing, expression, and transcription fidelity."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru podcasturi, cursuri video, cărți audio și accesibilitate (producție lungă).",
+        "sr-Latn": "Preporučeno za podkaste, video kurseve, audio knjige i pristupačnost («Duga produkcija»).",
+        "sr-Cyrl": "Препоручено за подкасте, видео курсеве, аудио књиге и приступачност («Дуга продукција»).",
+        "en": "Recommended for podcasts, e-learning, audiobooks, dubbing, and accessibility (Long-Form audio)."
+      },
+      "example": "/audiobook expressive literary narration distinguishing narrator tone from subtle character shifts",
+      "parameters": [
+        "/long"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/narration"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-VOC-005",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.3",
+      "category": {
+        "ro": "Voce și vorbire",
+        "sr-Latn": "Glas i govor",
+        "sr-Cyrl": "Глас и говор",
+        "en": "Voice & Speech"
+      },
+      "subcategory": {
+        "ro": "Conversațional",
+        "sr-Latn": "Razgovorni stil",
+        "sr-Cyrl": "Разговорни стил",
+        "en": "Conversational"
+      },
+      "specialization": {
+        "ro": "Voce de podcast",
+        "sr-Latn": "Podkast glas",
+        "sr-Cyrl": "Подкаст глас",
+        "en": "Podcast Voice"
+      },
+      "command": "/podcastvoice",
+      "name": {
+        "ro": "Voce de podcast",
+        "sr-Latn": "Podkast glas",
+        "sr-Cyrl": "Подкаст глас",
+        "en": "Podcast Voice"
+      },
+      "description": {
+        "ro": "Produce sau procesează conținut vocal prin voce de podcast, controlând dicția, ritmul, expresivitatea și fidelitatea transcrierii.",
+        "sr-Latn": "Stvara ili obrađuje glasovni sadržaj pomoću «Podkast glas», kontrolišući dikciju, ritam, izražajnost i tačnost transkripcije.",
+        "sr-Cyrl": "Ствара или обрађује гласовни садржај помоћу «Подкаст глас», контролишући дикцију, ритам, изражајност и тачност транскрипције.",
+        "en": "Produces or processes spoken audio via podcast voice, controlling diction, pacing, expression, and transcription fidelity."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru podcasturi, cursuri video, cărți audio și accesibilitate (conversațional).",
+        "sr-Latn": "Preporučeno za podkaste, video kurseve, audio knjige i pristupačnost («Razgovorni stil»).",
+        "sr-Cyrl": "Препоручено за подкасте, видео курсеве, аудио књиге и приступачност («Разговорни стил»).",
+        "en": "Recommended for podcasts, e-learning, audiobooks, dubbing, and accessibility (conversational)."
+      },
+      "example": "/podcastvoice conversational two-host tech podcast intro with authentic relaxed banter",
+      "parameters": [
+        "/casual"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/narration"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-VOC-006",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.3",
+      "category": {
+        "ro": "Voce și vorbire",
+        "sr-Latn": "Glas i govor",
+        "sr-Cyrl": "Глас и говор",
+        "en": "Voice & Speech"
+      },
+      "subcategory": {
+        "ro": "Actorie vocală",
+        "sr-Latn": "Glasovna gluma",
+        "sr-Cyrl": "Гласовна глума",
+        "en": "Voice Acting"
+      },
+      "specialization": {
+        "ro": "Voce de personaj",
+        "sr-Latn": "Glas lika",
+        "sr-Cyrl": "Глас лика",
+        "en": "Character Voice"
+      },
+      "command": "/charactervoice",
+      "name": {
+        "ro": "Voce de personaj",
+        "sr-Latn": "Glas lika",
+        "sr-Cyrl": "Глас лика",
+        "en": "Character Voice"
+      },
+      "description": {
+        "ro": "Produce sau procesează conținut vocal prin voce de personaj, controlând dicția, ritmul, expresivitatea și fidelitatea transcrierii.",
+        "sr-Latn": "Stvara ili obrađuje glasovni sadržaj pomoću «Glas lika», kontrolišući dikciju, ritam, izražajnost i tačnost transkripcije.",
+        "sr-Cyrl": "Ствара или обрађује гласовни садржај помоћу «Глас лика», контролишући дикцију, ритам, изражајност и тачност транскрипције.",
+        "en": "Produces or processes spoken audio via character voice, controlling diction, pacing, expression, and transcription fidelity."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru podcasturi, cursuri video, cărți audio și accesibilitate (actorie vocală).",
+        "sr-Latn": "Preporučeno za podkaste, video kurseve, audio knjige i pristupačnost («Glasovna gluma»).",
+        "sr-Cyrl": "Препоручено за подкасте, видео курсеве, аудио књиге и приступачност («Гласовна глума»).",
+        "en": "Recommended for podcasts, e-learning, audiobooks, dubbing, and accessibility (voice acting)."
+      },
+      "example": "/charactervoice wise weathered fantasy tavern keeper delivering a brief quest rumor",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/npcdialogue"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-VOC-007",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.3",
+      "category": {
+        "ro": "Voce și vorbire",
+        "sr-Latn": "Glas i govor",
+        "sr-Cyrl": "Глас и говор",
+        "en": "Voice & Speech"
+      },
+      "subcategory": {
+        "ro": "Analiză vorbire",
+        "sr-Latn": "Analiza govora",
+        "sr-Cyrl": "Анализа говора",
+        "en": "Speech Analysis"
+      },
+      "specialization": {
+        "ro": "Recunoaștere vocală (ASR)",
+        "sr-Latn": "Prepoznavanje govora (ASR)",
+        "sr-Cyrl": "Препознавање говора (ASR)",
+        "en": "Speech Recognition"
+      },
+      "command": "/speechrecognition",
+      "name": {
+        "ro": "Recunoaștere vocală (ASR)",
+        "sr-Latn": "Prepoznavanje govora (ASR)",
+        "sr-Cyrl": "Препознавање говора (ASR)",
+        "en": "Speech Recognition"
+      },
+      "description": {
+        "ro": "Produce sau procesează conținut vocal prin recunoaștere vocală (ASR), controlând dicția, ritmul, expresivitatea și fidelitatea transcrierii.",
+        "sr-Latn": "Stvara ili obrađuje glasovni sadržaj pomoću «Prepoznavanje govora (ASR)», kontrolišući dikciju, ritam, izražajnost i tačnost transkripcije.",
+        "sr-Cyrl": "Ствара или обрађује гласовни садржај помоћу «Препознавање говора (ASR)», контролишући дикцију, ритам, изражајност и тачност транскрипције.",
+        "en": "Produces or processes spoken audio via speech recognition, controlling diction, pacing, expression, and transcription fidelity."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru podcasturi, cursuri video, cărți audio și accesibilitate (analiză vorbire).",
+        "sr-Latn": "Preporučeno za podkaste, video kurseve, audio knjige i pristupačnost («Analiza govora»).",
+        "sr-Cyrl": "Препоручено за подкасте, видео курсеве, аудио књиге и приступачност («Анализа говора»).",
+        "en": "Recommended for podcasts, e-learning, audiobooks, dubbing, and accessibility (speech analysis)."
+      },
+      "example": "/speechrecognition configure multilingual speech-to-text pipeline with speaker diarization",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/transcription"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-VOC-008",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.3",
+      "category": {
+        "ro": "Voce și vorbire",
+        "sr-Latn": "Glas i govor",
+        "sr-Cyrl": "Глас и говор",
+        "en": "Voice & Speech"
+      },
+      "subcategory": {
+        "ro": "Analiză vorbire",
+        "sr-Latn": "Analiza govora",
+        "sr-Cyrl": "Анализа говора",
+        "en": "Speech Analysis"
+      },
+      "specialization": {
+        "ro": "Transcriere audio",
+        "sr-Latn": "Transkripcija audija",
+        "sr-Cyrl": "Транскрипција аудија",
+        "en": "Transcription"
+      },
+      "command": "/transcription",
+      "name": {
+        "ro": "Transcriere audio",
+        "sr-Latn": "Transkripcija audija",
+        "sr-Cyrl": "Транскрипција аудија",
+        "en": "Transcription"
+      },
+      "description": {
+        "ro": "Produce sau procesează conținut vocal prin transcriere audio, controlând dicția, ritmul, expresivitatea și fidelitatea transcrierii.",
+        "sr-Latn": "Stvara ili obrađuje glasovni sadržaj pomoću «Transkripcija audija», kontrolišući dikciju, ritam, izražajnost i tačnost transkripcije.",
+        "sr-Cyrl": "Ствара или обрађује гласовни садржај помоћу «Транскрипција аудија», контролишући дикцију, ритам, изражајност и тачност транскрипције.",
+        "en": "Produces or processes spoken audio via transcription, controlling diction, pacing, expression, and transcription fidelity."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru podcasturi, cursuri video, cărți audio și accesibilitate (analiză vorbire).",
+        "sr-Latn": "Preporučeno za podkaste, video kurseve, audio knjige i pristupačnost («Analiza govora»).",
+        "sr-Cyrl": "Препоручено за подкасте, видео курсеве, аудио књиге и приступачност («Анализа говора»).",
+        "en": "Recommended for podcasts, e-learning, audiobooks, dubbing, and accessibility (speech analysis)."
+      },
+      "example": "/transcription produce clean timestamped verbatim transcript with labeled speakers",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/speechrecognition",
+        "/meetingminutes"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-PRO-001",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.4",
+      "category": {
+        "ro": "Procesare audio",
+        "sr-Latn": "Obrada zvuka",
+        "sr-Cyrl": "Обрада звука",
+        "en": "Audio Processing"
+      },
+      "subcategory": {
+        "ro": "Curățare audio",
+        "sr-Latn": "Čišćenje zvuka",
+        "sr-Cyrl": "Чишћење звука",
+        "en": "Audio Cleanup"
+      },
+      "specialization": {
+        "ro": "Reducere zgomot",
+        "sr-Latn": "Smanjenje šuma",
+        "sr-Cyrl": "Смањење шума",
+        "en": "Noise Reduction"
+      },
+      "command": "/noisereduction",
+      "name": {
+        "ro": "Reducere zgomot",
+        "sr-Latn": "Smanjenje šuma",
+        "sr-Cyrl": "Смањење шума",
+        "en": "Noise Reduction"
+      },
+      "description": {
+        "ro": "Definește sau aplică procesul de inginerie audio reducere zgomot pentru claritate, echilibru spectral și calitate de difuzare.",
+        "sr-Latn": "Definiše ili primenjuje proces audio inženjeringa «Smanjenje šuma» za jasnoću, spektralni balans i studijski kvalitet.",
+        "sr-Cyrl": "Дефинише или примењује процес аудио инжењеринга «Смањење шума» за јасноћу, спектрални баланс и студијски квалитет.",
+        "en": "Defines or applies the noise reduction audio engineering stage for clarity, tonal balance, and broadcast loudness."
+      },
+      "purpose": {
+        "ro": "Esențial în postproducția de podcasturi, muzică și restaurare sonoră (curățare audio).",
+        "sr-Latn": "Ključno u postprodukciji podkasta, muzike i restauraciji zvuka («Čišćenje zvuka»).",
+        "sr-Cyrl": "Кључно у постпродукцији подкаста, музике и рестаурацији звука («Чишћење звука»).",
+        "en": "Essential in podcast post-production, mixing, mastering, and audio restoration (audio cleanup)."
+      },
+      "example": "/noisereduction remove steady 60Hz hum and room air-conditioning hiss without dulling vocals",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "noise reduction",
+        "/audiorestoration"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-PRO-002",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.4",
+      "category": {
+        "ro": "Procesare audio",
+        "sr-Latn": "Obrada zvuka",
+        "sr-Cyrl": "Обрада звука",
+        "en": "Audio Processing"
+      },
+      "subcategory": {
+        "ro": "Curățare audio",
+        "sr-Latn": "Čišćenje zvuka",
+        "sr-Cyrl": "Чишћење звука",
+        "en": "Audio Cleanup"
+      },
+      "specialization": {
+        "ro": "Îmbunătățire audio",
+        "sr-Latn": "Unapređenje zvuka",
+        "sr-Cyrl": "Унапређење звука",
+        "en": "Audio Enhancement"
+      },
+      "command": "/audioenhancement",
+      "name": {
+        "ro": "Îmbunătățire audio",
+        "sr-Latn": "Unapređenje zvuka",
+        "sr-Cyrl": "Унапређење звука",
+        "en": "Audio Enhancement"
+      },
+      "description": {
+        "ro": "Definește sau aplică procesul de inginerie audio îmbunătățire audio pentru claritate, echilibru spectral și calitate de difuzare.",
+        "sr-Latn": "Definiše ili primenjuje proces audio inženjeringa «Unapređenje zvuka» za jasnoću, spektralni balans i studijski kvalitet.",
+        "sr-Cyrl": "Дефинише или примењује процес аудио инжењеринга «Унапређење звука» за јасноћу, спектрални баланс и студијски квалитет.",
+        "en": "Defines or applies the audio enhancement audio engineering stage for clarity, tonal balance, and broadcast loudness."
+      },
+      "purpose": {
+        "ro": "Esențial în postproducția de podcasturi, muzică și restaurare sonoră (curățare audio).",
+        "sr-Latn": "Ključno u postprodukciji podkasta, muzike i restauraciji zvuka («Čišćenje zvuka»).",
+        "sr-Cyrl": "Кључно у постпродукцији подкаста, музике и рестаурацији звука («Чишћење звука»).",
+        "en": "Essential in podcast post-production, mixing, mastering, and audio restoration (audio cleanup)."
+      },
+      "example": "/audioenhancement improve voice presence and room clarity on smartphone interview recording",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/noisereduction"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-PRO-003",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.4",
+      "category": {
+        "ro": "Procesare audio",
+        "sr-Latn": "Obrada zvuka",
+        "sr-Cyrl": "Обрада звука",
+        "en": "Audio Processing"
+      },
+      "subcategory": {
+        "ro": "Mixaj",
+        "sr-Latn": "Miksovanje",
+        "sr-Cyrl": "Миксовање",
+        "en": "Mixing"
+      },
+      "specialization": {
+        "ro": "Egalizare (EQ)",
+        "sr-Latn": "Ekvilajzer (EQ)",
+        "sr-Cyrl": "Еквилајзер (EQ)",
+        "en": "Equalization"
+      },
+      "command": "/equalization",
+      "name": {
+        "ro": "Egalizare (EQ)",
+        "sr-Latn": "Ekvilajzer (EQ)",
+        "sr-Cyrl": "Еквилајзер (EQ)",
+        "en": "Equalization"
+      },
+      "description": {
+        "ro": "Definește sau aplică procesul de inginerie audio egalizare (EQ) pentru claritate, echilibru spectral și calitate de difuzare.",
+        "sr-Latn": "Definiše ili primenjuje proces audio inženjeringa «Ekvilajzer (EQ)» za jasnoću, spektralni balans i studijski kvalitet.",
+        "sr-Cyrl": "Дефинише или примењује процес аудио инжењеринга «Еквилајзер (EQ)» за јасноћу, спектрални баланс и студијски квалитет.",
+        "en": "Defines or applies the equalization audio engineering stage for clarity, tonal balance, and broadcast loudness."
+      },
+      "purpose": {
+        "ro": "Esențial în postproducția de podcasturi, muzică și restaurare sonoră (mixaj).",
+        "sr-Latn": "Ključno u postprodukciji podkasta, muzike i restauraciji zvuka («Miksovanje»).",
+        "sr-Cyrl": "Кључно у постпродукцији подкаста, музике и рестаурацији звука («Миксовање»).",
+        "en": "Essential in podcast post-production, mixing, mastering, and audio restoration (mixing)."
+      },
+      "example": "/equalization apply gentle high-pass at 80Hz and subtle 3kHz clarity boost for spoken podcast",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/compression"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-PRO-004",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.4",
+      "category": {
+        "ro": "Procesare audio",
+        "sr-Latn": "Obrada zvuka",
+        "sr-Cyrl": "Обрада звука",
+        "en": "Audio Processing"
+      },
+      "subcategory": {
+        "ro": "Mixaj",
+        "sr-Latn": "Miksovanje",
+        "sr-Cyrl": "Миксовање",
+        "en": "Mixing"
+      },
+      "specialization": {
+        "ro": "Compresie dinamică",
+        "sr-Latn": "Dinamička kompresija",
+        "sr-Cyrl": "Динамичка компресија",
+        "en": "Compression"
+      },
+      "command": "/compression",
+      "name": {
+        "ro": "Compresie dinamică",
+        "sr-Latn": "Dinamička kompresija",
+        "sr-Cyrl": "Динамичка компресија",
+        "en": "Compression"
+      },
+      "description": {
+        "ro": "Definește sau aplică procesul de inginerie audio compresie dinamică pentru claritate, echilibru spectral și calitate de difuzare.",
+        "sr-Latn": "Definiše ili primenjuje proces audio inženjeringa «Dinamička kompresija» za jasnoću, spektralni balans i studijski kvalitet.",
+        "sr-Cyrl": "Дефинише или примењује процес аудио инжењеринга «Динамичка компресија» за јасноћу, спектрални баланс и студијски квалитет.",
+        "en": "Defines or applies the compression audio engineering stage for clarity, tonal balance, and broadcast loudness."
+      },
+      "purpose": {
+        "ro": "Esențial în postproducția de podcasturi, muzică și restaurare sonoră (mixaj).",
+        "sr-Latn": "Ključno u postprodukciji podkasta, muzike i restauraciji zvuka («Miksovanje»).",
+        "sr-Cyrl": "Кључно у постпродукцији подкаста, музике и рестаурацији звука («Миксовање»).",
+        "en": "Essential in podcast post-production, mixing, mastering, and audio restoration (mixing)."
+      },
+      "example": "/compression transparent 3:1 vocal compression with fast attack to even out speaking volume",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/normalization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-PRO-005",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.4",
+      "category": {
+        "ro": "Procesare audio",
+        "sr-Latn": "Obrada zvuka",
+        "sr-Cyrl": "Обрада звука",
+        "en": "Audio Processing"
+      },
+      "subcategory": {
+        "ro": "Spațialitate",
+        "sr-Latn": "Prostornost",
+        "sr-Cyrl": "Просторност",
+        "en": "Spatial Effects"
+      },
+      "specialization": {
+        "ro": "Reverberație (Reverb)",
+        "sr-Latn": "Reverb (Odjek)",
+        "sr-Cyrl": "Реверб (Одјек)",
+        "en": "Reverb"
+      },
+      "command": "/reverb",
+      "name": {
+        "ro": "Reverberație (Reverb)",
+        "sr-Latn": "Reverb (Odjek)",
+        "sr-Cyrl": "Реверб (Одјек)",
+        "en": "Reverb"
+      },
+      "description": {
+        "ro": "Definește sau aplică procesul de inginerie audio reverberație (Reverb) pentru claritate, echilibru spectral și calitate de difuzare.",
+        "sr-Latn": "Definiše ili primenjuje proces audio inženjeringa «Reverb (Odjek)» za jasnoću, spektralni balans i studijski kvalitet.",
+        "sr-Cyrl": "Дефинише или примењује процес аудио инжењеринга «Реверб (Одјек)» за јасноћу, спектрални баланс и студијски квалитет.",
+        "en": "Defines or applies the reverb audio engineering stage for clarity, tonal balance, and broadcast loudness."
+      },
+      "purpose": {
+        "ro": "Esențial în postproducția de podcasturi, muzică și restaurare sonoră (spațialitate).",
+        "sr-Latn": "Ključno u postprodukciji podkasta, muzike i restauraciji zvuka («Prostornost»).",
+        "sr-Cyrl": "Кључно у постпродукцији подкаста, музике и рестаурацији звука («Просторност»).",
+        "en": "Essential in podcast post-production, mixing, mastering, and audio restoration (spatial effects)."
+      },
+      "example": "/reverb warm short studio plate reverb adding natural depth to acoustic guitar",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/soundscape"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-PRO-006",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.4",
+      "category": {
+        "ro": "Procesare audio",
+        "sr-Latn": "Obrada zvuka",
+        "sr-Cyrl": "Обрада звука",
+        "en": "Audio Processing"
+      },
+      "subcategory": {
+        "ro": "Standardizare",
+        "sr-Latn": "Standardizacija",
+        "sr-Cyrl": "Стандардизација",
+        "en": "Loudness Standards"
+      },
+      "specialization": {
+        "ro": "Normalizare volum",
+        "sr-Latn": "Normalizacija glasnoće",
+        "sr-Cyrl": "Нормализација гласноће",
+        "en": "Normalization"
+      },
+      "command": "/normalization",
+      "name": {
+        "ro": "Normalizare volum",
+        "sr-Latn": "Normalizacija glasnoće",
+        "sr-Cyrl": "Нормализација гласноће",
+        "en": "Normalization"
+      },
+      "description": {
+        "ro": "Definește sau aplică procesul de inginerie audio normalizare volum pentru claritate, echilibru spectral și calitate de difuzare.",
+        "sr-Latn": "Definiše ili primenjuje proces audio inženjeringa «Normalizacija glasnoće» za jasnoću, spektralni balans i studijski kvalitet.",
+        "sr-Cyrl": "Дефинише или примењује процес аудио инжењеринга «Нормализација гласноће» за јасноћу, спектрални баланс и студијски квалитет.",
+        "en": "Defines or applies the normalization audio engineering stage for clarity, tonal balance, and broadcast loudness."
+      },
+      "purpose": {
+        "ro": "Esențial în postproducția de podcasturi, muzică și restaurare sonoră (standardizare).",
+        "sr-Latn": "Ključno u postprodukciji podkasta, muzike i restauraciji zvuka («Standardizacija»).",
+        "sr-Cyrl": "Кључно у постпродукцији подкаста, музике и рестаурацији звука («Стандардизација»).",
+        "en": "Essential in podcast post-production, mixing, mastering, and audio restoration (loudness standards)."
+      },
+      "example": "/normalization normalize podcast master to -16 LUFS integrated with -1 dBTP true peak ceiling",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/mastering"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-PRO-007",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.4",
+      "category": {
+        "ro": "Procesare audio",
+        "sr-Latn": "Obrada zvuka",
+        "sr-Cyrl": "Обрада звука",
+        "en": "Audio Processing"
+      },
+      "subcategory": {
+        "ro": "Separare surse",
+        "sr-Latn": "Razdvajanje kanala",
+        "sr-Cyrl": "Раздвајање канала",
+        "en": "Stem Separation"
+      },
+      "specialization": {
+        "ro": "Izolare vocală",
+        "sr-Latn": "Izolacija vokala",
+        "sr-Cyrl": "Изолација вокала",
+        "en": "Vocal Isolation"
+      },
+      "command": "/vocalisolation",
+      "name": {
+        "ro": "Izolare vocală",
+        "sr-Latn": "Izolacija vokala",
+        "sr-Cyrl": "Изолација вокала",
+        "en": "Vocal Isolation"
+      },
+      "description": {
+        "ro": "Definește sau aplică procesul de inginerie audio izolare vocală pentru claritate, echilibru spectral și calitate de difuzare.",
+        "sr-Latn": "Definiše ili primenjuje proces audio inženjeringa «Izolacija vokala» za jasnoću, spektralni balans i studijski kvalitet.",
+        "sr-Cyrl": "Дефинише или примењује процес аудио инжењеринга «Изолација вокала» за јасноћу, спектрални баланс и студијски квалитет.",
+        "en": "Defines or applies the vocal isolation audio engineering stage for clarity, tonal balance, and broadcast loudness."
+      },
+      "purpose": {
+        "ro": "Esențial în postproducția de podcasturi, muzică și restaurare sonoră (separare surse).",
+        "sr-Latn": "Ključno u postprodukciji podkasta, muzike i restauraciji zvuka («Razdvajanje kanala»).",
+        "sr-Cyrl": "Кључно у постпродукцији подкаста, музике и рестаурацији звука («Раздвајање канала»).",
+        "en": "Essential in podcast post-production, mixing, mastering, and audio restoration (stem separation)."
+      },
+      "example": "/vocalisolation separate clean lead vocal stem from background instruments and crowd noise",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/noisereduction"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-PRO-008",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.4",
+      "category": {
+        "ro": "Procesare audio",
+        "sr-Latn": "Obrada zvuka",
+        "sr-Cyrl": "Обрада звука",
+        "en": "Audio Processing"
+      },
+      "subcategory": {
+        "ro": "Curățare audio",
+        "sr-Latn": "Čišćenje zvuka",
+        "sr-Cyrl": "Чишћење звука",
+        "en": "Audio Cleanup"
+      },
+      "specialization": {
+        "ro": "Restaurare audio",
+        "sr-Latn": "Restauracija zvuka",
+        "sr-Cyrl": "Рестаурација звука",
+        "en": "Audio Restoration"
+      },
+      "command": "/audiorestoration",
+      "name": {
+        "ro": "Restaurare audio",
+        "sr-Latn": "Restauracija zvuka",
+        "sr-Cyrl": "Рестаурација звука",
+        "en": "Audio Restoration"
+      },
+      "description": {
+        "ro": "Definește sau aplică procesul de inginerie audio restaurare audio pentru claritate, echilibru spectral și calitate de difuzare.",
+        "sr-Latn": "Definiše ili primenjuje proces audio inženjeringa «Restauracija zvuka» za jasnoću, spektralni balans i studijski kvalitet.",
+        "sr-Cyrl": "Дефинише или примењује процес аудио инжењеринга «Рестаурација звука» за јасноћу, спектрални баланс и студијски квалитет.",
+        "en": "Defines or applies the audio restoration audio engineering stage for clarity, tonal balance, and broadcast loudness."
+      },
+      "purpose": {
+        "ro": "Esențial în postproducția de podcasturi, muzică și restaurare sonoră (curățare audio).",
+        "sr-Latn": "Ključno u postprodukciji podkasta, muzike i restauraciji zvuka («Čišćenje zvuka»).",
+        "sr-Cyrl": "Кључно у постпродукцији подкаста, музике и рестаурацији звука («Чишћење звука»).",
+        "en": "Essential in podcast post-production, mixing, mastering, and audio restoration (audio cleanup)."
+      },
+      "example": "/audiorestoration de-click, de-crackle, and restore warmth to 1960s archival vinyl speech recording",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/noisereduction"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-PRO-009",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.4",
+      "category": {
+        "ro": "Procesare audio",
+        "sr-Latn": "Obrada zvuka",
+        "sr-Cyrl": "Обрада звука",
+        "en": "Audio Processing"
+      },
+      "subcategory": {
+        "ro": "Finisare",
+        "sr-Latn": "Završna obrada",
+        "sr-Cyrl": "Завршна обрада",
+        "en": "Final Polish"
+      },
+      "specialization": {
+        "ro": "Mastering audio",
+        "sr-Latn": "Audio mastering",
+        "sr-Cyrl": "Аудио мастеринг",
+        "en": "Audio Mastering"
+      },
+      "command": "/mastering",
+      "name": {
+        "ro": "Mastering audio",
+        "sr-Latn": "Audio mastering",
+        "sr-Cyrl": "Аудио мастеринг",
+        "en": "Audio Mastering"
+      },
+      "description": {
+        "ro": "Definește sau aplică procesul de inginerie audio mastering audio pentru claritate, echilibru spectral și calitate de difuzare.",
+        "sr-Latn": "Definiše ili primenjuje proces audio inženjeringa «Audio mastering» za jasnoću, spektralni balans i studijski kvalitet.",
+        "sr-Cyrl": "Дефинише или примењује процес аудио инжењеринга «Аудио мастеринг» за јасноћу, спектрални баланс и студијски квалитет.",
+        "en": "Defines or applies the audio mastering audio engineering stage for clarity, tonal balance, and broadcast loudness."
+      },
+      "purpose": {
+        "ro": "Esențial în postproducția de podcasturi, muzică și restaurare sonoră (finisare).",
+        "sr-Latn": "Ključno u postprodukciji podkasta, muzike i restauraciji zvuka («Završna obrada»).",
+        "sr-Cyrl": "Кључно у постпродукцији подкаста, музике и рестаурацији звука («Завршна обрада»).",
+        "en": "Essential in podcast post-production, mixing, mastering, and audio restoration (final polish)."
+      },
+      "example": "/mastering final stereo mastering chain balancing warmth, stereo width, and streaming loudness",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "ChatGPT",
+        "Claude"
+      ],
+      "synonyms": [
+        "/normalization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-SFX-001",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.5",
+      "category": {
+        "ro": "Efecte sonore",
+        "sr-Latn": "Zvučni efekti",
+        "sr-Cyrl": "Звучни ефекти",
+        "en": "Sound Effects"
+      },
+      "subcategory": {
+        "ro": "Design sonor",
+        "sr-Latn": "Dizajn zvuka",
+        "sr-Cyrl": "Дизајн звука",
+        "en": "Sound Design"
+      },
+      "specialization": {
+        "ro": "Efecte sonore generale",
+        "sr-Latn": "Opšti zvučni efekti",
+        "sr-Cyrl": "Општи звучни ефекти",
+        "en": "Sound Effects"
+      },
+      "command": "/soundeffects",
+      "name": {
+        "ro": "Efecte sonore generale",
+        "sr-Latn": "Opšti zvučni efekti",
+        "sr-Cyrl": "Општи звучни ефекти",
+        "en": "Sound Effects"
+      },
+      "description": {
+        "ro": "Creează sau specifică efecte sonore de tip efecte sonore generale pentru imersiune auditivă în video, jocuri și producții audio.",
+        "sr-Latn": "Kreira ili specifikuje zvučne efekte tipa «Opšti zvučni efekti» za zvučnu imerziju u videu, igrama i audio produkciji.",
+        "sr-Cyrl": "Креира или спецификује звучне ефекте типа «Општи звучни ефекти» за звучну имерзију у видеу, играма и аудио продукцији.",
+        "en": "Creates or specifies sound effects audio effects for immersive sound design in film, games, and podcasts."
+      },
+      "purpose": {
+        "ro": "Adaugă realism tactil și profunzime spațială proiectelor multimedia (design sonor).",
+        "sr-Latn": "Dodaje taktilni realizam i prostornu dubinu multimedijalnim projektima («Dizajn zvuka»).",
+        "sr-Cyrl": "Додаје тактилни реализам и просторну дубину мултимедијалним пројектима («Дизајн звука»).",
+        "en": "Adds tactile realism and spatial depth to multimedia projects (sound design)."
+      },
+      "example": "/soundeffects crisp mechanical camera shutter click followed by subtle film advance",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/foley"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-SFX-002",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.5",
+      "category": {
+        "ro": "Efecte sonore",
+        "sr-Latn": "Zvučni efekti",
+        "sr-Cyrl": "Звучни ефекти",
+        "en": "Sound Effects"
+      },
+      "subcategory": {
+        "ro": "Sunete realiste",
+        "sr-Latn": "Realistični zvuci",
+        "sr-Cyrl": "Реалистични звуци",
+        "en": "Realistic Sounds"
+      },
+      "specialization": {
+        "ro": "Efecte Foley",
+        "sr-Latn": "Foley efekti",
+        "sr-Cyrl": "Foley ефекти",
+        "en": "Foley"
+      },
+      "command": "/foley",
+      "name": {
+        "ro": "Efecte Foley",
+        "sr-Latn": "Foley efekti",
+        "sr-Cyrl": "Foley ефекти",
+        "en": "Foley"
+      },
+      "description": {
+        "ro": "Creează sau specifică efecte sonore de tip efecte Foley pentru imersiune auditivă în video, jocuri și producții audio.",
+        "sr-Latn": "Kreira ili specifikuje zvučne efekte tipa «Foley efekti» za zvučnu imerziju u videu, igrama i audio produkciji.",
+        "sr-Cyrl": "Креира или спецификује звучне ефекте типа «Foley ефекти» за звучну имерзију у видеу, играма и аудио продукцији.",
+        "en": "Creates or specifies Foley audio effects for immersive sound design in film, games, and podcasts."
+      },
+      "purpose": {
+        "ro": "Adaugă realism tactil și profunzime spațială proiectelor multimedia (sunete realiste).",
+        "sr-Latn": "Dodaje taktilni realizam i prostornu dubinu multimedijalnim projektima («Realistični zvuci»).",
+        "sr-Cyrl": "Додаје тактилни реализам и просторну дубину мултимедијалним пројектима («Реалистични звуци»).",
+        "en": "Adds tactile realism and spatial depth to multimedia projects (realistic sounds)."
+      },
+      "example": "/foley leather boots crunching steadily across fresh winter gravel path",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/soundeffects"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-SFX-003",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.5",
+      "category": {
+        "ro": "Efecte sonore",
+        "sr-Latn": "Zvučni efekti",
+        "sr-Cyrl": "Звучни ефекти",
+        "en": "Sound Effects"
+      },
+      "subcategory": {
+        "ro": "Mediu audio",
+        "sr-Latn": "Audio okruženje",
+        "sr-Cyrl": "Аудио окружење",
+        "en": "Audio Beds"
+      },
+      "specialization": {
+        "ro": "Ambianță sonoră",
+        "sr-Latn": "Zvučni ambijent",
+        "sr-Cyrl": "Звучни амбијент",
+        "en": "Ambience"
+      },
+      "command": "/ambience",
+      "name": {
+        "ro": "Ambianță sonoră",
+        "sr-Latn": "Zvučni ambijent",
+        "sr-Cyrl": "Звучни амбијент",
+        "en": "Ambience"
+      },
+      "description": {
+        "ro": "Creează sau specifică efecte sonore de tip ambianță sonoră pentru imersiune auditivă în video, jocuri și producții audio.",
+        "sr-Latn": "Kreira ili specifikuje zvučne efekte tipa «Zvučni ambijent» za zvučnu imerziju u videu, igrama i audio produkciji.",
+        "sr-Cyrl": "Креира или спецификује звучне ефекте типа «Звучни амбијент» за звучну имерзију у видеу, играма и аудио продукцији.",
+        "en": "Creates or specifies ambience audio effects for immersive sound design in film, games, and podcasts."
+      },
+      "purpose": {
+        "ro": "Adaugă realism tactil și profunzime spațială proiectelor multimedia (mediu audio).",
+        "sr-Latn": "Dodaje taktilni realizam i prostornu dubinu multimedijalnim projektima («Audio okruženje»).",
+        "sr-Cyrl": "Додаје тактилни реализам и просторну дубину мултимедијалним пројектима («Аудио окружење»).",
+        "en": "Adds tactile realism and spatial depth to multimedia projects (audio beds)."
+      },
+      "example": "/ambience soft distant chatter and clinking porcelain cups inside a cozy European café",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/soundscape"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-SFX-004",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.5",
+      "category": {
+        "ro": "Efecte sonore",
+        "sr-Latn": "Zvučni efekti",
+        "sr-Cyrl": "Звучни ефекти",
+        "en": "Sound Effects"
+      },
+      "subcategory": {
+        "ro": "Mediu audio",
+        "sr-Latn": "Audio okruženje",
+        "sr-Cyrl": "Аудио окружење",
+        "en": "Audio Beds"
+      },
+      "specialization": {
+        "ro": "Sunete din natură",
+        "sr-Latn": "Zvuci prirode",
+        "sr-Cyrl": "Звуци природе",
+        "en": "Nature Sounds"
+      },
+      "command": "/naturesounds",
+      "name": {
+        "ro": "Sunete din natură",
+        "sr-Latn": "Zvuci prirode",
+        "sr-Cyrl": "Звуци природе",
+        "en": "Nature Sounds"
+      },
+      "description": {
+        "ro": "Creează sau specifică efecte sonore de tip sunete din natură pentru imersiune auditivă în video, jocuri și producții audio.",
+        "sr-Latn": "Kreira ili specifikuje zvučne efekte tipa «Zvuci prirode» za zvučnu imerziju u videu, igrama i audio produkciji.",
+        "sr-Cyrl": "Креира или спецификује звучне ефекте типа «Звуци природе» за звучну имерзију у видеу, играма и аудио продукцији.",
+        "en": "Creates or specifies nature sounds audio effects for immersive sound design in film, games, and podcasts."
+      },
+      "purpose": {
+        "ro": "Adaugă realism tactil și profunzime spațială proiectelor multimedia (mediu audio).",
+        "sr-Latn": "Dodaje taktilni realizam i prostornu dubinu multimedijalnim projektima («Audio okruženje»).",
+        "sr-Cyrl": "Додаје тактилни реализам и просторну дубину мултимедијалним пројектима («Аудио окружење»).",
+        "en": "Adds tactile realism and spatial depth to multimedia projects (audio beds)."
+      },
+      "example": "/naturesounds gentle summer rain on forest canopy with distant rolling thunder and birdsong",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "nature sounds",
+        "/ambience"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-SFX-005",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.5",
+      "category": {
+        "ro": "Efecte sonore",
+        "sr-Latn": "Zvučni efekti",
+        "sr-Cyrl": "Звучни ефекти",
+        "en": "Sound Effects"
+      },
+      "subcategory": {
+        "ro": "Design sintetic",
+        "sr-Latn": "Sintetički dizajn",
+        "sr-Cyrl": "Синтетички дизајн",
+        "en": "Synthetic Design"
+      },
+      "specialization": {
+        "ro": "Efecte sonore Sci-Fi",
+        "sr-Latn": "Sci-Fi zvučni efekti",
+        "sr-Cyrl": "Сци-Фи звучни ефекти",
+        "en": "Sci-Fi Sounds"
+      },
+      "command": "/scifisounds",
+      "name": {
+        "ro": "Efecte sonore Sci-Fi",
+        "sr-Latn": "Sci-Fi zvučni efekti",
+        "sr-Cyrl": "Сци-Фи звучни ефекти",
+        "en": "Sci-Fi Sounds"
+      },
+      "description": {
+        "ro": "Creează sau specifică efecte sonore de tip efecte sonore Sci-Fi pentru imersiune auditivă în video, jocuri și producții audio.",
+        "sr-Latn": "Kreira ili specifikuje zvučne efekte tipa «Sci-Fi zvučni efekti» za zvučnu imerziju u videu, igrama i audio produkciji.",
+        "sr-Cyrl": "Креира или спецификује звучне ефекте типа «Сци-Фи звучни ефекти» за звучну имерзију у видеу, играма и аудио продукцији.",
+        "en": "Creates or specifies Sci-Fi sounds audio effects for immersive sound design in film, games, and podcasts."
+      },
+      "purpose": {
+        "ro": "Adaugă realism tactil și profunzime spațială proiectelor multimedia (design sintetic).",
+        "sr-Latn": "Dodaje taktilni realizam i prostornu dubinu multimedijalnim projektima («Sintetički dizajn»).",
+        "sr-Cyrl": "Додаје тактилни реализам и просторну дубину мултимедијалним пројектима («Синтетички дизајн»).",
+        "en": "Adds tactile realism and spatial depth to multimedia projects (synthetic design)."
+      },
+      "example": "/scifisounds hydraulic starship airlock hiss followed by resonant holographic UI chime",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/soundeffects"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-SFX-006",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.5",
+      "category": {
+        "ro": "Efecte sonore",
+        "sr-Latn": "Zvučni efekti",
+        "sr-Cyrl": "Звучни ефекти",
+        "en": "Sound Effects"
+      },
+      "subcategory": {
+        "ro": "Trailere și film",
+        "sr-Latn": "Trejleri i film",
+        "sr-Cyrl": "Трејлери и филм",
+        "en": "Trailers & Film"
+      },
+      "specialization": {
+        "ro": "Impacturi cinematografice",
+        "sr-Latn": "Filmski udari (Impacts)",
+        "sr-Cyrl": "Филмски удари (Импацтс)",
+        "en": "Cinematic Impacts"
+      },
+      "command": "/cinematicimpacts",
+      "name": {
+        "ro": "Impacturi cinematografice",
+        "sr-Latn": "Filmski udari (Impacts)",
+        "sr-Cyrl": "Филмски удари (Импацтс)",
+        "en": "Cinematic Impacts"
+      },
+      "description": {
+        "ro": "Creează sau specifică efecte sonore de tip impacturi cinematografice pentru imersiune auditivă în video, jocuri și producții audio.",
+        "sr-Latn": "Kreira ili specifikuje zvučne efekte tipa «Filmski udari (Impacts)» za zvučnu imerziju u videu, igrama i audio produkciji.",
+        "sr-Cyrl": "Креира или спецификује звучне ефекте типа «Филмски удари (Импацтс)» за звучну имерзију у видеу, играма и аудио продукцији.",
+        "en": "Creates or specifies cinematic impacts audio effects for immersive sound design in film, games, and podcasts."
+      },
+      "purpose": {
+        "ro": "Adaugă realism tactil și profunzime spațială proiectelor multimedia (trailere și film).",
+        "sr-Latn": "Dodaje taktilni realizam i prostornu dubinu multimedijalnim projektima («Trejleri i film»).",
+        "sr-Cyrl": "Додаје тактилни реализам и просторну дубину мултимедијалним пројектима («Трејлери и филм»).",
+        "en": "Adds tactile realism and spatial depth to multimedia projects (trailers & film)."
+      },
+      "example": "/cinematicimpacts deep sub-bass trailer boom with metallic shimmer tail for title reveal",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/cinematicmusic"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "AUD-SFX-007",
+      "domain_id": "04",
+      "domain_code": "AUD",
+      "domain": {
+        "ro": "Audio și muzică AI",
+        "sr-Latn": "AI audio i muzika",
+        "sr-Cyrl": "AI аудио и музика",
+        "en": "AI Audio & Music"
+      },
+      "domain_group": "domain",
+      "category_id": "04.5",
+      "category": {
+        "ro": "Efecte sonore",
+        "sr-Latn": "Zvučni efekti",
+        "sr-Cyrl": "Звучни ефекти",
+        "en": "Sound Effects"
+      },
+      "subcategory": {
+        "ro": "Mediu audio",
+        "sr-Latn": "Audio okruženje",
+        "sr-Cyrl": "Аудио окружење",
+        "en": "Audio Beds"
+      },
+      "specialization": {
+        "ro": "Peisaj sonor (Soundscape)",
+        "sr-Latn": "Zvučni pejzaž (Soundscape)",
+        "sr-Cyrl": "Звучни пејзаж (Соундсцапе)",
+        "en": "Soundscape"
+      },
+      "command": "/soundscape",
+      "name": {
+        "ro": "Peisaj sonor (Soundscape)",
+        "sr-Latn": "Zvučni pejzaž (Soundscape)",
+        "sr-Cyrl": "Звучни пејзаж (Соундсцапе)",
+        "en": "Soundscape"
+      },
+      "description": {
+        "ro": "Creează sau specifică efecte sonore de tip peisaj sonor (Soundscape) pentru imersiune auditivă în video, jocuri și producții audio.",
+        "sr-Latn": "Kreira ili specifikuje zvučne efekte tipa «Zvučni pejzaž (Soundscape)» za zvučnu imerziju u videu, igrama i audio produkciji.",
+        "sr-Cyrl": "Креира или спецификује звучне ефекте типа «Звучни пејзаж (Соундсцапе)» за звучну имерзију у видеу, играма и аудио продукцији.",
+        "en": "Creates or specifies soundscape audio effects for immersive sound design in film, games, and podcasts."
+      },
+      "purpose": {
+        "ro": "Adaugă realism tactil și profunzime spațială proiectelor multimedia (mediu audio).",
+        "sr-Latn": "Dodaje taktilni realizam i prostornu dubinu multimedijalnim projektima («Audio okruženje»).",
+        "sr-Cyrl": "Додаје тактилни реализам и просторну дубину мултимедијалним пројектима («Аудио окружење»).",
+        "en": "Adds tactile realism and spatial depth to multimedia projects (audio beds)."
+      },
+      "example": "/soundscape immersive layered harbor dusk soundscape with gentle waves, seagulls, and distant bells",
+      "parameters": [],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ElevenLabs",
+        "Suno",
+        "Udio"
+      ],
+      "synonyms": [
+        "/ambience",
+        "/ambientmusic"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,816 @@
+{
+  "category_id": "01.9",
+  "count": 10,
+  "commands": [
+    {
+      "id": "IMG-LGT-001",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.9",
+      "category": {
+        "ro": "Iluminare",
+        "sr-Latn": "Osvetljenje",
+        "sr-Cyrl": "Осветљење",
+        "en": "Lighting"
+      },
+      "subcategory": {
+        "ro": "Lumină naturală",
+        "sr-Latn": "Prirodno svetlo",
+        "sr-Cyrl": "Природно светло",
+        "en": "Natural Light"
+      },
+      "specialization": {
+        "ro": "Ora de aur (Golden Hour)",
+        "sr-Latn": "Zlatni sat (Golden Hour)",
+        "sr-Cyrl": "Златни сат (Golden Hour)",
+        "en": "Golden Hour"
+      },
+      "command": "/goldenhour",
+      "name": {
+        "ro": "Ora de aur (Golden Hour)",
+        "sr-Latn": "Zlatni sat (Golden Hour)",
+        "sr-Cyrl": "Златни сат (Golden Hour)",
+        "en": "Golden Hour"
+      },
+      "description": {
+        "ro": "Configurează atmosfera scenei prin ora de aur (Golden Hour), definind direcția luminii, temperatura cromatică și contrastul umbrelor.",
+        "sr-Latn": "Oblikuje atmosferu scene pomoću «Zlatni sat (Golden Hour)», određujući smer svetla, temperaturu boje i kontrast senki.",
+        "sr-Cyrl": "Обликује атмосферу сцене помоћу «Златни сат (Golden Hour)», одређујући смер светла, температуру боје и контраст сенки.",
+        "en": "Shapes scene mood through golden hour, controlling light direction, color temperature, and shadow contrast."
+      },
+      "purpose": {
+        "ro": "Determină starea emoțională și tridimensionalitatea imaginii în fotografii, randări și artă digitală (lumină naturală).",
+        "sr-Latn": "Određuje emotivni ton i trodimenzionalnost slike u fotografiji, renderima i digitalnoj umetnosti («Prirodno svetlo»).",
+        "sr-Cyrl": "Одређује емотивни тон и тродимензионалност слике у фотографији, рендерима и дигиталној уметности («Природно светло»).",
+        "en": "Defines emotional tone and three-dimensional depth across photography, 3D renders, and digital art (natural light)."
+      },
+      "example": "/goldenhour rolling vineyard hills bathed in warm low amber sunlight just before sunset",
+      "parameters": [
+        "/16:9",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/bluehour"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-LGT-002",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.9",
+      "category": {
+        "ro": "Iluminare",
+        "sr-Latn": "Osvetljenje",
+        "sr-Cyrl": "Осветљење",
+        "en": "Lighting"
+      },
+      "subcategory": {
+        "ro": "Lumină naturală",
+        "sr-Latn": "Prirodno svetlo",
+        "sr-Cyrl": "Природно светло",
+        "en": "Natural Light"
+      },
+      "specialization": {
+        "ro": "Ora albastră (Blue Hour)",
+        "sr-Latn": "Plavi sat (Blue Hour)",
+        "sr-Cyrl": "Плави сат (Blue Hour)",
+        "en": "Blue Hour"
+      },
+      "command": "/bluehour",
+      "name": {
+        "ro": "Ora albastră (Blue Hour)",
+        "sr-Latn": "Plavi sat (Blue Hour)",
+        "sr-Cyrl": "Плави сат (Blue Hour)",
+        "en": "Blue Hour"
+      },
+      "description": {
+        "ro": "Configurează atmosfera scenei prin ora albastră (Blue Hour), definind direcția luminii, temperatura cromatică și contrastul umbrelor.",
+        "sr-Latn": "Oblikuje atmosferu scene pomoću «Plavi sat (Blue Hour)», određujući smer svetla, temperaturu boje i kontrast senki.",
+        "sr-Cyrl": "Обликује атмосферу сцене помоћу «Плави сат (Blue Hour)», одређујући смер светла, температуру боје и контраст сенки.",
+        "en": "Shapes scene mood through blue hour, controlling light direction, color temperature, and shadow contrast."
+      },
+      "purpose": {
+        "ro": "Determină starea emoțională și tridimensionalitatea imaginii în fotografii, randări și artă digitală (lumină naturală).",
+        "sr-Latn": "Određuje emotivni ton i trodimenzionalnost slike u fotografiji, renderima i digitalnoj umetnosti («Prirodno svetlo»).",
+        "sr-Cyrl": "Одређује емотивни тон и тродимензионалност слике у фотографији, рендерима и дигиталној уметности («Природно светло»).",
+        "en": "Defines emotional tone and three-dimensional depth across photography, 3D renders, and digital art (natural light)."
+      },
+      "example": "/bluehour serene Nordic waterfront under deep cobalt twilight sky with glowing warm windows",
+      "parameters": [
+        "/16:9",
+        "/longexposure"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/goldenhour"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-LGT-003",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.9",
+      "category": {
+        "ro": "Iluminare",
+        "sr-Latn": "Osvetljenje",
+        "sr-Cyrl": "Осветљење",
+        "en": "Lighting"
+      },
+      "subcategory": {
+        "ro": "Lumină artificială",
+        "sr-Latn": "Veštačko svetlo",
+        "sr-Cyrl": "Вештачко светло",
+        "en": "Artificial Light"
+      },
+      "specialization": {
+        "ro": "Iluminare neon",
+        "sr-Latn": "Neonsko osvetljenje",
+        "sr-Cyrl": "Неонско осветљење",
+        "en": "Neon Lighting"
+      },
+      "command": "/neonlighting",
+      "name": {
+        "ro": "Iluminare neon",
+        "sr-Latn": "Neonsko osvetljenje",
+        "sr-Cyrl": "Неонско осветљење",
+        "en": "Neon Lighting"
+      },
+      "description": {
+        "ro": "Configurează atmosfera scenei prin iluminare neon, definind direcția luminii, temperatura cromatică și contrastul umbrelor.",
+        "sr-Latn": "Oblikuje atmosferu scene pomoću «Neonsko osvetljenje», određujući smer svetla, temperaturu boje i kontrast senki.",
+        "sr-Cyrl": "Обликује атмосферу сцене помоћу «Неонско осветљење», одређујући смер светла, температуру боје и контраст сенки.",
+        "en": "Shapes scene mood through neon lighting, controlling light direction, color temperature, and shadow contrast."
+      },
+      "purpose": {
+        "ro": "Determină starea emoțională și tridimensionalitatea imaginii în fotografii, randări și artă digitală (lumină artificială).",
+        "sr-Latn": "Određuje emotivni ton i trodimenzionalnost slike u fotografiji, renderima i digitalnoj umetnosti («Veštačko svetlo»).",
+        "sr-Cyrl": "Одређује емотивни тон и тродимензионалност слике у фотографији, рендерима и дигиталној уметности («Вештачко светло»).",
+        "en": "Defines emotional tone and three-dimensional depth across photography, 3D renders, and digital art (artificial light)."
+      },
+      "example": "/neonlighting rainy midnight diner lit by vivid cyan and magenta neon reflections",
+      "parameters": [
+        "/16:9",
+        "/bokeh"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/cyberpunk"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-LGT-004",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.9",
+      "category": {
+        "ro": "Iluminare",
+        "sr-Latn": "Osvetljenje",
+        "sr-Cyrl": "Осветљење",
+        "en": "Lighting"
+      },
+      "subcategory": {
+        "ro": "Lumină atmosferică",
+        "sr-Latn": "Atmosfersko svetlo",
+        "sr-Cyrl": "Атмосферско светло",
+        "en": "Atmospheric Light"
+      },
+      "specialization": {
+        "ro": "Lumină volumetrică",
+        "sr-Latn": "Volumetrijsko osvetljenje",
+        "sr-Cyrl": "Волуметријско осветљење",
+        "en": "Volumetric Lighting"
+      },
+      "command": "/volumetriclighting",
+      "name": {
+        "ro": "Lumină volumetrică",
+        "sr-Latn": "Volumetrijsko osvetljenje",
+        "sr-Cyrl": "Волуметријско осветљење",
+        "en": "Volumetric Lighting"
+      },
+      "description": {
+        "ro": "Configurează atmosfera scenei prin lumină volumetrică, definind direcția luminii, temperatura cromatică și contrastul umbrelor.",
+        "sr-Latn": "Oblikuje atmosferu scene pomoću «Volumetrijsko osvetljenje», određujući smer svetla, temperaturu boje i kontrast senki.",
+        "sr-Cyrl": "Обликује атмосферу сцене помоћу «Волуметријско осветљење», одређујући смер светла, температуру боје и контраст сенки.",
+        "en": "Shapes scene mood through volumetric lighting, controlling light direction, color temperature, and shadow contrast."
+      },
+      "purpose": {
+        "ro": "Determină starea emoțională și tridimensionalitatea imaginii în fotografii, randări și artă digitală (lumină atmosferică).",
+        "sr-Latn": "Određuje emotivni ton i trodimenzionalnost slike u fotografiji, renderima i digitalnoj umetnosti («Atmosfersko svetlo»).",
+        "sr-Cyrl": "Одређује емотивни тон и тродимензионалност слике у фотографији, рендерима и дигиталној уметности («Атмосферско светло»).",
+        "en": "Defines emotional tone and three-dimensional depth across photography, 3D renders, and digital art (atmospheric light)."
+      },
+      "example": "/volumetriclighting visible sunbeams cutting through dusty sunlit library arches",
+      "parameters": [
+        "/16:9",
+        "/dramaticlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/dramaticlighting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-LGT-005",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.9",
+      "category": {
+        "ro": "Iluminare",
+        "sr-Latn": "Osvetljenje",
+        "sr-Cyrl": "Осветљење",
+        "en": "Lighting"
+      },
+      "subcategory": {
+        "ro": "Lumină direcțională",
+        "sr-Latn": "Usmereno svetlo",
+        "sr-Cyrl": "Усмерено светло",
+        "en": "Directional Light"
+      },
+      "specialization": {
+        "ro": "Iluminare de contur (Rim)",
+        "sr-Latn": "Konturno osvetljenje (Rim)",
+        "sr-Cyrl": "Контурно осветљење (Рим)",
+        "en": "Rim Lighting"
+      },
+      "command": "/rimlighting",
+      "name": {
+        "ro": "Iluminare de contur (Rim)",
+        "sr-Latn": "Konturno osvetljenje (Rim)",
+        "sr-Cyrl": "Контурно осветљење (Рим)",
+        "en": "Rim Lighting"
+      },
+      "description": {
+        "ro": "Configurează atmosfera scenei prin iluminare de contur (Rim), definind direcția luminii, temperatura cromatică și contrastul umbrelor.",
+        "sr-Latn": "Oblikuje atmosferu scene pomoću «Konturno osvetljenje (Rim)», određujući smer svetla, temperaturu boje i kontrast senki.",
+        "sr-Cyrl": "Обликује атмосферу сцене помоћу «Контурно осветљење (Рим)», одређујући смер светла, температуру боје и контраст сенки.",
+        "en": "Shapes scene mood through rim lighting, controlling light direction, color temperature, and shadow contrast."
+      },
+      "purpose": {
+        "ro": "Determină starea emoțională și tridimensionalitatea imaginii în fotografii, randări și artă digitală (lumină direcțională).",
+        "sr-Latn": "Određuje emotivni ton i trodimenzionalnost slike u fotografiji, renderima i digitalnoj umetnosti («Usmereno svetlo»).",
+        "sr-Cyrl": "Одређује емотивни тон и тродимензионалност слике у фотографији, рендерима и дигиталној уметности («Усмерено светло»).",
+        "en": "Defines emotional tone and three-dimensional depth across photography, 3D renders, and digital art (directional light)."
+      },
+      "example": "/rimlighting sleek silhouette of dancer outlined by crisp bright backlight against dark stage",
+      "parameters": [
+        "/4:5",
+        "/dramaticlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/backlighting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-LGT-006",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.9",
+      "category": {
+        "ro": "Iluminare",
+        "sr-Latn": "Osvetljenje",
+        "sr-Cyrl": "Осветљење",
+        "en": "Lighting"
+      },
+      "subcategory": {
+        "ro": "Lumină controlată",
+        "sr-Latn": "Kontrolisano svetlo",
+        "sr-Cyrl": "Контролисано светло",
+        "en": "Controlled Light"
+      },
+      "specialization": {
+        "ro": "Iluminare de studio",
+        "sr-Latn": "Studijsko osvetljenje",
+        "sr-Cyrl": "Студијско осветљење",
+        "en": "Studio Lighting"
+      },
+      "command": "/studiolighting",
+      "name": {
+        "ro": "Iluminare de studio",
+        "sr-Latn": "Studijsko osvetljenje",
+        "sr-Cyrl": "Студијско осветљење",
+        "en": "Studio Lighting"
+      },
+      "description": {
+        "ro": "Configurează atmosfera scenei prin iluminare de studio, definind direcția luminii, temperatura cromatică și contrastul umbrelor.",
+        "sr-Latn": "Oblikuje atmosferu scene pomoću «Studijsko osvetljenje», određujući smer svetla, temperaturu boje i kontrast senki.",
+        "sr-Cyrl": "Обликује атмосферу сцене помоћу «Студијско осветљење», одређујући смер светла, температуру боје и контраст сенки.",
+        "en": "Shapes scene mood through studio lighting, controlling light direction, color temperature, and shadow contrast."
+      },
+      "purpose": {
+        "ro": "Determină starea emoțională și tridimensionalitatea imaginii în fotografii, randări și artă digitală (lumină controlată).",
+        "sr-Latn": "Određuje emotivni ton i trodimenzionalnost slike u fotografiji, renderima i digitalnoj umetnosti («Kontrolisano svetlo»).",
+        "sr-Cyrl": "Одређује емотивни тон и тродимензионалност слике у фотографији, рендерима и дигиталној уметности («Контролисано светло»).",
+        "en": "Defines emotional tone and three-dimensional depth across photography, 3D renders, and digital art (controlled light)."
+      },
+      "example": "/studiolighting three-point softbox setup highlighting matte ceramic coffee dripper",
+      "parameters": [
+        "/4:5",
+        "/whitebackground"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/softlighting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-LGT-007",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.9",
+      "category": {
+        "ro": "Iluminare",
+        "sr-Latn": "Osvetljenje",
+        "sr-Cyrl": "Осветљење",
+        "en": "Lighting"
+      },
+      "subcategory": {
+        "ro": "Calitatea luminii",
+        "sr-Latn": "Kvalitet svetla",
+        "sr-Cyrl": "Квалитет светла",
+        "en": "Light Quality"
+      },
+      "specialization": {
+        "ro": "Lumină difuză (Soft)",
+        "sr-Latn": "Meko difuzno svetlo",
+        "sr-Cyrl": "Меко дифузно светло",
+        "en": "Soft Lighting"
+      },
+      "command": "/softlighting",
+      "name": {
+        "ro": "Lumină difuză (Soft)",
+        "sr-Latn": "Meko difuzno svetlo",
+        "sr-Cyrl": "Меко дифузно светло",
+        "en": "Soft Lighting"
+      },
+      "description": {
+        "ro": "Configurează atmosfera scenei prin lumină difuză (Soft), definind direcția luminii, temperatura cromatică și contrastul umbrelor.",
+        "sr-Latn": "Oblikuje atmosferu scene pomoću «Meko difuzno svetlo», određujući smer svetla, temperaturu boje i kontrast senki.",
+        "sr-Cyrl": "Обликује атмосферу сцене помоћу «Меко дифузно светло», одређујући смер светла, температуру боје и контраст сенки.",
+        "en": "Shapes scene mood through soft lighting, controlling light direction, color temperature, and shadow contrast."
+      },
+      "purpose": {
+        "ro": "Determină starea emoțională și tridimensionalitatea imaginii în fotografii, randări și artă digitală (calitatea luminii).",
+        "sr-Latn": "Određuje emotivni ton i trodimenzionalnost slike u fotografiji, renderima i digitalnoj umetnosti («Kvalitet svetla»).",
+        "sr-Cyrl": "Одређује емотивни тон и тродимензионалност слике у фотографији, рендерима и дигиталној уметности («Квалитет светла»).",
+        "en": "Defines emotional tone and three-dimensional depth across photography, 3D renders, and digital art (light quality)."
+      },
+      "example": "/softlighting gentle overcast window light illuminating minimalist ceramic still life",
+      "parameters": [
+        "/4:5",
+        "/pastel"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/studiolighting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-LGT-008",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.9",
+      "category": {
+        "ro": "Iluminare",
+        "sr-Latn": "Osvetljenje",
+        "sr-Cyrl": "Осветљење",
+        "en": "Lighting"
+      },
+      "subcategory": {
+        "ro": "Calitatea luminii",
+        "sr-Latn": "Kvalitet svetla",
+        "sr-Cyrl": "Квалитет светла",
+        "en": "Light Quality"
+      },
+      "specialization": {
+        "ro": "Lumină dură (Hard)",
+        "sr-Latn": "Tvrdo kontrastno svetlo",
+        "sr-Cyrl": "Тврдо контрастно светло",
+        "en": "Hard Lighting"
+      },
+      "command": "/hardlighting",
+      "name": {
+        "ro": "Lumină dură (Hard)",
+        "sr-Latn": "Tvrdo kontrastno svetlo",
+        "sr-Cyrl": "Тврдо контрастно светло",
+        "en": "Hard Lighting"
+      },
+      "description": {
+        "ro": "Configurează atmosfera scenei prin lumină dură (Hard), definind direcția luminii, temperatura cromatică și contrastul umbrelor.",
+        "sr-Latn": "Oblikuje atmosferu scene pomoću «Tvrdo kontrastno svetlo», određujući smer svetla, temperaturu boje i kontrast senki.",
+        "sr-Cyrl": "Обликује атмосферу сцене помоћу «Тврдо контрастно светло», одређујући смер светла, температуру боје и контраст сенки.",
+        "en": "Shapes scene mood through hard lighting, controlling light direction, color temperature, and shadow contrast."
+      },
+      "purpose": {
+        "ro": "Determină starea emoțională și tridimensionalitatea imaginii în fotografii, randări și artă digitală (calitatea luminii).",
+        "sr-Latn": "Određuje emotivni ton i trodimenzionalnost slike u fotografiji, renderima i digitalnoj umetnosti («Kvalitet svetla»).",
+        "sr-Cyrl": "Одређује емотивни тон и тродимензионалност слике у фотографији, рендерима и дигиталној уметности («Квалитет светла»).",
+        "en": "Defines emotional tone and three-dimensional depth across photography, 3D renders, and digital art (light quality)."
+      },
+      "example": "/hardlighting high-noon Mediterranean alley casting crisp geometric shadows across white plaster",
+      "parameters": [
+        "/4:5",
+        "/dramaticlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/dramaticlighting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-LGT-009",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.9",
+      "category": {
+        "ro": "Iluminare",
+        "sr-Latn": "Osvetljenje",
+        "sr-Cyrl": "Осветљење",
+        "en": "Lighting"
+      },
+      "subcategory": {
+        "ro": "Lumină direcțională",
+        "sr-Latn": "Usmereno svetlo",
+        "sr-Cyrl": "Усмерено светло",
+        "en": "Directional Light"
+      },
+      "specialization": {
+        "ro": "Contralumină (Backlighting)",
+        "sr-Latn": "Kontrasvetlo (Backlighting)",
+        "sr-Cyrl": "Контрасветло (Бацклигхтинг)",
+        "en": "Backlighting"
+      },
+      "command": "/backlighting",
+      "name": {
+        "ro": "Contralumină (Backlighting)",
+        "sr-Latn": "Kontrasvetlo (Backlighting)",
+        "sr-Cyrl": "Контрасветло (Бацклигхтинг)",
+        "en": "Backlighting"
+      },
+      "description": {
+        "ro": "Configurează atmosfera scenei prin contralumină (Backlighting), definind direcția luminii, temperatura cromatică și contrastul umbrelor.",
+        "sr-Latn": "Oblikuje atmosferu scene pomoću «Kontrasvetlo (Backlighting)», određujući smer svetla, temperaturu boje i kontrast senki.",
+        "sr-Cyrl": "Обликује атмосферу сцене помоћу «Контрасветло (Бацклигхтинг)», одређујући смер светла, температуру боје и контраст сенки.",
+        "en": "Shapes scene mood through backlighting, controlling light direction, color temperature, and shadow contrast."
+      },
+      "purpose": {
+        "ro": "Determină starea emoțională și tridimensionalitatea imaginii în fotografii, randări și artă digitală (lumină direcțională).",
+        "sr-Latn": "Određuje emotivni ton i trodimenzionalnost slike u fotografiji, renderima i digitalnoj umetnosti («Usmereno svetlo»).",
+        "sr-Cyrl": "Одређује емотивни тон и тродимензионалност слике у фотографији, рендерима и дигиталној уметности («Усмерено светло»).",
+        "en": "Defines emotional tone and three-dimensional depth across photography, 3D renders, and digital art (directional light)."
+      },
+      "example": "/backlighting translucent autumn maple leaves glowing against low morning sun",
+      "parameters": [
+        "/3:2",
+        "/goldenhour"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/rimlighting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-LGT-010",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.9",
+      "category": {
+        "ro": "Iluminare",
+        "sr-Latn": "Osvetljenje",
+        "sr-Cyrl": "Осветљење",
+        "en": "Lighting"
+      },
+      "subcategory": {
+        "ro": "Lumină expresivă",
+        "sr-Latn": "Izražajno svetlo",
+        "sr-Cyrl": "Изражајно светло",
+        "en": "Expressive Light"
+      },
+      "specialization": {
+        "ro": "Iluminare dramatică",
+        "sr-Latn": "Dramatično osvetljenje",
+        "sr-Cyrl": "Драматично осветљење",
+        "en": "Dramatic Lighting"
+      },
+      "command": "/dramaticlighting",
+      "name": {
+        "ro": "Iluminare dramatică",
+        "sr-Latn": "Dramatično osvetljenje",
+        "sr-Cyrl": "Драматично осветљење",
+        "en": "Dramatic Lighting"
+      },
+      "description": {
+        "ro": "Configurează atmosfera scenei prin iluminare dramatică, definind direcția luminii, temperatura cromatică și contrastul umbrelor.",
+        "sr-Latn": "Oblikuje atmosferu scene pomoću «Dramatično osvetljenje», određujući smer svetla, temperaturu boje i kontrast senki.",
+        "sr-Cyrl": "Обликује атмосферу сцене помоћу «Драматично осветљење», одређујући смер светла, температуру боје и контраст сенки.",
+        "en": "Shapes scene mood through dramatic lighting, controlling light direction, color temperature, and shadow contrast."
+      },
+      "purpose": {
+        "ro": "Determină starea emoțională și tridimensionalitatea imaginii în fotografii, randări și artă digitală (lumină expresivă).",
+        "sr-Latn": "Određuje emotivni ton i trodimenzionalnost slike u fotografiji, renderima i digitalnoj umetnosti («Izražajno svetlo»).",
+        "sr-Cyrl": "Одређује емотивни тон и тродимензионалност слике у фотографији, рендерима и дигиталној уметности («Изражајно светло»).",
+        "en": "Defines emotional tone and three-dimensional depth across photography, 3D renders, and digital art (expressive light)."
+      },
+      "example": "/dramaticlighting chiaroscuro chess match in dimly lit study, single overhead spotlight",
+      "parameters": [
+        "/16:9",
+        "/volumetriclighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/hardlighting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

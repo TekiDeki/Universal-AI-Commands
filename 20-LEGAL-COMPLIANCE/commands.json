@@ -1,0 +1,1205 @@
+{
+  "domain": {
+    "num": "20",
+    "code": "LEG",
+    "folder": "20-LEGAL-COMPLIANCE",
+    "group": "domain",
+    "name": {
+      "ro": "Juridic, conformitate și guvernanță",
+      "sr-Latn": "Pravo, usklađenost i upravljanje",
+      "sr-Cyrl": "Право, усклађеност и управљање",
+      "en": "AI Legal, Compliance & Governance"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "Claude",
+      "ChatGPT",
+      "Gemini"
+    ],
+    "domain_warning": {
+      "ro": "Atenție: Rezultatele din domeniul juridic trebuie verificate de specialiști calificați. Comenzile nu înlocuiesc consultanța juridică.",
+      "sr-Latn": "Upozorenje: Rezultate iz pravne oblasti moraju proveriti kvalifikovani stručnjaci. Komande ne zamenjuju pravni savet.",
+      "sr-Cyrl": "Упозорење: Резултате из правне области морају проверити квалификовани стручњаци. Команде не замењују правни савет.",
+      "en": "Disclaimer: Legal outputs must be reviewed by qualified legal professionals. These commands do not replace formal legal advice."
+    }
+  },
+  "count": 15,
+  "commands": [
+    {
+      "id": "LEG-DOC-001",
+      "domain_id": "20",
+      "domain_code": "LEG",
+      "domain": {
+        "ro": "Juridic, conformitate și guvernanță",
+        "sr-Latn": "Pravo, usklađenost i upravljanje",
+        "sr-Cyrl": "Право, усклађеност и управљање",
+        "en": "AI Legal, Compliance & Governance"
+      },
+      "domain_group": "domain",
+      "category_id": "20.1",
+      "category": {
+        "ro": "Documente juridice",
+        "sr-Latn": "Pravni dokumenti",
+        "sr-Cyrl": "Правни документи",
+        "en": "Legal Documents"
+      },
+      "subcategory": {
+        "ro": "Documentare juridică",
+        "sr-Latn": "Pravno istraživanje",
+        "sr-Cyrl": "Правно истраживање",
+        "en": "Legal Reference"
+      },
+      "specialization": {
+        "ro": "Cercetare juridică preliminară",
+        "sr-Latn": "Preliminarno pravno istraživanje",
+        "sr-Cyrl": "Прелиминарно правно истраживање",
+        "en": "Legal Research"
+      },
+      "command": "/legalresearch",
+      "name": {
+        "ro": "Cercetare juridică preliminară",
+        "sr-Latn": "Preliminarno pravno istraživanje",
+        "sr-Cyrl": "Прелиминарно правно истраживање",
+        "en": "Legal Research"
+      },
+      "description": {
+        "ro": "Asistă analiza preliminară și structurarea documentației juridice prin cercetare juridică preliminară, pregătind materialul pentru revizia unui specialist.",
+        "sr-Latn": "Pomaže preliminarnu analizu i strukturisanje pravne dokumentacije kroz «Preliminarno pravno istraživanje», pripremajući materijal za pregled pravnika.",
+        "sr-Cyrl": "Помаже прелиминарну анализу и структурисање правне документације кроз «Прелиминарно правно истраживање», припремајући материјал за преглед правника.",
+        "en": "Assists preliminary structuring and review of legal texts via legal research, preparing structured notes for qualified counsel."
+      },
+      "purpose": {
+        "ro": "Accelerează citirea contractelor și identificarea clauzelor critice înaintea consultării avocatului (documentare juridică).",
+        "sr-Latn": "Ubrzava čitanje ugovora i uočavanje ključnih klauzula pre konsultacije sa advokatom («Pravno istraživanje»).",
+        "sr-Cyrl": "Убрзава читање уговора и уочавање кључних клаузула пре консултације са адвокатом («Правно истраживање»).",
+        "en": "Accelerates contract reading and issue-spotting ahead of formal attorney review (legal reference)."
+      },
+      "example": "/legalresearch outline key statutory principles governing EU consumer distance-selling rights",
+      "parameters": [
+        "/citesources",
+        "/noinventedfacts"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/regulatoryanalysis"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Rezultatele din domeniul juridic trebuie verificate de specialiști calificați. Comenzile nu înlocuiesc consultanța juridică.",
+        "sr-Latn": "Upozorenje: Rezultate iz pravne oblasti moraju proveriti kvalifikovani stručnjaci. Komande ne zamenjuju pravni savet.",
+        "sr-Cyrl": "Упозорење: Резултате из правне области морају проверити квалификовани стручњаци. Команде не замењују правни савет.",
+        "en": "Disclaimer: Legal outputs must be reviewed by qualified legal professionals. These commands do not replace formal legal advice."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEG-DOC-002",
+      "domain_id": "20",
+      "domain_code": "LEG",
+      "domain": {
+        "ro": "Juridic, conformitate și guvernanță",
+        "sr-Latn": "Pravo, usklađenost i upravljanje",
+        "sr-Cyrl": "Право, усклађеност и управљање",
+        "en": "AI Legal, Compliance & Governance"
+      },
+      "domain_group": "domain",
+      "category_id": "20.1",
+      "category": {
+        "ro": "Documente juridice",
+        "sr-Latn": "Pravni dokumenti",
+        "sr-Cyrl": "Правни документи",
+        "en": "Legal Documents"
+      },
+      "subcategory": {
+        "ro": "Contracte",
+        "sr-Latn": "Ugovori",
+        "sr-Cyrl": "Уговори",
+        "en": "Contracts"
+      },
+      "specialization": {
+        "ro": "Revizie preliminară contract",
+        "sr-Latn": "Preliminarni pregled ugovora",
+        "sr-Cyrl": "Прелиминарни преглед уговора",
+        "en": "Contract Review"
+      },
+      "command": "/contractreview",
+      "name": {
+        "ro": "Revizie preliminară contract",
+        "sr-Latn": "Preliminarni pregled ugovora",
+        "sr-Cyrl": "Прелиминарни преглед уговора",
+        "en": "Contract Review"
+      },
+      "description": {
+        "ro": "Asistă analiza preliminară și structurarea documentației juridice prin revizie preliminară contract, pregătind materialul pentru revizia unui specialist.",
+        "sr-Latn": "Pomaže preliminarnu analizu i strukturisanje pravne dokumentacije kroz «Preliminarni pregled ugovora», pripremajući materijal za pregled pravnika.",
+        "sr-Cyrl": "Помаже прелиминарну анализу и структурисање правне документације кроз «Прелиминарни преглед уговора», припремајући материјал за преглед правника.",
+        "en": "Assists preliminary structuring and review of legal texts via contract review, preparing structured notes for qualified counsel."
+      },
+      "purpose": {
+        "ro": "Accelerează citirea contractelor și identificarea clauzelor critice înaintea consultării avocatului (contracte).",
+        "sr-Latn": "Ubrzava čitanje ugovora i uočavanje ključnih klauzula pre konsultacije sa advokatom («Ugovori»).",
+        "sr-Cyrl": "Убрзава читање уговора и уочавање кључних клаузула пре консултације са адвокатом («Уговори»).",
+        "en": "Accelerates contract reading and issue-spotting ahead of formal attorney review (contracts)."
+      },
+      "example": "/contractreview flag indemnity, auto-renewal, IP ownership, and liability cap clauses for counsel review",
+      "parameters": [
+        "/table",
+        "/noassumptions"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/clauseanalysis"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Rezultatele din domeniul juridic trebuie verificate de specialiști calificați. Comenzile nu înlocuiesc consultanța juridică.",
+        "sr-Latn": "Upozorenje: Rezultate iz pravne oblasti moraju proveriti kvalifikovani stručnjaci. Komande ne zamenjuju pravni savet.",
+        "sr-Cyrl": "Упозорење: Резултате из правне области морају проверити квалификовани стручњаци. Команде не замењују правни савет.",
+        "en": "Disclaimer: Legal outputs must be reviewed by qualified legal professionals. These commands do not replace formal legal advice."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEG-DOC-003",
+      "domain_id": "20",
+      "domain_code": "LEG",
+      "domain": {
+        "ro": "Juridic, conformitate și guvernanță",
+        "sr-Latn": "Pravo, usklađenost i upravljanje",
+        "sr-Cyrl": "Право, усклађеност и управљање",
+        "en": "AI Legal, Compliance & Governance"
+      },
+      "domain_group": "domain",
+      "category_id": "20.1",
+      "category": {
+        "ro": "Documente juridice",
+        "sr-Latn": "Pravni dokumenti",
+        "sr-Cyrl": "Правни документи",
+        "en": "Legal Documents"
+      },
+      "subcategory": {
+        "ro": "Contracte",
+        "sr-Latn": "Ugovori",
+        "sr-Cyrl": "Уговори",
+        "en": "Contracts"
+      },
+      "specialization": {
+        "ro": "Rezumat contract",
+        "sr-Latn": "Sažetak ugovora",
+        "sr-Cyrl": "Сажетак уговора",
+        "en": "Contract Summary"
+      },
+      "command": "/contractsummary",
+      "name": {
+        "ro": "Rezumat contract",
+        "sr-Latn": "Sažetak ugovora",
+        "sr-Cyrl": "Сажетак уговора",
+        "en": "Contract Summary"
+      },
+      "description": {
+        "ro": "Asistă analiza preliminară și structurarea documentației juridice prin rezumat contract, pregătind materialul pentru revizia unui specialist.",
+        "sr-Latn": "Pomaže preliminarnu analizu i strukturisanje pravne dokumentacije kroz «Sažetak ugovora», pripremajući materijal za pregled pravnika.",
+        "sr-Cyrl": "Помаже прелиминарну анализу и структурисање правне документације кроз «Сажетак уговора», припремајући материјал за преглед правника.",
+        "en": "Assists preliminary structuring and review of legal texts via contract summary, preparing structured notes for qualified counsel."
+      },
+      "purpose": {
+        "ro": "Accelerează citirea contractelor și identificarea clauzelor critice înaintea consultării avocatului (contracte).",
+        "sr-Latn": "Ubrzava čitanje ugovora i uočavanje ključnih klauzula pre konsultacije sa advokatom («Ugovori»).",
+        "sr-Cyrl": "Убрзава читање уговора и уочавање кључних клаузула пре консултације са адвокатом («Уговори»).",
+        "en": "Accelerates contract reading and issue-spotting ahead of formal attorney review (contracts)."
+      },
+      "example": "/contractsummary summarize obligations, payment terms, notice periods, and renewal dates in a clean table",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/contractreview"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Rezultatele din domeniul juridic trebuie verificate de specialiști calificați. Comenzile nu înlocuiesc consultanța juridică.",
+        "sr-Latn": "Upozorenje: Rezultate iz pravne oblasti moraju proveriti kvalifikovani stručnjaci. Komande ne zamenjuju pravni savet.",
+        "sr-Cyrl": "Упозорење: Резултате из правне области морају проверити квалификовани стручњаци. Команде не замењују правни савет.",
+        "en": "Disclaimer: Legal outputs must be reviewed by qualified legal professionals. These commands do not replace formal legal advice."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEG-DOC-004",
+      "domain_id": "20",
+      "domain_code": "LEG",
+      "domain": {
+        "ro": "Juridic, conformitate și guvernanță",
+        "sr-Latn": "Pravo, usklađenost i upravljanje",
+        "sr-Cyrl": "Право, усклађеност и управљање",
+        "en": "AI Legal, Compliance & Governance"
+      },
+      "domain_group": "domain",
+      "category_id": "20.1",
+      "category": {
+        "ro": "Documente juridice",
+        "sr-Latn": "Pravni dokumenti",
+        "sr-Cyrl": "Правни документи",
+        "en": "Legal Documents"
+      },
+      "subcategory": {
+        "ro": "Contracte",
+        "sr-Latn": "Ugovori",
+        "sr-Cyrl": "Уговори",
+        "en": "Contracts"
+      },
+      "specialization": {
+        "ro": "Analiză de clauze",
+        "sr-Latn": "Analiza klauzula",
+        "sr-Cyrl": "Анализа клаузула",
+        "en": "Clause Analysis"
+      },
+      "command": "/clauseanalysis",
+      "name": {
+        "ro": "Analiză de clauze",
+        "sr-Latn": "Analiza klauzula",
+        "sr-Cyrl": "Анализа клаузула",
+        "en": "Clause Analysis"
+      },
+      "description": {
+        "ro": "Asistă analiza preliminară și structurarea documentației juridice prin analiză de clauze, pregătind materialul pentru revizia unui specialist.",
+        "sr-Latn": "Pomaže preliminarnu analizu i strukturisanje pravne dokumentacije kroz «Analiza klauzula», pripremajući materijal za pregled pravnika.",
+        "sr-Cyrl": "Помаже прелиминарну анализу и структурисање правне документације кроз «Анализа клаузула», припремајући материјал за преглед правника.",
+        "en": "Assists preliminary structuring and review of legal texts via clause analysis, preparing structured notes for qualified counsel."
+      },
+      "purpose": {
+        "ro": "Accelerează citirea contractelor și identificarea clauzelor critice înaintea consultării avocatului (contracte).",
+        "sr-Latn": "Ubrzava čitanje ugovora i uočavanje ključnih klauzula pre konsultacije sa advokatom («Ugovori»).",
+        "sr-Cyrl": "Убрзава читање уговора и уочавање кључних клаузула пре консултације са адвокатом («Уговори»).",
+        "en": "Accelerates contract reading and issue-spotting ahead of formal attorney review (contracts)."
+      },
+      "example": "/clauseanalysis compare limitation-of-liability clause against standard balanced commercial wording",
+      "parameters": [
+        "/comparison"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/contractreview"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Rezultatele din domeniul juridic trebuie verificate de specialiști calificați. Comenzile nu înlocuiesc consultanța juridică.",
+        "sr-Latn": "Upozorenje: Rezultate iz pravne oblasti moraju proveriti kvalifikovani stručnjaci. Komande ne zamenjuju pravni savet.",
+        "sr-Cyrl": "Упозорење: Резултате из правне области морају проверити квалификовани стручњаци. Команде не замењују правни савет.",
+        "en": "Disclaimer: Legal outputs must be reviewed by qualified legal professionals. These commands do not replace formal legal advice."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEG-DOC-005",
+      "domain_id": "20",
+      "domain_code": "LEG",
+      "domain": {
+        "ro": "Juridic, conformitate și guvernanță",
+        "sr-Latn": "Pravo, usklađenost i upravljanje",
+        "sr-Cyrl": "Право, усклађеност и управљање",
+        "en": "AI Legal, Compliance & Governance"
+      },
+      "domain_group": "domain",
+      "category_id": "20.1",
+      "category": {
+        "ro": "Documente juridice",
+        "sr-Latn": "Pravni dokumenti",
+        "sr-Cyrl": "Правни документи",
+        "en": "Legal Documents"
+      },
+      "subcategory": {
+        "ro": "Redactare draft",
+        "sr-Latn": "Izrada nacrta",
+        "sr-Cyrl": "Израда нацрта",
+        "en": "Drafting"
+      },
+      "specialization": {
+        "ro": "Schiță document juridic (Draft)",
+        "sr-Latn": "Nacrt pravnog dokumenta",
+        "sr-Cyrl": "Нацрт правног документа",
+        "en": "Legal Document Draft"
+      },
+      "command": "/legaldocumentdraft",
+      "name": {
+        "ro": "Schiță document juridic (Draft)",
+        "sr-Latn": "Nacrt pravnog dokumenta",
+        "sr-Cyrl": "Нацрт правног документа",
+        "en": "Legal Document Draft"
+      },
+      "description": {
+        "ro": "Asistă analiza preliminară și structurarea documentației juridice prin schiță document juridic (Draft), pregătind materialul pentru revizia unui specialist.",
+        "sr-Latn": "Pomaže preliminarnu analizu i strukturisanje pravne dokumentacije kroz «Nacrt pravnog dokumenta», pripremajući materijal za pregled pravnika.",
+        "sr-Cyrl": "Помаже прелиминарну анализу и структурисање правне документације кроз «Нацрт правног документа», припремајући материјал за преглед правника.",
+        "en": "Assists preliminary structuring and review of legal texts via legal document draft, preparing structured notes for qualified counsel."
+      },
+      "purpose": {
+        "ro": "Accelerează citirea contractelor și identificarea clauzelor critice înaintea consultării avocatului (redactare draft).",
+        "sr-Latn": "Ubrzava čitanje ugovora i uočavanje ključnih klauzula pre konsultacije sa advokatom («Izrada nacrta»).",
+        "sr-Cyrl": "Убрзава читање уговора и уочавање кључних клаузула пре консултације са адвокатом («Израда нацрта»).",
+        "en": "Accelerates contract reading and issue-spotting ahead of formal attorney review (drafting)."
+      },
+      "example": "/legaldocumentdraft draft structured mutual NDA outline with bracketed placeholders for lawyer customization",
+      "parameters": [
+        "/formal",
+        "/withheadings"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/policydocument"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Rezultatele din domeniul juridic trebuie verificate de specialiști calificați. Comenzile nu înlocuiesc consultanța juridică.",
+        "sr-Latn": "Upozorenje: Rezultate iz pravne oblasti moraju proveriti kvalifikovani stručnjaci. Komande ne zamenjuju pravni savet.",
+        "sr-Cyrl": "Упозорење: Резултате из правне области морају проверити квалификовани стручњаци. Команде не замењују правни савет.",
+        "en": "Disclaimer: Legal outputs must be reviewed by qualified legal professionals. These commands do not replace formal legal advice."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEG-CMP-001",
+      "domain_id": "20",
+      "domain_code": "LEG",
+      "domain": {
+        "ro": "Juridic, conformitate și guvernanță",
+        "sr-Latn": "Pravo, usklađenost i upravljanje",
+        "sr-Cyrl": "Право, усклађеност и управљање",
+        "en": "AI Legal, Compliance & Governance"
+      },
+      "domain_group": "domain",
+      "category_id": "20.2",
+      "category": {
+        "ro": "Conformitate",
+        "sr-Latn": "Usklađenost (Compliance)",
+        "sr-Cyrl": "Усклађеност (Цомплианце)",
+        "en": "Compliance"
+      },
+      "subcategory": {
+        "ro": "Audit intern",
+        "sr-Latn": "Interna provera",
+        "sr-Cyrl": "Интерна провера",
+        "en": "Internal Review"
+      },
+      "specialization": {
+        "ro": "Verificare conformitate",
+        "sr-Latn": "Provera usklađenosti",
+        "sr-Cyrl": "Провера усклађености",
+        "en": "Compliance Check"
+      },
+      "command": "/compliancecheck",
+      "name": {
+        "ro": "Verificare conformitate",
+        "sr-Latn": "Provera usklađenosti",
+        "sr-Cyrl": "Провера усклађености",
+        "en": "Compliance Check"
+      },
+      "description": {
+        "ro": "Sprijină verificarea internă a conformității prin verificare conformitate, mapând cerințele de reglementare și lacunele operaționale.",
+        "sr-Latn": "Podržava internu proveru usklađenosti kroz «Provera usklađenosti», mapirajući regulatorne zahteve i operativne praznine.",
+        "sr-Cyrl": "Подржава интерну проверу усклађености кроз «Провера усклађености», мапирајући регулаторне захтеве и оперативне празнине.",
+        "en": "Supports internal compliance readiness via compliance check, mapping regulatory requirements and control gaps."
+      },
+      "purpose": {
+        "ro": "Pregătește echipele pentru audituri de confidențialitate, securitate și conformitate (audit intern).",
+        "sr-Latn": "Priprema timove za revizije privatnosti, bezbednosti i regulatorne usklađenosti («Interna provera»).",
+        "sr-Cyrl": "Припрема тимове за ревизије приватности, безбедности и регулаторне усклађености («Интерна провера»).",
+        "en": "Prepares organizations for privacy, security, and regulatory compliance audits (internal review)."
+      },
+      "example": "/compliancecheck map SaaS product controls against a compliance readiness checklist",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/auditpreparation"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Rezultatele din domeniul juridic trebuie verificate de specialiști calificați. Comenzile nu înlocuiesc consultanța juridică.",
+        "sr-Latn": "Upozorenje: Rezultate iz pravne oblasti moraju proveriti kvalifikovani stručnjaci. Komande ne zamenjuju pravni savet.",
+        "sr-Cyrl": "Упозорење: Резултате из правне области морају проверити квалификовани стручњаци. Команде не замењују правни савет.",
+        "en": "Disclaimer: Legal outputs must be reviewed by qualified legal professionals. These commands do not replace formal legal advice."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEG-CMP-002",
+      "domain_id": "20",
+      "domain_code": "LEG",
+      "domain": {
+        "ro": "Juridic, conformitate și guvernanță",
+        "sr-Latn": "Pravo, usklađenost i upravljanje",
+        "sr-Cyrl": "Право, усклађеност и управљање",
+        "en": "AI Legal, Compliance & Governance"
+      },
+      "domain_group": "domain",
+      "category_id": "20.2",
+      "category": {
+        "ro": "Conformitate",
+        "sr-Latn": "Usklađenost (Compliance)",
+        "sr-Cyrl": "Усклађеност (Цомплианце)",
+        "en": "Compliance"
+      },
+      "subcategory": {
+        "ro": "Protecția datelor",
+        "sr-Latn": "Zaštita podataka",
+        "sr-Cyrl": "Заштита података",
+        "en": "Data Privacy"
+      },
+      "specialization": {
+        "ro": "Revizie GDPR",
+        "sr-Latn": "GDPR pregled",
+        "sr-Cyrl": "GDPR преглед",
+        "en": "GDPR Review"
+      },
+      "command": "/gdprreview",
+      "name": {
+        "ro": "Revizie GDPR",
+        "sr-Latn": "GDPR pregled",
+        "sr-Cyrl": "GDPR преглед",
+        "en": "GDPR Review"
+      },
+      "description": {
+        "ro": "Sprijină verificarea internă a conformității prin revizie GDPR, mapând cerințele de reglementare și lacunele operaționale.",
+        "sr-Latn": "Podržava internu proveru usklađenosti kroz «GDPR pregled», mapirajući regulatorne zahteve i operativne praznine.",
+        "sr-Cyrl": "Подржава интерну проверу усклађености кроз «GDPR преглед», мапирајући регулаторне захтеве и оперативне празнине.",
+        "en": "Supports internal compliance readiness via GDPR review, mapping regulatory requirements and control gaps."
+      },
+      "purpose": {
+        "ro": "Pregătește echipele pentru audituri de confidențialitate, securitate și conformitate (protecția datelor).",
+        "sr-Latn": "Priprema timove za revizije privatnosti, bezbednosti i regulatorne usklađenosti («Zaštita podataka»).",
+        "sr-Cyrl": "Припрема тимове за ревизије приватности, безбедности и регулаторне усклађености («Заштита података»).",
+        "en": "Prepares organizations for privacy, security, and regulatory compliance audits (data privacy)."
+      },
+      "example": "/gdprreview check lawful basis, data-subject rights workflows, DPA terms, and breach notification readiness",
+      "parameters": [
+        "/checklist",
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/privacyreview"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Rezultatele din domeniul juridic trebuie verificate de specialiști calificați. Comenzile nu înlocuiesc consultanța juridică.",
+        "sr-Latn": "Upozorenje: Rezultate iz pravne oblasti moraju proveriti kvalifikovani stručnjaci. Komande ne zamenjuju pravni savet.",
+        "sr-Cyrl": "Упозорење: Резултате из правне области морају проверити квалификовани стручњаци. Команде не замењују правни савет.",
+        "en": "Disclaimer: Legal outputs must be reviewed by qualified legal professionals. These commands do not replace formal legal advice."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEG-CMP-003",
+      "domain_id": "20",
+      "domain_code": "LEG",
+      "domain": {
+        "ro": "Juridic, conformitate și guvernanță",
+        "sr-Latn": "Pravo, usklađenost i upravljanje",
+        "sr-Cyrl": "Право, усклађеност и управљање",
+        "en": "AI Legal, Compliance & Governance"
+      },
+      "domain_group": "domain",
+      "category_id": "20.2",
+      "category": {
+        "ro": "Conformitate",
+        "sr-Latn": "Usklađenost (Compliance)",
+        "sr-Cyrl": "Усклађеност (Цомплианце)",
+        "en": "Compliance"
+      },
+      "subcategory": {
+        "ro": "Politici",
+        "sr-Latn": "Politike",
+        "sr-Cyrl": "Политике",
+        "en": "Policies"
+      },
+      "specialization": {
+        "ro": "Revizie politici interne",
+        "sr-Latn": "Pregled internih politika",
+        "sr-Cyrl": "Преглед интерних политика",
+        "en": "Policy Review"
+      },
+      "command": "/policyreview",
+      "name": {
+        "ro": "Revizie politici interne",
+        "sr-Latn": "Pregled internih politika",
+        "sr-Cyrl": "Преглед интерних политика",
+        "en": "Policy Review"
+      },
+      "description": {
+        "ro": "Sprijină verificarea internă a conformității prin revizie politici interne, mapând cerințele de reglementare și lacunele operaționale.",
+        "sr-Latn": "Podržava internu proveru usklađenosti kroz «Pregled internih politika», mapirajući regulatorne zahteve i operativne praznine.",
+        "sr-Cyrl": "Подржава интерну проверу усклађености кроз «Преглед интерних политика», мапирајући регулаторне захтеве и оперативне празнине.",
+        "en": "Supports internal compliance readiness via policy review, mapping regulatory requirements and control gaps."
+      },
+      "purpose": {
+        "ro": "Pregătește echipele pentru audituri de confidențialitate, securitate și conformitate (politici).",
+        "sr-Latn": "Priprema timove za revizije privatnosti, bezbednosti i regulatorne usklađenosti («Politike»).",
+        "sr-Cyrl": "Припрема тимове за ревизије приватности, безбедности и регулаторне усклађености («Политике»).",
+        "en": "Prepares organizations for privacy, security, and regulatory compliance audits (policies)."
+      },
+      "example": "/policyreview inspect Privacy Policy and Terms of Service for clarity and internal consistency",
+      "parameters": [
+        "/consistencycheck"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/policydocument"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Rezultatele din domeniul juridic trebuie verificate de specialiști calificați. Comenzile nu înlocuiesc consultanța juridică.",
+        "sr-Latn": "Upozorenje: Rezultate iz pravne oblasti moraju proveriti kvalifikovani stručnjaci. Komande ne zamenjuju pravni savet.",
+        "sr-Cyrl": "Упозорење: Резултате из правне области морају проверити квалификовани стручњаци. Команде не замењују правни савет.",
+        "en": "Disclaimer: Legal outputs must be reviewed by qualified legal professionals. These commands do not replace formal legal advice."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEG-CMP-004",
+      "domain_id": "20",
+      "domain_code": "LEG",
+      "domain": {
+        "ro": "Juridic, conformitate și guvernanță",
+        "sr-Latn": "Pravo, usklađenost i upravljanje",
+        "sr-Cyrl": "Право, усклађеност и управљање",
+        "en": "AI Legal, Compliance & Governance"
+      },
+      "domain_group": "domain",
+      "category_id": "20.2",
+      "category": {
+        "ro": "Conformitate",
+        "sr-Latn": "Usklađenost (Compliance)",
+        "sr-Cyrl": "Усклађеност (Цомплианце)",
+        "en": "Compliance"
+      },
+      "subcategory": {
+        "ro": "Reglementări",
+        "sr-Latn": "Propisi",
+        "sr-Cyrl": "Прописи",
+        "en": "Regulations"
+      },
+      "specialization": {
+        "ro": "Analiză de reglementare",
+        "sr-Latn": "Regulatorna analiza",
+        "sr-Cyrl": "Регулаторна анализа",
+        "en": "Regulatory Analysis"
+      },
+      "command": "/regulatoryanalysis",
+      "name": {
+        "ro": "Analiză de reglementare",
+        "sr-Latn": "Regulatorna analiza",
+        "sr-Cyrl": "Регулаторна анализа",
+        "en": "Regulatory Analysis"
+      },
+      "description": {
+        "ro": "Sprijină verificarea internă a conformității prin analiză de reglementare, mapând cerințele de reglementare și lacunele operaționale.",
+        "sr-Latn": "Podržava internu proveru usklađenosti kroz «Regulatorna analiza», mapirajući regulatorne zahteve i operativne praznine.",
+        "sr-Cyrl": "Подржава интерну проверу усклађености кроз «Регулаторна анализа», мапирајући регулаторне захтеве и оперативне празнине.",
+        "en": "Supports internal compliance readiness via regulatory analysis, mapping regulatory requirements and control gaps."
+      },
+      "purpose": {
+        "ro": "Pregătește echipele pentru audituri de confidențialitate, securitate și conformitate (reglementări).",
+        "sr-Latn": "Priprema timove za revizije privatnosti, bezbednosti i regulatorne usklađenosti («Propisi»).",
+        "sr-Cyrl": "Припрема тимове за ревизије приватности, безбедности и регулаторне усклађености («Прописи»).",
+        "en": "Prepares organizations for privacy, security, and regulatory compliance audits (regulations)."
+      },
+      "example": "/regulatoryanalysis summarize applicability obligations of the EU AI Act for an AI documentation tool",
+      "parameters": [
+        "/structuredreport",
+        "/citesources"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/aigovernance"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Rezultatele din domeniul juridic trebuie verificate de specialiști calificați. Comenzile nu înlocuiesc consultanța juridică.",
+        "sr-Latn": "Upozorenje: Rezultate iz pravne oblasti moraju proveriti kvalifikovani stručnjaci. Komande ne zamenjuju pravni savet.",
+        "sr-Cyrl": "Упозорење: Резултате из правне области морају проверити квалификовани стручњаци. Команде не замењују правни савет.",
+        "en": "Disclaimer: Legal outputs must be reviewed by qualified legal professionals. These commands do not replace formal legal advice."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEG-CMP-005",
+      "domain_id": "20",
+      "domain_code": "LEG",
+      "domain": {
+        "ro": "Juridic, conformitate și guvernanță",
+        "sr-Latn": "Pravo, usklađenost i upravljanje",
+        "sr-Cyrl": "Право, усклађеност и управљање",
+        "en": "AI Legal, Compliance & Governance"
+      },
+      "domain_group": "domain",
+      "category_id": "20.2",
+      "category": {
+        "ro": "Conformitate",
+        "sr-Latn": "Usklađenost (Compliance)",
+        "sr-Cyrl": "Усклађеност (Цомплианце)",
+        "en": "Compliance"
+      },
+      "subcategory": {
+        "ro": "Audit",
+        "sr-Latn": "Revizija",
+        "sr-Cyrl": "Ревизија",
+        "en": "Auditing"
+      },
+      "specialization": {
+        "ro": "Pregătire audit",
+        "sr-Latn": "Priprema za reviziju",
+        "sr-Cyrl": "Припрема за ревизију",
+        "en": "Audit Preparation"
+      },
+      "command": "/auditpreparation",
+      "name": {
+        "ro": "Pregătire audit",
+        "sr-Latn": "Priprema za reviziju",
+        "sr-Cyrl": "Припрема за ревизију",
+        "en": "Audit Preparation"
+      },
+      "description": {
+        "ro": "Sprijină verificarea internă a conformității prin pregătire audit, mapând cerințele de reglementare și lacunele operaționale.",
+        "sr-Latn": "Podržava internu proveru usklađenosti kroz «Priprema za reviziju», mapirajući regulatorne zahteve i operativne praznine.",
+        "sr-Cyrl": "Подржава интерну проверу усклађености кроз «Припрема за ревизију», мапирајући регулаторне захтеве и оперативне празнине.",
+        "en": "Supports internal compliance readiness via audit preparation, mapping regulatory requirements and control gaps."
+      },
+      "purpose": {
+        "ro": "Pregătește echipele pentru audituri de confidențialitate, securitate și conformitate (audit).",
+        "sr-Latn": "Priprema timove za revizije privatnosti, bezbednosti i regulatorne usklađenosti («Revizija»).",
+        "sr-Cyrl": "Припрема тимове за ревизије приватности, безбедности и регулаторне усклађености («Ревизија»).",
+        "en": "Prepares organizations for privacy, security, and regulatory compliance audits (auditing)."
+      },
+      "example": "/auditpreparation assemble evidence request list, control owners, and readiness timeline",
+      "parameters": [
+        "/checklist",
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/compliancecheck"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Rezultatele din domeniul juridic trebuie verificate de specialiști calificați. Comenzile nu înlocuiesc consultanța juridică.",
+        "sr-Latn": "Upozorenje: Rezultate iz pravne oblasti moraju proveriti kvalifikovani stručnjaci. Komande ne zamenjuju pravni savet.",
+        "sr-Cyrl": "Упозорење: Резултате из правне области морају проверити квалификовани стручњаци. Команде не замењују правни савет.",
+        "en": "Disclaimer: Legal outputs must be reviewed by qualified legal professionals. These commands do not replace formal legal advice."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEG-GOV-001",
+      "domain_id": "20",
+      "domain_code": "LEG",
+      "domain": {
+        "ro": "Juridic, conformitate și guvernanță",
+        "sr-Latn": "Pravo, usklađenost i upravljanje",
+        "sr-Cyrl": "Право, усклађеност и управљање",
+        "en": "AI Legal, Compliance & Governance"
+      },
+      "domain_group": "domain",
+      "category_id": "20.3",
+      "category": {
+        "ro": "Guvernanță AI",
+        "sr-Latn": "Upravljanje AI sistemima (AI Governance)",
+        "sr-Cyrl": "Управљање AI системима (AI Говернанце)",
+        "en": "AI Governance"
+      },
+      "subcategory": {
+        "ro": "Guvernanță",
+        "sr-Latn": "Upravljanje",
+        "sr-Cyrl": "Управљање",
+        "en": "Governance"
+      },
+      "specialization": {
+        "ro": "Cadru guvernanță AI",
+        "sr-Latn": "Okvir upravljanja AI sistemima",
+        "sr-Cyrl": "Оквир управљања AI системима",
+        "en": "AI Governance"
+      },
+      "command": "/aigovernance",
+      "name": {
+        "ro": "Cadru guvernanță AI",
+        "sr-Latn": "Okvir upravljanja AI sistemima",
+        "sr-Cyrl": "Оквир управљања AI системима",
+        "en": "AI Governance"
+      },
+      "description": {
+        "ro": "Definește cadre de responsabilitate, transparență și supraveghere umană a sistemelor AI prin cadru guvernanță AI.",
+        "sr-Latn": "Definiše okvire odgovornosti, transparentnosti i ljudskog nadzora nad AI sistemima kroz «Okvir upravljanja AI sistemima».",
+        "sr-Cyrl": "Дефинише оквире одговорности, транспарентности и људског надзора над AI системима кроз «Оквир управљања AI системима».",
+        "en": "Establishes accountability, transparency, and human-oversight governance frameworks for AI via AI governance."
+      },
+      "purpose": {
+        "ro": "Aliniază utilizarea AI în organizații cu standardele etice și cerințele de guvernanță (guvernanță).",
+        "sr-Latn": "Usklađuje primenu AI u organizacijama sa etičkim standardima i zahtevima upravljanja («Upravljanje»).",
+        "sr-Cyrl": "Усклађује примену AI у организацијама са етичким стандардима и захтевима управљања («Управљање»).",
+        "en": "Aligns enterprise AI adoption with ethical standards, documentation, and governance mandates (governance)."
+      },
+      "example": "/aigovernance draft an organizational acceptable-use AI policy balancing innovation and data safety",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/policydocument"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Rezultatele din domeniul juridic trebuie verificate de specialiști calificați. Comenzile nu înlocuiesc consultanța juridică.",
+        "sr-Latn": "Upozorenje: Rezultate iz pravne oblasti moraju proveriti kvalifikovani stručnjaci. Komande ne zamenjuju pravni savet.",
+        "sr-Cyrl": "Упозорење: Резултате из правне области морају проверити квалификовани стручњаци. Команде не замењују правни савет.",
+        "en": "Disclaimer: Legal outputs must be reviewed by qualified legal professionals. These commands do not replace formal legal advice."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEG-GOV-002",
+      "domain_id": "20",
+      "domain_code": "LEG",
+      "domain": {
+        "ro": "Juridic, conformitate și guvernanță",
+        "sr-Latn": "Pravo, usklađenost i upravljanje",
+        "sr-Cyrl": "Право, усклађеност и управљање",
+        "en": "AI Legal, Compliance & Governance"
+      },
+      "domain_group": "domain",
+      "category_id": "20.3",
+      "category": {
+        "ro": "Guvernanță AI",
+        "sr-Latn": "Upravljanje AI sistemima (AI Governance)",
+        "sr-Cyrl": "Управљање AI системима (AI Говернанце)",
+        "en": "AI Governance"
+      },
+      "subcategory": {
+        "ro": "Transparență",
+        "sr-Latn": "Transparentnost",
+        "sr-Cyrl": "Транспарентност",
+        "en": "Transparency"
+      },
+      "specialization": {
+        "ro": "Documentație model (Model Card)",
+        "sr-Latn": "Dokumentacija modela (Model Card)",
+        "sr-Cyrl": "Документација модела (Model Card)",
+        "en": "Model Documentation"
+      },
+      "command": "/modeldocumentation",
+      "name": {
+        "ro": "Documentație model (Model Card)",
+        "sr-Latn": "Dokumentacija modela (Model Card)",
+        "sr-Cyrl": "Документација модела (Model Card)",
+        "en": "Model Documentation"
+      },
+      "description": {
+        "ro": "Definește cadre de responsabilitate, transparență și supraveghere umană a sistemelor AI prin documentație model (Model Card).",
+        "sr-Latn": "Definiše okvire odgovornosti, transparentnosti i ljudskog nadzora nad AI sistemima kroz «Dokumentacija modela (Model Card)».",
+        "sr-Cyrl": "Дефинише оквире одговорности, транспарентности и људског надзора над AI системима кроз «Документација модела (Model Card)».",
+        "en": "Establishes accountability, transparency, and human-oversight governance frameworks for AI via model documentation."
+      },
+      "purpose": {
+        "ro": "Aliniază utilizarea AI în organizații cu standardele etice și cerințele de guvernanță (transparență).",
+        "sr-Latn": "Usklađuje primenu AI u organizacijama sa etičkim standardima i zahtevima upravljanja («Transparentnost»).",
+        "sr-Cyrl": "Усклађује примену AI у организацијама са етичким стандардима и захтевима управљања («Транспарентност»).",
+        "en": "Aligns enterprise AI adoption with ethical standards, documentation, and governance mandates (transparency)."
+      },
+      "example": "/modeldocumentation create a structured Model Card stating intended use, limitations, and eval scores",
+      "parameters": [
+        "/withheadings"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/documentation"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Rezultatele din domeniul juridic trebuie verificate de specialiști calificați. Comenzile nu înlocuiesc consultanța juridică.",
+        "sr-Latn": "Upozorenje: Rezultate iz pravne oblasti moraju proveriti kvalifikovani stručnjaci. Komande ne zamenjuju pravni savet.",
+        "sr-Cyrl": "Упозорење: Резултате из правне области морају проверити квалификовани стручњаци. Команде не замењују правни савет.",
+        "en": "Disclaimer: Legal outputs must be reviewed by qualified legal professionals. These commands do not replace formal legal advice."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEG-GOV-003",
+      "domain_id": "20",
+      "domain_code": "LEG",
+      "domain": {
+        "ro": "Juridic, conformitate și guvernanță",
+        "sr-Latn": "Pravo, usklađenost i upravljanje",
+        "sr-Cyrl": "Право, усклађеност и управљање",
+        "en": "AI Legal, Compliance & Governance"
+      },
+      "domain_group": "domain",
+      "category_id": "20.3",
+      "category": {
+        "ro": "Guvernanță AI",
+        "sr-Latn": "Upravljanje AI sistemima (AI Governance)",
+        "sr-Cyrl": "Управљање AI системима (AI Говернанце)",
+        "en": "AI Governance"
+      },
+      "subcategory": {
+        "ro": "Evaluare",
+        "sr-Latn": "Evaluacija",
+        "sr-Cyrl": "Евалуација",
+        "en": "Auditing"
+      },
+      "specialization": {
+        "ro": "Audit sisteme AI",
+        "sr-Latn": "Revizija AI sistema",
+        "sr-Cyrl": "Ревизија AI система",
+        "en": "AI System Audit"
+      },
+      "command": "/aiaudit",
+      "name": {
+        "ro": "Audit sisteme AI",
+        "sr-Latn": "Revizija AI sistema",
+        "sr-Cyrl": "Ревизија AI система",
+        "en": "AI System Audit"
+      },
+      "description": {
+        "ro": "Definește cadre de responsabilitate, transparență și supraveghere umană a sistemelor AI prin audit sisteme AI.",
+        "sr-Latn": "Definiše okvire odgovornosti, transparentnosti i ljudskog nadzora nad AI sistemima kroz «Revizija AI sistema».",
+        "sr-Cyrl": "Дефинише оквире одговорности, транспарентности и људског надзора над AI системима кроз «Ревизија AI система».",
+        "en": "Establishes accountability, transparency, and human-oversight governance frameworks for AI via AI system audit."
+      },
+      "purpose": {
+        "ro": "Aliniază utilizarea AI în organizații cu standardele etice și cerințele de guvernanță (evaluare).",
+        "sr-Latn": "Usklađuje primenu AI u organizacijama sa etičkim standardima i zahtevima upravljanja («Evaluacija»).",
+        "sr-Cyrl": "Усклађује примену AI у организацијама са етичким стандардима и захтевима управљања («Евалуација»).",
+        "en": "Aligns enterprise AI adoption with ethical standards, documentation, and governance mandates (auditing)."
+      },
+      "example": "/aiaudit audit deployed AI workflow for data lineage, bias metrics, drift monitoring, and fallback",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/aisafety"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Rezultatele din domeniul juridic trebuie verificate de specialiști calificați. Comenzile nu înlocuiesc consultanța juridică.",
+        "sr-Latn": "Upozorenje: Rezultate iz pravne oblasti moraju proveriti kvalifikovani stručnjaci. Komande ne zamenjuju pravni savet.",
+        "sr-Cyrl": "Упозорење: Резултате из правне области морају проверити квалификовани стручњаци. Команде не замењују правни савет.",
+        "en": "Disclaimer: Legal outputs must be reviewed by qualified legal professionals. These commands do not replace formal legal advice."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEG-GOV-004",
+      "domain_id": "20",
+      "domain_code": "LEG",
+      "domain": {
+        "ro": "Juridic, conformitate și guvernanță",
+        "sr-Latn": "Pravo, usklađenost i upravljanje",
+        "sr-Cyrl": "Право, усклађеност и управљање",
+        "en": "AI Legal, Compliance & Governance"
+      },
+      "domain_group": "domain",
+      "category_id": "20.3",
+      "category": {
+        "ro": "Guvernanță AI",
+        "sr-Latn": "Upravljanje AI sistemima (AI Governance)",
+        "sr-Cyrl": "Управљање AI системима (AI Говернанце)",
+        "en": "AI Governance"
+      },
+      "subcategory": {
+        "ro": "Management risc",
+        "sr-Latn": "Upravljanje rizikom",
+        "sr-Cyrl": "Управљање ризиком",
+        "en": "Risk Management"
+      },
+      "specialization": {
+        "ro": "Clasificare risc AI",
+        "sr-Latn": "Klasifikacija AI rizika",
+        "sr-Cyrl": "Класификација AI ризика",
+        "en": "AI Risk Classification"
+      },
+      "command": "/riskclassification",
+      "name": {
+        "ro": "Clasificare risc AI",
+        "sr-Latn": "Klasifikacija AI rizika",
+        "sr-Cyrl": "Класификација AI ризика",
+        "en": "AI Risk Classification"
+      },
+      "description": {
+        "ro": "Definește cadre de responsabilitate, transparență și supraveghere umană a sistemelor AI prin clasificare risc AI.",
+        "sr-Latn": "Definiše okvire odgovornosti, transparentnosti i ljudskog nadzora nad AI sistemima kroz «Klasifikacija AI rizika».",
+        "sr-Cyrl": "Дефинише оквире одговорности, транспарентности и људског надзора над AI системима кроз «Класификација AI ризика».",
+        "en": "Establishes accountability, transparency, and human-oversight governance frameworks for AI via AI risk classification."
+      },
+      "purpose": {
+        "ro": "Aliniază utilizarea AI în organizații cu standardele etice și cerințele de guvernanță (management risc).",
+        "sr-Latn": "Usklađuje primenu AI u organizacijama sa etičkim standardima i zahtevima upravljanja («Upravljanje rizikom»).",
+        "sr-Cyrl": "Усклађује примену AI у организацијама са етичким стандардима и захтевима управљања («Управљање ризиком»).",
+        "en": "Aligns enterprise AI adoption with ethical standards, documentation, and governance mandates (risk management)."
+      },
+      "example": "/riskclassification classify 8 internal AI use cases into minimal, limited, or high-risk tiers",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/modelriskassessment"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Rezultatele din domeniul juridic trebuie verificate de specialiști calificați. Comenzile nu înlocuiesc consultanța juridică.",
+        "sr-Latn": "Upozorenje: Rezultate iz pravne oblasti moraju proveriti kvalifikovani stručnjaci. Komande ne zamenjuju pravni savet.",
+        "sr-Cyrl": "Упозорење: Резултате из правне области морају проверити квалификовани стручњаци. Команде не замењују правни савет.",
+        "en": "Disclaimer: Legal outputs must be reviewed by qualified legal professionals. These commands do not replace formal legal advice."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "LEG-GOV-005",
+      "domain_id": "20",
+      "domain_code": "LEG",
+      "domain": {
+        "ro": "Juridic, conformitate și guvernanță",
+        "sr-Latn": "Pravo, usklađenost i upravljanje",
+        "sr-Cyrl": "Право, усклађеност и управљање",
+        "en": "AI Legal, Compliance & Governance"
+      },
+      "domain_group": "domain",
+      "category_id": "20.3",
+      "category": {
+        "ro": "Guvernanță AI",
+        "sr-Latn": "Upravljanje AI sistemima (AI Governance)",
+        "sr-Cyrl": "Управљање AI системима (AI Говернанце)",
+        "en": "AI Governance"
+      },
+      "subcategory": {
+        "ro": "Control uman",
+        "sr-Latn": "Ljudska kontrola",
+        "sr-Cyrl": "Људска контрола",
+        "en": "Human Control"
+      },
+      "specialization": {
+        "ro": "Supraveghere umană",
+        "sr-Latn": "Ljudski nadzor",
+        "sr-Cyrl": "Људски надзор",
+        "en": "Human Oversight"
+      },
+      "command": "/humanoversight",
+      "name": {
+        "ro": "Supraveghere umană",
+        "sr-Latn": "Ljudski nadzor",
+        "sr-Cyrl": "Људски надзор",
+        "en": "Human Oversight"
+      },
+      "description": {
+        "ro": "Definește cadre de responsabilitate, transparență și supraveghere umană a sistemelor AI prin supraveghere umană.",
+        "sr-Latn": "Definiše okvire odgovornosti, transparentnosti i ljudskog nadzora nad AI sistemima kroz «Ljudski nadzor».",
+        "sr-Cyrl": "Дефинише оквире одговорности, транспарентности и људског надзора над AI системима кроз «Људски надзор».",
+        "en": "Establishes accountability, transparency, and human-oversight governance frameworks for AI via human oversight."
+      },
+      "purpose": {
+        "ro": "Aliniază utilizarea AI în organizații cu standardele etice și cerințele de guvernanță (control uman).",
+        "sr-Latn": "Usklađuje primenu AI u organizacijama sa etičkim standardima i zahtevima upravljanja («Ljudska kontrola»).",
+        "sr-Cyrl": "Усклађује примену AI у организацијама са етичким стандардима и захтевима управљања («Људска контрола»).",
+        "en": "Aligns enterprise AI adoption with ethical standards, documentation, and governance mandates (human control)."
+      },
+      "example": "/humanoversight define escalation thresholds, override controls, and reviewer sign-off procedures",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/humanapproval"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Rezultatele din domeniul juridic trebuie verificate de specialiști calificați. Comenzile nu înlocuiesc consultanța juridică.",
+        "sr-Latn": "Upozorenje: Rezultate iz pravne oblasti moraju proveriti kvalifikovani stručnjaci. Komande ne zamenjuju pravni savet.",
+        "sr-Cyrl": "Упозорење: Резултате из правне области морају проверити квалификовани стручњаци. Команде не замењују правни савет.",
+        "en": "Disclaimer: Legal outputs must be reviewed by qualified legal professionals. These commands do not replace formal legal advice."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

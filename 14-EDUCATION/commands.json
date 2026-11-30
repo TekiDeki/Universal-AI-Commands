@@ -1,0 +1,1979 @@
+{
+  "domain": {
+    "num": "14",
+    "code": "EDU",
+    "folder": "14-EDUCATION",
+    "group": "domain",
+    "name": {
+      "ro": "Educație și E-Learning",
+      "sr-Latn": "Obrazovanje i E-learning",
+      "sr-Cyrl": "Образовање и E-learning",
+      "en": "AI Education & E-Learning"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "ChatGPT",
+      "Claude",
+      "Gemini"
+    ]
+  },
+  "count": 25,
+  "commands": [
+    {
+      "id": "EDU-DID-001",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.1",
+      "category": {
+        "ro": "Materiale didactice",
+        "sr-Latn": "Didaktički materijali",
+        "sr-Cyrl": "Дидактички материјали",
+        "en": "Educational Materials"
+      },
+      "subcategory": {
+        "ro": "Resurse curs",
+        "sr-Latn": "Resursi kursa",
+        "sr-Cyrl": "Ресурси курса",
+        "en": "Course Resources"
+      },
+      "specialization": {
+        "ro": "Conținut educațional",
+        "sr-Latn": "Obrazovni sadržaj",
+        "sr-Cyrl": "Образовни садржај",
+        "en": "Educational Content"
+      },
+      "command": "/educationalcontent",
+      "name": {
+        "ro": "Conținut educațional",
+        "sr-Latn": "Obrazovni sadržaj",
+        "sr-Cyrl": "Образовни садржај",
+        "en": "Educational Content"
+      },
+      "description": {
+        "ro": "Creează resurse educaționale structurate pentru conținut educațional, aliniate cu obiective pedagogice clare.",
+        "sr-Latn": "Kreira strukturisane obrazovne resurse za «Obrazovni sadržaj», usklađene sa jasnim pedagoškim ciljevima.",
+        "sr-Cyrl": "Креира структурисане образовне ресурсе за «Образовни садржај», усклађене са јасним педагошким циљевима.",
+        "en": "Creates structured instructional materials for educational content aligned with measurable learning outcomes."
+      },
+      "purpose": {
+        "ro": "Sprijină profesorii, trainerii și creatorii de cursuri online (resurse curs).",
+        "sr-Latn": "Pomaže nastavnicima, trenerima i autorima onlajn kurseva («Resursi kursa»).",
+        "sr-Cyrl": "Помаже наставницима, тренерима и ауторима онлајн курсева («Ресурси курса»).",
+        "en": "Supports educators, trainers, and e-learning designers (course resources)."
+      },
+      "example": "/educationalcontent write an engaging module explaining digital literacy and AI safety for teens",
+      "parameters": [
+        "/withheadings",
+        "/forstudents"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/teach"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-DID-002",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.1",
+      "category": {
+        "ro": "Materiale didactice",
+        "sr-Latn": "Didaktički materijali",
+        "sr-Cyrl": "Дидактички материјали",
+        "en": "Educational Materials"
+      },
+      "subcategory": {
+        "ro": "Practică",
+        "sr-Latn": "Vežba",
+        "sr-Cyrl": "Вежба",
+        "en": "Practice"
+      },
+      "specialization": {
+        "ro": "Fișe de lucru",
+        "sr-Latn": "Radni listovi",
+        "sr-Cyrl": "Радни листови",
+        "en": "Worksheets"
+      },
+      "command": "/worksheets",
+      "name": {
+        "ro": "Fișe de lucru",
+        "sr-Latn": "Radni listovi",
+        "sr-Cyrl": "Радни листови",
+        "en": "Worksheets"
+      },
+      "description": {
+        "ro": "Creează resurse educaționale structurate pentru fișe de lucru, aliniate cu obiective pedagogice clare.",
+        "sr-Latn": "Kreira strukturisane obrazovne resurse za «Radni listovi», usklađene sa jasnim pedagoškim ciljevima.",
+        "sr-Cyrl": "Креира структурисане образовне ресурсе за «Радни листови», усклађене са јасним педагошким циљевима.",
+        "en": "Creates structured instructional materials for worksheets aligned with measurable learning outcomes."
+      },
+      "purpose": {
+        "ro": "Sprijină profesorii, trainerii și creatorii de cursuri online (practică).",
+        "sr-Latn": "Pomaže nastavnicima, trenerima i autorima onlajn kurseva («Vežba»).",
+        "sr-Cyrl": "Помаже наставницима, тренерима и ауторима онлајн курсева («Вежба»).",
+        "en": "Supports educators, trainers, and e-learning designers (practice)."
+      },
+      "example": "/worksheets design a printable 1-page practice worksheet on fractions with progressive difficulty",
+      "parameters": [
+        "/numberedlist",
+        "/forstudents"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/exercises"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-DID-003",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.1",
+      "category": {
+        "ro": "Materiale didactice",
+        "sr-Latn": "Didaktički materijali",
+        "sr-Cyrl": "Дидактички материјали",
+        "en": "Educational Materials"
+      },
+      "subcategory": {
+        "ro": "Practică",
+        "sr-Latn": "Vežba",
+        "sr-Cyrl": "Вежба",
+        "en": "Practice"
+      },
+      "specialization": {
+        "ro": "Exerciții aplicative",
+        "sr-Latn": "Praktične vežbe",
+        "sr-Cyrl": "Практичне вежбе",
+        "en": "Exercises"
+      },
+      "command": "/exercises",
+      "name": {
+        "ro": "Exerciții aplicative",
+        "sr-Latn": "Praktične vežbe",
+        "sr-Cyrl": "Практичне вежбе",
+        "en": "Exercises"
+      },
+      "description": {
+        "ro": "Creează resurse educaționale structurate pentru exerciții aplicative, aliniate cu obiective pedagogice clare.",
+        "sr-Latn": "Kreira strukturisane obrazovne resurse za «Praktične vežbe», usklađene sa jasnim pedagoškim ciljevima.",
+        "sr-Cyrl": "Креира структурисане образовне ресурсе за «Практичне вежбе», усклађене са јасним педагошким циљевима.",
+        "en": "Creates structured instructional materials for exercises aligned with measurable learning outcomes."
+      },
+      "purpose": {
+        "ro": "Sprijină profesorii, trainerii și creatorii de cursuri online (practică).",
+        "sr-Latn": "Pomaže nastavnicima, trenerima i autorima onlajn kurseva («Vežba»).",
+        "sr-Cyrl": "Помаже наставницима, тренерима и ауторима онлајн курсева («Вежба»).",
+        "en": "Supports educators, trainers, and e-learning designers (practice)."
+      },
+      "example": "/exercises generate 8 practical Python dictionary manipulation exercises from easy to challenging",
+      "parameters": [
+        "/numberedlist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/worksheets"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-DID-004",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.1",
+      "category": {
+        "ro": "Materiale didactice",
+        "sr-Latn": "Didaktički materijali",
+        "sr-Cyrl": "Дидактички материјали",
+        "en": "Educational Materials"
+      },
+      "subcategory": {
+        "ro": "Proiectare",
+        "sr-Latn": "Planiranje",
+        "sr-Cyrl": "Планирање",
+        "en": "Design"
+      },
+      "specialization": {
+        "ro": "Structură de lecție",
+        "sr-Latn": "Struktura lekcije",
+        "sr-Cyrl": "Структура лекције",
+        "en": "Lesson Structure"
+      },
+      "command": "/lessonstructure",
+      "name": {
+        "ro": "Structură de lecție",
+        "sr-Latn": "Struktura lekcije",
+        "sr-Cyrl": "Структура лекције",
+        "en": "Lesson Structure"
+      },
+      "description": {
+        "ro": "Creează resurse educaționale structurate pentru structură de lecție, aliniate cu obiective pedagogice clare.",
+        "sr-Latn": "Kreira strukturisane obrazovne resurse za «Struktura lekcije», usklađene sa jasnim pedagoškim ciljevima.",
+        "sr-Cyrl": "Креира структурисане образовне ресурсе за «Структура лекције», усклађене са јасним педагошким циљевима.",
+        "en": "Creates structured instructional materials for lesson structure aligned with measurable learning outcomes."
+      },
+      "purpose": {
+        "ro": "Sprijină profesorii, trainerii și creatorii de cursuri online (proiectare).",
+        "sr-Latn": "Pomaže nastavnicima, trenerima i autorima onlajn kurseva («Planiranje»).",
+        "sr-Cyrl": "Помаже наставницима, тренерима и ауторима онлајн курсева («Планирање»).",
+        "en": "Supports educators, trainers, and e-learning designers (design)."
+      },
+      "example": "/lessonstructure outline warm-up, core concept, guided practice, independent task, and recap",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/lessonplan"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-DID-005",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.1",
+      "category": {
+        "ro": "Materiale didactice",
+        "sr-Latn": "Didaktički materijali",
+        "sr-Cyrl": "Дидактички материјали",
+        "en": "Educational Materials"
+      },
+      "subcategory": {
+        "ro": "Proiectare",
+        "sr-Latn": "Planiranje",
+        "sr-Cyrl": "Планирање",
+        "en": "Design"
+      },
+      "specialization": {
+        "ro": "Obiective de învățare",
+        "sr-Latn": "Ishodi i ciljevi učenja",
+        "sr-Cyrl": "Исходи и циљеви учења",
+        "en": "Learning Objectives"
+      },
+      "command": "/learningobjectives",
+      "name": {
+        "ro": "Obiective de învățare",
+        "sr-Latn": "Ishodi i ciljevi učenja",
+        "sr-Cyrl": "Исходи и циљеви учења",
+        "en": "Learning Objectives"
+      },
+      "description": {
+        "ro": "Creează resurse educaționale structurate pentru obiective de învățare, aliniate cu obiective pedagogice clare.",
+        "sr-Latn": "Kreira strukturisane obrazovne resurse za «Ishodi i ciljevi učenja», usklađene sa jasnim pedagoškim ciljevima.",
+        "sr-Cyrl": "Креира структурисане образовне ресурсе за «Исходи и циљеви учења», усклађене са јасним педагошким циљевима.",
+        "en": "Creates structured instructional materials for learning objectives aligned with measurable learning outcomes."
+      },
+      "purpose": {
+        "ro": "Sprijină profesorii, trainerii și creatorii de cursuri online (proiectare).",
+        "sr-Latn": "Pomaže nastavnicima, trenerima i autorima onlajn kurseva («Planiranje»).",
+        "sr-Cyrl": "Помаже наставницима, тренерима и ауторима онлајн курсева («Планирање»).",
+        "en": "Supports educators, trainers, and e-learning designers (design)."
+      },
+      "example": "/learningobjectives write 5 measurable Bloom's taxonomy learning outcomes for a data ethics course",
+      "parameters": [
+        "/bulletpoints"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/curriculumdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-DID-006",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.1",
+      "category": {
+        "ro": "Materiale didactice",
+        "sr-Latn": "Didaktički materijali",
+        "sr-Cyrl": "Дидактички материјали",
+        "en": "Educational Materials"
+      },
+      "subcategory": {
+        "ro": "Programă",
+        "sr-Latn": "Program nastave",
+        "sr-Cyrl": "Програм наставе",
+        "en": "Curriculum"
+      },
+      "specialization": {
+        "ro": "Proiectare curriculum",
+        "sr-Latn": "Dizajn kurikuluma",
+        "sr-Cyrl": "Дизајн курикулума",
+        "en": "Curriculum Design"
+      },
+      "command": "/curriculumdesign",
+      "name": {
+        "ro": "Proiectare curriculum",
+        "sr-Latn": "Dizajn kurikuluma",
+        "sr-Cyrl": "Дизајн курикулума",
+        "en": "Curriculum Design"
+      },
+      "description": {
+        "ro": "Creează resurse educaționale structurate pentru proiectare curriculum, aliniate cu obiective pedagogice clare.",
+        "sr-Latn": "Kreira strukturisane obrazovne resurse za «Dizajn kurikuluma», usklađene sa jasnim pedagoškim ciljevima.",
+        "sr-Cyrl": "Креира структурисане образовне ресурсе за «Дизајн курикулума», усклађене са јасним педагошким циљевима.",
+        "en": "Creates structured instructional materials for curriculum design aligned with measurable learning outcomes."
+      },
+      "purpose": {
+        "ro": "Sprijină profesorii, trainerii și creatorii de cursuri online (programă).",
+        "sr-Latn": "Pomaže nastavnicima, trenerima i autorima onlajn kurseva («Program nastave»).",
+        "sr-Cyrl": "Помаже наставницима, тренерима и ауторима онлајн курсева («Програм наставе»).",
+        "en": "Supports educators, trainers, and e-learning designers (curriculum)."
+      },
+      "example": "/curriculumdesign design an 8-week syllabus progressing from fundamentals to capstone project",
+      "parameters": [
+        "/table",
+        "/comprehensive"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/learningobjectives"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-EVL-001",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.2",
+      "category": {
+        "ro": "Evaluare educațională",
+        "sr-Latn": "Obrazovno ocenjivanje",
+        "sr-Cyrl": "Образовно оцењивање",
+        "en": "Assessment & Evaluation"
+      },
+      "subcategory": {
+        "ro": "Itemi test",
+        "sr-Latn": "Zadaci testa",
+        "sr-Cyrl": "Задаци теста",
+        "en": "Test Items"
+      },
+      "specialization": {
+        "ro": "Întrebări grilă (Multiple Choice)",
+        "sr-Latn": "Pitanja sa višestrukim izborom",
+        "sr-Cyrl": "Питања са вишеструким избором",
+        "en": "Multiple Choice Questions"
+      },
+      "command": "/multiplechoice",
+      "name": {
+        "ro": "Întrebări grilă (Multiple Choice)",
+        "sr-Latn": "Pitanja sa višestrukim izborom",
+        "sr-Cyrl": "Питања са вишеструким избором",
+        "en": "Multiple Choice Questions"
+      },
+      "description": {
+        "ro": "Generează instrumente obiective de testare prin întrebări grilă (Multiple Choice), cu bareme clare și verificare rapidă a înțelegerii.",
+        "sr-Latn": "Generiše objektivne alate za proveru znanja pomoću «Pitanja sa višestrukim izborom», sa jasnim ključevima rešenja i kriterijumima.",
+        "sr-Cyrl": "Генерише објективне алате за проверу знања помоћу «Питања са вишеструким избором», са јасним кључевима решења и критеријумима.",
+        "en": "Generates objective multiple choice questions assessment tools complete with clear rubrics and answer explanations."
+      },
+      "purpose": {
+        "ro": "Eficientizează evaluarea formativă și sumativă în educație și training (itemi test).",
+        "sr-Latn": "Olakšava formativno i sumativno ocenjivanje u školama i obukama («Zadaci testa»).",
+        "sr-Cyrl": "Олакшава формативно и сумативно оцењивање у школама и обукама («Задаци теста»).",
+        "en": "Streamlines formative and summative assessment across schools and corporate training (test items)."
+      },
+      "example": "/multiplechoice create 10 conceptual 4-option MCQs with plausible distractors and rationale",
+      "parameters": [
+        "/numberedlist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/quiz"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-EVL-002",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.2",
+      "category": {
+        "ro": "Evaluare educațională",
+        "sr-Latn": "Obrazovno ocenjivanje",
+        "sr-Cyrl": "Образовно оцењивање",
+        "en": "Assessment & Evaluation"
+      },
+      "subcategory": {
+        "ro": "Itemi test",
+        "sr-Latn": "Zadaci testa",
+        "sr-Cyrl": "Задаци теста",
+        "en": "Test Items"
+      },
+      "specialization": {
+        "ro": "Întrebări Adevărat / Fals",
+        "sr-Latn": "Pitanja Tačno / Netačno",
+        "sr-Cyrl": "Питања Тачно / Нетачно",
+        "en": "True / False Questions"
+      },
+      "command": "/truefalse",
+      "name": {
+        "ro": "Întrebări Adevărat / Fals",
+        "sr-Latn": "Pitanja Tačno / Netačno",
+        "sr-Cyrl": "Питања Тачно / Нетачно",
+        "en": "True / False Questions"
+      },
+      "description": {
+        "ro": "Generează instrumente obiective de testare prin întrebări adevărat / fals, cu bareme clare și verificare rapidă a înțelegerii.",
+        "sr-Latn": "Generiše objektivne alate za proveru znanja pomoću «Pitanja Tačno / Netačno», sa jasnim ključevima rešenja i kriterijumima.",
+        "sr-Cyrl": "Генерише објективне алате за проверу знања помоћу «Питања Тачно / Нетачно», са јасним кључевима решења и критеријумима.",
+        "en": "Generates objective true / false questions assessment tools complete with clear rubrics and answer explanations."
+      },
+      "purpose": {
+        "ro": "Eficientizează evaluarea formativă și sumativă în educație și training (itemi test).",
+        "sr-Latn": "Olakšava formativno i sumativno ocenjivanje u školama i obukama («Zadaci testa»).",
+        "sr-Cyrl": "Олакшава формативно и сумативно оцењивање у школама и обукама («Задаци теста»).",
+        "en": "Streamlines formative and summative assessment across schools and corporate training (test items)."
+      },
+      "example": "/truefalse write 12 unambiguous true/false statements testing common misconceptions in astronomy",
+      "parameters": [
+        "/numberedlist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/multiplechoice"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-EVL-003",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.2",
+      "category": {
+        "ro": "Evaluare educațională",
+        "sr-Latn": "Obrazovno ocenjivanje",
+        "sr-Cyrl": "Образовно оцењивање",
+        "en": "Assessment & Evaluation"
+      },
+      "subcategory": {
+        "ro": "Gândire critică",
+        "sr-Latn": "Kritičko razmišljanje",
+        "sr-Cyrl": "Критичко размишљање",
+        "en": "Critical Thinking"
+      },
+      "specialization": {
+        "ro": "Întrebări cu răspuns deschis",
+        "sr-Latn": "Pitanja otvorenog tipa",
+        "sr-Cyrl": "Питања отвореног типа",
+        "en": "Open-Ended Questions"
+      },
+      "command": "/openquestions",
+      "name": {
+        "ro": "Întrebări cu răspuns deschis",
+        "sr-Latn": "Pitanja otvorenog tipa",
+        "sr-Cyrl": "Питања отвореног типа",
+        "en": "Open-Ended Questions"
+      },
+      "description": {
+        "ro": "Generează instrumente obiective de testare prin întrebări cu răspuns deschis, cu bareme clare și verificare rapidă a înțelegerii.",
+        "sr-Latn": "Generiše objektivne alate za proveru znanja pomoću «Pitanja otvorenog tipa», sa jasnim ključevima rešenja i kriterijumima.",
+        "sr-Cyrl": "Генерише објективне алате за проверу знања помоћу «Питања отвореног типа», са јасним кључевима решења и критеријумима.",
+        "en": "Generates objective Open-Ended questions assessment tools complete with clear rubrics and answer explanations."
+      },
+      "purpose": {
+        "ro": "Eficientizează evaluarea formativă și sumativă în educație și training (gândire critică).",
+        "sr-Latn": "Olakšava formativno i sumativno ocenjivanje u školama i obukama («Kritičko razmišljanje»).",
+        "sr-Cyrl": "Олакшава формативно и сумативно оцењивање у школама и обукама («Критичко размишљање»).",
+        "en": "Streamlines formative and summative assessment across schools and corporate training (critical thinking)."
+      },
+      "example": "/openquestions draft 6 analytical essay prompts encouraging synthesis and real-world transfer",
+      "parameters": [
+        "/numberedlist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/socraticmethod"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-EVL-004",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.2",
+      "category": {
+        "ro": "Evaluare educațională",
+        "sr-Latn": "Obrazovno ocenjivanje",
+        "sr-Cyrl": "Образовно оцењивање",
+        "en": "Assessment & Evaluation"
+      },
+      "subcategory": {
+        "ro": "Testare rapidă",
+        "sr-Latn": "Brza provera",
+        "sr-Cyrl": "Брза провера",
+        "en": "Quick Testing"
+      },
+      "specialization": {
+        "ro": "Quiz interactiv",
+        "sr-Latn": "Interaktivni kviz",
+        "sr-Cyrl": "Интерактивни квиз",
+        "en": "Quiz"
+      },
+      "command": "/quiz",
+      "name": {
+        "ro": "Quiz interactiv",
+        "sr-Latn": "Interaktivni kviz",
+        "sr-Cyrl": "Интерактивни квиз",
+        "en": "Quiz"
+      },
+      "description": {
+        "ro": "Generează instrumente obiective de testare prin quiz interactiv, cu bareme clare și verificare rapidă a înțelegerii.",
+        "sr-Latn": "Generiše objektivne alate za proveru znanja pomoću «Interaktivni kviz», sa jasnim ključevima rešenja i kriterijumima.",
+        "sr-Cyrl": "Генерише објективне алате за проверу знања помоћу «Интерактивни квиз», са јасним кључевима решења и критеријумима.",
+        "en": "Generates objective quiz assessment tools complete with clear rubrics and answer explanations."
+      },
+      "purpose": {
+        "ro": "Eficientizează evaluarea formativă și sumativă în educație și training (testare rapidă).",
+        "sr-Latn": "Olakšava formativno i sumativno ocenjivanje u školama i obukama («Brza provera»).",
+        "sr-Cyrl": "Олакшава формативно и сумативно оцењивање у школама и обукама («Брза провера»).",
+        "en": "Streamlines formative and summative assessment across schools and corporate training (quick testing)."
+      },
+      "example": "/quiz build a 10-question mixed-format quiz on European history with scoring guide",
+      "parameters": [
+        "/numberedlist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/quizgeneration"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-EVL-005",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.2",
+      "category": {
+        "ro": "Evaluare educațională",
+        "sr-Latn": "Obrazovno ocenjivanje",
+        "sr-Cyrl": "Образовно оцењивање",
+        "en": "Assessment & Evaluation"
+      },
+      "subcategory": {
+        "ro": "Evaluare completă",
+        "sr-Latn": "Kompletno testiranje",
+        "sr-Cyrl": "Комплетно тестирање",
+        "en": "Full Exams"
+      },
+      "specialization": {
+        "ro": "Generator de examen",
+        "sr-Latn": "Generator ispita",
+        "sr-Cyrl": "Генератор испита",
+        "en": "Exam Generator"
+      },
+      "command": "/examgenerator",
+      "name": {
+        "ro": "Generator de examen",
+        "sr-Latn": "Generator ispita",
+        "sr-Cyrl": "Генератор испита",
+        "en": "Exam Generator"
+      },
+      "description": {
+        "ro": "Generează instrumente obiective de testare prin generator de examen, cu bareme clare și verificare rapidă a înțelegerii.",
+        "sr-Latn": "Generiše objektivne alate za proveru znanja pomoću «Generator ispita», sa jasnim ključevima rešenja i kriterijumima.",
+        "sr-Cyrl": "Генерише објективне алате за проверу знања помоћу «Генератор испита», са јасним кључевима решења и критеријумима.",
+        "en": "Generates objective exam generator assessment tools complete with clear rubrics and answer explanations."
+      },
+      "purpose": {
+        "ro": "Eficientizează evaluarea formativă și sumativă în educație și training (evaluare completă).",
+        "sr-Latn": "Olakšava formativno i sumativno ocenjivanje u školama i obukama («Kompletno testiranje»).",
+        "sr-Cyrl": "Олакшава формативно и сумативно оцењивање у школама и обукама («Комплетно тестирање»).",
+        "en": "Streamlines formative and summative assessment across schools and corporate training (full exams)."
+      },
+      "example": "/examgenerator assemble a balanced 60-minute exam covering 4 chapters with point allocation",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/answerkey"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-EVL-006",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.2",
+      "category": {
+        "ro": "Evaluare educațională",
+        "sr-Latn": "Obrazovno ocenjivanje",
+        "sr-Cyrl": "Образовно оцењивање",
+        "en": "Assessment & Evaluation"
+      },
+      "subcategory": {
+        "ro": "Corectare",
+        "sr-Latn": "Ocenjivanje",
+        "sr-Cyrl": "Оцењивање",
+        "en": "Grading"
+      },
+      "specialization": {
+        "ro": "Barem de corectare (Answer Key)",
+        "sr-Latn": "Ključ rešenja (Answer Key)",
+        "sr-Cyrl": "Кључ решења (Ансwер Кеy)",
+        "en": "Answer Key"
+      },
+      "command": "/answerkey",
+      "name": {
+        "ro": "Barem de corectare (Answer Key)",
+        "sr-Latn": "Ključ rešenja (Answer Key)",
+        "sr-Cyrl": "Кључ решења (Ансwер Кеy)",
+        "en": "Answer Key"
+      },
+      "description": {
+        "ro": "Generează instrumente obiective de testare prin barem de corectare (Answer Key), cu bareme clare și verificare rapidă a înțelegerii.",
+        "sr-Latn": "Generiše objektivne alate za proveru znanja pomoću «Ključ rešenja (Answer Key)», sa jasnim ključevima rešenja i kriterijumima.",
+        "sr-Cyrl": "Генерише објективне алате за проверу знања помоћу «Кључ решења (Ансwер Кеy)», са јасним кључевима решења и критеријумима.",
+        "en": "Generates objective answer key assessment tools complete with clear rubrics and answer explanations."
+      },
+      "purpose": {
+        "ro": "Eficientizează evaluarea formativă și sumativă în educație și training (corectare).",
+        "sr-Latn": "Olakšava formativno i sumativno ocenjivanje u školama i obukama («Ocenjivanje»).",
+        "sr-Cyrl": "Олакшава формативно и сумативно оцењивање у школама и обукама («Оцењивање»).",
+        "en": "Streamlines formative and summative assessment across schools and corporate training (grading)."
+      },
+      "example": "/answerkey provide concise model answers, partial-credit guidance, and common error notes",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/gradingrubric"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-EVL-007",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.2",
+      "category": {
+        "ro": "Evaluare educațională",
+        "sr-Latn": "Obrazovno ocenjivanje",
+        "sr-Cyrl": "Образовно оцењивање",
+        "en": "Assessment & Evaluation"
+      },
+      "subcategory": {
+        "ro": "Corectare",
+        "sr-Latn": "Ocenjivanje",
+        "sr-Cyrl": "Оцењивање",
+        "en": "Grading"
+      },
+      "specialization": {
+        "ro": "Grilă de evaluare (Rubric)",
+        "sr-Latn": "Rubrika ocenjivanja",
+        "sr-Cyrl": "Рубрика оцењивања",
+        "en": "Grading Rubric"
+      },
+      "command": "/gradingrubric",
+      "name": {
+        "ro": "Grilă de evaluare (Rubric)",
+        "sr-Latn": "Rubrika ocenjivanja",
+        "sr-Cyrl": "Рубрика оцењивања",
+        "en": "Grading Rubric"
+      },
+      "description": {
+        "ro": "Generează instrumente obiective de testare prin grilă de evaluare (Rubric), cu bareme clare și verificare rapidă a înțelegerii.",
+        "sr-Latn": "Generiše objektivne alate za proveru znanja pomoću «Rubrika ocenjivanja», sa jasnim ključevima rešenja i kriterijumima.",
+        "sr-Cyrl": "Генерише објективне алате за проверу знања помоћу «Рубрика оцењивања», са јасним кључевима решења и критеријумима.",
+        "en": "Generates objective grading rubric assessment tools complete with clear rubrics and answer explanations."
+      },
+      "purpose": {
+        "ro": "Eficientizează evaluarea formativă și sumativă în educație și training (corectare).",
+        "sr-Latn": "Olakšava formativno i sumativno ocenjivanje u školama i obukama («Ocenjivanje»).",
+        "sr-Cyrl": "Олакшава формативно и сумативно оцењивање у школама и обукама («Оцењивање»).",
+        "en": "Streamlines formative and summative assessment across schools and corporate training (grading)."
+      },
+      "example": "/gradingrubric create a 4-level analytic rubric (Novice to Exemplary) for a student research paper",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/answerkey"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-LRN-001",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.3",
+      "category": {
+        "ro": "Metode de învățare",
+        "sr-Latn": "Metode učenja",
+        "sr-Cyrl": "Методе учења",
+        "en": "Learning Methods"
+      },
+      "subcategory": {
+        "ro": "Participare",
+        "sr-Latn": "Učešće",
+        "sr-Cyrl": "Учешће",
+        "en": "Engagement"
+      },
+      "specialization": {
+        "ro": "Învățare activă",
+        "sr-Latn": "Aktivno učenje",
+        "sr-Cyrl": "Активно учење",
+        "en": "Active Learning"
+      },
+      "command": "/activelearning",
+      "name": {
+        "ro": "Învățare activă",
+        "sr-Latn": "Aktivno učenje",
+        "sr-Cyrl": "Активно учење",
+        "en": "Active Learning"
+      },
+      "description": {
+        "ro": "Aplică strategia pedagogică bazată pe dovezi învățare activă pentru retenție de durată și înțelegere profundă.",
+        "sr-Latn": "Primenjuje pedagošku strategiju zasnovanu na dokazima «Aktivno učenje» za dugoročno pamćenje i duboko razumevanje.",
+        "sr-Cyrl": "Примењује педагошку стратегију засновану на доказима «Активно учење» за дугорочно памћење и дубоко разумевање.",
+        "en": "Applies the evidence-backed active learning pedagogical technique for lasting retention and deep mastery."
+      },
+      "purpose": {
+        "ro": "Îmbunătățește implicarea cursanților și eficiența studiului individual (participare).",
+        "sr-Latn": "Povećava angažovanje učenika i efikasnost samostalnog učenja («Učešće»).",
+        "sr-Cyrl": "Повећава ангажовање ученика и ефикасност самосталног учења («Учешће»).",
+        "en": "Boosts learner engagement and long-term mastery in classrooms and self-study (engagement)."
+      },
+      "example": "/activelearning turn a passive 20-minute lecture on networks into 3 interactive problem-solving sprints",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/projectbasedlearning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-LRN-002",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.3",
+      "category": {
+        "ro": "Metode de învățare",
+        "sr-Latn": "Metode učenja",
+        "sr-Cyrl": "Методе учења",
+        "en": "Learning Methods"
+      },
+      "subcategory": {
+        "ro": "Retenție",
+        "sr-Latn": "Pamćenje",
+        "sr-Cyrl": "Памћење",
+        "en": "Retention"
+      },
+      "specialization": {
+        "ro": "Repetiție spațiată",
+        "sr-Latn": "Ponavljanje sa razmakom (Spaced Repetition)",
+        "sr-Cyrl": "Понављање са размаком (Spaced Repetition)",
+        "en": "Spaced Repetition"
+      },
+      "command": "/spacedrepetition",
+      "name": {
+        "ro": "Repetiție spațiată",
+        "sr-Latn": "Ponavljanje sa razmakom (Spaced Repetition)",
+        "sr-Cyrl": "Понављање са размаком (Spaced Repetition)",
+        "en": "Spaced Repetition"
+      },
+      "description": {
+        "ro": "Aplică strategia pedagogică bazată pe dovezi repetiție spațiată pentru retenție de durată și înțelegere profundă.",
+        "sr-Latn": "Primenjuje pedagošku strategiju zasnovanu na dokazima «Ponavljanje sa razmakom (Spaced Repetition)» za dugoročno pamćenje i duboko razumevanje.",
+        "sr-Cyrl": "Примењује педагошку стратегију засновану на доказима «Понављање са размаком (Spaced Repetition)» за дугорочно памћење и дубоко разумевање.",
+        "en": "Applies the evidence-backed spaced repetition pedagogical technique for lasting retention and deep mastery."
+      },
+      "purpose": {
+        "ro": "Îmbunătățește implicarea cursanților și eficiența studiului individual (retenție).",
+        "sr-Latn": "Povećava angažovanje učenika i efikasnost samostalnog učenja («Pamćenje»).",
+        "sr-Cyrl": "Повећава ангажовање ученика и ефикасност самосталног учења («Памћење»).",
+        "en": "Boosts learner engagement and long-term mastery in classrooms and self-study (retention)."
+      },
+      "example": "/spacedrepetition organize vocabulary review intervals (1d, 3d, 7d, 21d) with active recall cards",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/flashcards"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-LRN-003",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.3",
+      "category": {
+        "ro": "Metode de învățare",
+        "sr-Latn": "Metode učenja",
+        "sr-Cyrl": "Методе учења",
+        "en": "Learning Methods"
+      },
+      "subcategory": {
+        "ro": "Retenție",
+        "sr-Latn": "Pamćenje",
+        "sr-Cyrl": "Памћење",
+        "en": "Retention"
+      },
+      "specialization": {
+        "ro": "Exersare prin reactualizare",
+        "sr-Latn": "Vežba prisećanja (Retrieval Practice)",
+        "sr-Cyrl": "Вежба присећања (Retrieval Practice)",
+        "en": "Retrieval Practice"
+      },
+      "command": "/retrievalpractice",
+      "name": {
+        "ro": "Exersare prin reactualizare",
+        "sr-Latn": "Vežba prisećanja (Retrieval Practice)",
+        "sr-Cyrl": "Вежба присећања (Retrieval Practice)",
+        "en": "Retrieval Practice"
+      },
+      "description": {
+        "ro": "Aplică strategia pedagogică bazată pe dovezi exersare prin reactualizare pentru retenție de durată și înțelegere profundă.",
+        "sr-Latn": "Primenjuje pedagošku strategiju zasnovanu na dokazima «Vežba prisećanja (Retrieval Practice)» za dugoročno pamćenje i duboko razumevanje.",
+        "sr-Cyrl": "Примењује педагошку стратегију засновану на доказима «Вежба присећања (Retrieval Practice)» за дугорочно памћење и дубоко разумевање.",
+        "en": "Applies the evidence-backed retrieval practice pedagogical technique for lasting retention and deep mastery."
+      },
+      "purpose": {
+        "ro": "Îmbunătățește implicarea cursanților și eficiența studiului individual (retenție).",
+        "sr-Latn": "Povećava angažovanje učenika i efikasnost samostalnog učenja («Pamćenje»).",
+        "sr-Cyrl": "Повећава ангажовање ученика и ефикасност самосталног учења («Памћење»).",
+        "en": "Boosts learner engagement and long-term mastery in classrooms and self-study (retention)."
+      },
+      "example": "/retrievalpractice generate closed-book recall prompts forcing synthesis before showing hints",
+      "parameters": [
+        "/numberedlist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/knowledgecheck"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-LRN-004",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.3",
+      "category": {
+        "ro": "Metode de învățare",
+        "sr-Latn": "Metode učenja",
+        "sr-Cyrl": "Методе учења",
+        "en": "Learning Methods"
+      },
+      "subcategory": {
+        "ro": "Gândire critică",
+        "sr-Latn": "Kritičko razmišljanje",
+        "sr-Cyrl": "Критичко размишљање",
+        "en": "Critical Thinking"
+      },
+      "specialization": {
+        "ro": "Metoda socratică",
+        "sr-Latn": "Sokratovska metoda",
+        "sr-Cyrl": "Сократовска метода",
+        "en": "Socratic Method"
+      },
+      "command": "/socraticmethod",
+      "name": {
+        "ro": "Metoda socratică",
+        "sr-Latn": "Sokratovska metoda",
+        "sr-Cyrl": "Сократовска метода",
+        "en": "Socratic Method"
+      },
+      "description": {
+        "ro": "Aplică strategia pedagogică bazată pe dovezi metoda socratică pentru retenție de durată și înțelegere profundă.",
+        "sr-Latn": "Primenjuje pedagošku strategiju zasnovanu na dokazima «Sokratovska metoda» za dugoročno pamćenje i duboko razumevanje.",
+        "sr-Cyrl": "Примењује педагошку стратегију засновану на доказима «Сократовска метода» за дугорочно памћење и дубоко разумевање.",
+        "en": "Applies the evidence-backed Socratic method pedagogical technique for lasting retention and deep mastery."
+      },
+      "purpose": {
+        "ro": "Îmbunătățește implicarea cursanților și eficiența studiului individual (gândire critică).",
+        "sr-Latn": "Povećava angažovanje učenika i efikasnost samostalnog učenja («Kritičko razmišljanje»).",
+        "sr-Cyrl": "Повећава ангажовање ученика и ефикасност самосталног учења («Критичко размишљање»).",
+        "en": "Boosts learner engagement and long-term mastery in classrooms and self-study (critical thinking)."
+      },
+      "example": "/socraticmethod guide me to solve this calculus optimization problem using only probing questions",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/teach"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-LRN-005",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.3",
+      "category": {
+        "ro": "Metode de învățare",
+        "sr-Latn": "Metode učenja",
+        "sr-Cyrl": "Методе учења",
+        "en": "Learning Methods"
+      },
+      "subcategory": {
+        "ro": "Aplicare practică",
+        "sr-Latn": "Praktična primena",
+        "sr-Cyrl": "Практична примена",
+        "en": "Applied Learning"
+      },
+      "specialization": {
+        "ro": "Învățare bazată pe proiecte",
+        "sr-Latn": "Učenje zasnovano na projektima",
+        "sr-Cyrl": "Учење засновано на пројектима",
+        "en": "Project-Based Learning"
+      },
+      "command": "/projectbasedlearning",
+      "name": {
+        "ro": "Învățare bazată pe proiecte",
+        "sr-Latn": "Učenje zasnovano na projektima",
+        "sr-Cyrl": "Учење засновано на пројектима",
+        "en": "Project-Based Learning"
+      },
+      "description": {
+        "ro": "Aplică strategia pedagogică bazată pe dovezi învățare bazată pe proiecte pentru retenție de durată și înțelegere profundă.",
+        "sr-Latn": "Primenjuje pedagošku strategiju zasnovanu na dokazima «Učenje zasnovano na projektima» za dugoročno pamćenje i duboko razumevanje.",
+        "sr-Cyrl": "Примењује педагошку стратегију засновану на доказима «Учење засновано на пројектима» за дугорочно памћење и дубоко разумевање.",
+        "en": "Applies the evidence-backed Project-Based learning pedagogical technique for lasting retention and deep mastery."
+      },
+      "purpose": {
+        "ro": "Îmbunătățește implicarea cursanților și eficiența studiului individual (aplicare practică).",
+        "sr-Latn": "Povećava angažovanje učenika i efikasnost samostalnog učenja («Praktična primena»).",
+        "sr-Cyrl": "Повећава ангажовање ученика и ефикасност самосталног учења («Практична примена»).",
+        "en": "Boosts learner engagement and long-term mastery in classrooms and self-study (applied learning)."
+      },
+      "example": "/projectbasedlearning design a 2-week real-world capstone building a local weather dashboard",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/activelearning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-LRN-006",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.3",
+      "category": {
+        "ro": "Metode de învățare",
+        "sr-Latn": "Metode učenja",
+        "sr-Cyrl": "Методе учења",
+        "en": "Learning Methods"
+      },
+      "subcategory": {
+        "ro": "Motivație",
+        "sr-Latn": "Motivacija",
+        "sr-Cyrl": "Мотивација",
+        "en": "Motivation"
+      },
+      "specialization": {
+        "ro": "Gamificare educațională",
+        "sr-Latn": "Gejmifikacija učenja",
+        "sr-Cyrl": "Гејмификација учења",
+        "en": "Gamification"
+      },
+      "command": "/gamification",
+      "name": {
+        "ro": "Gamificare educațională",
+        "sr-Latn": "Gejmifikacija učenja",
+        "sr-Cyrl": "Гејмификација учења",
+        "en": "Gamification"
+      },
+      "description": {
+        "ro": "Aplică strategia pedagogică bazată pe dovezi gamificare educațională pentru retenție de durată și înțelegere profundă.",
+        "sr-Latn": "Primenjuje pedagošku strategiju zasnovanu na dokazima «Gejmifikacija učenja» za dugoročno pamćenje i duboko razumevanje.",
+        "sr-Cyrl": "Примењује педагошку стратегију засновану на доказима «Гејмификација учења» за дугорочно памћење и дубоко разумевање.",
+        "en": "Applies the evidence-backed gamification pedagogical technique for lasting retention and deep mastery."
+      },
+      "purpose": {
+        "ro": "Îmbunătățește implicarea cursanților și eficiența studiului individual (motivație).",
+        "sr-Latn": "Povećava angažovanje učenika i efikasnost samostalnog učenja («Motivacija»).",
+        "sr-Cyrl": "Повећава ангажовање ученика и ефикасност самосталног учења («Мотивација»).",
+        "en": "Boosts learner engagement and long-term mastery in classrooms and self-study (motivation)."
+      },
+      "example": "/gamification add meaningful quests, mastery badges, and milestone challenges to a coding bootcamp",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/activelearning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-ADP-001",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.4",
+      "category": {
+        "ro": "Adaptarea conținutului",
+        "sr-Latn": "Prilagođavanje sadržaja",
+        "sr-Cyrl": "Прилагођавање садржаја",
+        "en": "Content Adaptation"
+      },
+      "subcategory": {
+        "ro": "Nivel dificultate",
+        "sr-Latn": "Nivo težine",
+        "sr-Cyrl": "Ниво тежине",
+        "en": "Difficulty Tier"
+      },
+      "specialization": {
+        "ro": "Nivel începător",
+        "sr-Latn": "Početni nivo",
+        "sr-Cyrl": "Почетни ниво",
+        "en": "Beginner Level"
+      },
+      "command": "/beginnerlevel",
+      "name": {
+        "ro": "Nivel începător",
+        "sr-Latn": "Početni nivo",
+        "sr-Cyrl": "Почетни ниво",
+        "en": "Beginner Level"
+      },
+      "description": {
+        "ro": "Calibrează dificultatea, vocabularul și ritmul explicațiilor prin nivel începător pentru profilul exact al audienței.",
+        "sr-Latn": "Kalibriše težinu, rečnik i ritam objašnjenja pomoću «Početni nivo» za tačan profil publike.",
+        "sr-Cyrl": "Калибрише тежину, речник и ритам објашњења помоћу «Почетни ниво» за тачан профил публике.",
+        "en": "Calibrates complexity, vocabulary, and pacing via beginner level to fit the learner's exact background."
+      },
+      "purpose": {
+        "ro": "Permite personalizarea imediată a oricărui curs sau ghid (nivel dificultate).",
+        "sr-Latn": "Omogućava trenutno prilagođavanje svakog kursa ili vodiča («Nivo težine»).",
+        "sr-Cyrl": "Омогућава тренутно прилагођавање сваког курса или водича («Ниво тежине»).",
+        "en": "Enables instant differentiation of any lesson, guide, or explanation (difficulty tier)."
+      },
+      "example": "/beginnerlevel explain version control with Git assuming zero prior command-line experience",
+      "parameters": [
+        "/beginner",
+        "/useexamples"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/simplifylesson"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-ADP-002",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.4",
+      "category": {
+        "ro": "Adaptarea conținutului",
+        "sr-Latn": "Prilagođavanje sadržaja",
+        "sr-Cyrl": "Прилагођавање садржаја",
+        "en": "Content Adaptation"
+      },
+      "subcategory": {
+        "ro": "Nivel dificultate",
+        "sr-Latn": "Nivo težine",
+        "sr-Cyrl": "Ниво тежине",
+        "en": "Difficulty Tier"
+      },
+      "specialization": {
+        "ro": "Nivel intermediar",
+        "sr-Latn": "Srednji nivo",
+        "sr-Cyrl": "Средњи ниво",
+        "en": "Intermediate Level"
+      },
+      "command": "/intermediatelevel",
+      "name": {
+        "ro": "Nivel intermediar",
+        "sr-Latn": "Srednji nivo",
+        "sr-Cyrl": "Средњи ниво",
+        "en": "Intermediate Level"
+      },
+      "description": {
+        "ro": "Calibrează dificultatea, vocabularul și ritmul explicațiilor prin nivel intermediar pentru profilul exact al audienței.",
+        "sr-Latn": "Kalibriše težinu, rečnik i ritam objašnjenja pomoću «Srednji nivo» za tačan profil publike.",
+        "sr-Cyrl": "Калибрише тежину, речник и ритам објашњења помоћу «Средњи ниво» за тачан профил публике.",
+        "en": "Calibrates complexity, vocabulary, and pacing via intermediate level to fit the learner's exact background."
+      },
+      "purpose": {
+        "ro": "Permite personalizarea imediată a oricărui curs sau ghid (nivel dificultate).",
+        "sr-Latn": "Omogućava trenutno prilagođavanje svakog kursa ili vodiča («Nivo težine»).",
+        "sr-Cyrl": "Омогућава тренутно прилагођавање сваког курса или водича («Ниво тежине»).",
+        "en": "Enables instant differentiation of any lesson, guide, or explanation (difficulty tier)."
+      },
+      "example": "/intermediatelevel explain Git rebase vs merge conflict strategies with realistic team scenarios",
+      "parameters": [
+        "/intermediate"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/beginnerlevel"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-ADP-003",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.4",
+      "category": {
+        "ro": "Adaptarea conținutului",
+        "sr-Latn": "Prilagođavanje sadržaja",
+        "sr-Cyrl": "Прилагођавање садржаја",
+        "en": "Content Adaptation"
+      },
+      "subcategory": {
+        "ro": "Nivel dificultate",
+        "sr-Latn": "Nivo težine",
+        "sr-Cyrl": "Ниво тежине",
+        "en": "Difficulty Tier"
+      },
+      "specialization": {
+        "ro": "Nivel avansat",
+        "sr-Latn": "Napredni nivo",
+        "sr-Cyrl": "Напредни ниво",
+        "en": "Advanced Level"
+      },
+      "command": "/advancedlevel",
+      "name": {
+        "ro": "Nivel avansat",
+        "sr-Latn": "Napredni nivo",
+        "sr-Cyrl": "Напредни ниво",
+        "en": "Advanced Level"
+      },
+      "description": {
+        "ro": "Calibrează dificultatea, vocabularul și ritmul explicațiilor prin nivel avansat pentru profilul exact al audienței.",
+        "sr-Latn": "Kalibriše težinu, rečnik i ritam objašnjenja pomoću «Napredni nivo» za tačan profil publike.",
+        "sr-Cyrl": "Калибрише тежину, речник и ритам објашњења помоћу «Напредни ниво» за тачан профил публике.",
+        "en": "Calibrates complexity, vocabulary, and pacing via advanced level to fit the learner's exact background."
+      },
+      "purpose": {
+        "ro": "Permite personalizarea imediată a oricărui curs sau ghid (nivel dificultate).",
+        "sr-Latn": "Omogućava trenutno prilagođavanje svakog kursa ili vodiča («Nivo težine»).",
+        "sr-Cyrl": "Омогућава тренутно прилагођавање сваког курса или водича («Ниво тежине»).",
+        "en": "Enables instant differentiation of any lesson, guide, or explanation (difficulty tier)."
+      },
+      "example": "/advancedlevel deep dive into Git object graph internals, packfiles, and custom hooks",
+      "parameters": [
+        "/expert",
+        "/deepdive"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/intermediatelevel"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-ADP-004",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.4",
+      "category": {
+        "ro": "Adaptarea conținutului",
+        "sr-Latn": "Prilagođavanje sadržaja",
+        "sr-Cyrl": "Прилагођавање садржаја",
+        "en": "Content Adaptation"
+      },
+      "subcategory": {
+        "ro": "Accesibilitate",
+        "sr-Latn": "Pristupačnost",
+        "sr-Cyrl": "Приступачност",
+        "en": "Accessibility"
+      },
+      "specialization": {
+        "ro": "Simplificare lecție",
+        "sr-Latn": "Pojednostavljivanje lekcije",
+        "sr-Cyrl": "Поједностављивање лекције",
+        "en": "Simplify Lesson"
+      },
+      "command": "/simplifylesson",
+      "name": {
+        "ro": "Simplificare lecție",
+        "sr-Latn": "Pojednostavljivanje lekcije",
+        "sr-Cyrl": "Поједностављивање лекције",
+        "en": "Simplify Lesson"
+      },
+      "description": {
+        "ro": "Calibrează dificultatea, vocabularul și ritmul explicațiilor prin simplificare lecție pentru profilul exact al audienței.",
+        "sr-Latn": "Kalibriše težinu, rečnik i ritam objašnjenja pomoću «Pojednostavljivanje lekcije» za tačan profil publike.",
+        "sr-Cyrl": "Калибрише тежину, речник и ритам објашњења помоћу «Поједностављивање лекције» за тачан профил публике.",
+        "en": "Calibrates complexity, vocabulary, and pacing via simplify lesson to fit the learner's exact background."
+      },
+      "purpose": {
+        "ro": "Permite personalizarea imediată a oricărui curs sau ghid (accesibilitate).",
+        "sr-Latn": "Omogućava trenutno prilagođavanje svakog kursa ili vodiča («Pristupačnost»).",
+        "sr-Cyrl": "Омогућава тренутно прилагођавање сваког курса или водича («Приступачност»).",
+        "en": "Enables instant differentiation of any lesson, guide, or explanation (accessibility)."
+      },
+      "example": "/simplifylesson rewrite this dense biochemistry chapter into bite-sized analogies for high-schoolers",
+      "parameters": [
+        "/beginner",
+        "/forstudents"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/simplifytext"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-ADP-005",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.4",
+      "category": {
+        "ro": "Adaptarea conținutului",
+        "sr-Latn": "Prilagođavanje sadržaja",
+        "sr-Cyrl": "Прилагођавање садржаја",
+        "en": "Content Adaptation"
+      },
+      "subcategory": {
+        "ro": "Personalizare",
+        "sr-Latn": "Personalizacija",
+        "sr-Cyrl": "Персонализација",
+        "en": "Personalization"
+      },
+      "specialization": {
+        "ro": "Personalizare stil de învățare",
+        "sr-Latn": "Prilagođavanje stila učenja",
+        "sr-Cyrl": "Прилагођавање стила учења",
+        "en": "Adapt Learning"
+      },
+      "command": "/adaptlearning",
+      "name": {
+        "ro": "Personalizare stil de învățare",
+        "sr-Latn": "Prilagođavanje stila učenja",
+        "sr-Cyrl": "Прилагођавање стила учења",
+        "en": "Adapt Learning"
+      },
+      "description": {
+        "ro": "Calibrează dificultatea, vocabularul și ritmul explicațiilor prin personalizare stil de învățare pentru profilul exact al audienței.",
+        "sr-Latn": "Kalibriše težinu, rečnik i ritam objašnjenja pomoću «Prilagođavanje stila učenja» za tačan profil publike.",
+        "sr-Cyrl": "Калибрише тежину, речник и ритам објашњења помоћу «Прилагођавање стила учења» за тачан профил публике.",
+        "en": "Calibrates complexity, vocabulary, and pacing via adapt learning to fit the learner's exact background."
+      },
+      "purpose": {
+        "ro": "Permite personalizarea imediată a oricărui curs sau ghid (personalizare).",
+        "sr-Latn": "Omogućava trenutno prilagođavanje svakog kursa ili vodiča («Personalizacija»).",
+        "sr-Cyrl": "Омогућава тренутно прилагођавање сваког курса или водича («Персонализација»).",
+        "en": "Enables instant differentiation of any lesson, guide, or explanation (personalization)."
+      },
+      "example": "/adaptlearning offer visual diagram, worked numeric example, and hands-on drill for the same concept",
+      "parameters": [
+        "/useexamples"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/activelearning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "EDU-ADP-006",
+      "domain_id": "14",
+      "domain_code": "EDU",
+      "domain": {
+        "ro": "Educație și E-Learning",
+        "sr-Latn": "Obrazovanje i E-learning",
+        "sr-Cyrl": "Образовање и E-learning",
+        "en": "AI Education & E-Learning"
+      },
+      "domain_group": "domain",
+      "category_id": "14.4",
+      "category": {
+        "ro": "Adaptarea conținutului",
+        "sr-Latn": "Prilagođavanje sadržaja",
+        "sr-Cyrl": "Прилагођавање садржаја",
+        "en": "Content Adaptation"
+      },
+      "subcategory": {
+        "ro": "Limbi și suport",
+        "sr-Latn": "Jezici i podrška",
+        "sr-Cyrl": "Језици и подршка",
+        "en": "Multilingual Support"
+      },
+      "specialization": {
+        "ro": "Învățare multilingvă",
+        "sr-Latn": "Višejezično učenje",
+        "sr-Cyrl": "Вишејезично учење",
+        "en": "Multilingual Learning"
+      },
+      "command": "/multilinguallearning",
+      "name": {
+        "ro": "Învățare multilingvă",
+        "sr-Latn": "Višejezično učenje",
+        "sr-Cyrl": "Вишејезично учење",
+        "en": "Multilingual Learning"
+      },
+      "description": {
+        "ro": "Calibrează dificultatea, vocabularul și ritmul explicațiilor prin învățare multilingvă pentru profilul exact al audienței.",
+        "sr-Latn": "Kalibriše težinu, rečnik i ritam objašnjenja pomoću «Višejezično učenje» za tačan profil publike.",
+        "sr-Cyrl": "Калибрише тежину, речник и ритам објашњења помоћу «Вишејезично учење» за тачан профил публике.",
+        "en": "Calibrates complexity, vocabulary, and pacing via multilingual learning to fit the learner's exact background."
+      },
+      "purpose": {
+        "ro": "Permite personalizarea imediată a oricărui curs sau ghid (limbi și suport).",
+        "sr-Latn": "Omogućava trenutno prilagođavanje svakog kursa ili vodiča («Jezici i podrška»).",
+        "sr-Cyrl": "Омогућава тренутно прилагођавање сваког курса или водича («Језици и подршка»).",
+        "en": "Enables instant differentiation of any lesson, guide, or explanation (multilingual support)."
+      },
+      "example": "/multilinguallearning create parallel bilingual study notes with key terminology glossary in RO/SR/EN",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/multilingual"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

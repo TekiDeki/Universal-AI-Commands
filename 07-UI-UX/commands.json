@@ -1,0 +1,2559 @@
+{
+  "domain": {
+    "num": "07",
+    "code": "UIX",
+    "folder": "07-UI-UX",
+    "group": "domain",
+    "name": {
+      "ro": "UI/UX și design de produs digital",
+      "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+      "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+      "en": "AI UI/UX & Digital Product Design"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "Claude",
+      "ChatGPT",
+      "Figma",
+      "Midjourney"
+    ]
+  },
+  "count": 32,
+  "commands": [
+    {
+      "id": "UIX-INT-001",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.1",
+      "category": {
+        "ro": "Interfețe digitale",
+        "sr-Latn": "Digitalni interfejsi",
+        "sr-Cyrl": "Дигитални интерфејси",
+        "en": "Interfaces"
+      },
+      "subcategory": {
+        "ro": "Interfață",
+        "sr-Latn": "Interfejs",
+        "sr-Cyrl": "Интерфејс",
+        "en": "Interface"
+      },
+      "specialization": {
+        "ro": "Design UI",
+        "sr-Latn": "UI dizajn",
+        "sr-Cyrl": "UI дизајн",
+        "en": "UI Design"
+      },
+      "command": "/uidesign",
+      "name": {
+        "ro": "Design UI",
+        "sr-Latn": "UI dizajn",
+        "sr-Cyrl": "UI дизајн",
+        "en": "UI Design"
+      },
+      "description": {
+        "ro": "Proiectează arhitectura vizuală și funcțională de design UI, cu accent pe claritate, ierarhie și eficiență operațională.",
+        "sr-Latn": "Dizajnira vizuelnu i funkcionalnu arhitekturu za «UI dizajn», sa naglaskom na jasnoću, hijerarhiju i efikasnost.",
+        "sr-Cyrl": "Дизајнира визуелну и функционалну архитектуру за «UI дизајн», са нагласком на јасноћу, хијерархију и ефикасност.",
+        "en": "Designs visual and functional UI design architecture emphasizing clarity, hierarchy, and operational usability."
+      },
+      "purpose": {
+        "ro": "Util pentru prototiparea produselor digitale web și mobile (interfață).",
+        "sr-Latn": "Korisno za prototipiranje digitalnih veb i mobilnih proizvoda («Interfejs»).",
+        "sr-Cyrl": "Корисно за прототипирање дигиталних веб и мобилних производа («Интерфејс»).",
+        "en": "Used for prototyping web and mobile digital products (interface)."
+      },
+      "example": "/uidesign clean modern SaaS workspace screen with crisp typography and subtle depth hierarchy",
+      "parameters": [
+        "/16:9",
+        "/minimalui"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/uxdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-INT-002",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.1",
+      "category": {
+        "ro": "Interfețe digitale",
+        "sr-Latn": "Digitalni interfejsi",
+        "sr-Cyrl": "Дигитални интерфејси",
+        "en": "Interfaces"
+      },
+      "subcategory": {
+        "ro": "Experiență",
+        "sr-Latn": "Iskustvo",
+        "sr-Cyrl": "Искуство",
+        "en": "Experience"
+      },
+      "specialization": {
+        "ro": "Design UX",
+        "sr-Latn": "UX dizajn",
+        "sr-Cyrl": "UX дизајн",
+        "en": "UX Design"
+      },
+      "command": "/uxdesign",
+      "name": {
+        "ro": "Design UX",
+        "sr-Latn": "UX dizajn",
+        "sr-Cyrl": "UX дизајн",
+        "en": "UX Design"
+      },
+      "description": {
+        "ro": "Proiectează arhitectura vizuală și funcțională de design UX, cu accent pe claritate, ierarhie și eficiență operațională.",
+        "sr-Latn": "Dizajnira vizuelnu i funkcionalnu arhitekturu za «UX dizajn», sa naglaskom na jasnoću, hijerarhiju i efikasnost.",
+        "sr-Cyrl": "Дизајнира визуелну и функционалну архитектуру за «UX дизајн», са нагласком на јасноћу, хијерархију и ефикасност.",
+        "en": "Designs visual and functional UX design architecture emphasizing clarity, hierarchy, and operational usability."
+      },
+      "purpose": {
+        "ro": "Util pentru prototiparea produselor digitale web și mobile (experiență).",
+        "sr-Latn": "Korisno za prototipiranje digitalnih veb i mobilnih proizvoda («Iskustvo»).",
+        "sr-Cyrl": "Корисно за прототипирање дигиталних веб и мобилних производа («Искуство»).",
+        "en": "Used for prototyping web and mobile digital products (experience)."
+      },
+      "example": "/uxdesign streamline multi-step checkout experience to reduce drop-off and cognitive load",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/uidesign",
+        "/userflow"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-INT-003",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.1",
+      "category": {
+        "ro": "Interfețe digitale",
+        "sr-Latn": "Digitalni interfejsi",
+        "sr-Cyrl": "Дигитални интерфејси",
+        "en": "Interfaces"
+      },
+      "subcategory": {
+        "ro": "Aplicații de date",
+        "sr-Latn": "Aplikacije za podatke",
+        "sr-Cyrl": "Апликације за податке",
+        "en": "Data Apps"
+      },
+      "specialization": {
+        "ro": "Design de Dashboard",
+        "sr-Latn": "Dizajn kontrolne table (Dashboard)",
+        "sr-Cyrl": "Дизајн контролне табле (Dashboard)",
+        "en": "Dashboard Design"
+      },
+      "command": "/dashboarddesign",
+      "name": {
+        "ro": "Design de Dashboard",
+        "sr-Latn": "Dizajn kontrolne table (Dashboard)",
+        "sr-Cyrl": "Дизајн контролне табле (Dashboard)",
+        "en": "Dashboard Design"
+      },
+      "description": {
+        "ro": "Proiectează arhitectura vizuală și funcțională de design de dashboard, cu accent pe claritate, ierarhie și eficiență operațională.",
+        "sr-Latn": "Dizajnira vizuelnu i funkcionalnu arhitekturu za «Dizajn kontrolne table (Dashboard)», sa naglaskom na jasnoću, hijerarhiju i efikasnost.",
+        "sr-Cyrl": "Дизајнира визуелну и функционалну архитектуру за «Дизајн контролне табле (Dashboard)», са нагласком на јасноћу, хијерархију и ефикасност.",
+        "en": "Designs visual and functional dashboard design architecture emphasizing clarity, hierarchy, and operational usability."
+      },
+      "purpose": {
+        "ro": "Util pentru prototiparea produselor digitale web și mobile (aplicații de date).",
+        "sr-Latn": "Korisno za prototipiranje digitalnih veb i mobilnih proizvoda («Aplikacije za podatke»).",
+        "sr-Cyrl": "Корисно за прототипирање дигиталних веб и мобилних производа («Апликације за податке»).",
+        "en": "Used for prototyping web and mobile digital products (data apps)."
+      },
+      "example": "/dashboarddesign executive analytics dashboard displaying KPI cards, trend line, and filter bar",
+      "parameters": [
+        "/16:9",
+        "/darkmode"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/dashboard"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-INT-004",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.1",
+      "category": {
+        "ro": "Interfețe digitale",
+        "sr-Latn": "Digitalni interfejsi",
+        "sr-Cyrl": "Дигитални интерфејси",
+        "en": "Interfaces"
+      },
+      "subcategory": {
+        "ro": "Web",
+        "sr-Latn": "Veb",
+        "sr-Cyrl": "Веб",
+        "en": "Web"
+      },
+      "specialization": {
+        "ro": "Design de website",
+        "sr-Latn": "Dizajn veb sajta",
+        "sr-Cyrl": "Дизајн веб сајта",
+        "en": "Website Design"
+      },
+      "command": "/websitedesign",
+      "name": {
+        "ro": "Design de website",
+        "sr-Latn": "Dizajn veb sajta",
+        "sr-Cyrl": "Дизајн веб сајта",
+        "en": "Website Design"
+      },
+      "description": {
+        "ro": "Proiectează arhitectura vizuală și funcțională de design de website, cu accent pe claritate, ierarhie și eficiență operațională.",
+        "sr-Latn": "Dizajnira vizuelnu i funkcionalnu arhitekturu za «Dizajn veb sajta», sa naglaskom na jasnoću, hijerarhiju i efikasnost.",
+        "sr-Cyrl": "Дизајнира визуелну и функционалну архитектуру за «Дизајн веб сајта», са нагласком на јасноћу, хијерархију и ефикасност.",
+        "en": "Designs visual and functional website design architecture emphasizing clarity, hierarchy, and operational usability."
+      },
+      "purpose": {
+        "ro": "Util pentru prototiparea produselor digitale web și mobile (web).",
+        "sr-Latn": "Korisno za prototipiranje digitalnih veb i mobilnih proizvoda («Veb»).",
+        "sr-Cyrl": "Корисно за прототипирање дигиталних веб и мобилних производа («Веб»).",
+        "en": "Used for prototyping web and mobile digital products (web)."
+      },
+      "example": "/websitedesign responsive editorial homepage for a boutique architecture studio",
+      "parameters": [
+        "/16:9",
+        "/responsive"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/landingpage"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-INT-005",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.1",
+      "category": {
+        "ro": "Interfețe digitale",
+        "sr-Latn": "Digitalni interfejsi",
+        "sr-Cyrl": "Дигитални интерфејси",
+        "en": "Interfaces"
+      },
+      "subcategory": {
+        "ro": "Mobil",
+        "sr-Latn": "Mobilni",
+        "sr-Cyrl": "Мобилни",
+        "en": "Mobile"
+      },
+      "specialization": {
+        "ro": "Interfață mobilă",
+        "sr-Latn": "Mobilni interfejs",
+        "sr-Cyrl": "Мобилни интерфејс",
+        "en": "Mobile Interface"
+      },
+      "command": "/mobileinterface",
+      "name": {
+        "ro": "Interfață mobilă",
+        "sr-Latn": "Mobilni interfejs",
+        "sr-Cyrl": "Мобилни интерфејс",
+        "en": "Mobile Interface"
+      },
+      "description": {
+        "ro": "Proiectează arhitectura vizuală și funcțională de interfață mobilă, cu accent pe claritate, ierarhie și eficiență operațională.",
+        "sr-Latn": "Dizajnira vizuelnu i funkcionalnu arhitekturu za «Mobilni interfejs», sa naglaskom na jasnoću, hijerarhiju i efikasnost.",
+        "sr-Cyrl": "Дизајнира визуелну и функционалну архитектуру за «Мобилни интерфејс», са нагласком на јасноћу, хијерархију и ефикасност.",
+        "en": "Designs visual and functional mobile interface architecture emphasizing clarity, hierarchy, and operational usability."
+      },
+      "purpose": {
+        "ro": "Util pentru prototiparea produselor digitale web și mobile (mobil).",
+        "sr-Latn": "Korisno za prototipiranje digitalnih veb i mobilnih proizvoda («Mobilni»).",
+        "sr-Cyrl": "Корисно за прототипирање дигиталних веб и мобилних производа («Мобилни»).",
+        "en": "Used for prototyping web and mobile digital products (mobile)."
+      },
+      "example": "/mobileinterface thumb-friendly banking mobile screen with bottom navigation and quick transfers",
+      "parameters": [
+        "/9:16",
+        "/mobilefirst"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/appinterface"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-INT-006",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.1",
+      "category": {
+        "ro": "Interfețe digitale",
+        "sr-Latn": "Digitalni interfejsi",
+        "sr-Cyrl": "Дигитални интерфејси",
+        "en": "Interfaces"
+      },
+      "subcategory": {
+        "ro": "Aplicații",
+        "sr-Latn": "Aplikacije",
+        "sr-Cyrl": "Апликације",
+        "en": "Applications"
+      },
+      "specialization": {
+        "ro": "Interfață de aplicație",
+        "sr-Latn": "Interfejs aplikacije",
+        "sr-Cyrl": "Интерфејс апликације",
+        "en": "App Interface"
+      },
+      "command": "/appinterface",
+      "name": {
+        "ro": "Interfață de aplicație",
+        "sr-Latn": "Interfejs aplikacije",
+        "sr-Cyrl": "Интерфејс апликације",
+        "en": "App Interface"
+      },
+      "description": {
+        "ro": "Proiectează arhitectura vizuală și funcțională de interfață de aplicație, cu accent pe claritate, ierarhie și eficiență operațională.",
+        "sr-Latn": "Dizajnira vizuelnu i funkcionalnu arhitekturu za «Interfejs aplikacije», sa naglaskom na jasnoću, hijerarhiju i efikasnost.",
+        "sr-Cyrl": "Дизајнира визуелну и функционалну архитектуру за «Интерфејс апликације», са нагласком на јасноћу, хијерархију и ефикасност.",
+        "en": "Designs visual and functional app interface architecture emphasizing clarity, hierarchy, and operational usability."
+      },
+      "purpose": {
+        "ro": "Util pentru prototiparea produselor digitale web și mobile (aplicații).",
+        "sr-Latn": "Korisno za prototipiranje digitalnih veb i mobilnih proizvoda («Aplikacije»).",
+        "sr-Cyrl": "Корисно за прототипирање дигиталних веб и мобилних производа («Апликације»).",
+        "en": "Used for prototyping web and mobile digital products (applications)."
+      },
+      "example": "/appinterface distraction-free command-palette knowledge manager with split preview pane",
+      "parameters": [
+        "/16:9"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/uidesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-INT-007",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.1",
+      "category": {
+        "ro": "Interfețe digitale",
+        "sr-Latn": "Digitalni interfejsi",
+        "sr-Cyrl": "Дигитални интерфејси",
+        "en": "Interfaces"
+      },
+      "subcategory": {
+        "ro": "Operațiuni",
+        "sr-Latn": "Operacije",
+        "sr-Cyrl": "Операције",
+        "en": "Operations"
+      },
+      "specialization": {
+        "ro": "Panou de administrare",
+        "sr-Latn": "Administratorski panel",
+        "sr-Cyrl": "Администраторски панел",
+        "en": "Admin Panel"
+      },
+      "command": "/adminpanel",
+      "name": {
+        "ro": "Panou de administrare",
+        "sr-Latn": "Administratorski panel",
+        "sr-Cyrl": "Администраторски панел",
+        "en": "Admin Panel"
+      },
+      "description": {
+        "ro": "Proiectează arhitectura vizuală și funcțională de panou de administrare, cu accent pe claritate, ierarhie și eficiență operațională.",
+        "sr-Latn": "Dizajnira vizuelnu i funkcionalnu arhitekturu za «Administratorski panel», sa naglaskom na jasnoću, hijerarhiju i efikasnost.",
+        "sr-Cyrl": "Дизајнира визуелну и функционалну архитектуру за «Администраторски панел», са нагласком на јасноћу, хијерархију и ефикасност.",
+        "en": "Designs visual and functional admin panel architecture emphasizing clarity, hierarchy, and operational usability."
+      },
+      "purpose": {
+        "ro": "Util pentru prototiparea produselor digitale web și mobile (operațiuni).",
+        "sr-Latn": "Korisno za prototipiranje digitalnih veb i mobilnih proizvoda («Operacije»).",
+        "sr-Cyrl": "Корисно за прототипирање дигиталних веб и мобилних производа («Операције»).",
+        "en": "Used for prototyping web and mobile digital products (operations)."
+      },
+      "example": "/adminpanel role-based back-office panel with searchable user table, audit log, and bulk actions",
+      "parameters": [
+        "/16:9",
+        "/datatables"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/dashboarddesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-INT-008",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.1",
+      "category": {
+        "ro": "Interfețe digitale",
+        "sr-Latn": "Digitalni interfejsi",
+        "sr-Cyrl": "Дигитални интерфејси",
+        "en": "Interfaces"
+      },
+      "subcategory": {
+        "ro": "Standardizare UI",
+        "sr-Latn": "UI standardizacija",
+        "sr-Cyrl": "UI стандардизација",
+        "en": "UI Standardization"
+      },
+      "specialization": {
+        "ro": "Sistem de design",
+        "sr-Latn": "Sistem dizajna (Design System)",
+        "sr-Cyrl": "Систем дизајна (Design System)",
+        "en": "Design System"
+      },
+      "command": "/designsystem",
+      "name": {
+        "ro": "Sistem de design",
+        "sr-Latn": "Sistem dizajna (Design System)",
+        "sr-Cyrl": "Систем дизајна (Design System)",
+        "en": "Design System"
+      },
+      "description": {
+        "ro": "Proiectează arhitectura vizuală și funcțională de sistem de design, cu accent pe claritate, ierarhie și eficiență operațională.",
+        "sr-Latn": "Dizajnira vizuelnu i funkcionalnu arhitekturu za «Sistem dizajna (Design System)», sa naglaskom na jasnoću, hijerarhiju i efikasnost.",
+        "sr-Cyrl": "Дизајнира визуелну и функционалну архитектуру за «Систем дизајна (Design System)», са нагласком на јасноћу, хијерархију и ефикасност.",
+        "en": "Designs visual and functional design system architecture emphasizing clarity, hierarchy, and operational usability."
+      },
+      "purpose": {
+        "ro": "Util pentru prototiparea produselor digitale web și mobile (standardizare UI).",
+        "sr-Latn": "Korisno za prototipiranje digitalnih veb i mobilnih proizvoda («UI standardizacija»).",
+        "sr-Cyrl": "Корисно за прототипирање дигиталних веб и мобилних производа («UI стандардизација»).",
+        "en": "Used for prototyping web and mobile digital products (UI standardization)."
+      },
+      "example": "/designsystem define design tokens (color, spacing, radius, elevation) and component states",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/brandguidelines"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UXR-001",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.2",
+      "category": {
+        "ro": "Experiența utilizatorului",
+        "sr-Latn": "Korisničko iskustvo (UX)",
+        "sr-Cyrl": "Корисничко искуство (UX)",
+        "en": "User Experience"
+      },
+      "subcategory": {
+        "ro": "Descoperire",
+        "sr-Latn": "Otkrivanje",
+        "sr-Cyrl": "Откривање",
+        "en": "Discovery"
+      },
+      "specialization": {
+        "ro": "Cercetare utilizatori",
+        "sr-Latn": "Istraživanje korisnika",
+        "sr-Cyrl": "Истраживање корисника",
+        "en": "User Research"
+      },
+      "command": "/userresearch",
+      "name": {
+        "ro": "Cercetare utilizatori",
+        "sr-Latn": "Istraživanje korisnika",
+        "sr-Cyrl": "Истраживање корисника",
+        "en": "User Research"
+      },
+      "description": {
+        "ro": "Derulează activitatea UX de cercetare utilizatori pentru a valida nevoile reale ale utilizatorilor și a elimina blocajele de interacțiune.",
+        "sr-Latn": "Sprovodi UX aktivnost «Istraživanje korisnika» radi provere stvarnih potreba korisnika i uklanjanja prepreka u interakciji.",
+        "sr-Cyrl": "Спроводи UX активност «Истраживање корисника» ради провере стварних потреба корисника и уклањања препрека у интеракцији.",
+        "en": "Conducts the user research UX workflow to validate user needs and remove interaction friction."
+      },
+      "purpose": {
+        "ro": "Fundamentează deciziile de produs pe cercetare, testare și accesibilitate (descoperire).",
+        "sr-Latn": "Zasniva odluke o proizvodu na istraživanju, testiranju i pristupačnosti («Otkrivanje»).",
+        "sr-Cyrl": "Заснива одлуке о производу на истраживању, тестирању и приступачности («Откривање»).",
+        "en": "Grounds product decisions in research, prototyping, testing, and accessibility (discovery)."
+      },
+      "example": "/userresearch prepare 12 open-ended non-leading interview questions for first-time app users",
+      "parameters": [
+        "/numberedlist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/customerpersona"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UXR-002",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.2",
+      "category": {
+        "ro": "Experiența utilizatorului",
+        "sr-Latn": "Korisničko iskustvo (UX)",
+        "sr-Cyrl": "Корисничко искуство (UX)",
+        "en": "User Experience"
+      },
+      "subcategory": {
+        "ro": "Cartografiere",
+        "sr-Latn": "Mapiranje",
+        "sr-Cyrl": "Мапирање",
+        "en": "Mapping"
+      },
+      "specialization": {
+        "ro": "Călătoria utilizatorului",
+        "sr-Latn": "Korisničko putovanje (User Journey)",
+        "sr-Cyrl": "Корисничко путовање (User Journey)",
+        "en": "User Journey"
+      },
+      "command": "/userjourney",
+      "name": {
+        "ro": "Călătoria utilizatorului",
+        "sr-Latn": "Korisničko putovanje (User Journey)",
+        "sr-Cyrl": "Корисничко путовање (User Journey)",
+        "en": "User Journey"
+      },
+      "description": {
+        "ro": "Derulează activitatea UX de călătoria utilizatorului pentru a valida nevoile reale ale utilizatorilor și a elimina blocajele de interacțiune.",
+        "sr-Latn": "Sprovodi UX aktivnost «Korisničko putovanje (User Journey)» radi provere stvarnih potreba korisnika i uklanjanja prepreka u interakciji.",
+        "sr-Cyrl": "Спроводи UX активност «Корисничко путовање (User Journey)» ради провере стварних потреба корисника и уклањања препрека у интеракцији.",
+        "en": "Conducts the user journey UX workflow to validate user needs and remove interaction friction."
+      },
+      "purpose": {
+        "ro": "Fundamentează deciziile de produs pe cercetare, testare și accesibilitate (cartografiere).",
+        "sr-Latn": "Zasniva odluke o proizvodu na istraživanju, testiranju i pristupačnosti («Mapiranje»).",
+        "sr-Cyrl": "Заснива одлуке о производу на истраживању, тестирању и приступачности («Мапирање»).",
+        "en": "Grounds product decisions in research, prototyping, testing, and accessibility (mapping)."
+      },
+      "example": "/userjourney map awareness-to-retention stages with user emotions, pain points, and opportunities",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/userflow"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UXR-003",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.2",
+      "category": {
+        "ro": "Experiența utilizatorului",
+        "sr-Latn": "Korisničko iskustvo (UX)",
+        "sr-Cyrl": "Корисничко искуство (UX)",
+        "en": "User Experience"
+      },
+      "subcategory": {
+        "ro": "Cartografiere",
+        "sr-Latn": "Mapiranje",
+        "sr-Cyrl": "Мапирање",
+        "en": "Mapping"
+      },
+      "specialization": {
+        "ro": "Flux de utilizator",
+        "sr-Latn": "Korisnički tok (User Flow)",
+        "sr-Cyrl": "Кориснички ток (User Flow)",
+        "en": "User Flow"
+      },
+      "command": "/userflow",
+      "name": {
+        "ro": "Flux de utilizator",
+        "sr-Latn": "Korisnički tok (User Flow)",
+        "sr-Cyrl": "Кориснички ток (User Flow)",
+        "en": "User Flow"
+      },
+      "description": {
+        "ro": "Derulează activitatea UX de Flux de utilizator pentru a valida nevoile reale ale utilizatorilor și a elimina blocajele de interacțiune.",
+        "sr-Latn": "Sprovodi UX aktivnost «Korisnički tok (User Flow)» radi provere stvarnih potreba korisnika i uklanjanja prepreka u interakciji.",
+        "sr-Cyrl": "Спроводи UX активност «Кориснички ток (User Flow)» ради провере стварних потреба корисника и уклањања препрека у интеракцији.",
+        "en": "Conducts the user flow UX workflow to validate user needs and remove interaction friction."
+      },
+      "purpose": {
+        "ro": "Fundamentează deciziile de produs pe cercetare, testare și accesibilitate (cartografiere).",
+        "sr-Latn": "Zasniva odluke o proizvodu na istraživanju, testiranju i pristupačnosti («Mapiranje»).",
+        "sr-Cyrl": "Заснива одлуке о производу на истраживању, тестирању и приступачности («Мапирање»).",
+        "en": "Grounds product decisions in research, prototyping, testing, and accessibility (mapping)."
+      },
+      "example": "/userflow diagram happy-path and error-recovery steps for passwordless login flow",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/userjourney"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UXR-004",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.2",
+      "category": {
+        "ro": "Experiența utilizatorului",
+        "sr-Latn": "Korisničko iskustvo (UX)",
+        "sr-Cyrl": "Корисничко искуство (UX)",
+        "en": "User Experience"
+      },
+      "subcategory": {
+        "ro": "Prototipare",
+        "sr-Latn": "Prototipiranje",
+        "sr-Cyrl": "Прототипирање",
+        "en": "Prototyping"
+      },
+      "specialization": {
+        "ro": "Wireframe",
+        "sr-Latn": "Wireframe skica",
+        "sr-Cyrl": "Wireframe скица",
+        "en": "Wireframe"
+      },
+      "command": "/wireframe",
+      "name": {
+        "ro": "Wireframe",
+        "sr-Latn": "Wireframe skica",
+        "sr-Cyrl": "Wireframe скица",
+        "en": "Wireframe"
+      },
+      "description": {
+        "ro": "Derulează activitatea UX de wireframe pentru a valida nevoile reale ale utilizatorilor și a elimina blocajele de interacțiune.",
+        "sr-Latn": "Sprovodi UX aktivnost «Wireframe skica» radi provere stvarnih potreba korisnika i uklanjanja prepreka u interakciji.",
+        "sr-Cyrl": "Спроводи UX активност «Wireframe скица» ради провере стварних потреба корисника и уклањања препрека у интеракцији.",
+        "en": "Conducts the wireframe UX workflow to validate user needs and remove interaction friction."
+      },
+      "purpose": {
+        "ro": "Fundamentează deciziile de produs pe cercetare, testare și accesibilitate (prototipare).",
+        "sr-Latn": "Zasniva odluke o proizvodu na istraživanju, testiranju i pristupačnosti («Prototipiranje»).",
+        "sr-Cyrl": "Заснива одлуке о производу на истраживању, тестирању и приступачности («Прототипирање»).",
+        "en": "Grounds product decisions in research, prototyping, testing, and accessibility (prototyping)."
+      },
+      "example": "/wireframe low-fidelity structural wireframe layout for an online course catalog page",
+      "parameters": [
+        "/minimalui"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/prototyping"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UXR-005",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.2",
+      "category": {
+        "ro": "Experiența utilizatorului",
+        "sr-Latn": "Korisničko iskustvo (UX)",
+        "sr-Cyrl": "Корисничко искуство (UX)",
+        "en": "User Experience"
+      },
+      "subcategory": {
+        "ro": "Prototipare",
+        "sr-Latn": "Prototipiranje",
+        "sr-Cyrl": "Прототипирање",
+        "en": "Prototyping"
+      },
+      "specialization": {
+        "ro": "Prototipare interactivă",
+        "sr-Latn": "Interaktivno prototipiranje",
+        "sr-Cyrl": "Интерактивно прототипирање",
+        "en": "Prototyping"
+      },
+      "command": "/prototyping",
+      "name": {
+        "ro": "Prototipare interactivă",
+        "sr-Latn": "Interaktivno prototipiranje",
+        "sr-Cyrl": "Интерактивно прототипирање",
+        "en": "Prototyping"
+      },
+      "description": {
+        "ro": "Derulează activitatea UX de prototipare interactivă pentru a valida nevoile reale ale utilizatorilor și a elimina blocajele de interacțiune.",
+        "sr-Latn": "Sprovodi UX aktivnost «Interaktivno prototipiranje» radi provere stvarnih potreba korisnika i uklanjanja prepreka u interakciji.",
+        "sr-Cyrl": "Спроводи UX активност «Интерактивно прототипирање» ради провере стварних потреба корисника и уклањања препрека у интеракцији.",
+        "en": "Conducts the prototyping UX workflow to validate user needs and remove interaction friction."
+      },
+      "purpose": {
+        "ro": "Fundamentează deciziile de produs pe cercetare, testare și accesibilitate (prototipare).",
+        "sr-Latn": "Zasniva odluke o proizvodu na istraživanju, testiranju i pristupačnosti («Prototipiranje»).",
+        "sr-Cyrl": "Заснива одлуке о производу на истраживању, тестирању и приступачности («Прототипирање»).",
+        "en": "Grounds product decisions in research, prototyping, testing, and accessibility (prototyping)."
+      },
+      "example": "/prototyping clickable HTML/CSS interactive prototype demonstrating modal compare workflow",
+      "parameters": [
+        "/singlefilehtml"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/wireframe"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UXR-006",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.2",
+      "category": {
+        "ro": "Experiența utilizatorului",
+        "sr-Latn": "Korisničko iskustvo (UX)",
+        "sr-Cyrl": "Корисничко искуство (UX)",
+        "en": "User Experience"
+      },
+      "subcategory": {
+        "ro": "Validare",
+        "sr-Latn": "Validacija",
+        "sr-Cyrl": "Валидација",
+        "en": "Validation"
+      },
+      "specialization": {
+        "ro": "Testare de uzabilitate",
+        "sr-Latn": "Testiranje upotrebljivosti",
+        "sr-Cyrl": "Тестирање употребљивости",
+        "en": "Usability Testing"
+      },
+      "command": "/usabilitytesting",
+      "name": {
+        "ro": "Testare de uzabilitate",
+        "sr-Latn": "Testiranje upotrebljivosti",
+        "sr-Cyrl": "Тестирање употребљивости",
+        "en": "Usability Testing"
+      },
+      "description": {
+        "ro": "Derulează activitatea UX de testare de uzabilitate pentru a valida nevoile reale ale utilizatorilor și a elimina blocajele de interacțiune.",
+        "sr-Latn": "Sprovodi UX aktivnost «Testiranje upotrebljivosti» radi provere stvarnih potreba korisnika i uklanjanja prepreka u interakciji.",
+        "sr-Cyrl": "Спроводи UX активност «Тестирање употребљивости» ради провере стварних потреба корисника и уклањања препрека у интеракцији.",
+        "en": "Conducts the usability testing UX workflow to validate user needs and remove interaction friction."
+      },
+      "purpose": {
+        "ro": "Fundamentează deciziile de produs pe cercetare, testare și accesibilitate (validare).",
+        "sr-Latn": "Zasniva odluke o proizvodu na istraživanju, testiranju i pristupačnosti («Validacija»).",
+        "sr-Cyrl": "Заснива одлуке о производу на истраживању, тестирању и приступачности («Валидација»).",
+        "en": "Grounds product decisions in research, prototyping, testing, and accessibility (validation)."
+      },
+      "example": "/usabilitytesting design 5 realistic task scenarios and success metrics for a 30-minute test session",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/userresearch"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UXR-007",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.2",
+      "category": {
+        "ro": "Experiența utilizatorului",
+        "sr-Latn": "Korisničko iskustvo (UX)",
+        "sr-Cyrl": "Корисничко искуство (UX)",
+        "en": "User Experience"
+      },
+      "subcategory": {
+        "ro": "Validare",
+        "sr-Latn": "Validacija",
+        "sr-Cyrl": "Валидација",
+        "en": "Validation"
+      },
+      "specialization": {
+        "ro": "Audit de accesibilitate",
+        "sr-Latn": "Revizija pristupačnosti",
+        "sr-Cyrl": "Ревизија приступачности",
+        "en": "Accessibility Audit"
+      },
+      "command": "/accessibilityaudit",
+      "name": {
+        "ro": "Audit de accesibilitate",
+        "sr-Latn": "Revizija pristupačnosti",
+        "sr-Cyrl": "Ревизија приступачности",
+        "en": "Accessibility Audit"
+      },
+      "description": {
+        "ro": "Derulează activitatea UX de audit de accesibilitate pentru a valida nevoile reale ale utilizatorilor și a elimina blocajele de interacțiune.",
+        "sr-Latn": "Sprovodi UX aktivnost «Revizija pristupačnosti» radi provere stvarnih potreba korisnika i uklanjanja prepreka u interakciji.",
+        "sr-Cyrl": "Спроводи UX активност «Ревизија приступачности» ради провере стварних потреба корисника и уклањања препрека у интеракцији.",
+        "en": "Conducts the accessibility audit UX workflow to validate user needs and remove interaction friction."
+      },
+      "purpose": {
+        "ro": "Fundamentează deciziile de produs pe cercetare, testare și accesibilitate (validare).",
+        "sr-Latn": "Zasniva odluke o proizvodu na istraživanju, testiranju i pristupačnosti («Validacija»).",
+        "sr-Cyrl": "Заснива одлуке о производу на истраживању, тестирању и приступачности («Валидација»).",
+        "en": "Grounds product decisions in research, prototyping, testing, and accessibility (validation)."
+      },
+      "example": "/accessibilityaudit evaluate contrast ratios, keyboard tab order, and screen-reader announcements",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/webaccessibility"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UIS-001",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.3",
+      "category": {
+        "ro": "Stiluri de interfață",
+        "sr-Latn": "Stilovi interfejsa",
+        "sr-Cyrl": "Стилови интерфејса",
+        "en": "Interface Styles"
+      },
+      "subcategory": {
+        "ro": "Stiluri moderne",
+        "sr-Latn": "Moderni stilovi",
+        "sr-Cyrl": "Модерни стилови",
+        "en": "Modern Styles"
+      },
+      "specialization": {
+        "ro": "Glassmorphism",
+        "sr-Latn": "Glassmorphism",
+        "sr-Cyrl": "Glassmorphism",
+        "en": "Glassmorphism"
+      },
+      "command": "/glassmorphism",
+      "name": {
+        "ro": "Glassmorphism",
+        "sr-Latn": "Glassmorphism",
+        "sr-Cyrl": "Glassmorphism",
+        "en": "Glassmorphism"
+      },
+      "description": {
+        "ro": "Aplică estetica vizuală UI de tip Glassmorphism, definind suprafețele, umbrele, contrastul și tratarea componentelor.",
+        "sr-Latn": "Primenjuje vizuelnu UI estetiku tipa «Glassmorphism», definišući površine, senke, kontrast i obradu komponenti.",
+        "sr-Cyrl": "Примењује визуелну UI естетику типа «Glassmorphism», дефинишући површине, сенке, контраст и обраду компоненти.",
+        "en": "Applies the Glassmorphism UI visual paradigm, defining surfaces, shadows, contrast, and component styling."
+      },
+      "purpose": {
+        "ro": "Oferă direcție estetică clară interfețelor web, mobile și prototipurilor (stiluri moderne).",
+        "sr-Latn": "Daje jasan estetski pravac veb i mobilnim interfejsima i prototipovima («Moderni stilovi»).",
+        "sr-Cyrl": "Даје јасан естетски правац веб и мобилним интерфејсима и прототиповима («Модерни стилови»).",
+        "en": "Provides crisp visual direction for web apps, mobile interfaces, and prototypes (modern styles)."
+      },
+      "example": "/glassmorphism translucent frosted-glass weather widget cards with subtle 1px luminous border",
+      "parameters": [
+        "/darkmode"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/neumorphism"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UIS-002",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.3",
+      "category": {
+        "ro": "Stiluri de interfață",
+        "sr-Latn": "Stilovi interfejsa",
+        "sr-Cyrl": "Стилови интерфејса",
+        "en": "Interface Styles"
+      },
+      "subcategory": {
+        "ro": "Stiluri tactile",
+        "sr-Latn": "Taktilni stilovi",
+        "sr-Cyrl": "Тактилни стилови",
+        "en": "Tactile Styles"
+      },
+      "specialization": {
+        "ro": "Neumorphism",
+        "sr-Latn": "Neumorphism",
+        "sr-Cyrl": "Neumorphism",
+        "en": "Neumorphism"
+      },
+      "command": "/neumorphism",
+      "name": {
+        "ro": "Neumorphism",
+        "sr-Latn": "Neumorphism",
+        "sr-Cyrl": "Neumorphism",
+        "en": "Neumorphism"
+      },
+      "description": {
+        "ro": "Aplică estetica vizuală UI de tip Neumorphism, definind suprafețele, umbrele, contrastul și tratarea componentelor.",
+        "sr-Latn": "Primenjuje vizuelnu UI estetiku tipa «Neumorphism», definišući površine, senke, kontrast i obradu komponenti.",
+        "sr-Cyrl": "Примењује визуелну UI естетику типа «Neumorphism», дефинишући површине, сенке, контраст и обраду компоненти.",
+        "en": "Applies the Neumorphism UI visual paradigm, defining surfaces, shadows, contrast, and component styling."
+      },
+      "purpose": {
+        "ro": "Oferă direcție estetică clară interfețelor web, mobile și prototipurilor (stiluri tactile).",
+        "sr-Latn": "Daje jasan estetski pravac veb i mobilnim interfejsima i prototipovima («Taktilni stilovi»).",
+        "sr-Cyrl": "Даје јасан естетски правац веб и мобилним интерфејсима и прототиповима («Тактилни стилови»).",
+        "en": "Provides crisp visual direction for web apps, mobile interfaces, and prototypes (tactile styles)."
+      },
+      "example": "/neumorphism soft extruded matte-surface smart home thermostat dial with dual subtle shadows",
+      "parameters": [
+        "/lightmode"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/skeuomorphism"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UIS-003",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.3",
+      "category": {
+        "ro": "Stiluri de interfață",
+        "sr-Latn": "Stilovi interfejsa",
+        "sr-Cyrl": "Стилови интерфејса",
+        "en": "Interface Styles"
+      },
+      "subcategory": {
+        "ro": "Stiluri tactile",
+        "sr-Latn": "Taktilni stilovi",
+        "sr-Cyrl": "Тактилни стилови",
+        "en": "Tactile Styles"
+      },
+      "specialization": {
+        "ro": "Skeuomorphism",
+        "sr-Latn": "Skeuomorphism",
+        "sr-Cyrl": "Skeuomorphism",
+        "en": "Skeuomorphism"
+      },
+      "command": "/skeuomorphism",
+      "name": {
+        "ro": "Skeuomorphism",
+        "sr-Latn": "Skeuomorphism",
+        "sr-Cyrl": "Skeuomorphism",
+        "en": "Skeuomorphism"
+      },
+      "description": {
+        "ro": "Aplică estetica vizuală UI de tip Skeuomorphism, definind suprafețele, umbrele, contrastul și tratarea componentelor.",
+        "sr-Latn": "Primenjuje vizuelnu UI estetiku tipa «Skeuomorphism», definišući površine, senke, kontrast i obradu komponenti.",
+        "sr-Cyrl": "Примењује визуелну UI естетику типа «Skeuomorphism», дефинишући површине, сенке, контраст и обраду компоненти.",
+        "en": "Applies the Skeuomorphism UI visual paradigm, defining surfaces, shadows, contrast, and component styling."
+      },
+      "purpose": {
+        "ro": "Oferă direcție estetică clară interfețelor web, mobile și prototipurilor (stiluri tactile).",
+        "sr-Latn": "Daje jasan estetski pravac veb i mobilnim interfejsima i prototipovima («Taktilni stilovi»).",
+        "sr-Cyrl": "Даје јасан естетски правац веб и мобилним интерфејсима и прототиповима («Тактилни стилови»).",
+        "en": "Provides crisp visual direction for web apps, mobile interfaces, and prototypes (tactile styles)."
+      },
+      "example": "/skeuomorphism tactile vintage audio synthesizer knob interface with brushed aluminum texture",
+      "parameters": [
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/neumorphism"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UIS-004",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.3",
+      "category": {
+        "ro": "Stiluri de interfață",
+        "sr-Latn": "Stilovi interfejsa",
+        "sr-Cyrl": "Стилови интерфејса",
+        "en": "Interface Styles"
+      },
+      "subcategory": {
+        "ro": "Stiluri curate",
+        "sr-Latn": "Čisti stilovi",
+        "sr-Cyrl": "Чисти стилови",
+        "en": "Clean Styles"
+      },
+      "specialization": {
+        "ro": "Flat Design",
+        "sr-Latn": "Flat dizajn",
+        "sr-Cyrl": "Флат дизајн",
+        "en": "Flat Design"
+      },
+      "command": "/flatdesign",
+      "name": {
+        "ro": "Flat Design",
+        "sr-Latn": "Flat dizajn",
+        "sr-Cyrl": "Флат дизајн",
+        "en": "Flat Design"
+      },
+      "description": {
+        "ro": "Aplică estetica vizuală UI de tip flat design, definind suprafețele, umbrele, contrastul și tratarea componentelor.",
+        "sr-Latn": "Primenjuje vizuelnu UI estetiku tipa «Flat dizajn», definišući površine, senke, kontrast i obradu komponenti.",
+        "sr-Cyrl": "Примењује визуелну UI естетику типа «Флат дизајн», дефинишући површине, сенке, контраст и обраду компоненти.",
+        "en": "Applies the flat design UI visual paradigm, defining surfaces, shadows, contrast, and component styling."
+      },
+      "purpose": {
+        "ro": "Oferă direcție estetică clară interfețelor web, mobile și prototipurilor (stiluri curate).",
+        "sr-Latn": "Daje jasan estetski pravac veb i mobilnim interfejsima i prototipovima («Čisti stilovi»).",
+        "sr-Cyrl": "Даје јасан естетски правац веб и мобилним интерфејсима и прототиповима («Чисти стилови»).",
+        "en": "Provides crisp visual direction for web apps, mobile interfaces, and prototypes (clean styles)."
+      },
+      "example": "/flatdesign crisp shadow-free geometric productivity interface using bold functional color accents",
+      "parameters": [
+        "/lightmode"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/minimalui"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UIS-005",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.3",
+      "category": {
+        "ro": "Stiluri de interfață",
+        "sr-Latn": "Stilovi interfejsa",
+        "sr-Cyrl": "Стилови интерфејса",
+        "en": "Interface Styles"
+      },
+      "subcategory": {
+        "ro": "Sisteme consacrate",
+        "sr-Latn": "Etablirani sistemi",
+        "sr-Cyrl": "Етаблирани системи",
+        "en": "Established Systems"
+      },
+      "specialization": {
+        "ro": "Material Design",
+        "sr-Latn": "Material Design",
+        "sr-Cyrl": "Material Design",
+        "en": "Material Design"
+      },
+      "command": "/materialdesign",
+      "name": {
+        "ro": "Material Design",
+        "sr-Latn": "Material Design",
+        "sr-Cyrl": "Material Design",
+        "en": "Material Design"
+      },
+      "description": {
+        "ro": "Aplică estetica vizuală UI de tip Material design, definind suprafețele, umbrele, contrastul și tratarea componentelor.",
+        "sr-Latn": "Primenjuje vizuelnu UI estetiku tipa «Material Design», definišući površine, senke, kontrast i obradu komponenti.",
+        "sr-Cyrl": "Примењује визуелну UI естетику типа «Material Design», дефинишући површине, сенке, контраст и обраду компоненти.",
+        "en": "Applies the Material design UI visual paradigm, defining surfaces, shadows, contrast, and component styling."
+      },
+      "purpose": {
+        "ro": "Oferă direcție estetică clară interfețelor web, mobile și prototipurilor (sisteme consacrate).",
+        "sr-Latn": "Daje jasan estetski pravac veb i mobilnim interfejsima i prototipovima («Etablirani sistemi»).",
+        "sr-Cyrl": "Даје јасан естетски правац веб и мобилним интерфејсима и прототиповима («Етаблирани системи»).",
+        "en": "Provides crisp visual direction for web apps, mobile interfaces, and prototypes (established systems)."
+      },
+      "example": "/materialdesign Material 3 adaptive surface elevation, tonal palettes, and floating action button",
+      "parameters": [
+        "/mobilefirst"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/designsystem"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UIS-006",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.3",
+      "category": {
+        "ro": "Stiluri de interfață",
+        "sr-Latn": "Stilovi interfejsa",
+        "sr-Cyrl": "Стилови интерфејса",
+        "en": "Interface Styles"
+      },
+      "subcategory": {
+        "ro": "Stiluri curate",
+        "sr-Latn": "Čisti stilovi",
+        "sr-Cyrl": "Чисти стилови",
+        "en": "Clean Styles"
+      },
+      "specialization": {
+        "ro": "UI Minimalist",
+        "sr-Latn": "Minimalistički UI",
+        "sr-Cyrl": "Минималистички UI",
+        "en": "Minimal UI"
+      },
+      "command": "/minimalui",
+      "name": {
+        "ro": "UI Minimalist",
+        "sr-Latn": "Minimalistički UI",
+        "sr-Cyrl": "Минималистички UI",
+        "en": "Minimal UI"
+      },
+      "description": {
+        "ro": "Aplică estetica vizuală UI de tip UI minimalist, definind suprafețele, umbrele, contrastul și tratarea componentelor.",
+        "sr-Latn": "Primenjuje vizuelnu UI estetiku tipa «Minimalistički UI», definišući površine, senke, kontrast i obradu komponenti.",
+        "sr-Cyrl": "Примењује визуелну UI естетику типа «Минималистички UI», дефинишући површине, сенке, контраст и обраду компоненти.",
+        "en": "Applies the minimal UI UI visual paradigm, defining surfaces, shadows, contrast, and component styling."
+      },
+      "purpose": {
+        "ro": "Oferă direcție estetică clară interfețelor web, mobile și prototipurilor (stiluri curate).",
+        "sr-Latn": "Daje jasan estetski pravac veb i mobilnim interfejsima i prototipovima («Čisti stilovi»).",
+        "sr-Cyrl": "Даје јасан естетски правац веб и мобилним интерфејсима и прототиповима («Чисти стилови»).",
+        "en": "Provides crisp visual direction for web apps, mobile interfaces, and prototypes (clean styles)."
+      },
+      "example": "/minimalui serene reading app interface prioritizing typography, breathing room, and zero clutter",
+      "parameters": [
+        "/lightmode"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/flatdesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UIS-007",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.3",
+      "category": {
+        "ro": "Stiluri de interfață",
+        "sr-Latn": "Stilovi interfejsa",
+        "sr-Cyrl": "Стилови интерфејса",
+        "en": "Interface Styles"
+      },
+      "subcategory": {
+        "ro": "Stiluri expresive",
+        "sr-Latn": "Izražajni stilovi",
+        "sr-Cyrl": "Изражајни стилови",
+        "en": "Expressive Styles"
+      },
+      "specialization": {
+        "ro": "UI Brutalist",
+        "sr-Latn": "Brutalistički UI",
+        "sr-Cyrl": "Бруталистички UI",
+        "en": "Brutalist UI"
+      },
+      "command": "/brutalistui",
+      "name": {
+        "ro": "UI Brutalist",
+        "sr-Latn": "Brutalistički UI",
+        "sr-Cyrl": "Бруталистички UI",
+        "en": "Brutalist UI"
+      },
+      "description": {
+        "ro": "Aplică estetica vizuală UI de tip UI brutalist, definind suprafețele, umbrele, contrastul și tratarea componentelor.",
+        "sr-Latn": "Primenjuje vizuelnu UI estetiku tipa «Brutalistički UI», definišući površine, senke, kontrast i obradu komponenti.",
+        "sr-Cyrl": "Примењује визуелну UI естетику типа «Бруталистички UI», дефинишући површине, сенке, контраст и обраду компоненти.",
+        "en": "Applies the brutalist UI UI visual paradigm, defining surfaces, shadows, contrast, and component styling."
+      },
+      "purpose": {
+        "ro": "Oferă direcție estetică clară interfețelor web, mobile și prototipurilor (stiluri expresive).",
+        "sr-Latn": "Daje jasan estetski pravac veb i mobilnim interfejsima i prototipovima («Izražajni stilovi»).",
+        "sr-Cyrl": "Даје јасан естетски правац веб и мобилним интерфејсима и прототиповима («Изражајни стилови»).",
+        "en": "Provides crisp visual direction for web apps, mobile interfaces, and prototypes (expressive styles)."
+      },
+      "example": "/brutalistui bold raw Swiss-brutalist portfolio with stark 2px black borders and monospace accents",
+      "parameters": [
+        "/highcontrast"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/minimalui"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UIS-008",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.3",
+      "category": {
+        "ro": "Stiluri de interfață",
+        "sr-Latn": "Stilovi interfejsa",
+        "sr-Cyrl": "Стилови интерфејса",
+        "en": "Interface Styles"
+      },
+      "subcategory": {
+        "ro": "Teme cromatice",
+        "sr-Latn": "Kolorne teme",
+        "sr-Cyrl": "Колорне теме",
+        "en": "Color Themes"
+      },
+      "specialization": {
+        "ro": "Mod Întunecat (Dark Mode)",
+        "sr-Latn": "Tamni režim (Dark Mode)",
+        "sr-Cyrl": "Тамни режим (Dark Mode)",
+        "en": "Dark Mode"
+      },
+      "command": "/darkmode",
+      "name": {
+        "ro": "Mod Întunecat (Dark Mode)",
+        "sr-Latn": "Tamni režim (Dark Mode)",
+        "sr-Cyrl": "Тамни режим (Dark Mode)",
+        "en": "Dark Mode"
+      },
+      "description": {
+        "ro": "Aplică estetica vizuală UI de tip mod întunecat (Dark Mode), definind suprafețele, umbrele, contrastul și tratarea componentelor.",
+        "sr-Latn": "Primenjuje vizuelnu UI estetiku tipa «Tamni režim (Dark Mode)», definišući površine, senke, kontrast i obradu komponenti.",
+        "sr-Cyrl": "Примењује визуелну UI естетику типа «Тамни режим (Dark Mode)», дефинишући површине, сенке, контраст и обраду компоненти.",
+        "en": "Applies the dark mode UI visual paradigm, defining surfaces, shadows, contrast, and component styling."
+      },
+      "purpose": {
+        "ro": "Oferă direcție estetică clară interfețelor web, mobile și prototipurilor (teme cromatice).",
+        "sr-Latn": "Daje jasan estetski pravac veb i mobilnim interfejsima i prototipovima («Kolorne teme»).",
+        "sr-Cyrl": "Даје јасан естетски правац веб и мобилним интерфејсима и прототиповима («Колорне теме»).",
+        "en": "Provides crisp visual direction for web apps, mobile interfaces, and prototypes (color themes)."
+      },
+      "example": "/darkmode low-glare slate-charcoal dark theme with accessible muted contrast and vibrant accents",
+      "parameters": [
+        "/crossbrowser"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/lightmode"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UIS-009",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.3",
+      "category": {
+        "ro": "Stiluri de interfață",
+        "sr-Latn": "Stilovi interfejsa",
+        "sr-Cyrl": "Стилови интерфејса",
+        "en": "Interface Styles"
+      },
+      "subcategory": {
+        "ro": "Teme cromatice",
+        "sr-Latn": "Kolorne teme",
+        "sr-Cyrl": "Колорне теме",
+        "en": "Color Themes"
+      },
+      "specialization": {
+        "ro": "Mod Luminos (Light Mode)",
+        "sr-Latn": "Svetli režim (Light Mode)",
+        "sr-Cyrl": "Светли режим (Light Mode)",
+        "en": "Light Mode"
+      },
+      "command": "/lightmode",
+      "name": {
+        "ro": "Mod Luminos (Light Mode)",
+        "sr-Latn": "Svetli režim (Light Mode)",
+        "sr-Cyrl": "Светли режим (Light Mode)",
+        "en": "Light Mode"
+      },
+      "description": {
+        "ro": "Aplică estetica vizuală UI de tip mod luminos (Light Mode), definind suprafețele, umbrele, contrastul și tratarea componentelor.",
+        "sr-Latn": "Primenjuje vizuelnu UI estetiku tipa «Svetli režim (Light Mode)», definišući površine, senke, kontrast i obradu komponenti.",
+        "sr-Cyrl": "Примењује визуелну UI естетику типа «Светли режим (Light Mode)», дефинишући површине, сенке, контраст и обраду компоненти.",
+        "en": "Applies the light mode UI visual paradigm, defining surfaces, shadows, contrast, and component styling."
+      },
+      "purpose": {
+        "ro": "Oferă direcție estetică clară interfețelor web, mobile și prototipurilor (teme cromatice).",
+        "sr-Latn": "Daje jasan estetski pravac veb i mobilnim interfejsima i prototipovima («Kolorne teme»).",
+        "sr-Cyrl": "Даје јасан естетски правац веб и мобилним интерфејсима и прототиповима («Колорне теме»).",
+        "en": "Provides crisp visual direction for web apps, mobile interfaces, and prototypes (color themes)."
+      },
+      "example": "/lightmode crisp warm-paper daylight theme with high-legibility ink tones and soft dividers",
+      "parameters": [
+        "/crossbrowser"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/darkmode"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UIC-001",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.4",
+      "category": {
+        "ro": "Componente UI",
+        "sr-Latn": "UI komponente",
+        "sr-Cyrl": "UI компоненте",
+        "en": "UI Components"
+      },
+      "subcategory": {
+        "ro": "Navigare",
+        "sr-Latn": "Navigacija",
+        "sr-Cyrl": "Навигација",
+        "en": "Navigation"
+      },
+      "specialization": {
+        "ro": "Navigație principală",
+        "sr-Latn": "Glavna navigacija",
+        "sr-Cyrl": "Главна навигација",
+        "en": "Navigation"
+      },
+      "command": "/navigation",
+      "name": {
+        "ro": "Navigație principală",
+        "sr-Latn": "Glavna navigacija",
+        "sr-Cyrl": "Главна навигација",
+        "en": "Navigation"
+      },
+      "description": {
+        "ro": "Proiectează sau codează componenta de interfață navigație principală, cu stări interactive, accesibilitate și comportament responsive.",
+        "sr-Latn": "Dizajnira ili kodira komponentu interfejsa «Glavna navigacija», sa interaktivnim stanjima, pristupačnošću i responzivnošću.",
+        "sr-Cyrl": "Дизајнира или кодира компоненту интерфејса «Главна навигација», са интерактивним стањима, приступачношћу и респонзивношћу.",
+        "en": "Designs or codes the navigation UI component complete with interactive states, accessibility, and responsiveness."
+      },
+      "purpose": {
+        "ro": "Piesă modulară reutilizabilă în aplicații web, dashboard-uri și sisteme de design (navigare).",
+        "sr-Latn": "Ponovo upotrebljiva modularna komponenta za veb aplikacije, kontrolne table i sisteme dizajna («Navigacija»).",
+        "sr-Cyrl": "Поново употребљива модуларна компонента за веб апликације, контролне табле и системе дизајна («Навигација»).",
+        "en": "Reusable modular building block for web apps, dashboards, and design systems (navigation)."
+      },
+      "example": "/navigation sticky accessible top navbar with mobile drawer, breadcrumbs, and active indicator",
+      "parameters": [
+        "/mobilefirst"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/sidebar"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UIC-002",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.4",
+      "category": {
+        "ro": "Componente UI",
+        "sr-Latn": "UI komponente",
+        "sr-Cyrl": "UI компоненте",
+        "en": "UI Components"
+      },
+      "subcategory": {
+        "ro": "Navigare",
+        "sr-Latn": "Navigacija",
+        "sr-Cyrl": "Навигација",
+        "en": "Navigation"
+      },
+      "specialization": {
+        "ro": "Bară laterală (Sidebar)",
+        "sr-Latn": "Bočna traka (Sidebar)",
+        "sr-Cyrl": "Бочна трака (Sidebar)",
+        "en": "Sidebar"
+      },
+      "command": "/sidebar",
+      "name": {
+        "ro": "Bară laterală (Sidebar)",
+        "sr-Latn": "Bočna traka (Sidebar)",
+        "sr-Cyrl": "Бочна трака (Sidebar)",
+        "en": "Sidebar"
+      },
+      "description": {
+        "ro": "Proiectează sau codează componenta de interfață bară laterală (Sidebar), cu stări interactive, accesibilitate și comportament responsive.",
+        "sr-Latn": "Dizajnira ili kodira komponentu interfejsa «Bočna traka (Sidebar)», sa interaktivnim stanjima, pristupačnošću i responzivnošću.",
+        "sr-Cyrl": "Дизајнира или кодира компоненту интерфејса «Бочна трака (Sidebar)», са интерактивним стањима, приступачношћу и респонзивношћу.",
+        "en": "Designs or codes the sidebar UI component complete with interactive states, accessibility, and responsiveness."
+      },
+      "purpose": {
+        "ro": "Piesă modulară reutilizabilă în aplicații web, dashboard-uri și sisteme de design (navigare).",
+        "sr-Latn": "Ponovo upotrebljiva modularna komponenta za veb aplikacije, kontrolne table i sisteme dizajna («Navigacija»).",
+        "sr-Cyrl": "Поново употребљива модуларна компонента за веб апликације, контролне табле и системе дизајна («Навигација»).",
+        "en": "Reusable modular building block for web apps, dashboards, and design systems (navigation)."
+      },
+      "example": "/sidebar collapsible category tree sidebar with live item counters and quick search",
+      "parameters": [
+        "/responsive"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/navigation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UIC-003",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.4",
+      "category": {
+        "ro": "Componente UI",
+        "sr-Latn": "UI komponente",
+        "sr-Cyrl": "UI компоненте",
+        "en": "UI Components"
+      },
+      "subcategory": {
+        "ro": "Overlay",
+        "sr-Latn": "Preklopni prozori",
+        "sr-Cyrl": "Преклопни прозори",
+        "en": "Overlays"
+      },
+      "specialization": {
+        "ro": "Fereastră modală (Modal)",
+        "sr-Latn": "Modalni prozor (Modal)",
+        "sr-Cyrl": "Модални прозор (Modal)",
+        "en": "Modal Dialog"
+      },
+      "command": "/modal",
+      "name": {
+        "ro": "Fereastră modală (Modal)",
+        "sr-Latn": "Modalni prozor (Modal)",
+        "sr-Cyrl": "Модални прозор (Modal)",
+        "en": "Modal Dialog"
+      },
+      "description": {
+        "ro": "Proiectează sau codează componenta de interfață fereastră modală (Modal), cu stări interactive, accesibilitate și comportament responsive.",
+        "sr-Latn": "Dizajnira ili kodira komponentu interfejsa «Modalni prozor (Modal)», sa interaktivnim stanjima, pristupačnošću i responzivnošću.",
+        "sr-Cyrl": "Дизајнира или кодира компоненту интерфејса «Модални прозор (Modal)», са интерактивним стањима, приступачношћу и респонзивношћу.",
+        "en": "Designs or codes the modal dialog UI component complete with interactive states, accessibility, and responsiveness."
+      },
+      "purpose": {
+        "ro": "Piesă modulară reutilizabilă în aplicații web, dashboard-uri și sisteme de design (overlay).",
+        "sr-Latn": "Ponovo upotrebljiva modularna komponenta za veb aplikacije, kontrolne table i sisteme dizajna («Preklopni prozori»).",
+        "sr-Cyrl": "Поново употребљива модуларна компонента за веб апликације, контролне табле и системе дизајна («Преклопни прозори»).",
+        "en": "Reusable modular building block for web apps, dashboards, and design systems (overlays)."
+      },
+      "example": "/modal keyboard-accessible dialog trapping focus with Escape-to-close and backdrop blur",
+      "parameters": [
+        "/webaccessibility"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/cards"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UIC-004",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.4",
+      "category": {
+        "ro": "Componente UI",
+        "sr-Latn": "UI komponente",
+        "sr-Cyrl": "UI компоненте",
+        "en": "UI Components"
+      },
+      "subcategory": {
+        "ro": "Afișare conținut",
+        "sr-Latn": "Prikaz sadržaja",
+        "sr-Cyrl": "Приказ садржаја",
+        "en": "Content Display"
+      },
+      "specialization": {
+        "ro": "Carduri de conținut",
+        "sr-Latn": "Kartice sadržaja (Cards)",
+        "sr-Cyrl": "Картице садржаја (Цардс)",
+        "en": "Content Cards"
+      },
+      "command": "/cards",
+      "name": {
+        "ro": "Carduri de conținut",
+        "sr-Latn": "Kartice sadržaja (Cards)",
+        "sr-Cyrl": "Картице садржаја (Цардс)",
+        "en": "Content Cards"
+      },
+      "description": {
+        "ro": "Proiectează sau codează componenta de interfață carduri de conținut, cu stări interactive, accesibilitate și comportament responsive.",
+        "sr-Latn": "Dizajnira ili kodira komponentu interfejsa «Kartice sadržaja (Cards)», sa interaktivnim stanjima, pristupačnošću i responzivnošću.",
+        "sr-Cyrl": "Дизајнира или кодира компоненту интерфејса «Картице садржаја (Цардс)», са интерактивним стањима, приступачношћу и респонзивношћу.",
+        "en": "Designs or codes the content cards UI component complete with interactive states, accessibility, and responsiveness."
+      },
+      "purpose": {
+        "ro": "Piesă modulară reutilizabilă în aplicații web, dashboard-uri și sisteme de design (afișare conținut).",
+        "sr-Latn": "Ponovo upotrebljiva modularna komponenta za veb aplikacije, kontrolne table i sisteme dizajna («Prikaz sadržaja»).",
+        "sr-Cyrl": "Поново употребљива модуларна компонента за веб апликације, контролне табле и системе дизајна («Приказ садржаја»).",
+        "en": "Reusable modular building block for web apps, dashboards, and design systems (content display)."
+      },
+      "example": "/cards scannable catalog card displaying command badge, summary, tags, and quick copy action",
+      "parameters": [
+        "/responsive"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/responsivegrid"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UIC-005",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.4",
+      "category": {
+        "ro": "Componente UI",
+        "sr-Latn": "UI komponente",
+        "sr-Cyrl": "UI компоненте",
+        "en": "UI Components"
+      },
+      "subcategory": {
+        "ro": "Introducere date",
+        "sr-Latn": "Unos podataka",
+        "sr-Cyrl": "Унос података",
+        "en": "Data Input"
+      },
+      "specialization": {
+        "ro": "Formulare interactive",
+        "sr-Latn": "Interaktivni formulari",
+        "sr-Cyrl": "Интерактивни формулари",
+        "en": "Forms"
+      },
+      "command": "/forms",
+      "name": {
+        "ro": "Formulare interactive",
+        "sr-Latn": "Interaktivni formulari",
+        "sr-Cyrl": "Интерактивни формулари",
+        "en": "Forms"
+      },
+      "description": {
+        "ro": "Proiectează sau codează componenta de interfață formulare interactive, cu stări interactive, accesibilitate și comportament responsive.",
+        "sr-Latn": "Dizajnira ili kodira komponentu interfejsa «Interaktivni formulari», sa interaktivnim stanjima, pristupačnošću i responzivnošću.",
+        "sr-Cyrl": "Дизајнира или кодира компоненту интерфејса «Интерактивни формулари», са интерактивним стањима, приступачношћу и респонзивношћу.",
+        "en": "Designs or codes the forms UI component complete with interactive states, accessibility, and responsiveness."
+      },
+      "purpose": {
+        "ro": "Piesă modulară reutilizabilă în aplicații web, dashboard-uri și sisteme de design (introducere date).",
+        "sr-Latn": "Ponovo upotrebljiva modularna komponenta za veb aplikacije, kontrolne table i sisteme dizajna («Unos podataka»).",
+        "sr-Cyrl": "Поново употребљива модуларна компонента за веб апликације, контролне табле и системе дизајна («Унос података»).",
+        "en": "Reusable modular building block for web apps, dashboards, and design systems (data input)."
+      },
+      "example": "/forms accessible multi-field form with live inline validation and clear error guidance",
+      "parameters": [
+        "/webaccessibility"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/inputvalidation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UIC-006",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.4",
+      "category": {
+        "ro": "Componente UI",
+        "sr-Latn": "UI komponente",
+        "sr-Cyrl": "UI компоненте",
+        "en": "UI Components"
+      },
+      "subcategory": {
+        "ro": "Afișare date",
+        "sr-Latn": "Prikaz podataka",
+        "sr-Cyrl": "Приказ података",
+        "en": "Data Display"
+      },
+      "specialization": {
+        "ro": "Tabele de date",
+        "sr-Latn": "Tabele podataka (Data Tables)",
+        "sr-Cyrl": "Табеле података (Data Tables)",
+        "en": "Data Tables"
+      },
+      "command": "/datatables",
+      "name": {
+        "ro": "Tabele de date",
+        "sr-Latn": "Tabele podataka (Data Tables)",
+        "sr-Cyrl": "Табеле података (Data Tables)",
+        "en": "Data Tables"
+      },
+      "description": {
+        "ro": "Proiectează sau codează componenta de interfață tabele de date, cu stări interactive, accesibilitate și comportament responsive.",
+        "sr-Latn": "Dizajnira ili kodira komponentu interfejsa «Tabele podataka (Data Tables)», sa interaktivnim stanjima, pristupačnošću i responzivnošću.",
+        "sr-Cyrl": "Дизајнира или кодира компоненту интерфејса «Табеле података (Data Tables)», са интерактивним стањима, приступачношћу и респонзивношћу.",
+        "en": "Designs or codes the data tables UI component complete with interactive states, accessibility, and responsiveness."
+      },
+      "purpose": {
+        "ro": "Piesă modulară reutilizabilă în aplicații web, dashboard-uri și sisteme de design (afișare date).",
+        "sr-Latn": "Ponovo upotrebljiva modularna komponenta za veb aplikacije, kontrolne table i sisteme dizajna («Prikaz podataka»).",
+        "sr-Cyrl": "Поново употребљива модуларна компонента за веб апликације, контролне табле и системе дизајна («Приказ података»).",
+        "en": "Reusable modular building block for web apps, dashboards, and design systems (data display)."
+      },
+      "example": "/datatables sortable, filterable, paginated table with sticky header and CSV export",
+      "parameters": [
+        "/responsive"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/adminpanel"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UIC-007",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.4",
+      "category": {
+        "ro": "Componente UI",
+        "sr-Latn": "UI komponente",
+        "sr-Cyrl": "UI компоненте",
+        "en": "UI Components"
+      },
+      "subcategory": {
+        "ro": "Afișare date",
+        "sr-Latn": "Prikaz podataka",
+        "sr-Cyrl": "Приказ података",
+        "en": "Data Display"
+      },
+      "specialization": {
+        "ro": "Grafice UI interactive",
+        "sr-Latn": "Interaktivni UI grafikoni",
+        "sr-Cyrl": "Интерактивни UI графикони",
+        "en": "UI Charts"
+      },
+      "command": "/charts",
+      "name": {
+        "ro": "Grafice UI interactive",
+        "sr-Latn": "Interaktivni UI grafikoni",
+        "sr-Cyrl": "Интерактивни UI графикони",
+        "en": "UI Charts"
+      },
+      "description": {
+        "ro": "Proiectează sau codează componenta de interfață grafice UI interactive, cu stări interactive, accesibilitate și comportament responsive.",
+        "sr-Latn": "Dizajnira ili kodira komponentu interfejsa «Interaktivni UI grafikoni», sa interaktivnim stanjima, pristupačnošću i responzivnošću.",
+        "sr-Cyrl": "Дизајнира или кодира компоненту интерфејса «Интерактивни UI графикони», са интерактивним стањима, приступачношћу и респонзивношћу.",
+        "en": "Designs or codes the UI charts UI component complete with interactive states, accessibility, and responsiveness."
+      },
+      "purpose": {
+        "ro": "Piesă modulară reutilizabilă în aplicații web, dashboard-uri și sisteme de design (afișare date).",
+        "sr-Latn": "Ponovo upotrebljiva modularna komponenta za veb aplikacije, kontrolne table i sisteme dizajna («Prikaz podataka»).",
+        "sr-Cyrl": "Поново употребљива модуларна компонента за веб апликације, контролне табле и системе дизајна («Приказ података»).",
+        "en": "Reusable modular building block for web apps, dashboards, and design systems (data display)."
+      },
+      "example": "/charts lightweight SVG bar and sparkline components with hover tooltips and zero external libs",
+      "parameters": [
+        "/lightweight"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/datavisualization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "UIX-UIC-008",
+      "domain_id": "07",
+      "domain_code": "UIX",
+      "domain": {
+        "ro": "UI/UX și design de produs digital",
+        "sr-Latn": "UI/UX i dizajn digitalnih proizvoda",
+        "sr-Cyrl": "UI/UX и дизајн дигиталних производа",
+        "en": "AI UI/UX & Digital Product Design"
+      },
+      "domain_group": "domain",
+      "category_id": "07.4",
+      "category": {
+        "ro": "Componente UI",
+        "sr-Latn": "UI komponente",
+        "sr-Cyrl": "UI компоненте",
+        "en": "UI Components"
+      },
+      "subcategory": {
+        "ro": "Layout",
+        "sr-Latn": "Raspored",
+        "sr-Cyrl": "Распоред",
+        "en": "Layout"
+      },
+      "specialization": {
+        "ro": "Grilă responsive",
+        "sr-Latn": "Responzivna mreža (Grid)",
+        "sr-Cyrl": "Респонзивна мрежа (Грид)",
+        "en": "Responsive Grid"
+      },
+      "command": "/responsivegrid",
+      "name": {
+        "ro": "Grilă responsive",
+        "sr-Latn": "Responzivna mreža (Grid)",
+        "sr-Cyrl": "Респонзивна мрежа (Грид)",
+        "en": "Responsive Grid"
+      },
+      "description": {
+        "ro": "Proiectează sau codează componenta de interfață grilă responsive, cu stări interactive, accesibilitate și comportament responsive.",
+        "sr-Latn": "Dizajnira ili kodira komponentu interfejsa «Responzivna mreža (Grid)», sa interaktivnim stanjima, pristupačnošću i responzivnošću.",
+        "sr-Cyrl": "Дизајнира или кодира компоненту интерфејса «Респонзивна мрежа (Грид)», са интерактивним стањима, приступачношћу и респонзивношћу.",
+        "en": "Designs or codes the responsive grid UI component complete with interactive states, accessibility, and responsiveness."
+      },
+      "purpose": {
+        "ro": "Piesă modulară reutilizabilă în aplicații web, dashboard-uri și sisteme de design (layout).",
+        "sr-Latn": "Ponovo upotrebljiva modularna komponenta za veb aplikacije, kontrolne table i sisteme dizajna («Raspored»).",
+        "sr-Cyrl": "Поново употребљива модуларна компонента за веб апликације, контролне табле и системе дизајна («Распоред»).",
+        "en": "Reusable modular building block for web apps, dashboards, and design systems (layout)."
+      },
+      "example": "/responsivegrid CSS auto-fill minmax card grid adapting cleanly from 1 to 4 columns",
+      "parameters": [
+        "/mobilefirst",
+        "/css3"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT",
+        "Figma",
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/responsive"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

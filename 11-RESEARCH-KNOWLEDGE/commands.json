@@ -1,0 +1,2335 @@
+{
+  "domain": {
+    "num": "11",
+    "code": "RES",
+    "folder": "11-RESEARCH-KNOWLEDGE",
+    "group": "domain",
+    "name": {
+      "ro": "Cercetare și cunoaștere",
+      "sr-Latn": "Istraživanje i znanje",
+      "sr-Cyrl": "Истраживање и знање",
+      "en": "AI Research & Knowledge"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "Perplexity",
+      "Claude",
+      "ChatGPT",
+      "Gemini"
+    ]
+  },
+  "count": 29,
+  "commands": [
+    {
+      "id": "RES-RSH-001",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.1",
+      "category": {
+        "ro": "Cercetare",
+        "sr-Latn": "Istraživanje",
+        "sr-Cyrl": "Истраживање",
+        "en": "Research"
+      },
+      "subcategory": {
+        "ro": "Investigație",
+        "sr-Latn": "Istraživanje",
+        "sr-Cyrl": "Истраживање",
+        "en": "Investigation"
+      },
+      "specialization": {
+        "ro": "Cercetare generală",
+        "sr-Latn": "Opšte istraživanje",
+        "sr-Cyrl": "Опште истраживање",
+        "en": "Research"
+      },
+      "command": "/research",
+      "name": {
+        "ro": "Cercetare generală",
+        "sr-Latn": "Opšte istraživanje",
+        "sr-Cyrl": "Опште истраживање",
+        "en": "Research"
+      },
+      "description": {
+        "ro": "Derulează investigații metodice prin cercetare generală, sintetizând surse verificabile, dovezi și concluzii structurate.",
+        "sr-Latn": "Sprovodi sistematsko istraživanje pomoću «Opšte istraživanje», objedinjujući proverljive izvore, dokaze i strukturisane zaključke.",
+        "sr-Cyrl": "Спроводи систематско истраживање помоћу «Опште истраживање», обједињујући проверљиве изворе, доказе и структурисане закључке.",
+        "en": "Conducts methodical investigation via research, synthesizing verifiable sources, evidence, and structured findings."
+      },
+      "purpose": {
+        "ro": "Esential pentru cercetători, jurnaliști, analiști și lucrări bazate pe dovezi (investigație).",
+        "sr-Latn": "Ključno za istraživače, novinare, analitičare i radove zasnovane na dokazima («Istraživanje»).",
+        "sr-Cyrl": "Кључно за истраживаче, новинаре, аналитичаре и радове засноване на доказима («Истраживање»).",
+        "en": "Essential for researchers, analysts, students, and evidence-backed writing (investigation)."
+      },
+      "example": "/research investigate current grid-scale battery storage technologies, comparing costs and lifespans",
+      "parameters": [
+        "/citesources",
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/comparativeresearch"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-RSH-002",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.1",
+      "category": {
+        "ro": "Cercetare",
+        "sr-Latn": "Istraživanje",
+        "sr-Cyrl": "Истраживање",
+        "en": "Research"
+      },
+      "subcategory": {
+        "ro": "Cercetare academică",
+        "sr-Latn": "Akademsko istraživanje",
+        "sr-Cyrl": "Академско истраживање",
+        "en": "Academic Research"
+      },
+      "specialization": {
+        "ro": "Sinteză de literatură",
+        "sr-Latn": "Pregled literature",
+        "sr-Cyrl": "Преглед литературе",
+        "en": "Literature Review"
+      },
+      "command": "/literaturereview",
+      "name": {
+        "ro": "Sinteză de literatură",
+        "sr-Latn": "Pregled literature",
+        "sr-Cyrl": "Преглед литературе",
+        "en": "Literature Review"
+      },
+      "description": {
+        "ro": "Derulează investigații metodice prin sinteză de literatură, sintetizând surse verificabile, dovezi și concluzii structurate.",
+        "sr-Latn": "Sprovodi sistematsko istraživanje pomoću «Pregled literature», objedinjujući proverljive izvore, dokaze i strukturisane zaključke.",
+        "sr-Cyrl": "Спроводи систематско истраживање помоћу «Преглед литературе», обједињујући проверљиве изворе, доказе и структурисане закључке.",
+        "en": "Conducts methodical investigation via literature review, synthesizing verifiable sources, evidence, and structured findings."
+      },
+      "purpose": {
+        "ro": "Esential pentru cercetători, jurnaliști, analiști și lucrări bazate pe dovezi (cercetare academică).",
+        "sr-Latn": "Ključno za istraživače, novinare, analitičare i radove zasnovane na dokazima («Akademsko istraživanje»).",
+        "sr-Cyrl": "Кључно за истраживаче, новинаре, аналитичаре и радове засноване на доказима («Академско истраживање»).",
+        "en": "Essential for researchers, analysts, students, and evidence-backed writing (academic research)."
+      },
+      "example": "/literaturereview synthesize major themes, consensus, and research gaps on spaced-repetition learning",
+      "parameters": [
+        "/academic",
+        "/withreferences"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/systematicreview"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-RSH-003",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.1",
+      "category": {
+        "ro": "Cercetare",
+        "sr-Latn": "Istraživanje",
+        "sr-Cyrl": "Истраживање",
+        "en": "Research"
+      },
+      "subcategory": {
+        "ro": "Analiză comparativă",
+        "sr-Latn": "Uporedna analiza",
+        "sr-Cyrl": "Упоредна анализа",
+        "en": "Comparative Analysis"
+      },
+      "specialization": {
+        "ro": "Cercetare comparativă",
+        "sr-Latn": "Komparativno istraživanje",
+        "sr-Cyrl": "Компаративно истраживање",
+        "en": "Comparative Research"
+      },
+      "command": "/comparativeresearch",
+      "name": {
+        "ro": "Cercetare comparativă",
+        "sr-Latn": "Komparativno istraživanje",
+        "sr-Cyrl": "Компаративно истраживање",
+        "en": "Comparative Research"
+      },
+      "description": {
+        "ro": "Derulează investigații metodice prin cercetare comparativă, sintetizând surse verificabile, dovezi și concluzii structurate.",
+        "sr-Latn": "Sprovodi sistematsko istraživanje pomoću «Komparativno istraživanje», objedinjujući proverljive izvore, dokaze i strukturisane zaključke.",
+        "sr-Cyrl": "Спроводи систематско истраживање помоћу «Компаративно истраживање», обједињујући проверљиве изворе, доказе и структурисане закључке.",
+        "en": "Conducts methodical investigation via comparative research, synthesizing verifiable sources, evidence, and structured findings."
+      },
+      "purpose": {
+        "ro": "Esential pentru cercetători, jurnaliști, analiști și lucrări bazate pe dovezi (analiză comparativă).",
+        "sr-Latn": "Ključno za istraživače, novinare, analitičare i radove zasnovane na dokazima («Uporedna analiza»).",
+        "sr-Cyrl": "Кључно за истраживаче, новинаре, аналитичаре и радове засноване на доказима («Упоредна анализа»).",
+        "en": "Essential for researchers, analysts, students, and evidence-backed writing (comparative analysis)."
+      },
+      "example": "/comparativeresearch compare European digital identity frameworks across privacy, adoption, and UX",
+      "parameters": [
+        "/table",
+        "/comparison"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/compare"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-RSH-004",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.1",
+      "category": {
+        "ro": "Cercetare",
+        "sr-Latn": "Istraživanje",
+        "sr-Cyrl": "Истраживање",
+        "en": "Research"
+      },
+      "subcategory": {
+        "ro": "Cercetare academică",
+        "sr-Latn": "Akademsko istraživanje",
+        "sr-Cyrl": "Академско истраживање",
+        "en": "Academic Research"
+      },
+      "specialization": {
+        "ro": "Revizie sistematică",
+        "sr-Latn": "Sistematski pregled",
+        "sr-Cyrl": "Систематски преглед",
+        "en": "Systematic Review"
+      },
+      "command": "/systematicreview",
+      "name": {
+        "ro": "Revizie sistematică",
+        "sr-Latn": "Sistematski pregled",
+        "sr-Cyrl": "Систематски преглед",
+        "en": "Systematic Review"
+      },
+      "description": {
+        "ro": "Derulează investigații metodice prin revizie sistematică, sintetizând surse verificabile, dovezi și concluzii structurate.",
+        "sr-Latn": "Sprovodi sistematsko istraživanje pomoću «Sistematski pregled», objedinjujući proverljive izvore, dokaze i strukturisane zaključke.",
+        "sr-Cyrl": "Спроводи систематско истраживање помоћу «Систематски преглед», обједињујући проверљиве изворе, доказе и структурисане закључке.",
+        "en": "Conducts methodical investigation via systematic review, synthesizing verifiable sources, evidence, and structured findings."
+      },
+      "purpose": {
+        "ro": "Esential pentru cercetători, jurnaliști, analiști și lucrări bazate pe dovezi (cercetare academică).",
+        "sr-Latn": "Ključno za istraživače, novinare, analitičare i radove zasnovane na dokazima («Akademsko istraživanje»).",
+        "sr-Cyrl": "Кључно за истраживаче, новинаре, аналитичаре и радове засноване на доказима («Академско истраживање»).",
+        "en": "Essential for researchers, analysts, students, and evidence-backed writing (academic research)."
+      },
+      "example": "/systematicreview draft PRISMA inclusion/exclusion criteria and evidence-extraction matrix",
+      "parameters": [
+        "/academic",
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/literaturereview"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-RSH-005",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.1",
+      "category": {
+        "ro": "Cercetare",
+        "sr-Latn": "Istraživanje",
+        "sr-Cyrl": "Истраживање",
+        "en": "Research"
+      },
+      "subcategory": {
+        "ro": "Evaluare critică",
+        "sr-Latn": "Kritička procena",
+        "sr-Cyrl": "Критичка процена",
+        "en": "Critical Evaluation"
+      },
+      "specialization": {
+        "ro": "Analiză de surse",
+        "sr-Latn": "Analiza izvora",
+        "sr-Cyrl": "Анализа извора",
+        "en": "Source Analysis"
+      },
+      "command": "/sourceanalysis",
+      "name": {
+        "ro": "Analiză de surse",
+        "sr-Latn": "Analiza izvora",
+        "sr-Cyrl": "Анализа извора",
+        "en": "Source Analysis"
+      },
+      "description": {
+        "ro": "Derulează investigații metodice prin analiză de surse, sintetizând surse verificabile, dovezi și concluzii structurate.",
+        "sr-Latn": "Sprovodi sistematsko istraživanje pomoću «Analiza izvora», objedinjujući proverljive izvore, dokaze i strukturisane zaključke.",
+        "sr-Cyrl": "Спроводи систематско истраживање помоћу «Анализа извора», обједињујући проверљиве изворе, доказе и структурисане закључке.",
+        "en": "Conducts methodical investigation via source analysis, synthesizing verifiable sources, evidence, and structured findings."
+      },
+      "purpose": {
+        "ro": "Esential pentru cercetători, jurnaliști, analiști și lucrări bazate pe dovezi (evaluare critică).",
+        "sr-Latn": "Ključno za istraživače, novinare, analitičare i radove zasnovane na dokazima («Kritička procena»).",
+        "sr-Cyrl": "Кључно за истраживаче, новинаре, аналитичаре и радове засноване на доказима («Критичка процена»).",
+        "en": "Essential for researchers, analysts, students, and evidence-backed writing (critical evaluation)."
+      },
+      "example": "/sourceanalysis evaluate primary vs secondary sources for methodological bias and sample limitations",
+      "parameters": [
+        "/noassumptions"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/sourceverification"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-RSH-006",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.1",
+      "category": {
+        "ro": "Cercetare",
+        "sr-Latn": "Istraživanje",
+        "sr-Cyrl": "Истраживање",
+        "en": "Research"
+      },
+      "subcategory": {
+        "ro": "Evaluare critică",
+        "sr-Latn": "Kritička procena",
+        "sr-Cyrl": "Критичка процена",
+        "en": "Critical Evaluation"
+      },
+      "specialization": {
+        "ro": "Analiză bazată pe dovezi",
+        "sr-Latn": "Analiza zasnovana na dokazima",
+        "sr-Cyrl": "Анализа заснована на доказима",
+        "en": "Evidence-Based Analysis"
+      },
+      "command": "/evidencebased",
+      "name": {
+        "ro": "Analiză bazată pe dovezi",
+        "sr-Latn": "Analiza zasnovana na dokazima",
+        "sr-Cyrl": "Анализа заснована на доказима",
+        "en": "Evidence-Based Analysis"
+      },
+      "description": {
+        "ro": "Derulează investigații metodice prin analiză bazată pe dovezi, sintetizând surse verificabile, dovezi și concluzii structurate.",
+        "sr-Latn": "Sprovodi sistematsko istraživanje pomoću «Analiza zasnovana na dokazima», objedinjujući proverljive izvore, dokaze i strukturisane zaključke.",
+        "sr-Cyrl": "Спроводи систематско истраживање помоћу «Анализа заснована на доказима», обједињујући проверљиве изворе, доказе и структурисане закључке.",
+        "en": "Conducts methodical investigation via Evidence-Based analysis, synthesizing verifiable sources, evidence, and structured findings."
+      },
+      "purpose": {
+        "ro": "Esential pentru cercetători, jurnaliști, analiști și lucrări bazate pe dovezi (evaluare critică).",
+        "sr-Latn": "Ključno za istraživače, novinare, analitičare i radove zasnovane na dokazima («Kritička procena»).",
+        "sr-Cyrl": "Кључно за истраживаче, новинаре, аналитичаре и радове засноване на доказима («Критичка процена»).",
+        "en": "Essential for researchers, analysts, students, and evidence-backed writing (critical evaluation)."
+      },
+      "example": "/evidencebased distinguish strong empirical evidence from anecdotal claims with confidence ratings",
+      "parameters": [
+        "/noinventedfacts",
+        "/citesources"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/factcheck"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-RSH-007",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.1",
+      "category": {
+        "ro": "Cercetare",
+        "sr-Latn": "Istraživanje",
+        "sr-Cyrl": "Истраживање",
+        "en": "Research"
+      },
+      "subcategory": {
+        "ro": "Verificare",
+        "sr-Latn": "Provera",
+        "sr-Cyrl": "Провера",
+        "en": "Verification"
+      },
+      "specialization": {
+        "ro": "Verificare surse de cercetare",
+        "sr-Latn": "Verifikacija istraživačkih izvora",
+        "sr-Cyrl": "Верификација истраживачких извора",
+        "en": "Research Source Verification"
+      },
+      "command": "/sourceverification",
+      "name": {
+        "ro": "Verificare surse de cercetare",
+        "sr-Latn": "Verifikacija istraživačkih izvora",
+        "sr-Cyrl": "Верификација истраживачких извора",
+        "en": "Research Source Verification"
+      },
+      "description": {
+        "ro": "Derulează investigații metodice prin verificare surse de cercetare, sintetizând surse verificabile, dovezi și concluzii structurate.",
+        "sr-Latn": "Sprovodi sistematsko istraživanje pomoću «Verifikacija istraživačkih izvora», objedinjujući proverljive izvore, dokaze i strukturisane zaključke.",
+        "sr-Cyrl": "Спроводи систематско истраживање помоћу «Верификација истраживачких извора», обједињујући проверљиве изворе, доказе и структурисане закључке.",
+        "en": "Conducts methodical investigation via research source verification, synthesizing verifiable sources, evidence, and structured findings."
+      },
+      "purpose": {
+        "ro": "Esential pentru cercetători, jurnaliști, analiști și lucrări bazate pe dovezi (verificare).",
+        "sr-Latn": "Ključno za istraživače, novinare, analitičare i radove zasnovane na dokazima («Provera»).",
+        "sr-Cyrl": "Кључно за истраживаче, новинаре, аналитичаре и радове засноване на доказима («Провера»).",
+        "en": "Essential for researchers, analysts, students, and evidence-backed writing (verification)."
+      },
+      "example": "/sourceverification cross-check citations, publication dates, and quoted figures against primary references",
+      "parameters": [
+        "/noinventedfacts",
+        "/citesources"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/factcheck",
+        "/textverification"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-TCH-001",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.2",
+      "category": {
+        "ro": "Educație și predare",
+        "sr-Latn": "Edukacija i podučavanje",
+        "sr-Cyrl": "Едукација и подучавање",
+        "en": "Education & Teaching"
+      },
+      "subcategory": {
+        "ro": "Învățare ghidată",
+        "sr-Latn": "Vođeno učenje",
+        "sr-Cyrl": "Вођено учење",
+        "en": "Guided Learning"
+      },
+      "specialization": {
+        "ro": "Predare interactivă",
+        "sr-Latn": "Interaktivno podučavanje",
+        "sr-Cyrl": "Интерактивно подучавање",
+        "en": "Teach"
+      },
+      "command": "/teach",
+      "name": {
+        "ro": "Predare interactivă",
+        "sr-Latn": "Interaktivno podučavanje",
+        "sr-Cyrl": "Интерактивно подучавање",
+        "en": "Teach"
+      },
+      "description": {
+        "ro": "Transformă concepte complexe în experiențe clare de învățare prin predare interactivă, adaptate nivelului cursantului.",
+        "sr-Latn": "Pretvara složene pojmove u jasna iskustva učenja kroz «Interaktivno podučavanje», prilagođena nivou polaznika.",
+        "sr-Cyrl": "Претвара сложене појмове у јасна искуства учења кроз «Интерактивно подучавање», прилагођена нивоу полазника.",
+        "en": "Transforms complex concepts into clear teach learning experiences adapted to the learner's level."
+      },
+      "purpose": {
+        "ro": "Util pentru auto-învățare, pregătire examene și predare interactivă (învățare ghidată).",
+        "sr-Latn": "Korisno za samostalno učenje, pripremu ispita i interaktivnu nastavu («Vođeno učenje»).",
+        "sr-Cyrl": "Корисно за самостално учење, припрему испита и интерактивну наставу («Вођено учење»).",
+        "en": "Useful for self-study, exam preparation, and interactive teaching (guided learning)."
+      },
+      "example": "/teach teach me how public-key cryptography works using an intuitive analogy and check questions",
+      "parameters": [
+        "/stepbystep",
+        "/beginner"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/explain"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-TCH-002",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.2",
+      "category": {
+        "ro": "Educație și predare",
+        "sr-Latn": "Edukacija i podučavanje",
+        "sr-Cyrl": "Едукација и подучавање",
+        "en": "Education & Teaching"
+      },
+      "subcategory": {
+        "ro": "Învățare ghidată",
+        "sr-Latn": "Vođeno učenje",
+        "sr-Cyrl": "Вођено учење",
+        "en": "Guided Learning"
+      },
+      "specialization": {
+        "ro": "Explicație clară",
+        "sr-Latn": "Jasno objašnjenje",
+        "sr-Cyrl": "Јасно објашњење",
+        "en": "Explain"
+      },
+      "command": "/explain",
+      "name": {
+        "ro": "Explicație clară",
+        "sr-Latn": "Jasno objašnjenje",
+        "sr-Cyrl": "Јасно објашњење",
+        "en": "Explain"
+      },
+      "description": {
+        "ro": "Transformă concepte complexe în experiențe clare de învățare prin explicație clară, adaptate nivelului cursantului.",
+        "sr-Latn": "Pretvara složene pojmove u jasna iskustva učenja kroz «Jasno objašnjenje», prilagođena nivou polaznika.",
+        "sr-Cyrl": "Претвара сложене појмове у јасна искуства учења кроз «Јасно објашњење», прилагођена нивоу полазника.",
+        "en": "Transforms complex concepts into clear explain learning experiences adapted to the learner's level."
+      },
+      "purpose": {
+        "ro": "Util pentru auto-învățare, pregătire examene și predare interactivă (învățare ghidată).",
+        "sr-Latn": "Korisno za samostalno učenje, pripremu ispita i interaktivnu nastavu («Vođeno učenje»).",
+        "sr-Cyrl": "Корисно за самостално учење, припрему испита и интерактивну наставу («Вођено учење»).",
+        "en": "Useful for self-study, exam preparation, and interactive teaching (guided learning)."
+      },
+      "example": "/explain explain compound interest and inflation impact with two concrete numerical examples",
+      "parameters": [
+        "/useexamples",
+        "/beginner"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/teach"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-TCH-003",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.2",
+      "category": {
+        "ro": "Educație și predare",
+        "sr-Latn": "Edukacija i podučavanje",
+        "sr-Cyrl": "Едукација и подучавање",
+        "en": "Education & Teaching"
+      },
+      "subcategory": {
+        "ro": "Practică",
+        "sr-Latn": "Praksa",
+        "sr-Cyrl": "Пракса",
+        "en": "Hands-On"
+      },
+      "specialization": {
+        "ro": "Tutorial practic",
+        "sr-Latn": "Praktični tutorijal",
+        "sr-Cyrl": "Практични туторијал",
+        "en": "Tutorial"
+      },
+      "command": "/tutorial",
+      "name": {
+        "ro": "Tutorial practic",
+        "sr-Latn": "Praktični tutorijal",
+        "sr-Cyrl": "Практични туторијал",
+        "en": "Tutorial"
+      },
+      "description": {
+        "ro": "Transformă concepte complexe în experiențe clare de învățare prin tutorial practic, adaptate nivelului cursantului.",
+        "sr-Latn": "Pretvara složene pojmove u jasna iskustva učenja kroz «Praktični tutorijal», prilagođena nivou polaznika.",
+        "sr-Cyrl": "Претвара сложене појмове у јасна искуства учења кроз «Практични туторијал», прилагођена нивоу полазника.",
+        "en": "Transforms complex concepts into clear tutorial learning experiences adapted to the learner's level."
+      },
+      "purpose": {
+        "ro": "Util pentru auto-învățare, pregătire examene și predare interactivă (practică).",
+        "sr-Latn": "Korisno za samostalno učenje, pripremu ispita i interaktivnu nastavu («Praksa»).",
+        "sr-Cyrl": "Корисно за самостално учење, припрему испита и интерактивну наставу («Пракса»).",
+        "en": "Useful for self-study, exam preparation, and interactive teaching (Hands-On)."
+      },
+      "example": "/tutorial hands-on beginner tutorial creating a searchable JSON table in plain HTML and JS",
+      "parameters": [
+        "/stepbystep",
+        "/useexamples"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/lessonplan"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-TCH-004",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.2",
+      "category": {
+        "ro": "Educație și predare",
+        "sr-Latn": "Edukacija i podučavanje",
+        "sr-Cyrl": "Едукација и подучавање",
+        "en": "Education & Teaching"
+      },
+      "subcategory": {
+        "ro": "Proiectare didactică",
+        "sr-Latn": "Didaktičko planiranje",
+        "sr-Cyrl": "Дидактичко планирање",
+        "en": "Instructional Design"
+      },
+      "specialization": {
+        "ro": "Plan de lecție",
+        "sr-Latn": "Plan časa",
+        "sr-Cyrl": "План часа",
+        "en": "Lesson Plan"
+      },
+      "command": "/lessonplan",
+      "name": {
+        "ro": "Plan de lecție",
+        "sr-Latn": "Plan časa",
+        "sr-Cyrl": "План часа",
+        "en": "Lesson Plan"
+      },
+      "description": {
+        "ro": "Transformă concepte complexe în experiențe clare de învățare prin plan de lecție, adaptate nivelului cursantului.",
+        "sr-Latn": "Pretvara složene pojmove u jasna iskustva učenja kroz «Plan časa», prilagođena nivou polaznika.",
+        "sr-Cyrl": "Претвара сложене појмове у јасна искуства учења кроз «План часа», прилагођена нивоу полазника.",
+        "en": "Transforms complex concepts into clear lesson plan learning experiences adapted to the learner's level."
+      },
+      "purpose": {
+        "ro": "Util pentru auto-învățare, pregătire examene și predare interactivă (proiectare didactică).",
+        "sr-Latn": "Korisno za samostalno učenje, pripremu ispita i interaktivnu nastavu («Didaktičko planiranje»).",
+        "sr-Cyrl": "Корисно за самостално учење, припрему испита и интерактивну наставу («Дидактичко планирање»).",
+        "en": "Useful for self-study, exam preparation, and interactive teaching (instructional design)."
+      },
+      "example": "/lessonplan 45-minute interactive lesson plan on climate ecosystems with timing and activities",
+      "parameters": [
+        "/table",
+        "/withheadings"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/lessonstructure"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-TCH-005",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.2",
+      "category": {
+        "ro": "Educație și predare",
+        "sr-Latn": "Edukacija i podučavanje",
+        "sr-Cyrl": "Едукација и подучавање",
+        "en": "Education & Teaching"
+      },
+      "subcategory": {
+        "ro": "Recapitulare",
+        "sr-Latn": "Ponavljanje",
+        "sr-Cyrl": "Понављање",
+        "en": "Review"
+      },
+      "specialization": {
+        "ro": "Ghid de studiu",
+        "sr-Latn": "Vodič za učenje",
+        "sr-Cyrl": "Водич за учење",
+        "en": "Study Guide"
+      },
+      "command": "/studyguide",
+      "name": {
+        "ro": "Ghid de studiu",
+        "sr-Latn": "Vodič za učenje",
+        "sr-Cyrl": "Водич за учење",
+        "en": "Study Guide"
+      },
+      "description": {
+        "ro": "Transformă concepte complexe în experiențe clare de învățare prin ghid de studiu, adaptate nivelului cursantului.",
+        "sr-Latn": "Pretvara složene pojmove u jasna iskustva učenja kroz «Vodič za učenje», prilagođena nivou polaznika.",
+        "sr-Cyrl": "Претвара сложене појмове у јасна искуства учења кроз «Водич за учење», прилагођена нивоу полазника.",
+        "en": "Transforms complex concepts into clear study guide learning experiences adapted to the learner's level."
+      },
+      "purpose": {
+        "ro": "Util pentru auto-învățare, pregătire examene și predare interactivă (recapitulare).",
+        "sr-Latn": "Korisno za samostalno učenje, pripremu ispita i interaktivnu nastavu («Ponavljanje»).",
+        "sr-Cyrl": "Корисно за самостално учење, припрему испита и интерактивну наставу («Понављање»).",
+        "en": "Useful for self-study, exam preparation, and interactive teaching (review)."
+      },
+      "example": "/studyguide condensed exam study guide covering key formulas, common pitfalls, and practice prompts",
+      "parameters": [
+        "/withheadings",
+        "/bulletpoints"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/flashcards"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-TCH-006",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.2",
+      "category": {
+        "ro": "Educație și predare",
+        "sr-Latn": "Edukacija i podučavanje",
+        "sr-Cyrl": "Едукација и подучавање",
+        "en": "Education & Teaching"
+      },
+      "subcategory": {
+        "ro": "Memorare activă",
+        "sr-Latn": "Aktivno pamćenje",
+        "sr-Cyrl": "Активно памћење",
+        "en": "Active Recall"
+      },
+      "specialization": {
+        "ro": "Carduri de memorare (Flashcards)",
+        "sr-Latn": "Kartice za učenje (Flashcards)",
+        "sr-Cyrl": "Картице за учење (Flashcards)",
+        "en": "Flashcards"
+      },
+      "command": "/flashcards",
+      "name": {
+        "ro": "Carduri de memorare (Flashcards)",
+        "sr-Latn": "Kartice za učenje (Flashcards)",
+        "sr-Cyrl": "Картице за учење (Flashcards)",
+        "en": "Flashcards"
+      },
+      "description": {
+        "ro": "Transformă concepte complexe în experiențe clare de învățare prin carduri de memorare (Flashcards), adaptate nivelului cursantului.",
+        "sr-Latn": "Pretvara složene pojmove u jasna iskustva učenja kroz «Kartice za učenje (Flashcards)», prilagođena nivou polaznika.",
+        "sr-Cyrl": "Претвара сложене појмове у јасна искуства учења кроз «Картице за учење (Flashcards)», прилагођена нивоу полазника.",
+        "en": "Transforms complex concepts into clear flashcards learning experiences adapted to the learner's level."
+      },
+      "purpose": {
+        "ro": "Util pentru auto-învățare, pregătire examene și predare interactivă (memorare activă).",
+        "sr-Latn": "Korisno za samostalno učenje, pripremu ispita i interaktivnu nastavu («Aktivno pamćenje»).",
+        "sr-Cyrl": "Корисно за самостално учење, припрему испита и интерактивну наставу («Активно памћење»).",
+        "en": "Useful for self-study, exam preparation, and interactive teaching (active recall)."
+      },
+      "example": "/flashcards generate 20 front/back Q&A flashcards on European geography formatted for CSV import",
+      "parameters": [
+        "/csv"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/spacedrepetition"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-TCH-007",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.2",
+      "category": {
+        "ro": "Educație și predare",
+        "sr-Latn": "Edukacija i podučavanje",
+        "sr-Cyrl": "Едукација и подучавање",
+        "en": "Education & Teaching"
+      },
+      "subcategory": {
+        "ro": "Evaluare cunoștințe",
+        "sr-Latn": "Provera znanja",
+        "sr-Cyrl": "Провера знања",
+        "en": "Knowledge Testing"
+      },
+      "specialization": {
+        "ro": "Generare quiz de verificare",
+        "sr-Latn": "Generisanje kviza provere",
+        "sr-Cyrl": "Генерисање квиза провере",
+        "en": "Quiz Generation"
+      },
+      "command": "/quizgeneration",
+      "name": {
+        "ro": "Generare quiz de verificare",
+        "sr-Latn": "Generisanje kviza provere",
+        "sr-Cyrl": "Генерисање квиза провере",
+        "en": "Quiz Generation"
+      },
+      "description": {
+        "ro": "Transformă concepte complexe în experiențe clare de învățare prin generare quiz de verificare, adaptate nivelului cursantului.",
+        "sr-Latn": "Pretvara složene pojmove u jasna iskustva učenja kroz «Generisanje kviza provere», prilagođena nivou polaznika.",
+        "sr-Cyrl": "Претвара сложене појмове у јасна искуства учења кроз «Генерисање квиза провере», прилагођена нивоу полазника.",
+        "en": "Transforms complex concepts into clear quiz generation learning experiences adapted to the learner's level."
+      },
+      "purpose": {
+        "ro": "Util pentru auto-învățare, pregătire examene și predare interactivă (evaluare cunoștințe).",
+        "sr-Latn": "Korisno za samostalno učenje, pripremu ispita i interaktivnu nastavu («Provera znanja»).",
+        "sr-Cyrl": "Корисно за самостално учење, припрему испита и интерактивну наставу («Провера знања»).",
+        "en": "Useful for self-study, exam preparation, and interactive teaching (knowledge testing)."
+      },
+      "example": "/quizgeneration create a 10-question diagnostic quiz with explanations for each correct answer",
+      "parameters": [
+        "/numberedlist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/quiz",
+        "/knowledgecheck"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-TCH-008",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.2",
+      "category": {
+        "ro": "Educație și predare",
+        "sr-Latn": "Edukacija i podučavanje",
+        "sr-Cyrl": "Едукација и подучавање",
+        "en": "Education & Teaching"
+      },
+      "subcategory": {
+        "ro": "Evaluare cunoștințe",
+        "sr-Latn": "Provera znanja",
+        "sr-Cyrl": "Провера знања",
+        "en": "Knowledge Testing"
+      },
+      "specialization": {
+        "ro": "Verificare rapidă cunoștințe",
+        "sr-Latn": "Brza provera znanja",
+        "sr-Cyrl": "Брза провера знања",
+        "en": "Knowledge Check"
+      },
+      "command": "/knowledgecheck",
+      "name": {
+        "ro": "Verificare rapidă cunoștințe",
+        "sr-Latn": "Brza provera znanja",
+        "sr-Cyrl": "Брза провера знања",
+        "en": "Knowledge Check"
+      },
+      "description": {
+        "ro": "Transformă concepte complexe în experiențe clare de învățare prin verificare rapidă cunoștințe, adaptate nivelului cursantului.",
+        "sr-Latn": "Pretvara složene pojmove u jasna iskustva učenja kroz «Brza provera znanja», prilagođena nivou polaznika.",
+        "sr-Cyrl": "Претвара сложене појмове у јасна искуства учења кроз «Брза провера знања», прилагођена нивоу полазника.",
+        "en": "Transforms complex concepts into clear knowledge check learning experiences adapted to the learner's level."
+      },
+      "purpose": {
+        "ro": "Util pentru auto-învățare, pregătire examene și predare interactivă (evaluare cunoștințe).",
+        "sr-Latn": "Korisno za samostalno učenje, pripremu ispita i interaktivnu nastavu («Provera znanja»).",
+        "sr-Cyrl": "Корисно за самостално учење, припрему испита и интерактивну наставу («Провера знања»).",
+        "en": "Useful for self-study, exam preparation, and interactive teaching (knowledge testing)."
+      },
+      "example": "/knowledgecheck ask me 5 progressive questions to test whether I truly understand SQL joins",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/quizgeneration"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-SCN-001",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.3",
+      "category": {
+        "ro": "Știință",
+        "sr-Latn": "Nauka",
+        "sr-Cyrl": "Наука",
+        "en": "Science"
+      },
+      "subcategory": {
+        "ro": "General STEM",
+        "sr-Latn": "Opšti STEM",
+        "sr-Cyrl": "Општи STEM",
+        "en": "General STEM"
+      },
+      "specialization": {
+        "ro": "Explicație științifică",
+        "sr-Latn": "Naučno objašnjenje",
+        "sr-Cyrl": "Научно објашњење",
+        "en": "Scientific Explanation"
+      },
+      "command": "/scientificexplanation",
+      "name": {
+        "ro": "Explicație științifică",
+        "sr-Latn": "Naučno objašnjenje",
+        "sr-Cyrl": "Научно објашњење",
+        "en": "Scientific Explanation"
+      },
+      "description": {
+        "ro": "Oferă explicații riguroase și modele analitice pentru explicație științifică, respectând terminologia și legile științifice.",
+        "sr-Latn": "Pruža precizna objašnjenja i analitičke modele za «Naučno objašnjenje», poštujući naučnu terminologiju i zakonitosti.",
+        "sr-Cyrl": "Пружа прецизна објашњења и аналитичке моделе за «Научно објашњење», поштујући научну терминологију и законитости.",
+        "en": "Provides rigorous scientific explanations and analytical frameworks for scientific explanation grounded in established principles."
+      },
+      "purpose": {
+        "ro": "Util pentru studiu universitar, documentare STEM și clarificare conceptuală (general STEM).",
+        "sr-Latn": "Korisno za studije, STEM dokumentaciju i konceptualno razjašnjavanje («Opšti STEM»).",
+        "sr-Cyrl": "Корисно за студије, STEM документацију и концептуално разјашњавање («Општи STEM»).",
+        "en": "Used for STEM education, technical verification, and conceptual clarity (general STEM)."
+      },
+      "example": "/scientificexplanation explain photosynthesis light-dependent vs Calvin cycle stages clearly",
+      "parameters": [
+        "/academic",
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/explain"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-SCN-002",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.3",
+      "category": {
+        "ro": "Știință",
+        "sr-Latn": "Nauka",
+        "sr-Cyrl": "Наука",
+        "en": "Science"
+      },
+      "subcategory": {
+        "ro": "Fizică",
+        "sr-Latn": "Fizika",
+        "sr-Cyrl": "Физика",
+        "en": "Physics"
+      },
+      "specialization": {
+        "ro": "Analiză de fizică",
+        "sr-Latn": "Analiza iz fizike",
+        "sr-Cyrl": "Анализа из физике",
+        "en": "Physics Analysis"
+      },
+      "command": "/physicsanalysis",
+      "name": {
+        "ro": "Analiză de fizică",
+        "sr-Latn": "Analiza iz fizike",
+        "sr-Cyrl": "Анализа из физике",
+        "en": "Physics Analysis"
+      },
+      "description": {
+        "ro": "Oferă explicații riguroase și modele analitice pentru analiză de fizică, respectând terminologia și legile științifice.",
+        "sr-Latn": "Pruža precizna objašnjenja i analitičke modele za «Analiza iz fizike», poštujući naučnu terminologiju i zakonitosti.",
+        "sr-Cyrl": "Пружа прецизна објашњења и аналитичке моделе за «Анализа из физике», поштујући научну терминологију и законитости.",
+        "en": "Provides rigorous scientific explanations and analytical frameworks for physics analysis grounded in established principles."
+      },
+      "purpose": {
+        "ro": "Util pentru studiu universitar, documentare STEM și clarificare conceptuală (fizică).",
+        "sr-Latn": "Korisno za studije, STEM dokumentaciju i konceptualno razjašnjavanje («Fizika»).",
+        "sr-Cyrl": "Корисно за студије, STEM документацију и концептуално разјашњавање («Физика»).",
+        "en": "Used for STEM education, technical verification, and conceptual clarity (physics)."
+      },
+      "example": "/physicsanalysis analyze forces, friction, and energy conservation on an inclined plane problem",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/physics"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-SCN-003",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.3",
+      "category": {
+        "ro": "Știință",
+        "sr-Latn": "Nauka",
+        "sr-Cyrl": "Наука",
+        "en": "Science"
+      },
+      "subcategory": {
+        "ro": "Chimie",
+        "sr-Latn": "Hemija",
+        "sr-Cyrl": "Хемија",
+        "en": "Chemistry"
+      },
+      "specialization": {
+        "ro": "Analiză de chimie",
+        "sr-Latn": "Analiza iz hemije",
+        "sr-Cyrl": "Анализа из хемије",
+        "en": "Chemistry Analysis"
+      },
+      "command": "/chemistryanalysis",
+      "name": {
+        "ro": "Analiză de chimie",
+        "sr-Latn": "Analiza iz hemije",
+        "sr-Cyrl": "Анализа из хемије",
+        "en": "Chemistry Analysis"
+      },
+      "description": {
+        "ro": "Oferă explicații riguroase și modele analitice pentru analiză de chimie, respectând terminologia și legile științifice.",
+        "sr-Latn": "Pruža precizna objašnjenja i analitičke modele za «Analiza iz hemije», poštujući naučnu terminologiju i zakonitosti.",
+        "sr-Cyrl": "Пружа прецизна објашњења и аналитичке моделе за «Анализа из хемије», поштујући научну терминологију и законитости.",
+        "en": "Provides rigorous scientific explanations and analytical frameworks for chemistry analysis grounded in established principles."
+      },
+      "purpose": {
+        "ro": "Util pentru studiu universitar, documentare STEM și clarificare conceptuală (chimie).",
+        "sr-Latn": "Korisno za studije, STEM dokumentaciju i konceptualno razjašnjavanje («Hemija»).",
+        "sr-Cyrl": "Корисно за студије, STEM документацију и концептуално разјашњавање («Хемија»).",
+        "en": "Used for STEM education, technical verification, and conceptual clarity (chemistry)."
+      },
+      "example": "/chemistryanalysis balance redox equation and explain oxidation state shifts step by step",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/chemicalsimulation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-SCN-004",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.3",
+      "category": {
+        "ro": "Știință",
+        "sr-Latn": "Nauka",
+        "sr-Cyrl": "Наука",
+        "en": "Science"
+      },
+      "subcategory": {
+        "ro": "Biologie",
+        "sr-Latn": "Biologija",
+        "sr-Cyrl": "Биологија",
+        "en": "Biology"
+      },
+      "specialization": {
+        "ro": "Analiză de biologie",
+        "sr-Latn": "Analiza iz biologije",
+        "sr-Cyrl": "Анализа из биологије",
+        "en": "Biology Analysis"
+      },
+      "command": "/biologyanalysis",
+      "name": {
+        "ro": "Analiză de biologie",
+        "sr-Latn": "Analiza iz biologije",
+        "sr-Cyrl": "Анализа из биологије",
+        "en": "Biology Analysis"
+      },
+      "description": {
+        "ro": "Oferă explicații riguroase și modele analitice pentru analiză de biologie, respectând terminologia și legile științifice.",
+        "sr-Latn": "Pruža precizna objašnjenja i analitičke modele za «Analiza iz biologije», poštujući naučnu terminologiju i zakonitosti.",
+        "sr-Cyrl": "Пружа прецизна објашњења и аналитичке моделе за «Анализа из биологије», поштујући научну терминологију и законитости.",
+        "en": "Provides rigorous scientific explanations and analytical frameworks for biology analysis grounded in established principles."
+      },
+      "purpose": {
+        "ro": "Util pentru studiu universitar, documentare STEM și clarificare conceptuală (biologie).",
+        "sr-Latn": "Korisno za studije, STEM dokumentaciju i konceptualno razjašnjavanje («Biologija»).",
+        "sr-Cyrl": "Корисно за студије, STEM документацију и концептуално разјашњавање («Биологија»).",
+        "en": "Used for STEM education, technical verification, and conceptual clarity (biology)."
+      },
+      "example": "/biologyanalysis compare eukaryotic vs prokaryotic cellular gene expression mechanisms",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/biologicalanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-SCN-005",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.3",
+      "category": {
+        "ro": "Știință",
+        "sr-Latn": "Nauka",
+        "sr-Cyrl": "Наука",
+        "en": "Science"
+      },
+      "subcategory": {
+        "ro": "Științe spațiale",
+        "sr-Latn": "Svemirske nauke",
+        "sr-Cyrl": "Свемирске науке",
+        "en": "Space Science"
+      },
+      "specialization": {
+        "ro": "Astronomie",
+        "sr-Latn": "Astronomija",
+        "sr-Cyrl": "Астрономија",
+        "en": "Astronomy"
+      },
+      "command": "/astronomy",
+      "name": {
+        "ro": "Astronomie",
+        "sr-Latn": "Astronomija",
+        "sr-Cyrl": "Астрономија",
+        "en": "Astronomy"
+      },
+      "description": {
+        "ro": "Oferă explicații riguroase și modele analitice pentru astronomie, respectând terminologia și legile științifice.",
+        "sr-Latn": "Pruža precizna objašnjenja i analitičke modele za «Astronomija», poštujući naučnu terminologiju i zakonitosti.",
+        "sr-Cyrl": "Пружа прецизна објашњења и аналитичке моделе за «Астрономија», поштујући научну терминологију и законитости.",
+        "en": "Provides rigorous scientific explanations and analytical frameworks for astronomy grounded in established principles."
+      },
+      "purpose": {
+        "ro": "Util pentru studiu universitar, documentare STEM și clarificare conceptuală (științe spațiale).",
+        "sr-Latn": "Korisno za studije, STEM dokumentaciju i konceptualno razjašnjavanje («Svemirske nauke»).",
+        "sr-Cyrl": "Корисно за студије, STEM документацију и концептуално разјашњавање («Свемирске науке»).",
+        "en": "Used for STEM education, technical verification, and conceptual clarity (space science)."
+      },
+      "example": "/astronomy explain exoplanet transit photometry and how orbital resonance is detected",
+      "parameters": [
+        "/useexamples"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/physicsanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-SCN-006",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.3",
+      "category": {
+        "ro": "Știință",
+        "sr-Latn": "Nauka",
+        "sr-Cyrl": "Наука",
+        "en": "Science"
+      },
+      "subcategory": {
+        "ro": "Matematică",
+        "sr-Latn": "Matematika",
+        "sr-Cyrl": "Математика",
+        "en": "Mathematics"
+      },
+      "specialization": {
+        "ro": "Demonstrație matematică",
+        "sr-Latn": "Matematički dokaz",
+        "sr-Cyrl": "Математички доказ",
+        "en": "Mathematical Proof"
+      },
+      "command": "/mathematicalproof",
+      "name": {
+        "ro": "Demonstrație matematică",
+        "sr-Latn": "Matematički dokaz",
+        "sr-Cyrl": "Математички доказ",
+        "en": "Mathematical Proof"
+      },
+      "description": {
+        "ro": "Oferă explicații riguroase și modele analitice pentru demonstrație matematică, respectând terminologia și legile științifice.",
+        "sr-Latn": "Pruža precizna objašnjenja i analitičke modele za «Matematički dokaz», poštujući naučnu terminologiju i zakonitosti.",
+        "sr-Cyrl": "Пружа прецизна објашњења и аналитичке моделе за «Математички доказ», поштујући научну терминологију и законитости.",
+        "en": "Provides rigorous scientific explanations and analytical frameworks for mathematical proof grounded in established principles."
+      },
+      "purpose": {
+        "ro": "Util pentru studiu universitar, documentare STEM și clarificare conceptuală (matematică).",
+        "sr-Latn": "Korisno za studije, STEM dokumentaciju i konceptualno razjašnjavanje («Matematika»).",
+        "sr-Cyrl": "Корисно за студије, STEM документацију и концептуално разјашњавање («Математика»).",
+        "en": "Used for STEM education, technical verification, and conceptual clarity (mathematics)."
+      },
+      "example": "/mathematicalproof present a clean proof by induction with explicit base case and inductive step",
+      "parameters": [
+        "/stepbystep",
+        "/academic"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/mathematicalmodeling"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-SCN-007",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.3",
+      "category": {
+        "ro": "Știință",
+        "sr-Latn": "Nauka",
+        "sr-Cyrl": "Наука",
+        "en": "Science"
+      },
+      "subcategory": {
+        "ro": "Modelare",
+        "sr-Latn": "Modelovanje",
+        "sr-Cyrl": "Моделовање",
+        "en": "Modeling"
+      },
+      "specialization": {
+        "ro": "Modelare științifică",
+        "sr-Latn": "Naučno modelovanje",
+        "sr-Cyrl": "Научно моделовање",
+        "en": "Scientific Modeling"
+      },
+      "command": "/scientificmodeling",
+      "name": {
+        "ro": "Modelare științifică",
+        "sr-Latn": "Naučno modelovanje",
+        "sr-Cyrl": "Научно моделовање",
+        "en": "Scientific Modeling"
+      },
+      "description": {
+        "ro": "Oferă explicații riguroase și modele analitice pentru modelare științifică, respectând terminologia și legile științifice.",
+        "sr-Latn": "Pruža precizna objašnjenja i analitičke modele za «Naučno modelovanje», poštujući naučnu terminologiju i zakonitosti.",
+        "sr-Cyrl": "Пружа прецизна објашњења и аналитичке моделе за «Научно моделовање», поштујући научну терминологију и законитости.",
+        "en": "Provides rigorous scientific explanations and analytical frameworks for scientific modeling grounded in established principles."
+      },
+      "purpose": {
+        "ro": "Util pentru studiu universitar, documentare STEM și clarificare conceptuală (modelare).",
+        "sr-Latn": "Korisno za studije, STEM dokumentaciju i konceptualno razjašnjavanje («Modelovanje»).",
+        "sr-Cyrl": "Корисно за студије, STEM документацију и концептуално разјашњавање («Моделовање»).",
+        "en": "Used for STEM education, technical verification, and conceptual clarity (modeling)."
+      },
+      "example": "/scientificmodeling formulate compartmental SIR epidemiological differential equation model",
+      "parameters": [
+        "/python",
+        "/academic"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/simulation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-KNO-001",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.4",
+      "category": {
+        "ro": "Organizarea cunoașterii",
+        "sr-Latn": "Organizacija znanja",
+        "sr-Cyrl": "Организација знања",
+        "en": "Knowledge Organization"
+      },
+      "subcategory": {
+        "ro": "Arhitectură cunoaștere",
+        "sr-Latn": "Arhitektura znanja",
+        "sr-Cyrl": "Архитектура знања",
+        "en": "Knowledge Systems"
+      },
+      "specialization": {
+        "ro": "Bază de cunoștințe",
+        "sr-Latn": "Baza znanja (Knowledge Base)",
+        "sr-Cyrl": "База знања (Knowledge Base)",
+        "en": "Knowledge Base"
+      },
+      "command": "/knowledgebase",
+      "name": {
+        "ro": "Bază de cunoștințe",
+        "sr-Latn": "Baza znanja (Knowledge Base)",
+        "sr-Cyrl": "База знања (Knowledge Base)",
+        "en": "Knowledge Base"
+      },
+      "description": {
+        "ro": "Structurează informația fragmentată într-un sistem coerent prin bază de cunoștințe, facilitând regăsirea și extinderea.",
+        "sr-Latn": "Strukturira razbacane informacije u dosledan sistem pomoću «Baza znanja (Knowledge Base)», olakšavajući pretragu i proširenje.",
+        "sr-Cyrl": "Структурира разбацане информације у доследан систем помоћу «База знања (Knowledge Base)», олакшавајући претрагу и проширење.",
+        "en": "Structures fragmented information into a coherent knowledge base architecture for effortless retrieval and scaling."
+      },
+      "purpose": {
+        "ro": "Ideal pentru baze de cunoștințe, taxonomii, dicționare și notițe personale (arhitectură cunoaștere).",
+        "sr-Latn": "Idealno za baze znanja, taksonomije, rečnike i lične beleške («Arhitektura znanja»).",
+        "sr-Cyrl": "Идеално за базе знања, таксономије, речнике и личне белешке («Архитектура знања»).",
+        "en": "Ideal for knowledge bases, taxonomies, encyclopedias, and personal knowledge management (knowledge systems)."
+      },
+      "example": "/knowledgebase design folder taxonomy, metadata tags, and search conventions for a team wiki",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/taxonomy"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-KNO-002",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.4",
+      "category": {
+        "ro": "Organizarea cunoașterii",
+        "sr-Latn": "Organizacija znanja",
+        "sr-Cyrl": "Организација знања",
+        "en": "Knowledge Organization"
+      },
+      "subcategory": {
+        "ro": "Relații semantice",
+        "sr-Latn": "Semantičke veze",
+        "sr-Cyrl": "Семантичке везе",
+        "en": "Semantic Relations"
+      },
+      "specialization": {
+        "ro": "Graf de cunoștințe",
+        "sr-Latn": "Graf znanja (Knowledge Graph)",
+        "sr-Cyrl": "Граф знања (Knowledge Graph)",
+        "en": "Knowledge Graph"
+      },
+      "command": "/knowledgegraph",
+      "name": {
+        "ro": "Graf de cunoștințe",
+        "sr-Latn": "Graf znanja (Knowledge Graph)",
+        "sr-Cyrl": "Граф знања (Knowledge Graph)",
+        "en": "Knowledge Graph"
+      },
+      "description": {
+        "ro": "Structurează informația fragmentată într-un sistem coerent prin graf de cunoștințe, facilitând regăsirea și extinderea.",
+        "sr-Latn": "Strukturira razbacane informacije u dosledan sistem pomoću «Graf znanja (Knowledge Graph)», olakšavajući pretragu i proširenje.",
+        "sr-Cyrl": "Структурира разбацане информације у доследан систем помоћу «Граф знања (Knowledge Graph)», олакшавајући претрагу и проширење.",
+        "en": "Structures fragmented information into a coherent knowledge graph architecture for effortless retrieval and scaling."
+      },
+      "purpose": {
+        "ro": "Ideal pentru baze de cunoștințe, taxonomii, dicționare și notițe personale (relații semantice).",
+        "sr-Latn": "Idealno za baze znanja, taksonomije, rečnike i lične beleške («Semantičke veze»).",
+        "sr-Cyrl": "Идеално за базе знања, таксономије, речнике и личне белешке («Семантичке везе»).",
+        "en": "Ideal for knowledge bases, taxonomies, encyclopedias, and personal knowledge management (semantic relations)."
+      },
+      "example": "/knowledgegraph extract subject-predicate-object triples linking AI domains, tools, and parameters",
+      "parameters": [
+        "/json"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/conceptmap"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-KNO-003",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.4",
+      "category": {
+        "ro": "Organizarea cunoașterii",
+        "sr-Latn": "Organizacija znanja",
+        "sr-Cyrl": "Организација знања",
+        "en": "Knowledge Organization"
+      },
+      "subcategory": {
+        "ro": "Cartografiere vizuală",
+        "sr-Latn": "Vizuelno mapiranje",
+        "sr-Cyrl": "Визуелно мапирање",
+        "en": "Visual Mapping"
+      },
+      "specialization": {
+        "ro": "Hartă mentală (Mind Map)",
+        "sr-Latn": "Mapa uma (Mind Map)",
+        "sr-Cyrl": "Мапа ума (Mind Map)",
+        "en": "Mind Map"
+      },
+      "command": "/mindmap",
+      "name": {
+        "ro": "Hartă mentală (Mind Map)",
+        "sr-Latn": "Mapa uma (Mind Map)",
+        "sr-Cyrl": "Мапа ума (Mind Map)",
+        "en": "Mind Map"
+      },
+      "description": {
+        "ro": "Structurează informația fragmentată într-un sistem coerent prin hartă mentală (Mind Map), facilitând regăsirea și extinderea.",
+        "sr-Latn": "Strukturira razbacane informacije u dosledan sistem pomoću «Mapa uma (Mind Map)», olakšavajući pretragu i proširenje.",
+        "sr-Cyrl": "Структурира разбацане информације у доследан систем помоћу «Мапа ума (Mind Map)», олакшавајући претрагу и проширење.",
+        "en": "Structures fragmented information into a coherent mind map architecture for effortless retrieval and scaling."
+      },
+      "purpose": {
+        "ro": "Ideal pentru baze de cunoștințe, taxonomii, dicționare și notițe personale (cartografiere vizuală).",
+        "sr-Latn": "Idealno za baze znanja, taksonomije, rečnike i lične beleške («Vizuelno mapiranje»).",
+        "sr-Cyrl": "Идеално за базе знања, таксономије, речнике и личне белешке («Визуелно мапирање»).",
+        "en": "Ideal for knowledge bases, taxonomies, encyclopedias, and personal knowledge management (visual mapping)."
+      },
+      "example": "/mindmap generate hierarchical Markdown mind map branching renewable energy subtopics",
+      "parameters": [
+        "/markdown"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/conceptmap"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-KNO-004",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.4",
+      "category": {
+        "ro": "Organizarea cunoașterii",
+        "sr-Latn": "Organizacija znanja",
+        "sr-Cyrl": "Организација знања",
+        "en": "Knowledge Organization"
+      },
+      "subcategory": {
+        "ro": "Cartografiere vizuală",
+        "sr-Latn": "Vizuelno mapiranje",
+        "sr-Cyrl": "Визуелно мапирање",
+        "en": "Visual Mapping"
+      },
+      "specialization": {
+        "ro": "Hartă conceptuală",
+        "sr-Latn": "Konceptualna mapa",
+        "sr-Cyrl": "Концептуална мапа",
+        "en": "Concept Map"
+      },
+      "command": "/conceptmap",
+      "name": {
+        "ro": "Hartă conceptuală",
+        "sr-Latn": "Konceptualna mapa",
+        "sr-Cyrl": "Концептуална мапа",
+        "en": "Concept Map"
+      },
+      "description": {
+        "ro": "Structurează informația fragmentată într-un sistem coerent prin hartă conceptuală, facilitând regăsirea și extinderea.",
+        "sr-Latn": "Strukturira razbacane informacije u dosledan sistem pomoću «Konceptualna mapa», olakšavajući pretragu i proširenje.",
+        "sr-Cyrl": "Структурира разбацане информације у доследан систем помоћу «Концептуална мапа», олакшавајући претрагу и проширење.",
+        "en": "Structures fragmented information into a coherent concept map architecture for effortless retrieval and scaling."
+      },
+      "purpose": {
+        "ro": "Ideal pentru baze de cunoștințe, taxonomii, dicționare și notițe personale (cartografiere vizuală).",
+        "sr-Latn": "Idealno za baze znanja, taksonomije, rečnike i lične beleške («Vizuelno mapiranje»).",
+        "sr-Cyrl": "Идеално за базе знања, таксономије, речнике и личне белешке («Визуелно мапирање»).",
+        "en": "Ideal for knowledge bases, taxonomies, encyclopedias, and personal knowledge management (visual mapping)."
+      },
+      "example": "/conceptmap map causal relationships between supply, demand, inflation, and interest rates",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/mindmap"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-KNO-005",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.4",
+      "category": {
+        "ro": "Organizarea cunoașterii",
+        "sr-Latn": "Organizacija znanja",
+        "sr-Cyrl": "Организација знања",
+        "en": "Knowledge Organization"
+      },
+      "subcategory": {
+        "ro": "Clasificare",
+        "sr-Latn": "Klasifikacija",
+        "sr-Cyrl": "Класификација",
+        "en": "Classification"
+      },
+      "specialization": {
+        "ro": "Taxonomie ierarhică",
+        "sr-Latn": "Hijerarhijska taksonomija",
+        "sr-Cyrl": "Хијерархијска таксономија",
+        "en": "Taxonomy"
+      },
+      "command": "/taxonomy",
+      "name": {
+        "ro": "Taxonomie ierarhică",
+        "sr-Latn": "Hijerarhijska taksonomija",
+        "sr-Cyrl": "Хијерархијска таксономија",
+        "en": "Taxonomy"
+      },
+      "description": {
+        "ro": "Structurează informația fragmentată într-un sistem coerent prin taxonomie ierarhică, facilitând regăsirea și extinderea.",
+        "sr-Latn": "Strukturira razbacane informacije u dosledan sistem pomoću «Hijerarhijska taksonomija», olakšavajući pretragu i proširenje.",
+        "sr-Cyrl": "Структурира разбацане информације у доследан систем помоћу «Хијерархијска таксономија», олакшавајући претрагу и проширење.",
+        "en": "Structures fragmented information into a coherent taxonomy architecture for effortless retrieval and scaling."
+      },
+      "purpose": {
+        "ro": "Ideal pentru baze de cunoștințe, taxonomii, dicționare și notițe personale (clasificare).",
+        "sr-Latn": "Idealno za baze znanja, taksonomije, rečnike i lične beleške («Klasifikacija»).",
+        "sr-Cyrl": "Идеално за базе знања, таксономије, речнике и личне белешке («Класификација»).",
+        "en": "Ideal for knowledge bases, taxonomies, encyclopedias, and personal knowledge management (classification)."
+      },
+      "example": "/taxonomy build a clean 4-level mutually exclusive taxonomy for an encyclopedic AI command catalog",
+      "parameters": [
+        "/json",
+        "/avoidduplicates"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/knowledgeclassification"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-KNO-006",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.4",
+      "category": {
+        "ro": "Organizarea cunoașterii",
+        "sr-Latn": "Organizacija znanja",
+        "sr-Cyrl": "Организација знања",
+        "en": "Knowledge Organization"
+      },
+      "subcategory": {
+        "ro": "Clasificare",
+        "sr-Latn": "Klasifikacija",
+        "sr-Cyrl": "Класификација",
+        "en": "Classification"
+      },
+      "specialization": {
+        "ro": "Clasificare cunoștințe",
+        "sr-Latn": "Klasifikacija znanja",
+        "sr-Cyrl": "Класификација знања",
+        "en": "Knowledge Classification"
+      },
+      "command": "/knowledgeclassification",
+      "name": {
+        "ro": "Clasificare cunoștințe",
+        "sr-Latn": "Klasifikacija znanja",
+        "sr-Cyrl": "Класификација знања",
+        "en": "Knowledge Classification"
+      },
+      "description": {
+        "ro": "Structurează informația fragmentată într-un sistem coerent prin clasificare cunoștințe, facilitând regăsirea și extinderea.",
+        "sr-Latn": "Strukturira razbacane informacije u dosledan sistem pomoću «Klasifikacija znanja», olakšavajući pretragu i proširenje.",
+        "sr-Cyrl": "Структурира разбацане информације у доследан систем помоћу «Класификација знања», олакшавајући претрагу и проширење.",
+        "en": "Structures fragmented information into a coherent knowledge classification architecture for effortless retrieval and scaling."
+      },
+      "purpose": {
+        "ro": "Ideal pentru baze de cunoștințe, taxonomii, dicționare și notițe personale (clasificare).",
+        "sr-Latn": "Idealno za baze znanja, taksonomije, rečnike i lične beleške («Klasifikacija»).",
+        "sr-Cyrl": "Идеално за базе знања, таксономије, речнике и личне белешке («Класификација»).",
+        "en": "Ideal for knowledge bases, taxonomies, encyclopedias, and personal knowledge management (classification)."
+      },
+      "example": "/knowledgeclassification assign 50 uncategorized documentation articles to canonical domain codes",
+      "parameters": [
+        "/table",
+        "/avoidduplicates"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/classification",
+        "/taxonomy"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "RES-KNO-007",
+      "domain_id": "11",
+      "domain_code": "RES",
+      "domain": {
+        "ro": "Cercetare și cunoaștere",
+        "sr-Latn": "Istraživanje i znanje",
+        "sr-Cyrl": "Истраживање и знање",
+        "en": "AI Research & Knowledge"
+      },
+      "domain_group": "domain",
+      "category_id": "11.4",
+      "category": {
+        "ro": "Organizarea cunoașterii",
+        "sr-Latn": "Organizacija znanja",
+        "sr-Cyrl": "Организација знања",
+        "en": "Knowledge Organization"
+      },
+      "subcategory": {
+        "ro": "Sinteză personală",
+        "sr-Latn": "Lična sinteza",
+        "sr-Cyrl": "Лична синтеза",
+        "en": "Personal Synthesis"
+      },
+      "specialization": {
+        "ro": "Notițe structurate",
+        "sr-Latn": "Strukturisane beleške",
+        "sr-Cyrl": "Структурисане белешке",
+        "en": "Structured Notes"
+      },
+      "command": "/structurednotes",
+      "name": {
+        "ro": "Notițe structurate",
+        "sr-Latn": "Strukturisane beleške",
+        "sr-Cyrl": "Структурисане белешке",
+        "en": "Structured Notes"
+      },
+      "description": {
+        "ro": "Structurează informația fragmentată într-un sistem coerent prin notițe structurate, facilitând regăsirea și extinderea.",
+        "sr-Latn": "Strukturira razbacane informacije u dosledan sistem pomoću «Strukturisane beleške», olakšavajući pretragu i proširenje.",
+        "sr-Cyrl": "Структурира разбацане информације у доследан систем помоћу «Структурисане белешке», олакшавајући претрагу и проширење.",
+        "en": "Structures fragmented information into a coherent structured notes architecture for effortless retrieval and scaling."
+      },
+      "purpose": {
+        "ro": "Ideal pentru baze de cunoștințe, taxonomii, dicționare și notițe personale (sinteză personală).",
+        "sr-Latn": "Idealno za baze znanja, taksonomije, rečnike i lične beleške («Lična sinteza»).",
+        "sr-Cyrl": "Идеално за базе знања, таксономије, речнике и личне белешке («Лична синтеза»).",
+        "en": "Ideal for knowledge bases, taxonomies, encyclopedias, and personal knowledge management (personal synthesis)."
+      },
+      "example": "/structurednotes convert lecture transcript into Cornell-method notes with cues and summary",
+      "parameters": [
+        "/markdown",
+        "/withheadings"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Perplexity",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/outline"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

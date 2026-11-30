@@ -1,0 +1,989 @@
+{
+  "category_id": "01.4",
+  "count": 12,
+  "commands": [
+    {
+      "id": "IMG-DIG-001",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.4",
+      "category": {
+        "ro": "Artă digitală",
+        "sr-Latn": "Digitalna umetnost",
+        "sr-Cyrl": "Дигитална уметност",
+        "en": "Digital Art"
+      },
+      "subcategory": {
+        "ro": "Pictură digitală",
+        "sr-Latn": "Digitalno slikarstvo",
+        "sr-Cyrl": "Дигитално сликарство",
+        "en": "Digital Painting"
+      },
+      "specialization": {
+        "ro": "Pictură digitală",
+        "sr-Latn": "Digitalno slikarstvo",
+        "sr-Cyrl": "Дигитално сликарство",
+        "en": "Digital Painting"
+      },
+      "command": "/digitalpainting",
+      "name": {
+        "ro": "Pictură digitală",
+        "sr-Latn": "Digitalno slikarstvo",
+        "sr-Cyrl": "Дигитално сликарство",
+        "en": "Digital Painting"
+      },
+      "description": {
+        "ro": "Produce ilustrație digitală specializată în pictură digitală, optimizată pentru producție media, jocuri video și design vizual modern.",
+        "sr-Latn": "Stvara digitalnu ilustraciju specijalizovanu za «Digitalno slikarstvo», optimizovanu za medije, video igre i savremeni vizuelni dizajn.",
+        "sr-Cyrl": "Ствара дигиталну илустрацију специјализовану за «Дигитално сликарство», оптимизовану за медије, видео игре и савремени визуелни дизајн.",
+        "en": "Produces specialized digital painting digital artwork tailored for games, film pre-production, and contemporary visual media."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru studii vizuale, pre-producție creativă și asset-uri din zona pictură digitală.",
+        "sr-Latn": "Preporučeno za vizuelne studije, kreativnu predprodukciju i sredstva iz oblasti «Digitalno slikarstvo».",
+        "sr-Cyrl": "Препоручено за визуелне студије, креативну предпродукцију и средства из области «Дигитално сликарство».",
+        "en": "Recommended for visual development, creative pre-production, and assets in digital painting."
+      },
+      "example": "/digitalpainting serene floating monastery above misty cliffs, expressive painterly brushwork",
+      "parameters": [
+        "/16:9",
+        "/4k",
+        "/volumetriclighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/conceptart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-DIG-002",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.4",
+      "category": {
+        "ro": "Artă digitală",
+        "sr-Latn": "Digitalna umetnost",
+        "sr-Cyrl": "Дигитална уметност",
+        "en": "Digital Art"
+      },
+      "subcategory": {
+        "ro": "Pre-producție",
+        "sr-Latn": "Predprodukcija",
+        "sr-Cyrl": "Предпродукција",
+        "en": "Pre-Production"
+      },
+      "specialization": {
+        "ro": "Concept Art",
+        "sr-Latn": "Concept Art",
+        "sr-Cyrl": "Concept Art",
+        "en": "Concept Art"
+      },
+      "command": "/conceptart",
+      "name": {
+        "ro": "Concept Art",
+        "sr-Latn": "Concept Art",
+        "sr-Cyrl": "Concept Art",
+        "en": "Concept Art"
+      },
+      "description": {
+        "ro": "Produce ilustrație digitală specializată în concept Art, optimizată pentru producție media, jocuri video și design vizual modern.",
+        "sr-Latn": "Stvara digitalnu ilustraciju specijalizovanu za «Concept Art», optimizovanu za medije, video igre i savremeni vizuelni dizajn.",
+        "sr-Cyrl": "Ствара дигиталну илустрацију специјализовану за «Concept Art», оптимизовану за медије, видео игре и савремени визуелни дизајн.",
+        "en": "Produces specialized concept Art digital artwork tailored for games, film pre-production, and contemporary visual media."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru studii vizuale, pre-producție creativă și asset-uri din zona pre-producție.",
+        "sr-Latn": "Preporučeno za vizuelne studije, kreativnu predprodukciju i sredstva iz oblasti «Predprodukcija».",
+        "sr-Cyrl": "Препоручено за визуелне студије, креативну предпродукцију и средства из области «Предпродукција».",
+        "en": "Recommended for visual development, creative pre-production, and assets in Pre-Production."
+      },
+      "example": "/conceptart exploration rover parked in volcanic canyon, atmospheric scale and production detail",
+      "parameters": [
+        "/16:9",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/environmentart",
+        "/mattepainting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-DIG-003",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.4",
+      "category": {
+        "ro": "Artă digitală",
+        "sr-Latn": "Digitalna umetnost",
+        "sr-Cyrl": "Дигитална уметност",
+        "en": "Digital Art"
+      },
+      "subcategory": {
+        "ro": "Medii cinematografice",
+        "sr-Latn": "Filmska okruženja",
+        "sr-Cyrl": "Филмска окружења",
+        "en": "Cinematic Environments"
+      },
+      "specialization": {
+        "ro": "Matte Painting",
+        "sr-Latn": "Matte Painting",
+        "sr-Cyrl": "Matte Painting",
+        "en": "Matte Painting"
+      },
+      "command": "/mattepainting",
+      "name": {
+        "ro": "Matte Painting",
+        "sr-Latn": "Matte Painting",
+        "sr-Cyrl": "Matte Painting",
+        "en": "Matte Painting"
+      },
+      "description": {
+        "ro": "Produce ilustrație digitală specializată în matte painting, optimizată pentru producție media, jocuri video și design vizual modern.",
+        "sr-Latn": "Stvara digitalnu ilustraciju specijalizovanu za «Matte Painting», optimizovanu za medije, video igre i savremeni vizuelni dizajn.",
+        "sr-Cyrl": "Ствара дигиталну илустрацију специјализовану за «Matte Painting», оптимизовану за медије, видео игре и савремени визуелни дизајн.",
+        "en": "Produces specialized matte painting digital artwork tailored for games, film pre-production, and contemporary visual media."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru studii vizuale, pre-producție creativă și asset-uri din zona medii cinematografice.",
+        "sr-Latn": "Preporučeno za vizuelne studije, kreativnu predprodukciju i sredstva iz oblasti «Filmska okruženja».",
+        "sr-Cyrl": "Препоручено за визуелне студије, креативну предпродукцију и средства из области «Филмска окружења».",
+        "en": "Recommended for visual development, creative pre-production, and assets in cinematic environments."
+      },
+      "example": "/mattepainting sweeping ancient citadel carved into snowy mountain range, cinema-grade realism",
+      "parameters": [
+        "/16:9",
+        "/8k",
+        "/volumetriclighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/environmentart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-DIG-004",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.4",
+      "category": {
+        "ro": "Artă digitală",
+        "sr-Latn": "Digitalna umetnost",
+        "sr-Cyrl": "Дигитална уметност",
+        "en": "Digital Art"
+      },
+      "subcategory": {
+        "ro": "Genuri narative",
+        "sr-Latn": "Narativni žanrovi",
+        "sr-Cyrl": "Наративни жанрови",
+        "en": "Narrative Genres"
+      },
+      "specialization": {
+        "ro": "Artă fantasy",
+        "sr-Latn": "Fantazijska umetnost",
+        "sr-Cyrl": "Фантазијска уметност",
+        "en": "Fantasy Art"
+      },
+      "command": "/fantasyart",
+      "name": {
+        "ro": "Artă fantasy",
+        "sr-Latn": "Fantazijska umetnost",
+        "sr-Cyrl": "Фантазијска уметност",
+        "en": "Fantasy Art"
+      },
+      "description": {
+        "ro": "Produce ilustrație digitală specializată în artă fantasy, optimizată pentru producție media, jocuri video și design vizual modern.",
+        "sr-Latn": "Stvara digitalnu ilustraciju specijalizovanu za «Fantazijska umetnost», optimizovanu za medije, video igre i savremeni vizuelni dizajn.",
+        "sr-Cyrl": "Ствара дигиталну илустрацију специјализовану за «Фантазијска уметност», оптимизовану за медије, видео игре и савремени визуелни дизајн.",
+        "en": "Produces specialized fantasy Art digital artwork tailored for games, film pre-production, and contemporary visual media."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru studii vizuale, pre-producție creativă și asset-uri din zona genuri narative.",
+        "sr-Latn": "Preporučeno za vizuelne studije, kreativnu predprodukciju i sredstva iz oblasti «Narativni žanrovi».",
+        "sr-Cyrl": "Препоручено за визуелне студије, креативну предпродукцију и средства из области «Наративни жанрови».",
+        "en": "Recommended for visual development, creative pre-production, and assets in narrative genres."
+      },
+      "example": "/fantasyart ancient crystal dragon guarding luminous forest sanctuary, epic magical atmosphere",
+      "parameters": [
+        "/16:9",
+        "/highdetail",
+        "/dramaticlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/scifiart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-DIG-005",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.4",
+      "category": {
+        "ro": "Artă digitală",
+        "sr-Latn": "Digitalna umetnost",
+        "sr-Cyrl": "Дигитална уметност",
+        "en": "Digital Art"
+      },
+      "subcategory": {
+        "ro": "Genuri narative",
+        "sr-Latn": "Narativni žanrovi",
+        "sr-Cyrl": "Наративни жанрови",
+        "en": "Narrative Genres"
+      },
+      "specialization": {
+        "ro": "Artă science-fiction",
+        "sr-Latn": "Naučno-fantastična umetnost",
+        "sr-Cyrl": "Научно-фантастична уметност",
+        "en": "Sci-Fi Art"
+      },
+      "command": "/scifiart",
+      "name": {
+        "ro": "Artă science-fiction",
+        "sr-Latn": "Naučno-fantastična umetnost",
+        "sr-Cyrl": "Научно-фантастична уметност",
+        "en": "Sci-Fi Art"
+      },
+      "description": {
+        "ro": "Produce ilustrație digitală specializată în artă science-fiction, optimizată pentru producție media, jocuri video și design vizual modern.",
+        "sr-Latn": "Stvara digitalnu ilustraciju specijalizovanu za «Naučno-fantastična umetnost», optimizovanu za medije, video igre i savremeni vizuelni dizajn.",
+        "sr-Cyrl": "Ствара дигиталну илустрацију специјализовану за «Научно-фантастична уметност», оптимизовану за медије, видео игре и савремени визуелни дизајн.",
+        "en": "Produces specialized Sci-Fi Art digital artwork tailored for games, film pre-production, and contemporary visual media."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru studii vizuale, pre-producție creativă și asset-uri din zona genuri narative.",
+        "sr-Latn": "Preporučeno za vizuelne studije, kreativnu predprodukciju i sredstva iz oblasti «Narativni žanrovi».",
+        "sr-Cyrl": "Препоручено за визуелне студије, креативну предпродукцију и средства из области «Наративни жанрови».",
+        "en": "Recommended for visual development, creative pre-production, and assets in narrative genres."
+      },
+      "example": "/scifiart orbital shipyard assembling sleek starship above ringed gas giant, hard sci-fi scale",
+      "parameters": [
+        "/16:9",
+        "/8k",
+        "/rimlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/spaceopera",
+        "/cyberpunk"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-DIG-006",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.4",
+      "category": {
+        "ro": "Artă digitală",
+        "sr-Latn": "Digitalna umetnost",
+        "sr-Cyrl": "Дигитална уметност",
+        "en": "Digital Art"
+      },
+      "subcategory": {
+        "ro": "Personaje",
+        "sr-Latn": "Likovi",
+        "sr-Cyrl": "Ликови",
+        "en": "Characters"
+      },
+      "specialization": {
+        "ro": "Artă de personaje",
+        "sr-Latn": "Dizajn likova",
+        "sr-Cyrl": "Дизајн ликова",
+        "en": "Character Art"
+      },
+      "command": "/characterart",
+      "name": {
+        "ro": "Artă de personaje",
+        "sr-Latn": "Dizajn likova",
+        "sr-Cyrl": "Дизајн ликова",
+        "en": "Character Art"
+      },
+      "description": {
+        "ro": "Produce ilustrație digitală specializată în artă de personaje, optimizată pentru producție media, jocuri video și design vizual modern.",
+        "sr-Latn": "Stvara digitalnu ilustraciju specijalizovanu za «Dizajn likova», optimizovanu za medije, video igre i savremeni vizuelni dizajn.",
+        "sr-Cyrl": "Ствара дигиталну илустрацију специјализовану за «Дизајн ликова», оптимизовану за медије, видео игре и савремени визуелни дизајн.",
+        "en": "Produces specialized character Art digital artwork tailored for games, film pre-production, and contemporary visual media."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru studii vizuale, pre-producție creativă și asset-uri din zona personaje.",
+        "sr-Latn": "Preporučeno za vizuelne studije, kreativnu predprodukciju i sredstva iz oblasti «Likovi».",
+        "sr-Cyrl": "Препоручено за визуелне студије, креативну предпродукцију и средства из области «Ликови».",
+        "en": "Recommended for visual development, creative pre-production, and assets in characters."
+      },
+      "example": "/characterart full-body turnaround sheet of steampunk cartographer with brass astrolabe",
+      "parameters": [
+        "/4:5",
+        "/consistentstyle",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/gamecharacter"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-DIG-007",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.4",
+      "category": {
+        "ro": "Artă digitală",
+        "sr-Latn": "Digitalna umetnost",
+        "sr-Cyrl": "Дигитална уметност",
+        "en": "Digital Art"
+      },
+      "subcategory": {
+        "ro": "Medii",
+        "sr-Latn": "Okruženja",
+        "sr-Cyrl": "Окружења",
+        "en": "Environments"
+      },
+      "specialization": {
+        "ro": "Artă de mediu",
+        "sr-Latn": "Dizajn okruženja",
+        "sr-Cyrl": "Дизајн окружења",
+        "en": "Environment Art"
+      },
+      "command": "/environmentart",
+      "name": {
+        "ro": "Artă de mediu",
+        "sr-Latn": "Dizajn okruženja",
+        "sr-Cyrl": "Дизајн окружења",
+        "en": "Environment Art"
+      },
+      "description": {
+        "ro": "Produce ilustrație digitală specializată în artă de mediu, optimizată pentru producție media, jocuri video și design vizual modern.",
+        "sr-Latn": "Stvara digitalnu ilustraciju specijalizovanu za «Dizajn okruženja», optimizovanu za medije, video igre i savremeni vizuelni dizajn.",
+        "sr-Cyrl": "Ствара дигиталну илустрацију специјализовану за «Дизајн окружења», оптимизовану за медије, видео игре и савремени визуелни дизајн.",
+        "en": "Produces specialized environment Art digital artwork tailored for games, film pre-production, and contemporary visual media."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru studii vizuale, pre-producție creativă și asset-uri din zona medii.",
+        "sr-Latn": "Preporučeno za vizuelne studije, kreativnu predprodukciju i sredstva iz oblasti «Okruženja».",
+        "sr-Cyrl": "Препоручено за визуелне студије, креативну предпродукцију и средства из области «Окружења».",
+        "en": "Recommended for visual development, creative pre-production, and assets in environments."
+      },
+      "example": "/environmentart overgrown sunken cathedral illuminated by shafts of turquoise sunlight",
+      "parameters": [
+        "/16:9",
+        "/volumetriclighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/conceptart",
+        "/mattepainting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-DIG-008",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.4",
+      "category": {
+        "ro": "Artă digitală",
+        "sr-Latn": "Digitalna umetnost",
+        "sr-Cyrl": "Дигитална уметност",
+        "en": "Digital Art"
+      },
+      "subcategory": {
+        "ro": "Jocuri video",
+        "sr-Latn": "Video igre",
+        "sr-Cyrl": "Видео игре",
+        "en": "Video Games"
+      },
+      "specialization": {
+        "ro": "Artă pentru jocuri",
+        "sr-Latn": "Umetnost za igre",
+        "sr-Cyrl": "Уметност за игре",
+        "en": "Game Art"
+      },
+      "command": "/gameart",
+      "name": {
+        "ro": "Artă pentru jocuri",
+        "sr-Latn": "Umetnost za igre",
+        "sr-Cyrl": "Уметност за игре",
+        "en": "Game Art"
+      },
+      "description": {
+        "ro": "Produce ilustrație digitală specializată în artă pentru jocuri, optimizată pentru producție media, jocuri video și design vizual modern.",
+        "sr-Latn": "Stvara digitalnu ilustraciju specijalizovanu za «Umetnost za igre», optimizovanu za medije, video igre i savremeni vizuelni dizajn.",
+        "sr-Cyrl": "Ствара дигиталну илустрацију специјализовану за «Уметност за игре», оптимизовану за медије, видео игре и савремени визуелни дизајн.",
+        "en": "Produces specialized game Art digital artwork tailored for games, film pre-production, and contemporary visual media."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru studii vizuale, pre-producție creativă și asset-uri din zona jocuri video.",
+        "sr-Latn": "Preporučeno za vizuelne studije, kreativnu predprodukciju i sredstva iz oblasti «Video igre».",
+        "sr-Cyrl": "Препоручено за визуелне студије, креативну предпродукцију и средства из области «Видео игре».",
+        "en": "Recommended for visual development, creative pre-production, and assets in video games."
+      },
+      "example": "/gameart stylized RPG alchemy tavern interior with glowing potions and warm hearth light",
+      "parameters": [
+        "/16:9",
+        "/consistentstyle"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/gameasset",
+        "/isometricart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-DIG-009",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.4",
+      "category": {
+        "ro": "Artă digitală",
+        "sr-Latn": "Digitalna umetnost",
+        "sr-Cyrl": "Дигитална уметност",
+        "en": "Digital Art"
+      },
+      "subcategory": {
+        "ro": "Stiluri geometrice",
+        "sr-Latn": "Geometrijski stilovi",
+        "sr-Cyrl": "Геометријски стилови",
+        "en": "Stylized Digital"
+      },
+      "specialization": {
+        "ro": "Pixel Art",
+        "sr-Latn": "Pixel Art",
+        "sr-Cyrl": "Pixel Art",
+        "en": "Pixel Art"
+      },
+      "command": "/pixelart",
+      "name": {
+        "ro": "Pixel Art",
+        "sr-Latn": "Pixel Art",
+        "sr-Cyrl": "Pixel Art",
+        "en": "Pixel Art"
+      },
+      "description": {
+        "ro": "Produce ilustrație digitală specializată în Pixel Art, optimizată pentru producție media, jocuri video și design vizual modern.",
+        "sr-Latn": "Stvara digitalnu ilustraciju specijalizovanu za «Pixel Art», optimizovanu za medije, video igre i savremeni vizuelni dizajn.",
+        "sr-Cyrl": "Ствара дигиталну илустрацију специјализовану за «Pixel Art», оптимизовану за медије, видео игре и савремени визуелни дизајн.",
+        "en": "Produces specialized Pixel Art digital artwork tailored for games, film pre-production, and contemporary visual media."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru studii vizuale, pre-producție creativă și asset-uri din zona stiluri geometrice.",
+        "sr-Latn": "Preporučeno za vizuelne studije, kreativnu predprodukciju i sredstva iz oblasti «Geometrijski stilovi».",
+        "sr-Cyrl": "Препоручено за визуелне студије, креативну предпродукцију и средства из области «Геометријски стилови».",
+        "en": "Recommended for visual development, creative pre-production, and assets in stylized digital."
+      },
+      "example": "/pixelart 16-bit cyberpunk ramen stall in rain, crisp pixel clusters and cozy neon palette",
+      "parameters": [
+        "/1:1",
+        "/neonlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/voxelart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-DIG-010",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.4",
+      "category": {
+        "ro": "Artă digitală",
+        "sr-Latn": "Digitalna umetnost",
+        "sr-Cyrl": "Дигитална уметност",
+        "en": "Digital Art"
+      },
+      "subcategory": {
+        "ro": "Stiluri geometrice",
+        "sr-Latn": "Geometrijski stilovi",
+        "sr-Cyrl": "Геометријски стилови",
+        "en": "Stylized Digital"
+      },
+      "specialization": {
+        "ro": "Voxel Art",
+        "sr-Latn": "Voxel Art",
+        "sr-Cyrl": "Voxel Арт",
+        "en": "Voxel Art"
+      },
+      "command": "/voxelart",
+      "name": {
+        "ro": "Voxel Art",
+        "sr-Latn": "Voxel Art",
+        "sr-Cyrl": "Voxel Арт",
+        "en": "Voxel Art"
+      },
+      "description": {
+        "ro": "Produce ilustrație digitală specializată în Voxel Art, optimizată pentru producție media, jocuri video și design vizual modern.",
+        "sr-Latn": "Stvara digitalnu ilustraciju specijalizovanu za «Voxel Art», optimizovanu za medije, video igre i savremeni vizuelni dizajn.",
+        "sr-Cyrl": "Ствара дигиталну илустрацију специјализовану за «Voxel Арт», оптимизовану за медије, видео игре и савремени визуелни дизајн.",
+        "en": "Produces specialized Voxel Art digital artwork tailored for games, film pre-production, and contemporary visual media."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru studii vizuale, pre-producție creativă și asset-uri din zona stiluri geometrice.",
+        "sr-Latn": "Preporučeno za vizuelne studije, kreativnu predprodukciju i sredstva iz oblasti «Geometrijski stilovi».",
+        "sr-Cyrl": "Препоручено за визуелне студије, креативну предпродукцију и средства из области «Геометријски стилови».",
+        "en": "Recommended for visual development, creative pre-production, and assets in stylized digital."
+      },
+      "example": "/voxelart miniature floating island bakery built from colorful 3D cubic voxels, bright daylight",
+      "parameters": [
+        "/1:1",
+        "/isometric"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/pixelart",
+        "/lowpoly"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-DIG-011",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.4",
+      "category": {
+        "ro": "Artă digitală",
+        "sr-Latn": "Digitalna umetnost",
+        "sr-Cyrl": "Дигитална уметност",
+        "en": "Digital Art"
+      },
+      "subcategory": {
+        "ro": "Stiluri geometrice",
+        "sr-Latn": "Geometrijski stilovi",
+        "sr-Cyrl": "Геометријски стилови",
+        "en": "Stylized Digital"
+      },
+      "specialization": {
+        "ro": "Low Poly",
+        "sr-Latn": "Low Poly stil",
+        "sr-Cyrl": "Low Poly стил",
+        "en": "Low Poly"
+      },
+      "command": "/lowpoly",
+      "name": {
+        "ro": "Low Poly",
+        "sr-Latn": "Low Poly stil",
+        "sr-Cyrl": "Low Poly стил",
+        "en": "Low Poly"
+      },
+      "description": {
+        "ro": "Produce ilustrație digitală specializată în low poly, optimizată pentru producție media, jocuri video și design vizual modern.",
+        "sr-Latn": "Stvara digitalnu ilustraciju specijalizovanu za «Low Poly stil», optimizovanu za medije, video igre i savremeni vizuelni dizajn.",
+        "sr-Cyrl": "Ствара дигиталну илустрацију специјализовану за «Low Poly стил», оптимизовану за медије, видео игре и савремени визуелни дизајн.",
+        "en": "Produces specialized low poly digital artwork tailored for games, film pre-production, and contemporary visual media."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru studii vizuale, pre-producție creativă și asset-uri din zona stiluri geometrice.",
+        "sr-Latn": "Preporučeno za vizuelne studije, kreativnu predprodukciju i sredstva iz oblasti «Geometrijski stilovi».",
+        "sr-Cyrl": "Препоручено за визуелне студије, креативну предпродукцију и средства из области «Геометријски стилови».",
+        "en": "Recommended for visual development, creative pre-production, and assets in stylized digital."
+      },
+      "example": "/lowpoly stylized alpine deer in faceted geometric forest, clean flat-shaded pastel lighting",
+      "parameters": [
+        "/16:9",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/voxelart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-DIG-012",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.4",
+      "category": {
+        "ro": "Artă digitală",
+        "sr-Latn": "Digitalna umetnost",
+        "sr-Cyrl": "Дигитална уметност",
+        "en": "Digital Art"
+      },
+      "subcategory": {
+        "ro": "Stiluri geometrice",
+        "sr-Latn": "Geometrijski stilovi",
+        "sr-Cyrl": "Геометријски стилови",
+        "en": "Stylized Digital"
+      },
+      "specialization": {
+        "ro": "Artă izometrică",
+        "sr-Latn": "Izometrijska umetnost",
+        "sr-Cyrl": "Изометријска уметност",
+        "en": "Isometric Art"
+      },
+      "command": "/isometricart",
+      "name": {
+        "ro": "Artă izometrică",
+        "sr-Latn": "Izometrijska umetnost",
+        "sr-Cyrl": "Изометријска уметност",
+        "en": "Isometric Art"
+      },
+      "description": {
+        "ro": "Produce ilustrație digitală specializată în artă izometrică, optimizată pentru producție media, jocuri video și design vizual modern.",
+        "sr-Latn": "Stvara digitalnu ilustraciju specijalizovanu za «Izometrijska umetnost», optimizovanu za medije, video igre i savremeni vizuelni dizajn.",
+        "sr-Cyrl": "Ствара дигиталну илустрацију специјализовану за «Изометријска уметност», оптимизовану за медије, видео игре и савремени визуелни дизајн.",
+        "en": "Produces specialized isometric Art digital artwork tailored for games, film pre-production, and contemporary visual media."
+      },
+      "purpose": {
+        "ro": "Recomandat pentru studii vizuale, pre-producție creativă și asset-uri din zona stiluri geometrice.",
+        "sr-Latn": "Preporučeno za vizuelne studije, kreativnu predprodukciju i sredstva iz oblasti «Geometrijski stilovi».",
+        "sr-Cyrl": "Препоручено за визуелне студије, креативну предпродукцију и средства из области «Геометријски стилови».",
+        "en": "Recommended for visual development, creative pre-production, and assets in stylized digital."
+      },
+      "example": "/isometricart cutaway diorama of modern smart greenhouse with solar roof and hydroponic racks",
+      "parameters": [
+        "/1:1",
+        "/isometric",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/isometric"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

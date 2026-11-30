@@ -1,0 +1,2044 @@
+#!/usr/bin/env python3
+"""
+Self-contained single-file HTML generator for UNIVERSAL AI COMMANDS v1.1.
+Zero external dependencies - designed for freeHTML.dev and offline browsers.
+Supports 4 languages: RO, SR Ekavica Latin, SR Ekavica Cyrillic, EN.
+"""
+
+import json
+
+
+def _pack_payload(payload: dict) -> dict:
+    """Losslessly deduplicate repeated localized objects & arrays for a compact freeHTML.dev bundle."""
+    pool: list = []
+    pool_idx: dict[str, int] = {}
+
+    def intern(obj) -> int:
+        key = json.dumps(obj, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
+        idx = pool_idx.get(key)
+        if idx is None:
+            idx = len(pool)
+            pool_idx[key] = idx
+            pool.append(obj)
+        return idx
+
+    def pack_loc(obj: dict) -> list[str]:
+        # [ro, sr-Latn, sr-Cyrl, en] - saves ~36 bytes of repeated keys per localized object!
+        return [obj["ro"], obj["sr-Latn"], obj["sr-Cyrl"], obj["en"]]
+
+    packed_cmds = []
+    default_date = payload["meta"]["verified_date"]
+    for c in payload["commands"]:
+        rec = [
+            c["id"],                              # 0
+            c["domain_id"],                       # 1
+            c["category_id"],                     # 2
+            intern(pack_loc(c["category"])),      # 3
+            intern(pack_loc(c["subcategory"])),   # 4
+            c["command"],                         # 5
+            pack_loc(c["name"]),                  # 6
+            pack_loc(c["description"]),           # 7
+            pack_loc(c["purpose"]),               # 8
+            c["example"],                         # 9
+            intern(c["parameters"]),              # 10
+            c["compatibility_class"],             # 11
+            intern(pack_loc(c["compatibility_note"])),  # 12
+            intern(c["platforms"]),               # 13
+            c["synonyms"],                        # 14
+            intern(pack_loc(c["restrictions"])),  # 15
+            c["difficulty"],                      # 16
+            1 if c["verified"] else 0,            # 17
+        ]
+        if c["verified_date"] != default_date:
+            rec.append(c["verified_date"])        # 18 optional
+        packed_cmds.append(rec)
+
+    return {
+        "meta": payload["meta"],
+        "domains": payload["domains"],
+        "platforms": payload["platforms"],
+        "changelog": payload["changelog"],
+        "pool": pool,
+        "cmds": packed_cmds,
+    }
+
+
+def build_html(payload: dict) -> str:
+    packed = _pack_payload(payload)
+    # Safely serialize JSON for embedding inside <script type="application/json">
+    # Prevent accidental </script> termination
+    json_blob = json.dumps(packed, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
+    return f'''<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Universal encyclopedia of 1,012 standardized AI commands across 30 domains, plus verified native syntax for Midjourney, Stable Diffusion, ChatGPT, Claude, Cursor, Suno and Runway. Four languages, zero tracking.">
+<meta name="theme-color" content="#f6f7fb">
+<meta property="og:title" content="Universal AI Commands - The Complete AI Prompt & Command Encyclopedia">
+<meta property="og:description" content="1,012 unique AI commands across 30 domains with Prompt Builder, comparison matrix, duplicate validator and 4 languages (EN, RO, SR Latin, SR Cyrillic).">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://tekideki.github.io/Universal-AI-Commands/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://tekideki.github.io/Universal-AI-Commands/">
+<title>Universal AI Commands - Master Catalog v{payload["meta"]["version"]}</title>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebApplication","name":"Universal AI Commands","description":"Universal encyclopedia of 1,012 standardized AI commands across 30 domains with verified native platform syntax, Prompt Builder and 4 languages.","url":"https://tekideki.github.io/Universal-AI-Commands/","applicationCategory":"DeveloperApplication","operatingSystem":"Any","inLanguage":["en","ro","sr-Latn","sr-Cyrl"],"offers":{{"@type":"Offer","price":"0","priceCurrency":"USD"}}}}</script>
+<style>
+:root {{
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --surface-2: #f0f2f8;
+  --surface-hover: #eaeef7;
+  --border: #dfe4f0;
+  --border-strong: #c8d0e4;
+  --text: #131826;
+  --text-muted: #55607a;
+  --text-soft: #7b86a2;
+  --accent: #3b5bdb;
+  --accent-hover: #2f4bc4;
+  --accent-soft: #edf2ff;
+  --accent-text: #2b44b5;
+  --emerald: #0ca678;
+  --emerald-soft: #e6fcf5;
+  --emerald-text: #087f5b;
+  --amber: #d97706;
+  --amber-soft: #fff8e6;
+  --amber-text: #9a5204;
+  --violet: #7c3aed;
+  --violet-soft: #f3ecff;
+  --violet-text: #5b21b6;
+  --rose: #d6336c;
+  --rose-soft: #fff0f6;
+  --rose-text: #a61e4d;
+  --warn-bg: #fff9db;
+  --warn-border: #f5d669;
+  --warn-text: #664d03;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 18px 46px rgba(15, 23, 42, 0.16);
+  --radius: 12px;
+  --radius-sm: 8px;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Liberation Sans", sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+}}
+[data-theme="dark"] {{
+  --bg: #0c101b;
+  --surface: #141a29;
+  --surface-2: #1c2438;
+  --surface-hover: #242f48;
+  --border: #27324b;
+  --border-strong: #39486b;
+  --text: #eef2ff;
+  --text-muted: #a6b2ce;
+  --text-soft: #7c89a8;
+  --accent: #6382ff;
+  --accent-hover: #7c97ff;
+  --accent-soft: rgba(99, 130, 255, 0.16);
+  --accent-text: #a5b8ff;
+  --emerald: #20c997;
+  --emerald-soft: rgba(32, 201, 151, 0.14);
+  --emerald-text: #63e6be;
+  --amber: #f59f00;
+  --amber-soft: rgba(245, 159, 0, 0.16);
+  --amber-text: #ffd43b;
+  --violet: #a78bfa;
+  --violet-soft: rgba(167, 139, 250, 0.16);
+  --violet-text: #c4b5fd;
+  --rose: #f06595;
+  --rose-soft: rgba(240, 101, 149, 0.15);
+  --rose-text: #faa2c1;
+  --warn-bg: rgba(245, 159, 0, 0.12);
+  --warn-border: rgba(245, 159, 0, 0.35);
+  --warn-text: #ffe066;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 22px 54px rgba(0, 0, 0, 0.55);
+}}
+
+*, *::before, *::after {{ box-sizing: border-box; }}
+html, body {{ margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.5; -webkit-font-smoothing: antialiased; }}
+button, input, select, textarea {{ font-family: inherit; color: inherit; }}
+button {{ cursor: pointer; }}
+
+/* Top Header */
+.topbar {{
+  position: sticky; top: 0; z-index: 40;
+  background: var(--surface); border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}}
+.topbar-inner {{
+  max-width: 1520px; margin: 0 auto; padding: 12px 20px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px; justify-content: space-between;
+}}
+.brand {{ display: flex; align-items: center; gap: 12px; min-width: 240px; }}
+.brand-logo {{
+  width: 40px; height: 40px; border-radius: 10px;
+  background: linear-gradient(135deg, var(--accent), var(--violet));
+  display: flex; align-items: center; justify-content: center; color: #fff;
+  font-family: var(--font-mono); font-weight: 800; font-size: 17px; letter-spacing: -0.5px;
+  flex-shrink: 0;
+}}
+.brand-title {{ font-size: 16px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }}
+.brand-sub {{ font-size: 12px; color: var(--text-muted); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }}
+.ver-pill {{
+  font-family: var(--font-mono); font-size: 11px; font-weight: 700;
+  background: var(--accent-soft); color: var(--accent-text);
+  padding: 1px 7px; border-radius: 999px;
+}}
+
+.topbar-controls {{ display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }}
+.lang-switch {{
+  display: inline-flex; background: var(--surface-2); border: 1px solid var(--border);
+  border-radius: 9px; padding: 3px; gap: 2px;
+}}
+.lang-btn {{
+  border: none; background: transparent; padding: 5px 9px; border-radius: 6px;
+  font-size: 12px; font-weight: 700; color: var(--text-muted); transition: all 0.15s;
+}}
+.lang-btn:hover {{ color: var(--text); }}
+.lang-btn.active {{ background: var(--surface); color: var(--accent); box-shadow: var(--shadow-sm); }}
+
+.btn {{
+  display: inline-flex; align-items: center; gap: 6px;
+  border: 1px solid var(--border); background: var(--surface);
+  color: var(--text); padding: 7px 12px; border-radius: var(--radius-sm);
+  font-size: 13px; font-weight: 600; transition: all 0.15s; white-space: nowrap;
+}}
+.btn:hover {{ background: var(--surface-2); border-color: var(--border-strong); }}
+.btn-primary {{ background: var(--accent); border-color: var(--accent); color: #fff; }}
+.btn-primary:hover {{ background: var(--accent-hover); border-color: var(--accent-hover); color: #fff; }}
+.btn-sm {{ padding: 4px 9px; font-size: 12px; }}
+.btn-icon {{ padding: 7px 9px; }}
+.btn-ghost {{ border-color: transparent; background: transparent; }}
+.btn-ghost:hover {{ background: var(--surface-2); }}
+.btn-active {{ background: var(--accent-soft); border-color: var(--accent); color: var(--accent-text); }}
+
+/* Nav Tabs Bar */
+.navtabs {{
+  background: var(--surface); border-bottom: 1px solid var(--border);
+}}
+.navtabs-inner {{
+  max-width: 1520px; margin: 0 auto; padding: 0 20px;
+  display: flex; align-items: center; gap: 4px; overflow-x: auto;
+}}
+.navtab {{
+  border: none; background: transparent; padding: 11px 14px; font-size: 13px; font-weight: 600;
+  color: var(--text-muted); border-bottom: 2px solid transparent;
+  display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; transition: all 0.15s;
+}}
+.navtab:hover {{ color: var(--text); }}
+.navtab.active {{ color: var(--accent); border-bottom-color: var(--accent); }}
+.nav-badge {{
+  font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 999px;
+  background: var(--surface-2); color: var(--text-muted);
+}}
+.navtab.active .nav-badge {{ background: var(--accent-soft); color: var(--accent-text); }}
+
+/* Main App Layout */
+.layout {{
+  max-width: 1520px; margin: 0 auto; padding: 18px 20px 80px;
+  display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 20px; align-items: start;
+}}
+@media (max-width: 1020px) {{
+  .layout {{ grid-template-columns: 1fr; }}
+  .sidebar {{ position: static !important; max-height: none !important; }}
+}}
+
+/* Sidebar */
+.sidebar {{
+  position: sticky; top: 118px; max-height: calc(100vh - 134px); overflow-y: auto;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 14px; box-shadow: var(--shadow-sm);
+}}
+.sidebar-section-title {{
+  font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--text-soft); margin: 14px 6px 6px; display: flex; align-items: center; justify-content: space-between;
+}}
+.sidebar-section-title:first-child {{ margin-top: 2px; }}
+.dom-item {{
+  width: 100%; text-align: left; border: none; background: transparent;
+  padding: 7px 9px; border-radius: 8px; display: flex; align-items: center; gap: 8px;
+  font-size: 13px; color: var(--text); transition: all 0.12s; margin-bottom: 2px;
+}}
+.dom-item:hover {{ background: var(--surface-2); }}
+.dom-item.active {{ background: var(--accent-soft); color: var(--accent-text); font-weight: 700; }}
+.dom-num {{
+  font-family: var(--font-mono); font-size: 11px; font-weight: 700;
+  color: var(--text-soft); min-width: 22px;
+}}
+.dom-item.active .dom-num {{ color: var(--accent); }}
+.dom-label {{ flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }}
+.dom-count {{
+  font-size: 11px; font-weight: 600; color: var(--text-soft);
+  background: var(--surface-2); padding: 1px 6px; border-radius: 999px;
+}}
+.dom-item.active .dom-count {{ background: var(--surface); color: var(--accent-text); }}
+.dom-item.platform-dom {{ border-left: 3px solid var(--emerald); }}
+
+/* Stats Strip */
+.stats-strip {{
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px;
+}}
+@media (max-width: 720px) {{ .stats-strip {{ grid-template-columns: repeat(2, 1fr); }} }}
+.stat-card {{
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 12px 14px; box-shadow: var(--shadow-sm);
+}}
+.stat-val {{ font-size: 22px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }}
+.stat-lbl {{ font-size: 12px; color: var(--text-muted); margin-top: 3px; }}
+
+/* Search & Filter Toolbar */
+.toolbar {{
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 14px; margin-bottom: 14px; box-shadow: var(--shadow-sm);
+}}
+.search-row {{ display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }}
+.search-wrap {{ position: relative; flex: 1; min-width: 240px; }}
+.search-wrap svg {{ position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--text-soft); pointer-events: none; }}
+.search-input {{
+  width: 100%; padding: 10px 36px 10px 38px; border: 1px solid var(--border-strong);
+  border-radius: 9px; background: var(--bg); font-size: 14px; outline: none; transition: border-color 0.15s;
+}}
+.search-input:focus {{ border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }}
+.search-clear {{
+  position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
+  border: none; background: transparent; color: var(--text-soft); font-size: 16px; padding: 2px 6px;
+}}
+.filters-grid {{
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 8px;
+}}
+.filter-select {{
+  width: 100%; padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px;
+  background: var(--surface-2); font-size: 12.5px; font-weight: 500; outline: none;
+}}
+.filter-select:focus {{ border-color: var(--accent); }}
+.quick-row {{
+  margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+}}
+.quick-chips {{ display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }}
+.results-info {{ font-size: 12.5px; color: var(--text-muted); font-weight: 600; }}
+
+/* Domain Warning Banner */
+.warn-banner {{
+  background: var(--warn-bg); border: 1px solid var(--warn-border); color: var(--warn-text);
+  border-radius: var(--radius-sm); padding: 10px 14px; font-size: 13px; margin-bottom: 14px;
+  display: flex; align-items: flex-start; gap: 10px;
+}}
+
+/* Command Cards Grid */
+.cards-grid {{
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 14px;
+}}
+@media (max-width: 480px) {{ .cards-grid {{ grid-template-columns: 1fr; }} }}
+
+.card {{
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 15px; display: flex; flex-direction: column; gap: 9px;
+  box-shadow: var(--shadow-sm); transition: transform 0.14s, border-color 0.14s, box-shadow 0.14s;
+}}
+.card:hover {{ border-color: var(--accent); box-shadow: var(--shadow-md); transform: translateY(-1px); }}
+.card.is-platform {{ border-top: 3px solid var(--emerald); }}
+.card.is-selected {{ border-color: var(--violet); box-shadow: 0 0 0 2px var(--violet-soft); }}
+
+.card-head {{ display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }}
+.cmd-token {{
+  font-family: var(--font-mono); font-size: 15px; font-weight: 800;
+  color: var(--accent-text); background: var(--accent-soft);
+  padding: 4px 10px; border-radius: 7px; word-break: break-word; cursor: pointer;
+  border: 1px solid transparent; transition: border-color 0.15s;
+}}
+.card.is-platform .cmd-token {{ background: var(--emerald-soft); color: var(--emerald-text); }}
+.cmd-token:hover {{ border-color: currentColor; }}
+
+.card-id {{ font-family: var(--font-mono); font-size: 11px; color: var(--text-soft); white-space: nowrap; }}
+.card-title {{ font-size: 14.5px; font-weight: 700; line-height: 1.3; }}
+.card-crumb {{ font-size: 11.5px; color: var(--text-soft); }}
+.card-desc {{ font-size: 13px; color: var(--text-muted); line-height: 1.48; flex: 1; }}
+.card-example {{
+  font-family: var(--font-mono); font-size: 11.5px; color: var(--text);
+  background: var(--surface-2); border: 1px solid var(--border);
+  border-radius: 7px; padding: 8px 10px; overflow-x: auto; white-space: pre-wrap; word-break: break-word;
+}}
+
+.badges-row {{ display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }}
+.badge {{
+  font-size: 10.5px; font-weight: 700; padding: 2px 7px; border-radius: 999px;
+  display: inline-flex; align-items: center; gap: 4px; letter-spacing: 0.01em;
+}}
+.b-universal {{ background: var(--accent-soft); color: var(--accent-text); }}
+.b-platform {{ background: var(--emerald-soft); color: var(--emerald-text); }}
+.b-param {{ background: var(--amber-soft); color: var(--amber-text); }}
+.b-workflow {{ background: var(--violet-soft); color: var(--violet-text); }}
+.b-alias {{ background: var(--rose-soft); color: var(--rose-text); }}
+.b-neutral {{ background: var(--surface-2); color: var(--text-muted); }}
+.b-syn {{
+  font-family: var(--font-mono); font-size: 11px; background: var(--surface-2);
+  color: var(--text-muted); border: 1px solid var(--border); cursor: pointer;
+  padding: 1px 6px; border-radius: 6px;
+}}
+.b-syn:hover {{ border-color: var(--accent); color: var(--accent); }}
+
+.card-actions {{
+  display: flex; flex-wrap: wrap; gap: 5px; padding-top: 8px; border-top: 1px solid var(--border);
+  align-items: center; justify-content: space-between;
+}}
+.card-actions-left, .card-actions-right {{ display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }}
+.fav-star {{ font-size: 15px; line-height: 1; }}
+.fav-star.on {{ color: #f59f00; }}
+
+/* Pagination */
+.pagination {{
+  display: flex; justify-content: center; align-items: center; gap: 8px;
+  margin-top: 20px; flex-wrap: wrap;
+}}
+
+/* Secondary Views (Prompt Builder, Platforms, Changelog, Docs) */
+.panel {{
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 20px; box-shadow: var(--shadow-sm); margin-bottom: 16px;
+}}
+.panel h2 {{ margin: 0 0 8px; font-size: 19px; letter-spacing: -0.02em; }}
+.panel h3 {{ margin: 16px 0 8px; font-size: 15px; }}
+.panel p {{ margin: 0 0 10px; color: var(--text-muted); font-size: 13.5px; }}
+
+/* Prompt Builder */
+.builder-grid {{ display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }}
+@media (max-width: 860px) {{ .builder-grid {{ grid-template-columns: 1fr; }} }}
+.token-tray {{
+  display: flex; flex-wrap: wrap; gap: 6px; min-height: 46px;
+  padding: 10px; border: 1px dashed var(--border-strong); border-radius: 9px;
+  background: var(--bg); margin-bottom: 12px; align-items: center;
+}}
+.tray-pill {{
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: var(--font-mono); font-size: 12.5px; font-weight: 700;
+  padding: 4px 9px; border-radius: 7px; background: var(--accent-soft); color: var(--accent-text);
+}}
+.tray-pill.is-plat {{ background: var(--emerald-soft); color: var(--emerald-text); }}
+.tray-pill button {{ border: none; background: transparent; font-weight: 800; padding: 0 2px; color: inherit; }}
+.prompt-output {{
+  width: 100%; min-height: 120px; padding: 12px; border: 1px solid var(--border-strong);
+  border-radius: 9px; background: var(--surface-2); font-family: var(--font-mono);
+  font-size: 12.5px; line-height: 1.55; resize: vertical;
+}}
+
+/* Tables (Changelog, Compare, Platforms, Audit) */
+.data-table-wrap {{ overflow-x: auto; }}
+table.data-table {{
+  width: 100%; border-collapse: collapse; font-size: 13px;
+}}
+table.data-table th, table.data-table td {{
+  text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top;
+}}
+table.data-table th {{
+  background: var(--surface-2); font-size: 11.5px; text-transform: uppercase;
+  letter-spacing: 0.04em; color: var(--text-muted); font-weight: 700;
+}}
+table.data-table tr:hover td {{ background: var(--surface-2); }}
+code.inline {{
+  font-family: var(--font-mono); font-size: 12px; background: var(--surface-2);
+  padding: 2px 6px; border-radius: 5px; border: 1px solid var(--border);
+}}
+
+/* Floating Compare / Builder Bar */
+.floating-bar {{
+  position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
+  z-index: 50; background: var(--text); color: var(--surface);
+  padding: 10px 16px; border-radius: 999px; box-shadow: var(--shadow-lg);
+  display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 600;
+}}
+.floating-bar .btn {{ background: var(--accent); border-color: var(--accent); color: #fff; border-radius: 999px; }}
+.floating-bar .btn-clear {{ background: transparent; border: 1px solid rgba(255,255,255,0.3); color: inherit; border-radius: 999px; padding: 5px 10px; font-size: 12px; }}
+
+/* Modal */
+.modal-backdrop {{
+  position: fixed; inset: 0; z-index: 100; background: rgba(10, 14, 26, 0.62);
+  display: none; align-items: center; justify-content: center; padding: 18px;
+}}
+.modal-backdrop.open {{ display: flex; }}
+.modal {{
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  max-width: 860px; width: 100%; max-height: 90vh; display: flex; flex-direction: column;
+  box-shadow: var(--shadow-lg); overflow: hidden;
+}}
+.modal-wide {{ max-width: 1060px; }}
+.modal-header {{
+  padding: 16px 20px; border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}}
+.modal-body {{ padding: 18px 20px; overflow-y: auto; flex: 1; }}
+.modal-footer {{
+  padding: 12px 20px; border-top: 1px solid var(--border);
+  display: flex; justify-content: flex-end; gap: 8px; flex-wrap: wrap; background: var(--surface-2);
+}}
+
+/* 15-Field Spec Grid in Detail Modal */
+.spec-grid {{
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;
+}}
+@media (max-width: 640px) {{ .spec-grid {{ grid-template-columns: 1fr; }} }}
+.spec-item {{ background: var(--surface-2); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }}
+.spec-item.full {{ grid-column: 1 / -1; }}
+.spec-k {{ font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-soft); margin-bottom: 4px; }}
+.spec-v {{ font-size: 13.5px; color: var(--text); word-break: break-word; }}
+
+/* Form */
+.form-grid {{ display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }}
+@media (max-width: 640px) {{ .form-grid {{ grid-template-columns: 1fr; }} }}
+.form-field {{ display: flex; flex-direction: column; gap: 4px; }}
+.form-field.full {{ grid-column: 1 / -1; }}
+.form-field label {{ font-size: 12px; font-weight: 700; color: var(--text-muted); }}
+.form-field input, .form-field select, .form-field textarea {{
+  padding: 8px 10px; border: 1px solid var(--border-strong); border-radius: 8px;
+  background: var(--bg); font-size: 13px;
+}}
+.form-err {{ color: var(--rose); font-size: 12px; font-weight: 600; margin-top: 4px; }}
+
+/* Toast */
+.toast {{
+  position: fixed; right: 20px; bottom: 20px; z-index: 200;
+  background: var(--text); color: var(--surface); padding: 10px 16px;
+  border-radius: 10px; font-size: 13px; font-weight: 600; box-shadow: var(--shadow-lg);
+  opacity: 0; transform: translateY(10px); pointer-events: none; transition: all 0.2s;
+}}
+.toast.show {{ opacity: 1; transform: translateY(0); }}
+
+.hidden {{ display: none !important; }}
+
+/* Print / PDF Export Stylesheet */
+@media print {{
+  .topbar, .navtabs, .sidebar, .toolbar, .floating-bar, .card-actions, .pagination, .toast, .modal-backdrop {{ display: none !important; }}
+  .layout {{ display: block; padding: 0; }}
+  .cards-grid {{ display: block; }}
+  .card {{ break-inside: avoid; margin-bottom: 10px; box-shadow: none; border: 1px solid #bbb; }}
+  body {{ background: #fff; color: #000; }}
+}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <a class="btn btn-sm" href="https://freehtml.dev/" style="text-decoration:none;" aria-label="freeHTML.dev home">← freeHTML.dev</a>
+      <div class="brand-logo">/AI</div>
+      <div>
+        <div class="brand-title">UNIVERSAL AI COMMANDS</div>
+        <div class="brand-sub">
+          <span id="ui-subtitle">The Complete AI Prompt &amp; Command Encyclopedia</span>
+          <span class="ver-pill">v{payload["meta"]["version"]}</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="topbar-controls">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ro">RO</button>
+        <button class="lang-btn" data-lang="sr-Latn">SR</button>
+        <button class="lang-btn" data-lang="sr-Cyrl">ЋИР</button>
+      </div>
+      <button class="btn" id="btn-add-cmd">+ <span id="ui-add-cmd">Add Command</span></button>
+      <button class="btn" id="btn-audit"><span id="ui-audit">Validator</span></button>
+      <button class="btn" id="btn-export-menu"><span id="ui-export">Export</span></button>
+      <button class="btn btn-icon" id="btn-theme" title="Toggle Dark/Light">◐</button>
+    </div>
+  </div>
+</header>
+
+<nav class="navtabs">
+  <div class="navtabs-inner">
+    <button class="navtab active" data-view="catalog">
+      <span id="tab-catalog">Command Catalog</span>
+      <span class="nav-badge" id="badge-total">0</span>
+    </button>
+    <button class="navtab" data-view="builder">
+      <span id="tab-builder">Prompt Builder</span>
+      <span class="nav-badge" id="badge-builder">0</span>
+    </button>
+    <button class="navtab" data-view="platforms">
+      <span id="tab-platforms">Verified Platforms</span>
+      <span class="nav-badge" id="badge-platforms">0</span>
+    </button>
+    <button class="navtab" data-view="changelog">
+      <span id="tab-changelog">Changelog v1.0 → v1.1</span>
+      <span class="nav-badge" id="badge-changelog">0</span>
+    </button>
+    <button class="navtab" data-view="standard">
+      <span id="tab-standard">Standard &amp; Rules</span>
+    </button>
+  </div>
+</nav>
+
+<!-- VIEW 1: MAIN CATALOG -->
+<div class="layout" id="view-catalog">
+  <aside class="sidebar" id="domain-sidebar"></aside>
+
+  <main>
+    <div class="stats-strip" id="stats-strip"></div>
+
+    <div class="toolbar">
+      <div class="search-row">
+        <div class="search-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="text" id="search-input" class="search-input" placeholder="Caută după /comandă, denumire, descriere sau sinonim... (apăsați /)">
+          <button class="search-clear hidden" id="search-clear" title="Clear">×</button>
+        </div>
+        <button class="btn" id="btn-fav-only">★ <span id="ui-favs">Favorite</span> (<span id="fav-count">0</span>)</button>
+        <button class="btn" id="btn-reset-filters"><span id="ui-reset">Resetează</span></button>
+      </div>
+
+      <div class="filters-grid">
+        <select id="filter-category" class="filter-select"></select>
+        <select id="filter-subcategory" class="filter-select"></select>
+        <select id="filter-class" class="filter-select"></select>
+        <select id="filter-platform" class="filter-select"></select>
+        <select id="filter-difficulty" class="filter-select"></select>
+      </div>
+
+      <div class="quick-row">
+        <div class="quick-chips">
+          <button class="btn btn-sm" id="chip-all-types">Toate</button>
+          <button class="btn btn-sm" id="chip-descriptive">Descriptive (01–29)</button>
+          <button class="btn btn-sm" id="chip-platform">Platforme reale (30)</button>
+          <button class="btn btn-sm" id="chip-verified">✓ Verificate</button>
+        </div>
+        <div class="results-info" id="results-info"></div>
+      </div>
+    </div>
+
+    <div id="domain-warning" class="warn-banner hidden"></div>
+    <div id="cards-grid" class="cards-grid"></div>
+    <div id="pagination" class="pagination"></div>
+  </main>
+</div>
+
+<!-- VIEW 2: PROMPT BUILDER -->
+<div class="layout hidden" id="view-builder" style="grid-template-columns:1fr;max-width:1200px;">
+  <div class="panel">
+    <h2 id="pb-title">Generator Prompt Combinat (Prompt Builder)</h2>
+    <p id="pb-desc">Selectează comenzi din catalog (apăsând "+ Prompt" pe orice card) sau adaugă rapid modificatori de control și parametri, introdu subiectul tău și obține atât sintaxa compactă cât și promptul natural extins universal.</p>
+
+    <div style="margin-bottom:10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+      <select id="pb-quick-add" class="filter-select" style="max-width:340px;"></select>
+      <button class="btn btn-primary btn-sm" id="pb-add-selected">+ <span id="pb-add-lbl">Adaugă</span></button>
+      <button class="btn btn-sm" id="pb-clear-all"><span id="pb-clear-lbl">Golește</span></button>
+    </div>
+
+    <div class="token-tray" id="pb-tray"></div>
+
+    <div class="form-field full" style="margin-bottom:14px;">
+      <label for="pb-subject" id="pb-subject-lbl">Subiectul / Tema promptului tău</label>
+      <textarea id="pb-subject" rows="2" placeholder="Ex: vintage mechanical clock resting on an oak drafting table, intricate gears and annotations"></textarea>
+    </div>
+
+    <div class="builder-grid">
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+          <strong id="pb-compact-lbl" style="font-size:13px;">1. Sintaxă Catalog (/commands)</strong>
+          <button class="btn btn-sm btn-primary" id="pb-copy-compact">Copiază</button>
+        </div>
+        <textarea id="pb-out-compact" class="prompt-output" readonly></textarea>
+      </div>
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+          <strong id="pb-expanded-lbl" style="font-size:13px;">2. Prompt Universal Extins (Limbaj Natural + Parametri Nativi)</strong>
+          <button class="btn btn-sm btn-primary" id="pb-copy-expanded">Copiază</button>
+        </div>
+        <textarea id="pb-out-expanded" class="prompt-output" readonly></textarea>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- VIEW 3: VERIFIED PLATFORMS -->
+<div class="layout hidden" id="view-platforms" style="grid-template-columns:1fr;max-width:1280px;">
+  <div class="panel">
+    <h2 id="pl-title">Platforme AI Verificate & Sintaxă Nativă</h2>
+    <p id="pl-desc">Separarea strictă dintre comenzile descriptive universale (Domeniile 01–29) și comenzile / parametrii reali ai platformelor (Domeniul 30).</p>
+    <div class="data-table-wrap">
+      <table class="data-table" id="platforms-table"></table>
+    </div>
+  </div>
+</div>
+
+<!-- VIEW 4: CHANGELOG -->
+<div class="layout hidden" id="view-changelog" style="grid-template-columns:1fr;max-width:1280px;">
+  <div class="panel">
+    <h2 id="cl-title">Raport Audit & Modificări (v1.0 → v1.1)</h2>
+    <p id="cl-desc">Toate corectările aplicate automat conform Regulilor de Standardizare (Partea VI): eliminarea spațiilor, normalizarea majusculelor, corectarea erorilor de tastare, eliminarea duplicatelor prin diferențiere de scop și adăugarea Domeniului 30.</p>
+    <div class="data-table-wrap">
+      <table class="data-table" id="changelog-table"></table>
+    </div>
+  </div>
+  <div class="panel" id="user-history-panel">
+    <h3 id="cl-user-title">Istoric modificări locale (Browser)</h3>
+    <div id="user-history-list"></div>
+  </div>
+</div>
+
+<!-- VIEW 5: STANDARD & RULES -->
+<div class="layout hidden" id="view-standard" style="grid-template-columns:1fr;max-width:1180px;">
+  <div class="panel" id="standard-content"></div>
+</div>
+
+<!-- FLOATING COMPARE BAR -->
+<div class="floating-bar hidden" id="compare-bar">
+  <span id="compare-bar-text">0 selected</span>
+  <button class="btn btn-sm" id="btn-open-compare">Compară</button>
+  <button class="btn-clear" id="btn-clear-compare">×</button>
+</div>
+
+<!-- DETAIL MODAL (15-FIELD RECORD) -->
+<div class="modal-backdrop" id="detail-modal">
+  <div class="modal">
+    <div class="modal-header">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="cmd-token" id="dm-cmd"></span>
+        <span class="card-id" id="dm-id"></span>
+        <span id="dm-class-badge"></span>
+      </div>
+      <button class="btn btn-sm btn-ghost" data-close="detail-modal">✕</button>
+    </div>
+    <div class="modal-body" id="dm-body"></div>
+    <div class="modal-footer" id="dm-footer"></div>
+  </div>
+</div>
+
+<!-- COMPARE MODAL -->
+<div class="modal-backdrop" id="compare-modal">
+  <div class="modal modal-wide">
+    <div class="modal-header">
+      <strong id="cm-title">Comparație comenzi</strong>
+      <button class="btn btn-sm btn-ghost" data-close="compare-modal">✕</button>
+    </div>
+    <div class="modal-body" id="cm-body"></div>
+    <div class="modal-footer">
+      <button class="btn" data-close="compare-modal">OK</button>
+    </div>
+  </div>
+</div>
+
+<!-- ADD / EDIT CUSTOM COMMAND MODAL -->
+<div class="modal-backdrop" id="add-modal">
+  <div class="modal">
+    <div class="modal-header">
+      <strong id="am-title">Adaugă comandă personalizată</strong>
+      <button class="btn btn-sm btn-ghost" data-close="add-modal">✕</button>
+    </div>
+    <div class="modal-body">
+      <form id="custom-cmd-form" class="form-grid">
+        <div class="form-field">
+          <label for="f-cmd" id="fl-cmd">Comandă (/command) *</label>
+          <input id="f-cmd" required placeholder="/mycustomcommand">
+          <div class="form-err" id="f-cmd-err"></div>
+        </div>
+        <div class="form-field">
+          <label for="f-domain" id="fl-domain">Domeniu *</label>
+          <select id="f-domain"></select>
+        </div>
+        <div class="form-field">
+          <label for="f-name" id="fl-name">Denumire *</label>
+          <input id="f-name" required placeholder="Ex: My Custom Command">
+        </div>
+        <div class="form-field">
+          <label for="f-class" id="fl-class">Clasă compatibilitate *</label>
+          <select id="f-class">
+            <option value="UNIVERSAL PROMPT">UNIVERSAL PROMPT</option>
+            <option value="CUSTOM ALIAS">CUSTOM ALIAS</option>
+            <option value="WORKFLOW ACTION">WORKFLOW ACTION</option>
+            <option value="PLATFORM COMMAND">PLATFORM COMMAND</option>
+            <option value="MODEL PARAMETER">MODEL PARAMETER</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="f-cat" id="fl-cat">Categorie</label>
+          <input id="f-cat" placeholder="Ex: Custom Category">
+        </div>
+        <div class="form-field">
+          <label for="f-diff" id="fl-diff">Dificultate</label>
+          <select id="f-diff">
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+          </select>
+        </div>
+        <div class="form-field full">
+          <label for="f-desc" id="fl-desc">Descriere *</label>
+          <textarea id="f-desc" rows="2" required placeholder="Ce face această comandă..."></textarea>
+        </div>
+        <div class="form-field full">
+          <label for="f-purpose" id="fl-purpose">Scop</label>
+          <input id="f-purpose" placeholder="Când se utilizează...">
+        </div>
+        <div class="form-field full">
+          <label for="f-example" id="fl-example">Exemplu de utilizare *</label>
+          <input id="f-example" required placeholder="/mycustomcommand example prompt...">
+        </div>
+        <div class="form-field">
+          <label for="f-params" id="fl-params">Parametri recomandați (separați prin virgulă)</label>
+          <input id="f-params" placeholder="/4k, /highdetail">
+        </div>
+        <div class="form-field">
+          <label for="f-syns" id="fl-syns">Sinonime (separate prin virgulă)</label>
+          <input id="f-syns" placeholder="/alias1, /alias2">
+        </div>
+      </form>
+    </div>
+    <div class="modal-footer">
+      <button class="btn" data-close="add-modal" id="am-cancel">Anulează</button>
+      <button class="btn btn-primary" id="am-save">Salvează comanda</button>
+    </div>
+  </div>
+</div>
+
+<!-- EXPORT MODAL -->
+<div class="modal-backdrop" id="export-modal">
+  <div class="modal" style="max-width:560px;">
+    <div class="modal-header">
+      <strong id="em-title">Export Bibliotecă</strong>
+      <button class="btn btn-sm btn-ghost" data-close="export-modal">✕</button>
+    </div>
+    <div class="modal-body">
+      <p id="em-desc" style="color:var(--text-muted);font-size:13.5px;margin-top:0;">Alege domeniul de export și formatul dorit (TXT, CSV, JSON sau PDF tipăribil) în limba activă.</p>
+      <div style="margin-bottom:14px;">
+        <label style="display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;margin-bottom:6px;">
+          <input type="radio" name="exp-scope" value="filtered" checked> <span id="em-filtered">Doar rezultatele filtrate curente</span>
+        </label>
+        <label style="display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;">
+          <input type="radio" name="exp-scope" value="all"> <span id="em-all">Întregul catalog (inclusiv comenzile personalizate)</span>
+        </label>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+        <button class="btn btn-primary" data-exp="json">Export JSON (.json)</button>
+        <button class="btn btn-primary" data-exp="csv">Export CSV (.csv)</button>
+        <button class="btn btn-primary" data-exp="txt">Export TXT (.txt)</button>
+        <button class="btn btn-primary" data-exp="pdf">Export PDF (Print)</button>
+      </div>
+      <hr style="border:none;border-top:1px solid var(--border);margin:16px 0;">
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between;">
+        <label class="btn btn-sm" style="cursor:pointer;">
+          <span id="em-import">Import JSON personalizat</span>
+          <input type="file" id="import-json-input" accept=".json" style="display:none;">
+        </label>
+        <button class="btn btn-sm" id="btn-reset-storage" style="color:var(--rose);">Reset local data</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- AUDIT / VALIDATOR MODAL -->
+<div class="modal-backdrop" id="audit-modal">
+  <div class="modal">
+    <div class="modal-header">
+      <strong id="au-title">Validator Standard & Detectare Duplicate (Partea VI)</strong>
+      <button class="btn btn-sm btn-ghost" data-close="audit-modal">✕</button>
+    </div>
+    <div class="modal-body" id="au-body"></div>
+    <div class="modal-footer">
+      <button class="btn" data-close="audit-modal">OK</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script id="catalog-data" type="application/json">{json_blob}</script>
+<script>
+(function() {{
+  "use strict";
+
+  const RAW = JSON.parse(document.getElementById("catalog-data").textContent);
+  const unpackLoc = arr => ({{ "ro": arr[0], "sr-Latn": arr[1], "sr-Cyrl": arr[2], "en": arr[3] }});
+  const domLookup = Object.fromEntries(RAW.domains.map(d => [d.num, d]));
+  const POOL = RAW.pool;
+  const DATA = {{
+    meta: RAW.meta,
+    domains: RAW.domains,
+    platforms: RAW.platforms,
+    changelog: RAW.changelog,
+    commands: RAW.cmds.map(r => {{
+      const d = domLookup[r[1]];
+      const nm = unpackLoc(r[6]);
+      return {{
+        id: r[0], domain_id: r[1], domain_code: d.code, domain: d.name, domain_group: d.group,
+        category_id: r[2], category: unpackLoc(POOL[r[3]]), subcategory: unpackLoc(POOL[r[4]]),
+        specialization: nm, command: r[5], name: nm,
+        description: unpackLoc(r[7]), purpose: unpackLoc(r[8]), example: r[9],
+        parameters: POOL[r[10]], compatibility_class: r[11],
+        compatibility_note: unpackLoc(POOL[r[12]]), platforms: POOL[r[13]],
+        synonyms: r[14], restrictions: unpackLoc(POOL[r[15]]),
+        difficulty: r[16], verified: !!r[17], verified_date: r[18] || RAW.meta.verified_date
+      }};
+    }})
+  }};
+
+  // Safe localStorage wrapper (works inside sandboxed iframes & freeHTML.dev)
+  const store = {{
+    get(key, fallback) {{
+      try {{ const v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; }} catch (e) {{ return fallback; }}
+    }},
+    set(key, val) {{
+      try {{ localStorage.setItem(key, JSON.stringify(val)); }} catch (e) {{}}
+    }},
+    remove(key) {{
+      try {{ localStorage.removeItem(key); }} catch (e) {{}}
+    }}
+  }};
+
+  const I18N = {{
+    "ro": {{
+      subtitle: "Enciclopedie universală de comenzi AI",
+      addCmd: "Adaugă comandă", audit: "Validator", exportLbl: "Export",
+      tabCatalog: "Catalog Comenzi", tabBuilder: "Prompt Builder", tabPlatforms: "Platforme Verificate",
+      tabChangelog: "Changelog v1.0 → v1.1", tabStandard: "Standard & Reguli",
+      searchPlaceholder: "Caută după /comandă, denumire, descriere sau sinonim... (apăsați /)",
+      favs: "Favorite", reset: "Resetează",
+      allDomains: "Toate domeniile", grpDomains: "01–27 Domenii AI", grpControls: "28 Control Universal",
+      grpParams: "29 Parametri & Modificatori", grpPlatform: "30 Platforme Reale (Verificate)",
+      allCategories: "Toate categoriile", allSubcats: "Toate subcategoriile",
+      allClasses: "Toate clasele de compatibilitate", allPlatforms: "Toate platformele",
+      allDiffs: "Toate nivelurile", diff_beginner: "Începător", diff_intermediate: "Intermediar", diff_advanced: "Avansat",
+      chipAll: "Toate", chipDesc: "Descriptive (01–29)", chipPlat: "Platforme reale (30)", chipVer: "✓ Verificate",
+      statTotal: "Comenzi unice", statDomains: "Domenii active", statPlatform: "Sintaxă nativă (D30)", statFavs: "Favorite salvate",
+      resultsFmt: (a, b, t) => `Se afișează ${{a}}–${{b}} din ${{t}} comenzi`,
+      noResults: "Nicio comandă nu corespunde filtrelor curente. Încearcă să resetezi căutarea.",
+      copyCmd: "Copiază", copyEx: "Exemplu", details: "Fișă completă", addPrompt: "+ Prompt", compare: "Compară",
+      copied: "Copiat în clipboard!", addedToBuilder: "Adăugat în Prompt Builder!",
+      compareCount: n => `${{n}} comenzi selectate pentru comparație`,
+      compareBtn: "Compară acum", compareTitle: "Comparație laterală comenzi",
+      pbTitle: "Generator Prompt Combinat (Prompt Builder)",
+      pbDesc: "Combină comenzi descriptive, controale universale (D28), parametri (D29) și sintaxă reală de platformă (D30). Obții atât forma compactă cu /, cât și versiunea extinsă universală în limbaj natural.",
+      pbAdd: "Adaugă", pbClear: "Golește", pbSubject: "Subiectul / Tema promptului tău",
+      pbCompact: "1. Sintaxă Catalog (/commands)", pbExpanded: "2. Prompt Universal Extins (Limbaj Natural + Parametri Nativi)",
+      pbEmptyTray: "Nicio comandă adăugată încă. Apasă «+ Prompt» pe orice card sau alege din lista de mai sus.",
+      plTitle: "Platforme AI Verificate & Sintaxă Nativă",
+      plDesc: "Separarea strictă dintre comenzile descriptive universale (01–29) și sintaxa reală oficială a platformelor (Domeniul 30).",
+      clTitle: "Raport Audit & Curățare (v1.0 → v1.1)",
+      clDesc: "Modificările aplicate automat conform Regulilor din Partea VI (fără spații, doar litere mici, fără duplicate, separare strictă Domeniul 30).",
+      clUserTitle: "Istoric modificări locale (Browser)", clNoUser: "Nu ai adăugat încă comenzi personalizate în această sesiune.",
+      f_id: "ID Unic", f_domain: "Domeniu", f_cat: "Categorie", f_subcat: "Subcategorie", f_spec: "Specializare",
+      f_cmd: "Comandă", f_name: "Denumire", f_desc: "Descriere", f_purpose: "Scop", f_example: "Exemplu de utilizare",
+      f_params: "Parametri recomandați", f_compat: "Compatibilitate & Observații", f_plats: "Platforme",
+      f_syns: "Sinonime & Legături", f_restrict: "Restricții & Avertismente", f_date: "Data verificării", f_diff: "Nivel dificultate",
+      prev: "← Anterior", next: "Următor →",
+      thOrig: "Original v1.0", thUpd: "Actualizat v1.1", thDom: "Domeniu", thRule: "Regulă Partea VI", thReason: "Explicație",
+      thPlat: "Platformă", thCat: "Categorie", thSyntax: "Sintaxă nativă", thNotes: "Observații",
+      auditPass: "TOATE VERIFICĂRILE AU TRECUT - 0 duplicate, 0 abateri de sintaxă!",
+      auditFail: "Au fost detectate abateri în comenzile personalizate:",
+      stdHtml: `
+        <h2>Standardul UNIVERSAL AI COMMANDS (v1.1)</h2>
+        <p>Acest catalog combină un vocabular descriptiv standardizat (Domeniile 01–29) cu o secțiune strict separată de comenzi și parametri reali verificați ai platformelor AI (Domeniul 30).</p>
+        <h3>Cele 10 Reguli de Denumire (Partea VI)</h3>
+        <ol style="color:var(--text-muted);font-size:13.5px;line-height:1.7;">
+          <li>Toate comenzile descriptive încep cu <code class="inline">/</code>.</li>
+          <li>Se utilizează exclusiv litere mici.</li>
+          <li>Se evită complet spațiile interne.</li>
+          <li>Se evită diacriticele în tokenul comenzii.</li>
+          <li>Denumirile dedicate ale comenzilor rămân în limba engleză (sau sintaxa nativă a platformei în D30) pentru interoperabilitate globală.</li>
+          <li>Fiecare comandă are un identificator unic (<code class="inline">DOM-CAT-001</code>).</li>
+          <li>Nu se acceptă duplicate exacte.</li>
+          <li>Sinonimele sunt păstrate ca referințe clicabile, nu ca înregistrări duplicate.</li>
+          <li>Comenzile asemănătoare între domenii sunt diferențiate prin scop.</li>
+          <li>Comenzile reale specifice unei platforme sunt marcate și separate strict în Domeniul 30.</li>
+        </ol>
+        <h3>Cele 5 Clase Obligatorii de Compatibilitate</h3>
+        <div class="badges-row" style="gap:8px;margin-top:8px;">
+          <span class="badge b-universal">UNIVERSAL PROMPT</span>
+          <span class="badge b-platform">PLATFORM COMMAND</span>
+          <span class="badge b-param">MODEL PARAMETER</span>
+          <span class="badge b-workflow">WORKFLOW ACTION</span>
+          <span class="badge b-alias">CUSTOM ALIAS</span>
+        </div>
+      `
+    }},
+    "sr-Latn": {{
+      subtitle: "Univerzalna enciklopedija AI komandi",
+      addCmd: "Dodaj komandu", audit: "Validator", exportLbl: "Izvoz",
+      tabCatalog: "Katalog komandi", tabBuilder: "Prompt Builder", tabPlatforms: "Proverene platforme",
+      tabChangelog: "Izveštaj izmena v1.0 → v1.1", tabStandard: "Standard i pravila",
+      searchPlaceholder: "Pretraži po /komandi, nazivu, opisu ili sinonimu... (pritisnite /)",
+      favs: "Omiljene", reset: "Resetuj",
+      allDomains: "Svi domeni", grpDomains: "01–27 AI domeni", grpControls: "28 Univerzalna kontrola",
+      grpParams: "29 Parametri i modifikatori", grpPlatform: "30 Stvarne platforme (Provereno)",
+      allCategories: "Sve kategorije", allSubcats: "Sve potkategorije",
+      allClasses: "Sve klase kompatibilnosti", allPlatforms: "Sve platforme",
+      allDiffs: "Svi nivoi", diff_beginner: "Početni", diff_intermediate: "Srednji", diff_advanced: "Napredni",
+      chipAll: "Sve", chipDesc: "Opisne (01–29)", chipPlat: "Stvarne platforme (30)", chipVer: "✓ Proverene",
+      statTotal: "Jedinstvene komande", statDomains: "Aktivni domeni", statPlatform: "Izvorna sintaksa (D30)", statFavs: "Sačuvane omiljene",
+      resultsFmt: (a, b, t) => `Prikazano ${{a}}–${{b}} od ukupno ${{t}} komandi`,
+      noResults: "Nijedna komanda ne odgovara zadatim filterima. Pokušajte da resetujete pretragu.",
+      copyCmd: "Kopiraj", copyEx: "Primer", details: "Kompletan karton", addPrompt: "+ Prompt", compare: "Uporedi",
+      copied: "Kopirano u privremenu memoriju!", addedToBuilder: "Dodato u Prompt Builder!",
+      compareCount: n => `Izabrano ${{n}} komandi za poređenje`,
+      compareBtn: "Uporedi sada", compareTitle: "Uporedni prikaz komandi",
+      pbTitle: "Generator kombinovanog prompta (Prompt Builder)",
+      pbDesc: "Spoji opisne komande, univerzalne kontrole (D28), parametre (D29) i stvarnu sintaksu platformi (D30). Dobijaš i sažet oblik sa / i prošireni univerzalni prompt na prirodnom jeziku.",
+      pbAdd: "Dodaj", pbClear: "Očisti", pbSubject: "Tema / Predmet tvog prompta",
+      pbCompact: "1. Katalog sintaksa (/commands)", pbExpanded: "2. Prošireni univerzalni prompt (Prirodni jezik + Izvorni parametri)",
+      pbEmptyTray: "Još nema dodatih komandi. Klikni «+ Prompt» na bilo kojoj kartici ili izaberi iz liste iznad.",
+      plTitle: "Proverene AI platforme i izvorna sintaksa",
+      plDesc: "Strogo razdvajanje između univerzalnih opisnih komandi (01–29) i stvarne zvanične sintakse platformi (Domen 30).",
+      clTitle: "Izveštaj revizije i čišćenja (v1.0 → v1.1)",
+      clDesc: "Sve izmene automatski primenjene po Pravilima iz Dela VI (bez razmaka, samo mala slova, bez duplikata, strogo odvojen Domen 30).",
+      clUserTitle: "Lokalna istorija izmena (Pregledač)", clNoUser: "Još uvek niste dodali prilagođene komande u ovoj sesiji.",
+      f_id: "Jedinstveni ID", f_domain: "Domen", f_cat: "Kategorija", f_subcat: "Potkategorija", f_spec: "Specijalizacija",
+      f_cmd: "Komanda", f_name: "Naziv", f_desc: "Opis", f_purpose: "Namena", f_example: "Primer upotrebe",
+      f_params: "Preporučeni parametri", f_compat: "Kompatibilnost i napomene", f_plats: "Platforme",
+      f_syns: "Sinonimi i veze", f_restrict: "Ograničenja i upozorenja", f_date: "Datum provere", f_diff: "Nivo težine",
+      prev: "← Prethodna", next: "Sledeća →",
+      thOrig: "Original v1.0", thUpd: "Ažurirano v1.1", thDom: "Domen", thRule: "Pravilo Deo VI", thReason: "Objašnjenje",
+      thPlat: "Platforma", thCat: "Kategorija", thSyntax: "Izvorna sintaksa", thNotes: "Napomene",
+      auditPass: "SVE PROVERE SU PROŠLE - 0 duplikata, 0 grešaka u sintaksi!",
+      auditFail: "Pronađena su odstupanja u prilagođenim komandama:",
+      stdHtml: `
+        <h2>Standard UNIVERSAL AI COMMANDS (v1.1)</h2>
+        <p>Ovaj katalog objedinjuje standardizovani opisni rečnik (Domeni 01–29) sa strogo odvojenim odeljkom stvarnih, proverenih komandi i parametara AI platformi (Domen 30).</p>
+        <h3>10 Pravila imenovanja (Deo VI)</h3>
+        <ol style="color:var(--text-muted);font-size:13.5px;line-height:1.7;">
+          <li>Sve opisne komande počinju znakom <code class="inline">/</code>.</li>
+          <li>Koriste se isključivo mala slova.</li>
+          <li>Potpuno se izbegavaju razmaci unutar komande.</li>
+          <li>Izbegavaju se dijakritički znaci u samoj komandi.</li>
+          <li>Originalni nazivi komandi ostaju na engleskom (ili izvornoj sintaksi platforme u D30) radi univerzalne interoperabilnosti.</li>
+          <li>Svaka komanda ima jedinstveni identifikator (<code class="inline">DOM-CAT-001</code>).</li>
+          <li>Duplikati nisu dozvoljeni.</li>
+          <li>Sinonimi se čuvaju kao klikabilne reference, a ne kao duplirani unosi.</li>
+          <li>Slične komande iz različitih domena razdvajaju se po nameni.</li>
+          <li>Stvarne komande specifične za platforme strogo su odvojene u Domenu 30.</li>
+        </ol>
+        <h3>5 Obaveznih klasa kompatibilnosti</h3>
+        <div class="badges-row" style="gap:8px;margin-top:8px;">
+          <span class="badge b-universal">UNIVERSAL PROMPT</span>
+          <span class="badge b-platform">PLATFORM COMMAND</span>
+          <span class="badge b-param">MODEL PARAMETER</span>
+          <span class="badge b-workflow">WORKFLOW ACTION</span>
+          <span class="badge b-alias">CUSTOM ALIAS</span>
+        </div>
+      `
+    }},
+    "sr-Cyrl": {{
+      subtitle: "Универзална енциклопедија AI команди",
+      addCmd: "Додај команду", audit: "Валидатор", exportLbl: "Извоз",
+      tabCatalog: "Каталог команди", tabBuilder: "Prompt Builder", tabPlatforms: "Проверене платформе",
+      tabChangelog: "Извештај измена v1.0 → v1.1", tabStandard: "Стандард и правила",
+      searchPlaceholder: "Претражи по /команди, називу, опису или синониму... (притисните /)",
+      favs: "Омиљене", reset: "Ресетуј",
+      allDomains: "Сви домени", grpDomains: "01–27 AI домени", grpControls: "28 Универзална контрола",
+      grpParams: "29 Параметри и модификатори", grpPlatform: "30 Стварне платформе (Проверено)",
+      allCategories: "Све категорије", allSubcats: "Све поткатегорије",
+      allClasses: "Све класе компатибилности", allPlatforms: "Све платформе",
+      allDiffs: "Сви нивои", diff_beginner: "Почетни", diff_intermediate: "Средњи", diff_advanced: "Напредни",
+      chipAll: "Све", chipDesc: "Описне (01–29)", chipPlat: "Стварне платформе (30)", chipVer: "✓ Проверене",
+      statTotal: "Јединствене команде", statDomains: "Активни домени", statPlatform: "Изворна синтакса (D30)", statFavs: "Сачуване омиљене",
+      resultsFmt: (a, b, t) => `Приказано ${{a}}–${{b}} од укупно ${{t}} команди`,
+      noResults: "Ниједна команда не одговара задатим филтерима. Покушајте да ресетујете претрагу.",
+      copyCmd: "Копирај", copyEx: "Пример", details: "Комплетан картон", addPrompt: "+ Prompt", compare: "Упореди",
+      copied: "Копирано у привремену меморију!", addedToBuilder: "Додато у Prompt Builder!",
+      compareCount: n => `Изабрано ${{n}} команди за поређење`,
+      compareBtn: "Упореди сада", compareTitle: "Упоредни приказ команди",
+      pbTitle: "Генератор комбинованог промпта (Prompt Builder)",
+      pbDesc: "Споји описне команде, универзалне контроле (D28), параметре (D29) и стварну синтаксу платформи (D30). Добијаш и сажет облик са / и проширени универзални промпт на природном језику.",
+      pbAdd: "Додај", pbClear: "Очисти", pbSubject: "Тема / Предмет твог промпта",
+      pbCompact: "1. Каталог синтакса (/commands)", pbExpanded: "2. Проширени универзални промпт (Природни језик + Изворни параметри)",
+      pbEmptyTray: "Још нема додатих команди. Кликни «+ Prompt» на било којој картици или изабери из листе изнад.",
+      plTitle: "Проверене AI платформе и изворна синтакса",
+      plDesc: "Строго раздвајање између универзалних описних команди (01–29) и стварне званичне синтаксе платформи (Домен 30).",
+      clTitle: "Извештај ревизије и чишћења (v1.0 → v1.1)",
+      clDesc: "Све измене аутоматски примењене по Правилима из Дела VI (без размака, само мала слова, без дупликата, строго одвојен Домен 30).",
+      clUserTitle: "Локална историја измена (Прегледач)", clNoUser: "Још увек нисте додали прилагођене команде у овој сесији.",
+      f_id: "Јединствени ID", f_domain: "Домен", f_cat: "Категорија", f_subcat: "Поткатегорија", f_spec: "Специјализација",
+      f_cmd: "Команда", f_name: "Назив", f_desc: "Опис", f_purpose: "Намена", f_example: "Пример употребе",
+      f_params: "Препоручени параметри", f_compat: "Компатибилност и напомене", f_plats: "Платформе",
+      f_syns: "Синоними и везе", f_restrict: "Ограничења и упозорења", f_date: "Датум провере", f_diff: "Ниво тежине",
+      prev: "← Претходна", next: "Следећа →",
+      thOrig: "Оригинал v1.0", thUpd: "Ажурирано v1.1", thDom: "Домен", thRule: "Правило Део VI", thReason: "Објашњење",
+      thPlat: "Платформа", thCat: "Категорија", thSyntax: "Изворна синтакса", thNotes: "Напомене",
+      auditPass: "СВЕ ПРОВЕРЕ СУ ПРОШЛЕ - 0 дупликата, 0 грешака у синтакси!",
+      auditFail: "Пронађена су одступања у прилагођеним командама:",
+      stdHtml: `
+        <h2>Стандард UNIVERSAL AI COMMANDS (v1.1)</h2>
+        <p>Овај каталог обједињује стандардизовани описни речник (Домени 01–29) са строго одвојеним одељком стварних, проверених команди и параметара AI платформи (Домен 30).</p>
+        <h3>10 Правила именовања (Део VI)</h3>
+        <ol style="color:var(--text-muted);font-size:13.5px;line-height:1.7;">
+          <li>Све описне команде почињу знаком <code class="inline">/</code>.</li>
+          <li>Користе се искључиво мала слова.</li>
+          <li>Потпуно се избегавају размаци унутар команде.</li>
+          <li>Избегавају се дијакритички знаци у самој команди.</li>
+          <li>Оригинални називи команди остају на енглеском (или изворној синтакси платформе у D30) ради универзалне интероперабилности.</li>
+          <li>Свака команда има јединствени идентификатор (<code class="inline">DOM-CAT-001</code>).</li>
+          <li>Дупликати нису дозвољени.</li>
+          <li>Синоними се чувају као кликабилне референце, а не као дуплирани уноси.</li>
+          <li>Сличне команде из различитих домена раздвајају се по намени.</li>
+          <li>Стварне команде специфичне за платформе строго су одвојене у Домену 30.</li>
+        </ol>
+        <h3>5 Обавезних класа компатибилности</h3>
+        <div class="badges-row" style="gap:8px;margin-top:8px;">
+          <span class="badge b-universal">UNIVERSAL PROMPT</span>
+          <span class="badge b-platform">PLATFORM COMMAND</span>
+          <span class="badge b-param">MODEL PARAMETER</span>
+          <span class="badge b-workflow">WORKFLOW ACTION</span>
+          <span class="badge b-alias">CUSTOM ALIAS</span>
+        </div>
+      `
+    }},
+    "en": {{
+      subtitle: "The Complete AI Prompt & Command Encyclopedia",
+      addCmd: "Add Command", audit: "Validator", exportLbl: "Export",
+      tabCatalog: "Command Catalog", tabBuilder: "Prompt Builder", tabPlatforms: "Verified Platforms",
+      tabChangelog: "Changelog v1.0 → v1.1", tabStandard: "Standard & Rules",
+      searchPlaceholder: "Search by /command, name, description, or synonym... (press /)",
+      favs: "Favorites", reset: "Reset",
+      allDomains: "All Domains", grpDomains: "01–27 AI Domains", grpControls: "28 Universal Controls",
+      grpParams: "29 Parameters & Modifiers", grpPlatform: "30 Real Platforms (Verified)",
+      allCategories: "All Categories", allSubcats: "All Subcategories",
+      allClasses: "All Compatibility Classes", allPlatforms: "All Platforms",
+      allDiffs: "All Difficulty Levels", diff_beginner: "Beginner", diff_intermediate: "Intermediate", diff_advanced: "Advanced",
+      chipAll: "All", chipDesc: "Descriptive (01–29)", chipPlat: "Real Platforms (30)", chipVer: "✓ Verified",
+      statTotal: "Unique Commands", statDomains: "Active Domains", statPlatform: "Native Syntax (D30)", statFavs: "Saved Favorites",
+      resultsFmt: (a, b, t) => `Showing ${{a}}–${{b}} of ${{t}} commands`,
+      noResults: "No commands match your current filters. Try resetting search or filters.",
+      copyCmd: "Copy", copyEx: "Example", details: "Full Card", addPrompt: "+ Prompt", compare: "Compare",
+      copied: "Copied to clipboard!", addedToBuilder: "Added to Prompt Builder!",
+      compareCount: n => `${{n}} commands selected for comparison`,
+      compareBtn: "Compare Now", compareTitle: "Side-by-Side Command Comparison",
+      pbTitle: "Combined Prompt Generator (Prompt Builder)",
+      pbDesc: "Combine descriptive commands, universal controls (D28), modifiers (D29), and real platform syntax (D30). Produces both compact slash syntax and expanded natural-language prompts.",
+      pbAdd: "Add", pbClear: "Clear", pbSubject: "Your Prompt Subject / Topic",
+      pbCompact: "1. Catalog Syntax (/commands)", pbExpanded: "2. Expanded Universal Prompt (Natural Language + Native Flags)",
+      pbEmptyTray: "No commands added yet. Click «+ Prompt» on any card or pick one from the dropdown above.",
+      plTitle: "Verified AI Platforms & Native Syntax",
+      plDesc: "Strict separation between universal descriptive commands (Domains 01–29) and verified native platform commands/parameters (Domain 30).",
+      clTitle: "Audit & Cleanup Report (v1.0 → v1.1)",
+      clDesc: "All automated standardizations applied per Part VI Rules (no spaces, lowercase only, zero duplicates, strict Domain 30 separation).",
+      clUserTitle: "Local Browser Edit History", clNoUser: "You haven't added any custom commands in this browser yet.",
+      f_id: "Unique ID", f_domain: "Domain", f_cat: "Category", f_subcat: "Subcategory", f_spec: "Specialization",
+      f_cmd: "Command", f_name: "Name", f_desc: "Description", f_purpose: "Purpose", f_example: "Usage Example",
+      f_params: "Recommended Parameters", f_compat: "Compatibility & Notes", f_plats: "Platforms",
+      f_syns: "Synonyms & Links", f_restrict: "Restrictions & Warnings", f_date: "Verification Date", f_diff: "Difficulty",
+      prev: "← Previous", next: "Next →",
+      thOrig: "Original v1.0", thUpd: "Updated v1.1", thDom: "Domain", thRule: "Part VI Rule", thReason: "Explanation",
+      thPlat: "Platform", thCat: "Category", thSyntax: "Native Syntax", thNotes: "Notes",
+      auditPass: "ALL CHECKS PASSED - 0 duplicates, 0 syntax violations!",
+      auditFail: "Issues detected in custom commands:",
+      stdHtml: `
+        <h2>UNIVERSAL AI COMMANDS Standard (v1.1)</h2>
+        <p>This encyclopedia pairs a standardized descriptive prompt vocabulary (Domains 01–29) with a strictly separated registry of verified native platform commands and parameters (Domain 30).</p>
+        <h3>The 10 Naming Rules (Part VI)</h3>
+        <ol style="color:var(--text-muted);font-size:13.5px;line-height:1.7;">
+          <li>All descriptive commands begin with <code class="inline">/</code>.</li>
+          <li>Strictly lowercase characters only.</li>
+          <li>No internal spaces.</li>
+          <li>No diacritics inside command tokens.</li>
+          <li>Dedicated command names stay in English (or authentic native platform syntax in D30) for global interoperability.</li>
+          <li>Every command carries a unique canonical ID (<code class="inline">DOM-CAT-001</code>).</li>
+          <li>Exact duplicates are forbidden.</li>
+          <li>Synonyms are linked as clickable cross-references, never duplicated as records.</li>
+          <li>Similar cross-domain commands are differentiated by purpose.</li>
+          <li>Platform-specific native commands are strictly isolated in Domain 30.</li>
+        </ol>
+        <h3>5 Mandatory Compatibility Classes</h3>
+        <div class="badges-row" style="gap:8px;margin-top:8px;">
+          <span class="badge b-universal">UNIVERSAL PROMPT</span>
+          <span class="badge b-platform">PLATFORM COMMAND</span>
+          <span class="badge b-param">MODEL PARAMETER</span>
+          <span class="badge b-workflow">WORKFLOW ACTION</span>
+          <span class="badge b-alias">CUSTOM ALIAS</span>
+        </div>
+      `
+    }}
+  }};
+
+  // App state
+  const state = {{
+    lang: store.get("uac_lang", "en"),
+    theme: store.get("uac_theme", "light"),
+    view: "catalog",
+    domain: "all",
+    category: "all",
+    subcategory: "all",
+    compatClass: "all",
+    platform: "all",
+    difficulty: "all",
+    scopeChip: "all", // all | descriptive | platform | verified
+    favOnly: false,
+    search: "",
+    page: 1,
+    perPage: 36,
+    favorites: new Set(store.get("uac_favs", [])),
+    customCommands: store.get("uac_custom", []),
+    userHistory: store.get("uac_history", []),
+    compareIds: [],
+    builderIds: store.get("uac_builder", []),
+  }};
+
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}}[c]));
+  const L = obj => (obj && typeof obj === "object") ? (obj[state.lang] || obj.en || obj.ro || "") : String(obj ?? "");
+  const T = () => I18N[state.lang] || I18N.en;
+
+  function allCommands() {{
+    return DATA.commands.concat(state.customCommands);
+  }}
+
+  function classBadgeHtml(cls) {{
+    const map = {{
+      "UNIVERSAL PROMPT": "b-universal",
+      "PLATFORM COMMAND": "b-platform",
+      "MODEL PARAMETER": "b-param",
+      "WORKFLOW ACTION": "b-workflow",
+      "CUSTOM ALIAS": "b-alias"
+    }};
+    return `<span class="badge ${{map[cls] || 'b-neutral'}}">${{esc(cls)}}</span>`;
+  }}
+
+  let toastTimer = null;
+  function showToast(msg) {{
+    const el = $("toast");
+    el.textContent = msg;
+    el.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove("show"), 2000);
+  }}
+
+  function copyText(text) {{
+    if (navigator.clipboard && navigator.clipboard.writeText) {{
+      navigator.clipboard.writeText(text).then(() => showToast(T().copied)).catch(() => fallbackCopy(text));
+    }} else {{
+      fallbackCopy(text);
+    }}
+  }}
+  function fallbackCopy(text) {{
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try {{ document.execCommand("copy"); showToast(T().copied); }} catch(e) {{}}
+    document.body.removeChild(ta);
+  }}
+
+  function applyTheme() {{
+    document.documentElement.setAttribute("data-theme", state.theme);
+    store.set("uac_theme", state.theme);
+  }}
+
+  function applyStaticLang() {{
+    const t = T();
+    document.documentElement.lang = state.lang;
+    document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === state.lang));
+    $("ui-subtitle").textContent = t.subtitle;
+    $("ui-add-cmd").textContent = t.addCmd;
+    $("ui-audit").textContent = t.audit;
+    $("ui-export").textContent = t.exportLbl;
+    $("tab-catalog").textContent = t.tabCatalog;
+    $("tab-builder").textContent = t.tabBuilder;
+    $("tab-platforms").textContent = t.tabPlatforms;
+    $("tab-changelog").textContent = t.tabChangelog;
+    $("tab-standard").textContent = t.tabStandard;
+    $("search-input").placeholder = t.searchPlaceholder;
+    $("ui-favs").textContent = t.favs;
+    $("ui-reset").textContent = t.reset;
+    $("chip-all-types").textContent = t.chipAll;
+    $("chip-descriptive").textContent = t.chipDesc;
+    $("chip-platform").textContent = t.chipPlat;
+    $("chip-verified").textContent = t.chipVer;
+    $("pb-title").textContent = t.pbTitle;
+    $("pb-desc").textContent = t.pbDesc;
+    $("pb-add-lbl").textContent = t.pbAdd;
+    $("pb-clear-lbl").textContent = t.pbClear;
+    $("pb-subject-lbl").textContent = t.pbSubject;
+    $("pb-compact-lbl").textContent = t.pbCompact;
+    $("pb-expanded-lbl").textContent = t.pbExpanded;
+    $("pb-copy-compact").textContent = t.copyCmd;
+    $("pb-copy-expanded").textContent = t.copyCmd;
+    $("pl-title").textContent = t.plTitle;
+    $("pl-desc").textContent = t.plDesc;
+    $("cl-title").textContent = t.clTitle;
+    $("cl-desc").textContent = t.clDesc;
+    $("cl-user-title").textContent = t.clUserTitle;
+    $("standard-content").innerHTML = t.stdHtml;
+    $("btn-open-compare").textContent = t.compareBtn;
+    $("cm-title").textContent = t.compareTitle;
+  }}
+
+  function getFiltered() {{
+    const q = state.search.trim().toLowerCase();
+    const qNoSlash = q.startsWith("/") ? q.slice(1) : q;
+    return allCommands().filter(c => {{
+      if (state.domain !== "all" && c.domain_id !== state.domain) return false;
+      if (state.category !== "all" && c.category_id !== state.category) return false;
+      if (state.subcategory !== "all" && L(c.subcategory) !== state.subcategory) return false;
+      if (state.compatClass !== "all" && c.compatibility_class !== state.compatClass) return false;
+      if (state.platform !== "all" && !(c.platforms || []).includes(state.platform)) return false;
+      if (state.difficulty !== "all" && c.difficulty !== state.difficulty) return false;
+      if (state.favOnly && !state.favorites.has(c.id)) return false;
+      if (state.scopeChip === "descriptive" && c.domain_id === "30") return false;
+      if (state.scopeChip === "platform" && c.domain_id !== "30") return false;
+      if (state.scopeChip === "verified" && !c.verified) return false;
+      if (q) {{
+        const hay = [
+          c.command, c.id,
+          L(c.name), c.name.en,
+          L(c.description), L(c.purpose),
+          L(c.category), L(c.subcategory),
+          (c.synonyms || []).join(" "),
+          (c.platforms || []).join(" "),
+          c.example
+        ].join(" ").toLowerCase();
+        if (!hay.includes(q) && !(qNoSlash && hay.includes(qNoSlash))) return false;
+      }}
+      return true;
+    }});
+  }}
+
+  function renderSidebar() {{
+    const cmds = allCommands();
+    const counts = {{}};
+    cmds.forEach(c => counts[c.domain_id] = (counts[c.domain_id] || 0) + 1);
+    const t = T();
+    const groups = [
+      {{ key: "domain", title: t.grpDomains }},
+      {{ key: "control", title: t.grpControls }},
+      {{ key: "parameter", title: t.grpParams }},
+      {{ key: "platform", title: t.grpPlatform }}
+    ];
+    let html = `<button class="dom-item ${{state.domain === 'all' ? 'active' : ''}}" data-dom="all">
+      <span class="dom-num">ALL</span><span class="dom-label">${{esc(t.allDomains)}}</span>
+      <span class="dom-count">${{cmds.length}}</span></button>`;
+
+    groups.forEach(g => {{
+      const doms = DATA.domains.filter(d => d.group === g.key);
+      if (!doms.length) return;
+      html += `<div class="sidebar-section-title">${{esc(g.title)}}</div>`;
+      doms.forEach(d => {{
+        const cls = `dom-item ${{state.domain === d.num ? 'active' : ''}} ${{d.group === 'platform' ? 'platform-dom' : ''}}`;
+        html += `<button class="${{cls}}" data-dom="${{d.num}}" title="${{esc(L(d.name))}}">
+          <span class="dom-num">${{d.num}}</span>
+          <span class="dom-label">${{esc(L(d.name))}}</span>
+          <span class="dom-count">${{counts[d.num] || 0}}</span>
+        </button>`;
+      }});
+    }});
+    $("domain-sidebar").innerHTML = html;
+  }}
+
+  function renderFilterSelects() {{
+    const t = T();
+    const cmds = allCommands();
+
+    // Categories depend on active domain
+    const catMap = new Map();
+    cmds.forEach(c => {{
+      if (state.domain !== "all" && c.domain_id !== state.domain) return;
+      if (!catMap.has(c.category_id)) catMap.set(c.category_id, `${{c.category_id}} - ${{L(c.category)}}`);
+    }});
+    let catHtml = `<option value="all">${{esc(t.allCategories)}}</option>`;
+    [...catMap.entries()].sort((a,b) => a[0].localeCompare(b[0], undefined, {{numeric:true}})).forEach(([id, lbl]) => {{
+      catHtml += `<option value="${{esc(id)}}" ${{state.category === id ? 'selected' : ''}}>${{esc(lbl)}}</option>`;
+    }});
+    $("filter-category").innerHTML = catHtml;
+
+    // Subcategories depend on active domain + category
+    const subSet = new Set();
+    cmds.forEach(c => {{
+      if (state.domain !== "all" && c.domain_id !== state.domain) return;
+      if (state.category !== "all" && c.category_id !== state.category) return;
+      subSet.add(L(c.subcategory));
+    }});
+    let subHtml = `<option value="all">${{esc(t.allSubcats)}}</option>`;
+    [...subSet].sort().forEach(s => {{
+      subHtml += `<option value="${{esc(s)}}" ${{state.subcategory === s ? 'selected' : ''}}>${{esc(s)}}</option>`;
+    }});
+    $("filter-subcategory").innerHTML = subHtml;
+
+    // Compatibility classes
+    const classes = ["UNIVERSAL PROMPT", "PLATFORM COMMAND", "MODEL PARAMETER", "WORKFLOW ACTION", "CUSTOM ALIAS"];
+    $("filter-class").innerHTML = `<option value="all">${{esc(t.allClasses)}}</option>` +
+      classes.map(cl => `<option value="${{cl}}" ${{state.compatClass === cl ? 'selected' : ''}}>${{cl}}</option>`).join("");
+
+    // Platforms
+    const pSet = new Set();
+    cmds.forEach(c => (c.platforms || []).forEach(p => pSet.add(p)));
+    $("filter-platform").innerHTML = `<option value="all">${{esc(t.allPlatforms)}}</option>` +
+      [...pSet].sort().map(p => `<option value="${{esc(p)}}" ${{state.platform === p ? 'selected' : ''}}>${{esc(p)}}</option>`).join("");
+
+    // Difficulty
+    $("filter-difficulty").innerHTML = `
+      <option value="all">${{esc(t.allDiffs)}}</option>
+      <option value="beginner" ${{state.difficulty==='beginner'?'selected':''}}>${{esc(t.diff_beginner)}}</option>
+      <option value="intermediate" ${{state.difficulty==='intermediate'?'selected':''}}>${{esc(t.diff_intermediate)}}</option>
+      <option value="advanced" ${{state.difficulty==='advanced'?'selected':''}}>${{esc(t.diff_advanced)}}</option>
+    `;
+
+    // Domain select in Add Custom Command form
+    $("f-domain").innerHTML = DATA.domains.map(d =>
+      `<option value="${{d.num}}">${{d.num}} - ${{esc(L(d.name))}}</option>`
+    ).join("");
+  }}
+
+  function renderStats() {{
+    const cmds = allCommands();
+    const t = T();
+    const platCount = cmds.filter(c => c.domain_id === "30").length;
+    $("stats-strip").innerHTML = `
+      <div class="stat-card"><div class="stat-val">${{cmds.length}}</div><div class="stat-lbl">${{esc(t.statTotal)}}</div></div>
+      <div class="stat-card"><div class="stat-val">${{DATA.domains.length}}</div><div class="stat-lbl">${{esc(t.statDomains)}}</div></div>
+      <div class="stat-card"><div class="stat-val" style="color:var(--emerald)">${{platCount}}</div><div class="stat-lbl">${{esc(t.statPlatform)}}</div></div>
+      <div class="stat-card"><div class="stat-val" style="color:var(--amber)">${{state.favorites.size}}</div><div class="stat-lbl">${{esc(t.statFavs)}}</div></div>
+    `;
+    $("badge-total").textContent = cmds.length;
+    $("badge-builder").textContent = state.builderIds.length;
+    $("badge-platforms").textContent = DATA.platforms.length;
+    $("badge-changelog").textContent = DATA.changelog.length;
+    $("fav-count").textContent = state.favorites.size;
+  }}
+
+  function renderCatalog() {{
+    const t = T();
+    const list = getFiltered();
+    const total = list.length;
+    const totalPages = Math.max(1, Math.ceil(total / state.perPage));
+    if (state.page > totalPages) state.page = totalPages;
+    const start = (state.page - 1) * state.perPage;
+    const slice = list.slice(start, start + state.perPage);
+
+    // Chip active states
+    $("chip-all-types").classList.toggle("btn-active", state.scopeChip === "all");
+    $("chip-descriptive").classList.toggle("btn-active", state.scopeChip === "descriptive");
+    $("chip-platform").classList.toggle("btn-active", state.scopeChip === "platform");
+    $("chip-verified").classList.toggle("btn-active", state.scopeChip === "verified");
+    $("btn-fav-only").classList.toggle("btn-active", state.favOnly);
+    $("search-clear").classList.toggle("hidden", !state.search);
+
+    $("results-info").textContent = total ? t.resultsFmt(start + 1, Math.min(start + state.perPage, total), total) : t.resultsFmt(0, 0, 0);
+
+    // Domain warning banner (Legal 20, Health 22, Platform 30)
+    const activeDom = DATA.domains.find(d => d.num === state.domain);
+    const wb = $("domain-warning");
+    if (activeDom && activeDom.domain_warning) {{
+      wb.innerHTML = `<span>⚠</span><div>${{esc(L(activeDom.domain_warning))}}</div>`;
+      wb.classList.remove("hidden");
+    }} else {{
+      wb.classList.add("hidden");
+    }}
+
+    if (!slice.length) {{
+      $("cards-grid").innerHTML = `<div class="panel" style="grid-column:1/-1;text-align:center;padding:40px 20px;">
+        <p style="font-size:15px;margin:0;">${{esc(t.noResults)}}</p></div>`;
+      $("pagination").innerHTML = "";
+      return;
+    }}
+
+    $("cards-grid").innerHTML = slice.map(c => {{
+      const isFav = state.favorites.has(c.id);
+      const isCmp = state.compareIds.includes(c.id);
+      const isPlat = c.domain_id === "30";
+      const syns = (c.synonyms || []).slice(0, 3).map(s => `<button class="b-syn" data-syn="${{esc(s)}}">${{esc(s)}}</button>`).join("");
+      const plats = (c.platforms || []).slice(0, 3).map(p => `<span class="badge b-neutral">${{esc(p)}}</span>`).join("");
+      return `
+        <article class="card ${{isPlat ? 'is-platform' : ''}} ${{isCmp ? 'is-selected' : ''}}" data-id="${{esc(c.id)}}">
+          <div class="card-head">
+            <span class="cmd-token" data-action="copy-cmd" title="${{esc(t.copyCmd)}}">${{esc(c.command)}}</span>
+            <div style="display:flex;align-items:center;gap:6px;">
+              <span class="card-id">${{esc(c.id)}}</span>
+              <button class="btn btn-sm btn-ghost" data-action="fav" title="${{esc(t.favs)}}">
+                <span class="fav-star ${{isFav ? 'on' : ''}}">${{isFav ? '★' : '☆'}}</span>
+              </button>
+            </div>
+          </div>
+          <div>
+            <div class="card-title">${{esc(L(c.name))}}</div>
+            <div class="card-crumb">${{esc(c.domain_id)}} ${{esc(L(c.domain))}} › ${{esc(L(c.category))}} › ${{esc(L(c.subcategory))}}</div>
+          </div>
+          <div class="card-desc">${{esc(L(c.description))}}</div>
+          <div class="card-example">${{esc(c.example)}}</div>
+          <div class="badges-row">
+            ${{classBadgeHtml(c.compatibility_class)}}
+            <span class="badge b-neutral">${{esc(t['diff_' + c.difficulty] || c.difficulty)}}</span>
+            ${{c.verified ? '<span class="badge b-platform">✓</span>' : ''}}
+            ${{plats}}
+            ${{syns}}
+          </div>
+          <div class="card-actions">
+            <div class="card-actions-left">
+              <button class="btn btn-sm" data-action="copy-cmd">${{esc(t.copyCmd)}}</button>
+              <button class="btn btn-sm" data-action="copy-ex">${{esc(t.copyEx)}}</button>
+              <button class="btn btn-sm" data-action="add-pb">${{esc(t.addPrompt)}}</button>
+            </div>
+            <div class="card-actions-right">
+              <button class="btn btn-sm ${{isCmp ? 'btn-active' : ''}}" data-action="compare">${{esc(t.compare)}}</button>
+              <button class="btn btn-sm btn-primary" data-action="details">${{esc(t.details)}}</button>
+            </div>
+          </div>
+        </article>`;
+    }}).join("");
+
+    // Pagination
+    if (totalPages <= 1) {{
+      $("pagination").innerHTML = "";
+    }} else {{
+      let pHtml = `<button class="btn btn-sm" data-page="${{state.page - 1}}" ${{state.page <= 1 ? 'disabled' : ''}}>${{esc(t.prev)}}</button>`;
+      const maxBtns = 7;
+      let sPage = Math.max(1, state.page - 3);
+      let ePage = Math.min(totalPages, sPage + maxBtns - 1);
+      if (ePage - sPage < maxBtns - 1) sPage = Math.max(1, ePage - maxBtns + 1);
+      for (let p = sPage; p <= ePage; p++) {{
+        pHtml += `<button class="btn btn-sm ${{p === state.page ? 'btn-primary' : ''}}" data-page="${{p}}">${{p}}</button>`;
+      }}
+      pHtml += `<button class="btn btn-sm" data-page="${{state.page + 1}}" ${{state.page >= totalPages ? 'disabled' : ''}}>${{esc(t.next)}}</button>`;
+      $("pagination").innerHTML = pHtml;
+    }}
+  }}
+
+  function openDetail(id) {{
+    const c = allCommands().find(x => x.id === id);
+    if (!c) return;
+    const t = T();
+    $("dm-cmd").textContent = c.command;
+    $("dm-id").textContent = c.id;
+    $("dm-class-badge").innerHTML = classBadgeHtml(c.compatibility_class);
+
+    const paramsHtml = (c.parameters || []).length
+      ? c.parameters.map(p => `<button class="b-syn" data-jump="${{esc(p)}}">${{esc(p)}}</button>`).join(" ")
+      : "-";
+    const synsHtml = (c.synonyms || []).length
+      ? c.synonyms.map(s => `<button class="b-syn" data-jump="${{esc(s)}}">${{esc(s)}}</button>`).join(" ")
+      : "-";
+
+    $("dm-body").innerHTML = `
+      <div class="spec-grid">
+        <div class="spec-item"><div class="spec-k">${{esc(t.f_name)}}</div><div class="spec-v"><strong>${{esc(L(c.name))}}</strong></div></div>
+        <div class="spec-item"><div class="spec-k">${{esc(t.f_domain)}}</div><div class="spec-v">${{esc(c.domain_id)}} - ${{esc(L(c.domain))}}</div></div>
+        <div class="spec-item"><div class="spec-k">${{esc(t.f_cat)}}</div><div class="spec-v">${{esc(c.category_id)}} - ${{esc(L(c.category))}}</div></div>
+        <div class="spec-item"><div class="spec-k">${{esc(t.f_subcat)}} / ${{esc(t.f_spec)}}</div><div class="spec-v">${{esc(L(c.subcategory))}} › ${{esc(L(c.specialization))}}</div></div>
+        <div class="spec-item full"><div class="spec-k">${{esc(t.f_desc)}}</div><div class="spec-v">${{esc(L(c.description))}}</div></div>
+        <div class="spec-item full"><div class="spec-k">${{esc(t.f_purpose)}}</div><div class="spec-v">${{esc(L(c.purpose))}}</div></div>
+        <div class="spec-item full"><div class="spec-k">${{esc(t.f_example)}}</div><div class="card-example" style="margin-top:4px;">${{esc(c.example)}}</div></div>
+        <div class="spec-item"><div class="spec-k">${{esc(t.f_params)}}</div><div class="spec-v">${{paramsHtml}}</div></div>
+        <div class="spec-item"><div class="spec-k">${{esc(t.f_syns)}}</div><div class="spec-v">${{synsHtml}}</div></div>
+        <div class="spec-item full"><div class="spec-k">${{esc(t.f_compat)}}</div><div class="spec-v">${{classBadgeHtml(c.compatibility_class)}} &nbsp; ${{esc(L(c.compatibility_note))}}</div></div>
+        <div class="spec-item"><div class="spec-k">${{esc(t.f_plats)}}</div><div class="spec-v">${{esc((c.platforms || []).join(", ") || "Universal")}}</div></div>
+        <div class="spec-item"><div class="spec-k">${{esc(t.f_diff)}} / ${{esc(t.f_date)}}</div><div class="spec-v">${{esc(t['diff_' + c.difficulty] || c.difficulty)}} · ${{esc(c.verified_date)}} ${{c.verified ? '✓' : ''}}</div></div>
+        <div class="spec-item full"><div class="spec-k">${{esc(t.f_restrict)}}</div><div class="spec-v">${{esc(L(c.restrictions))}}</div></div>
+      </div>
+    `;
+    $("dm-footer").innerHTML = `
+      <button class="btn" id="dm-copy-cmd">${{esc(t.copyCmd)}} ${{esc(c.command)}}</button>
+      <button class="btn" id="dm-copy-ex">${{esc(t.copyEx)}}</button>
+      <button class="btn" id="dm-add-pb">${{esc(t.addPrompt)}}</button>
+      <button class="btn btn-primary" data-close="detail-modal">OK</button>
+    `;
+    $("dm-copy-cmd").onclick = () => copyText(c.command);
+    $("dm-copy-ex").onclick = () => copyText(c.example);
+    $("dm-add-pb").onclick = () => {{ addToBuilder(c.id); closeModal("detail-modal"); }};
+    openModal("detail-modal");
+  }}
+
+  function openCompare() {{
+    const items = state.compareIds.map(id => allCommands().find(x => x.id === id)).filter(Boolean);
+    if (items.length < 2) return;
+    const t = T();
+    const rows = [
+      [t.f_cmd, c => `<code class="inline">${{esc(c.command)}}</code>`],
+      [t.f_id, c => esc(c.id)],
+      [t.f_name, c => `<strong>${{esc(L(c.name))}}</strong>`],
+      [t.f_domain, c => `${{esc(c.domain_id)}} - ${{esc(L(c.domain))}}`],
+      [t.f_cat, c => esc(L(c.category))],
+      [t.f_compat, c => classBadgeHtml(c.compatibility_class)],
+      [t.f_desc, c => esc(L(c.description))],
+      [t.f_purpose, c => esc(L(c.purpose))],
+      [t.f_example, c => `<code class="inline">${{esc(c.example)}}</code>`],
+      [t.f_params, c => esc((c.parameters || []).join(", ") || "-")],
+      [t.f_plats, c => esc((c.platforms || []).join(", ") || "-")],
+      [t.f_syns, c => esc((c.synonyms || []).join(", ") || "-")],
+      [t.f_restrict, c => esc(L(c.restrictions))]
+    ];
+    let html = `<div class="data-table-wrap"><table class="data-table"><thead><tr><th></th>${{items.map(c => `<th>${{esc(c.command)}}</th>`).join("")}}</tr></thead><tbody>`;
+    rows.forEach(([lbl, fn]) => {{
+      html += `<tr><th style="width:180px;">${{esc(lbl)}}</th>${{items.map(c => `<td>${{fn(c)}}</td>`).join("")}}</tr>`;
+    }});
+    html += `</tbody></table></div>`;
+    $("cm-body").innerHTML = html;
+    openModal("compare-modal");
+  }}
+
+  function updateCompareBar() {{
+    const bar = $("compare-bar");
+    if (state.compareIds.length >= 1) {{
+      $("compare-bar-text").textContent = T().compareCount(state.compareIds.length);
+      $("btn-open-compare").disabled = state.compareIds.length < 2;
+      bar.classList.remove("hidden");
+    }} else {{
+      bar.classList.add("hidden");
+    }}
+  }}
+
+  // Prompt Builder
+  function addToBuilder(id) {{
+    if (!state.builderIds.includes(id)) {{
+      state.builderIds.push(id);
+      store.set("uac_builder", state.builderIds);
+      renderStats();
+      renderBuilder();
+    }}
+    showToast(T().addedToBuilder);
+  }}
+
+  function renderBuilder() {{
+    const cmds = allCommands();
+    const t = T();
+    // Populate quick-add dropdown
+    $("pb-quick-add").innerHTML = cmds.map(c =>
+      `<option value="${{esc(c.id)}}">${{esc(c.command)}} - ${{esc(L(c.name))}} [${{c.domain_id}}]</option>`
+    ).join("");
+
+    const selected = state.builderIds.map(id => cmds.find(c => c.id === id)).filter(Boolean);
+    if (!selected.length) {{
+      $("pb-tray").innerHTML = `<span style="color:var(--text-soft);font-size:13px;">${{esc(t.pbEmptyTray)}}</span>`;
+    }} else {{
+      $("pb-tray").innerHTML = selected.map(c => `
+        <span class="tray-pill ${{c.domain_id === '30' ? 'is-plat' : ''}}">
+          ${{esc(c.command)}}
+          <button data-pb-rm="${{esc(c.id)}}" title="Remove">×</button>
+        </span>`).join("");
+    }}
+
+    const subj = $("pb-subject").value.trim() || "modern sustainable architecture concept";
+    const descCmds = selected.filter(c => c.domain_id !== "30");
+    const platCmds = selected.filter(c => c.domain_id === "30");
+
+    // 1. Compact catalog syntax
+    const compactParts = [...descCmds.map(c => c.command), subj, ...platCmds.map(c => c.command)];
+    $("pb-out-compact").value = compactParts.filter(Boolean).join(" ");
+
+    // 2. Expanded universal natural-language prompt
+    const directives = descCmds.map(c => `${{c.name.en}} (${{c.description.en}})`);
+    const nativeSuffix = platCmds.length ? "\\n\\nPlatform parameters: " + platCmds.map(c => c.command).join(" ") : "";
+    let expanded = subj;
+    if (directives.length) {{
+      expanded = `Subject: ${{subj}}\\n\\nApplied directives:\\n- ` + directives.join("\\n- ") + nativeSuffix;
+    }} else if (nativeSuffix) {{
+      expanded = subj + nativeSuffix;
+    }}
+    $("pb-out-expanded").value = expanded;
+  }}
+
+  function renderPlatforms() {{
+    const t = T();
+    $("platforms-table").innerHTML = `
+      <thead><tr>
+        <th>${{esc(t.thPlat)}}</th><th>${{esc(t.thCat)}}</th><th>${{esc(t.thSyntax)}}</th><th>${{esc(t.thNotes)}}</th>
+      </tr></thead>
+      <tbody>
+        ${{DATA.platforms.map(p => `<tr>
+          <td><strong>${{esc(p.name)}}</strong></td>
+          <td><span class="badge b-neutral">${{esc(p.category)}}</span></td>
+          <td><code class="inline">${{esc(p.native_syntax)}}</code></td>
+          <td>${{esc(L(p.notes))}}</td>
+        </tr>`).join("")}}
+      </tbody>`;
+  }}
+
+  function renderChangelog() {{
+    const t = T();
+    $("changelog-table").innerHTML = `
+      <thead><tr>
+        <th>${{esc(t.thOrig)}}</th><th>${{esc(t.thUpd)}}</th><th>${{esc(t.thDom)}}</th><th>${{esc(t.thRule)}}</th><th>${{esc(t.thReason)}}</th>
+      </tr></thead>
+      <tbody>
+        ${{DATA.changelog.map(ch => `<tr>
+          <td><code class="inline">${{esc(ch.original)}}</code></td>
+          <td><code class="inline" style="color:var(--emerald-text);">${{esc(ch.updated)}}</code></td>
+          <td>${{esc(ch.domain)}}</td>
+          <td><span class="badge b-neutral">${{esc(ch.rule)}}</span></td>
+          <td>${{esc(L(ch.reason))}}</td>
+        </tr>`).join("")}}
+      </tbody>`;
+
+    if (!state.userHistory.length) {{
+      $("user-history-list").innerHTML = `<p style="color:var(--text-soft);">${{esc(t.clNoUser)}}</p>`;
+    }} else {{
+      $("user-history-list").innerHTML = `<ul style="font-size:13px;color:var(--text-muted);padding-left:18px;">` +
+        state.userHistory.slice().reverse().map(h => `<li><strong>${{esc(h.date)}}</strong> - ${{esc(h.action)}} <code class="inline">${{esc(h.command)}}</code></li>`).join("") +
+        `</ul>`;
+    }}
+  }}
+
+  // Live Validator & Duplicate Detector (Part VI Rules)
+  function openAudit() {{
+    const cmds = allCommands();
+    const seenCmd = new Map(), seenId = new Map();
+    const dupCmds = [], dupIds = [], syntaxErrs = [];
+    const byClass = {{}};
+    cmds.forEach(c => {{
+      byClass[c.compatibility_class] = (byClass[c.compatibility_class] || 0) + 1;
+      if (seenCmd.has(c.command)) dupCmds.push(c.command);
+      else seenCmd.set(c.command, c.id);
+      if (seenId.has(c.id)) dupIds.push(c.id);
+      else seenId.set(c.id, c.command);
+
+      // Rules 1-4 strictly apply to descriptive Domains 01-29
+      if (c.domain_id !== "30") {{
+        if (!c.command.startsWith("/") || /[A-Z\\s]/.test(c.command) || /[^\\x00-\\x7F]/.test(c.command)) {{
+          syntaxErrs.push(`${{c.id}}: ${{c.command}}`);
+        }}
+      }}
+    }});
+
+    const ok = !dupCmds.length && !dupIds.length && !syntaxErrs.length;
+    const t = T();
+    $("au-body").innerHTML = `
+      <div class="warn-banner" style="background:${{ok ? 'var(--emerald-soft)' : 'var(--rose-soft)'}};border-color:${{ok ? 'var(--emerald)' : 'var(--rose)'}};color:${{ok ? 'var(--emerald-text)' : 'var(--rose-text)'}};">
+        <strong>${{ok ? '✓ ' + esc(t.auditPass) : '⚠ ' + esc(t.auditFail)}}</strong>
+      </div>
+      <div class="spec-grid" style="margin-bottom:14px;">
+        <div class="spec-item"><div class="spec-k">Total Records</div><div class="spec-v"><strong>${{cmds.length}}</strong> (${{DATA.commands.length}} core + ${{state.customCommands.length}} custom)</div></div>
+        <div class="spec-item"><div class="spec-k">Exact Duplicates</div><div class="spec-v"><strong>${{dupCmds.length}}</strong> commands · <strong>${{dupIds.length}}</strong> IDs</div></div>
+        <div class="spec-item"><div class="spec-k">Part VI Naming Violations (01–29)</div><div class="spec-v"><strong>${{syntaxErrs.length}}</strong></div></div>
+        <div class="spec-item"><div class="spec-k">Catalog Version / Audited Date</div><div class="spec-v">v${{DATA.meta.version}} · ${{DATA.meta.verified_date}}</div></div>
+      </div>
+      <h4 style="margin:0 0 8px;font-size:13px;">Compatibility Class Distribution</h4>
+      <div class="badges-row" style="gap:8px;margin-bottom:10px;">
+        ${{Object.entries(byClass).map(([k, v]) => `${{classBadgeHtml(k)}} <strong style="font-size:12.5px;margin-right:8px;">${{v}}</strong>`).join("")}}
+      </div>
+      ${{!ok ? `<pre class="card-example">${{esc([...dupCmds, ...dupIds, ...syntaxErrs].join("\\n"))}}</pre>` : ''}}
+    `;
+    openModal("audit-modal");
+  }}
+
+  // Export engine (JSON, CSV, TXT, PDF)
+  function downloadFile(filename, content, mime) {{
+    const blob = new Blob([content], {{ type: mime }});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url; a.download = filename;
+    document.body.appendChild(a); a.click();
+    document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }}
+
+  function runExport(fmt) {{
+    const scope = document.querySelector('input[name="exp-scope"]:checked').value;
+    const rows = scope === "all" ? allCommands() : getFiltered();
+    const stamp = DATA.meta.verified_date;
+    if (fmt === "pdf") {{
+      closeModal("export-modal");
+      setTimeout(() => window.print(), 150);
+      return;
+    }}
+    if (fmt === "json") {{
+      const payload = {{ version: DATA.meta.version, exported_at: new Date().toISOString(), language: state.lang, count: rows.length, commands: rows }};
+      downloadFile(`universal-ai-commands-${{state.lang}}-${{stamp}}.json`, JSON.stringify(payload, null, 2), "application/json;charset=utf-8");
+    }} else if (fmt === "csv") {{
+      const headers = ["ID","Domain","Category","Subcategory","Command","Name","Description","Purpose","Example","Parameters","CompatibilityClass","Platforms","Synonyms","Difficulty","VerifiedDate"];
+      const csvCell = v => '"' + String(v ?? "").replace(/"/g, '""') + '"';
+      const lines = [headers.join(",")].concat(rows.map(c => [
+        c.id, `${{c.domain_id}} ${{L(c.domain)}}`, L(c.category), L(c.subcategory),
+        c.command, L(c.name), L(c.description), L(c.purpose), c.example,
+        (c.parameters || []).join("; "), c.compatibility_class, (c.platforms || []).join("; "),
+        (c.synonyms || []).join("; "), c.difficulty, c.verified_date
+      ].map(csvCell).join(",")));
+      downloadFile(`universal-ai-commands-${{state.lang}}-${{stamp}}.csv`, "\\uFEFF" + lines.join("\\n"), "text/csv;charset=utf-8");
+    }} else if (fmt === "txt") {{
+      const txt = rows.map(c => [
+        `[${{c.id}}] ${{c.command}} - ${{L(c.name)}}`,
+        `Domain: ${{c.domain_id}} ${{L(c.domain)}} > ${{L(c.category)}} > ${{L(c.subcategory)}}`,
+        `Class: ${{c.compatibility_class}} | Platforms: ${{(c.platforms || []).join(", ")}}`,
+        `Description: ${{L(c.description)}}`,
+        `Example: ${{c.example}}`,
+        `Parameters: ${{(c.parameters || []).join(" ") || "-"}} | Synonyms: ${{(c.synonyms || []).join(", ") || "-"}}`,
+        "------------------------------------------------------------"
+      ].join("\\n")).join("\\n");
+      downloadFile(`universal-ai-commands-${{state.lang}}-${{stamp}}.txt`, txt, "text/plain;charset=utf-8");
+    }}
+    closeModal("export-modal");
+    showToast("Export OK!");
+  }}
+
+  // Custom Command Creation with Part VI Rule Enforcement
+  function saveCustomCommand() {{
+    const cmdRaw = $("f-cmd").value.trim();
+    const domNum = $("f-domain").value;
+    const name = $("f-name").value.trim();
+    const cls = $("f-class").value;
+    const cat = $("f-cat").value.trim() || "Custom";
+    const diff = $("f-diff").value;
+    const desc = $("f-desc").value.trim();
+    const purpose = $("f-purpose").value.trim() || desc;
+    const example = $("f-example").value.trim();
+    const params = $("f-params").value.split(",").map(s => s.trim()).filter(Boolean);
+    const syns = $("f-syns").value.split(",").map(s => s.trim()).filter(Boolean);
+
+    const errEl = $("f-cmd-err");
+    errEl.textContent = "";
+
+    if (!cmdRaw || !name || !desc || !example) {{
+      errEl.textContent = "Completează câmpurile obligatorii (*).";
+      return;
+    }}
+    if (domNum !== "30") {{
+      if (!cmdRaw.startsWith("/")) {{ errEl.textContent = "Regula 1: Comanda trebuie să înceapă cu /"; return; }}
+      if (/[A-Z]/.test(cmdRaw)) {{ errEl.textContent = "Regula 2: Doar litere mici."; return; }}
+      if (/\\s/.test(cmdRaw)) {{ errEl.textContent = "Regula 3: Fără spații."; return; }}
+      if (/[^\\x00-\\x7F]/.test(cmdRaw)) {{ errEl.textContent = "Regula 4: Fără diacritice."; return; }}
+    }}
+    if (allCommands().some(c => c.command.toLowerCase() === cmdRaw.toLowerCase())) {{
+      errEl.textContent = "Regula 7: Această comandă există deja în catalog (fără duplicate).";
+      return;
+    }}
+
+    const dom = DATA.domains.find(d => d.num === domNum);
+    const seq = state.customCommands.length + 1;
+    const locObj = txt => ({{ "ro": txt, "sr-Latn": txt, "sr-Cyrl": txt, "en": txt }});
+    const entry = {{
+      id: `USR-${{dom.code}}-${{String(seq).padStart(3, "0")}}`,
+      domain_id: domNum, domain_code: dom.code, domain: dom.name, domain_group: dom.group,
+      category_id: `${{domNum}}.99`, category: locObj(cat), subcategory: locObj("Custom"),
+      specialization: locObj(name), command: cmdRaw, name: locObj(name),
+      description: locObj(desc), purpose: locObj(purpose), example,
+      parameters: params, compatibility_class: cls,
+      compatibility_note: locObj("Custom command added locally by user."),
+      platforms: dom.default_platforms || ["Universal"], synonyms: syns,
+      restrictions: locObj("User-defined entry - review before production workflows."),
+      difficulty: diff, verified: false, verified_date: new Date().toISOString().slice(0, 10)
+    }};
+
+    state.customCommands.push(entry);
+    state.userHistory.push({{ date: new Date().toLocaleString(), action: "Added", command: cmdRaw }});
+    store.set("uac_custom", state.customCommands);
+    store.set("uac_history", state.userHistory);
+
+    $("custom-cmd-form").reset();
+    closeModal("add-modal");
+    refreshAll();
+    showToast(`Saved ${{cmdRaw}}!`);
+  }}
+
+  function openModal(id) {{ $(id).classList.add("open"); }}
+  function closeModal(id) {{ $(id).classList.remove("open"); }}
+
+  function switchView(v) {{
+    state.view = v;
+    document.querySelectorAll(".navtab").forEach(b => b.classList.toggle("active", b.dataset.view === v));
+    ["catalog","builder","platforms","changelog","standard"].forEach(k => {{
+      $("view-" + k).classList.toggle("hidden", k !== v);
+    }});
+    if (v === "builder") renderBuilder();
+    if (v === "platforms") renderPlatforms();
+    if (v === "changelog") renderChangelog();
+  }}
+
+  function refreshAll() {{
+    applyStaticLang();
+    renderStats();
+    renderSidebar();
+    renderFilterSelects();
+    renderCatalog();
+    updateCompareBar();
+    if (state.view === "builder") renderBuilder();
+    if (state.view === "platforms") renderPlatforms();
+    if (state.view === "changelog") renderChangelog();
+  }}
+
+  // Event Listeners
+  document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => {{
+    state.lang = b.dataset.lang;
+    store.set("uac_lang", state.lang);
+    state.subcategory = "all";
+    refreshAll();
+  }}));
+
+  document.querySelectorAll(".navtab").forEach(b => b.addEventListener("click", () => switchView(b.dataset.view)));
+
+  $("btn-theme").addEventListener("click", () => {{
+    state.theme = state.theme === "light" ? "dark" : "light";
+    applyTheme();
+  }});
+
+  $("domain-sidebar").addEventListener("click", e => {{
+    const btn = e.target.closest(".dom-item");
+    if (!btn) return;
+    state.domain = btn.dataset.dom;
+    state.category = "all"; state.subcategory = "all"; state.page = 1;
+    renderSidebar(); renderFilterSelects(); renderCatalog();
+  }});
+
+  let searchDebounce = null;
+  $("search-input").addEventListener("input", e => {{
+    clearTimeout(searchDebounce);
+    searchDebounce = setTimeout(() => {{
+      state.search = e.target.value; state.page = 1; renderCatalog();
+    }}, 90);
+  }});
+  $("search-clear").addEventListener("click", () => {{
+    state.search = ""; $("search-input").value = ""; state.page = 1; renderCatalog();
+  }});
+
+  $("filter-category").addEventListener("change", e => {{ state.category = e.target.value; state.subcategory = "all"; state.page = 1; renderFilterSelects(); renderCatalog(); }});
+  $("filter-subcategory").addEventListener("change", e => {{ state.subcategory = e.target.value; state.page = 1; renderCatalog(); }});
+  $("filter-class").addEventListener("change", e => {{ state.compatClass = e.target.value; state.page = 1; renderCatalog(); }});
+  $("filter-platform").addEventListener("change", e => {{ state.platform = e.target.value; state.page = 1; renderCatalog(); }});
+  $("filter-difficulty").addEventListener("change", e => {{ state.difficulty = e.target.value; state.page = 1; renderCatalog(); }});
+
+  $("btn-fav-only").addEventListener("click", () => {{ state.favOnly = !state.favOnly; state.page = 1; renderCatalog(); }});
+  $("btn-reset-filters").addEventListener("click", () => {{
+    state.domain = "all"; state.category = "all"; state.subcategory = "all";
+    state.compatClass = "all"; state.platform = "all"; state.difficulty = "all";
+    state.scopeChip = "all"; state.favOnly = false; state.search = ""; state.page = 1;
+    $("search-input").value = "";
+    renderSidebar(); renderFilterSelects(); renderCatalog();
+  }});
+
+  $("chip-all-types").addEventListener("click", () => {{ state.scopeChip = "all"; state.page = 1; renderCatalog(); }});
+  $("chip-descriptive").addEventListener("click", () => {{ state.scopeChip = "descriptive"; state.page = 1; renderCatalog(); }});
+  $("chip-platform").addEventListener("click", () => {{ state.scopeChip = "platform"; state.page = 1; renderCatalog(); }});
+  $("chip-verified").addEventListener("click", () => {{ state.scopeChip = "verified"; state.page = 1; renderCatalog(); }});
+
+  $("cards-grid").addEventListener("click", e => {{
+    const synBtn = e.target.closest("[data-syn]");
+    if (synBtn) {{
+      state.search = synBtn.dataset.syn; $("search-input").value = state.search;
+      state.domain = "all"; state.category = "all"; state.subcategory = "all"; state.page = 1;
+      renderSidebar(); renderFilterSelects(); renderCatalog();
+      return;
+    }}
+    const actEl = e.target.closest("[data-action]");
+    const card = e.target.closest(".card");
+    if (!actEl || !card) return;
+    const id = card.dataset.id;
+    const c = allCommands().find(x => x.id === id);
+    if (!c) return;
+    const act = actEl.dataset.action;
+    if (act === "copy-cmd") copyText(c.command);
+    else if (act === "copy-ex") copyText(c.example);
+    else if (act === "details") openDetail(id);
+    else if (act === "add-pb") addToBuilder(id);
+    else if (act === "fav") {{
+      if (state.favorites.has(id)) state.favorites.delete(id);
+      else state.favorites.add(id);
+      store.set("uac_favs", [...state.favorites]);
+      renderStats(); renderCatalog();
+    }} else if (act === "compare") {{
+      const idx = state.compareIds.indexOf(id);
+      if (idx >= 0) state.compareIds.splice(idx, 1);
+      else {{
+        if (state.compareIds.length >= 3) state.compareIds.shift();
+        state.compareIds.push(id);
+      }}
+      updateCompareBar(); renderCatalog();
+    }}
+  }});
+
+  $("pagination").addEventListener("click", e => {{
+    const b = e.target.closest("[data-page]");
+    if (!b || b.disabled) return;
+    state.page = Number(b.dataset.page);
+    renderCatalog();
+    window.scrollTo({{ top: 0, behavior: "smooth" }});
+  }});
+
+  // Detail modal clickable synonym/param jump
+  $("dm-body").addEventListener("click", e => {{
+    const j = e.target.closest("[data-jump]");
+    if (!j) return;
+    const token = j.dataset.jump;
+    const target = allCommands().find(x => x.command.toLowerCase() === token.toLowerCase());
+    if (target) openDetail(target.id);
+    else {{
+      closeModal("detail-modal");
+      state.search = token; $("search-input").value = token; state.domain = "all"; state.page = 1;
+      renderSidebar(); renderFilterSelects(); renderCatalog();
+    }}
+  }});
+
+  // Prompt builder interactions
+  $("pb-add-selected").addEventListener("click", () => addToBuilder($("pb-quick-add").value));
+  $("pb-clear-all").addEventListener("click", () => {{ state.builderIds = []; store.set("uac_builder", []); renderStats(); renderBuilder(); }});
+  $("pb-tray").addEventListener("click", e => {{
+    const rm = e.target.closest("[data-pb-rm]");
+    if (!rm) return;
+    state.builderIds = state.builderIds.filter(x => x !== rm.dataset.pbRm);
+    store.set("uac_builder", state.builderIds);
+    renderStats(); renderBuilder();
+  }});
+  $("pb-subject").addEventListener("input", renderBuilder);
+  $("pb-copy-compact").addEventListener("click", () => copyText($("pb-out-compact").value));
+  $("pb-copy-expanded").addEventListener("click", () => copyText($("pb-out-expanded").value));
+
+  // Compare bar
+  $("btn-open-compare").addEventListener("click", openCompare);
+  $("btn-clear-compare").addEventListener("click", () => {{ state.compareIds = []; updateCompareBar(); renderCatalog(); }});
+
+  // Modals & Buttons
+  $("btn-add-cmd").addEventListener("click", () => openModal("add-modal"));
+  $("am-save").addEventListener("click", saveCustomCommand);
+  $("btn-audit").addEventListener("click", openAudit);
+  $("btn-export-menu").addEventListener("click", () => openModal("export-modal"));
+  document.querySelectorAll("[data-exp]").forEach(b => b.addEventListener("click", () => runExport(b.dataset.exp)));
+
+  $("import-json-input").addEventListener("change", e => {{
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {{
+      try {{
+        const parsed = JSON.parse(reader.result);
+        const list = Array.isArray(parsed) ? parsed : (parsed.commands || []);
+        const existing = new Set(allCommands().map(c => c.command.toLowerCase()));
+        let added = 0;
+        list.forEach(item => {{
+          if (item && item.command && !existing.has(item.command.toLowerCase())) {{
+            state.customCommands.push(item);
+            existing.add(item.command.toLowerCase());
+            added++;
+          }}
+        }});
+        store.set("uac_custom", state.customCommands);
+        closeModal("export-modal");
+        refreshAll();
+        showToast(`Imported ${{added}} new commands!`);
+      }} catch (err) {{ showToast("Invalid JSON file"); }}
+    }};
+    reader.readAsText(file);
+  }});
+
+  $("btn-reset-storage").addEventListener("click", () => {{
+    state.favorites = new Set(); state.customCommands = []; state.userHistory = []; state.builderIds = [];
+    ["uac_favs","uac_custom","uac_history","uac_builder"].forEach(k => store.remove(k));
+    closeModal("export-modal");
+    refreshAll();
+    showToast("Reset complete!");
+  }});
+
+  document.addEventListener("click", e => {{
+    const closeBtn = e.target.closest("[data-close]");
+    if (closeBtn) closeModal(closeBtn.dataset.close);
+    if (e.target.classList.contains("modal-backdrop")) e.target.classList.remove("open");
+  }});
+
+  // Keyboard shortcuts: / focuses search, Esc closes modals
+  document.addEventListener("keydown", e => {{
+    if (e.key === "Escape") document.querySelectorAll(".modal-backdrop.open").forEach(m => m.classList.remove("open"));
+    if (e.key === "/" && !["INPUT","TEXTAREA","SELECT"].includes(document.activeElement.tagName)) {{
+      e.preventDefault();
+      if (state.view !== "catalog") switchView("catalog");
+      $("search-input").focus();
+    }}
+  }});
+
+  // Init
+  applyTheme();
+  refreshAll();
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {{
+    navigator.serviceWorker.register("./sw.js").catch(() => {{}});
+  }}
+}})();
+</script>
+</body>
+</html>
+'''

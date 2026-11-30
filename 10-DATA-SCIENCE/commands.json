@@ -1,0 +1,2648 @@
+{
+  "domain": {
+    "num": "10",
+    "code": "DAT",
+    "folder": "10-DATA-SCIENCE",
+    "group": "domain",
+    "name": {
+      "ro": "Data Science și analiză de date",
+      "sr-Latn": "Nauka o podacima i analitika",
+      "sr-Cyrl": "Наука о подацима и аналитика",
+      "en": "AI Data Science & Analytics"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Cursor"
+    ]
+  },
+  "count": 33,
+  "commands": [
+    {
+      "id": "DAT-ANA-001",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.1",
+      "category": {
+        "ro": "Analiză de date",
+        "sr-Latn": "Analiza podataka",
+        "sr-Cyrl": "Анализа података",
+        "en": "Data Analysis"
+      },
+      "subcategory": {
+        "ro": "Analiză",
+        "sr-Latn": "Analiza",
+        "sr-Cyrl": "Анализа",
+        "en": "Analysis"
+      },
+      "specialization": {
+        "ro": "Analiză de date generală",
+        "sr-Latn": "Opšta analiza podataka",
+        "sr-Cyrl": "Општа анализа података",
+        "en": "Data Analysis"
+      },
+      "command": "/dataanalysis",
+      "name": {
+        "ro": "Analiză de date generală",
+        "sr-Latn": "Opšta analiza podataka",
+        "sr-Cyrl": "Општа анализа података",
+        "en": "Data Analysis"
+      },
+      "description": {
+        "ro": "Execută etapa analitică de analiză de date generală pentru a curăța, valida și extrage concluzii riguroase din seturi de date.",
+        "sr-Latn": "Sprovodi analitičku fazu «Opšta analiza podataka» radi čišćenja, validacije i izvlačenja pouzdanih zaključaka iz skupova podataka.",
+        "sr-Cyrl": "Спроводи аналитичку фазу «Општа анализа података» ради чишћења, валидације и извлачења поузданих закључака из скупова података.",
+        "en": "Executes the data analysis analytics workflow to clean, validate, and extract rigorous insights from datasets."
+      },
+      "purpose": {
+        "ro": "Asigură calitatea datelor și fundamentează deciziile pe evidență cantitativă (analiză).",
+        "sr-Latn": "Obezbeđuje kvalitet podataka i zasniva odluke na kvantitativnim dokazima («Analiza»).",
+        "sr-Cyrl": "Обезбеђује квалитет података и заснива одлуке на квантитативним доказима («Анализа»).",
+        "en": "Ensures data integrity and grounds decisions in quantitative evidence (analysis)."
+      },
+      "example": "/dataanalysis analyze quarterly sales CSV to identify top-performing regions, trends, and anomalies",
+      "parameters": [
+        "/structuredreport",
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/exploratoryanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-ANA-002",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.1",
+      "category": {
+        "ro": "Analiză de date",
+        "sr-Latn": "Analiza podataka",
+        "sr-Cyrl": "Анализа података",
+        "en": "Data Analysis"
+      },
+      "subcategory": {
+        "ro": "Analiză",
+        "sr-Latn": "Analiza",
+        "sr-Cyrl": "Анализа",
+        "en": "Analysis"
+      },
+      "specialization": {
+        "ro": "Analiză exploratorie (EDA)",
+        "sr-Latn": "Eksploratorna analiza (EDA)",
+        "sr-Cyrl": "Експлораторна анализа (EDA)",
+        "en": "Exploratory Data Analysis"
+      },
+      "command": "/exploratoryanalysis",
+      "name": {
+        "ro": "Analiză exploratorie (EDA)",
+        "sr-Latn": "Eksploratorna analiza (EDA)",
+        "sr-Cyrl": "Експлораторна анализа (EDA)",
+        "en": "Exploratory Data Analysis"
+      },
+      "description": {
+        "ro": "Execută etapa analitică de analiză exploratorie (EDA) pentru a curăța, valida și extrage concluzii riguroase din seturi de date.",
+        "sr-Latn": "Sprovodi analitičku fazu «Eksploratorna analiza (EDA)» radi čišćenja, validacije i izvlačenja pouzdanih zaključaka iz skupova podataka.",
+        "sr-Cyrl": "Спроводи аналитичку фазу «Експлораторна анализа (EDA)» ради чишћења, валидације и извлачења поузданих закључака из скупова података.",
+        "en": "Executes the exploratory data analysis analytics workflow to clean, validate, and extract rigorous insights from datasets."
+      },
+      "purpose": {
+        "ro": "Asigură calitatea datelor și fundamentează deciziile pe evidență cantitativă (analiză).",
+        "sr-Latn": "Obezbeđuje kvalitet podataka i zasniva odluke na kvantitativnim dokazima («Analiza»).",
+        "sr-Cyrl": "Обезбеђује квалитет података и заснива одлуке на квантитативним доказима («Анализа»).",
+        "en": "Ensures data integrity and grounds decisions in quantitative evidence (analysis)."
+      },
+      "example": "/exploratoryanalysis summarize distributions, missing percentages, correlations, and outliers in Python",
+      "parameters": [
+        "/python",
+        "/withheadings"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/dataanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-ANA-003",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.1",
+      "category": {
+        "ro": "Analiză de date",
+        "sr-Latn": "Analiza podataka",
+        "sr-Cyrl": "Анализа података",
+        "en": "Data Analysis"
+      },
+      "subcategory": {
+        "ro": "Pregătire date",
+        "sr-Latn": "Priprema podataka",
+        "sr-Cyrl": "Припрема података",
+        "en": "Data Preparation"
+      },
+      "specialization": {
+        "ro": "Curățare date",
+        "sr-Latn": "Čišćenje podataka",
+        "sr-Cyrl": "Чишћење података",
+        "en": "Data Cleaning"
+      },
+      "command": "/datacleaning",
+      "name": {
+        "ro": "Curățare date",
+        "sr-Latn": "Čišćenje podataka",
+        "sr-Cyrl": "Чишћење података",
+        "en": "Data Cleaning"
+      },
+      "description": {
+        "ro": "Execută etapa analitică de curățare date pentru a curăța, valida și extrage concluzii riguroase din seturi de date.",
+        "sr-Latn": "Sprovodi analitičku fazu «Čišćenje podataka» radi čišćenja, validacije i izvlačenja pouzdanih zaključaka iz skupova podataka.",
+        "sr-Cyrl": "Спроводи аналитичку фазу «Чишћење података» ради чишћења, валидације и извлачења поузданих закључака из скупова података.",
+        "en": "Executes the data cleaning analytics workflow to clean, validate, and extract rigorous insights from datasets."
+      },
+      "purpose": {
+        "ro": "Asigură calitatea datelor și fundamentează deciziile pe evidență cantitativă (pregătire date).",
+        "sr-Latn": "Obezbeđuje kvalitet podataka i zasniva odluke na kvantitativnim dokazima («Priprema podataka»).",
+        "sr-Cyrl": "Обезбеђује квалитет података и заснива одлуке на квантитативним доказима («Припрема података»).",
+        "en": "Ensures data integrity and grounds decisions in quantitative evidence (data preparation)."
+      },
+      "example": "/datacleaning deduplicate records, standardize ISO dates, and handle missing values transparently",
+      "parameters": [
+        "/python",
+        "/noassumptions"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/datavalidation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-ANA-004",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.1",
+      "category": {
+        "ro": "Analiză de date",
+        "sr-Latn": "Analiza podataka",
+        "sr-Cyrl": "Анализа података",
+        "en": "Data Analysis"
+      },
+      "subcategory": {
+        "ro": "Pregătire date",
+        "sr-Latn": "Priprema podataka",
+        "sr-Cyrl": "Припрема података",
+        "en": "Data Preparation"
+      },
+      "specialization": {
+        "ro": "Transformare date (ETL)",
+        "sr-Latn": "Transformacija podataka (ETL)",
+        "sr-Cyrl": "Трансформација података (ETL)",
+        "en": "Data Transformation"
+      },
+      "command": "/datatransformation",
+      "name": {
+        "ro": "Transformare date (ETL)",
+        "sr-Latn": "Transformacija podataka (ETL)",
+        "sr-Cyrl": "Трансформација података (ETL)",
+        "en": "Data Transformation"
+      },
+      "description": {
+        "ro": "Execută etapa analitică de transformare date (ETL) pentru a curăța, valida și extrage concluzii riguroase din seturi de date.",
+        "sr-Latn": "Sprovodi analitičku fazu «Transformacija podataka (ETL)» radi čišćenja, validacije i izvlačenja pouzdanih zaključaka iz skupova podataka.",
+        "sr-Cyrl": "Спроводи аналитичку фазу «Трансформација података (ETL)» ради чишћења, валидације и извлачења поузданих закључака из скупова података.",
+        "en": "Executes the data transformation analytics workflow to clean, validate, and extract rigorous insights from datasets."
+      },
+      "purpose": {
+        "ro": "Asigură calitatea datelor și fundamentează deciziile pe evidență cantitativă (pregătire date).",
+        "sr-Latn": "Obezbeđuje kvalitet podataka i zasniva odluke na kvantitativnim dokazima («Priprema podataka»).",
+        "sr-Cyrl": "Обезбеђује квалитет података и заснива одлуке на квантитативним доказима («Припрема података»).",
+        "en": "Ensures data integrity and grounds decisions in quantitative evidence (data preparation)."
+      },
+      "example": "/datatransformation pivot raw transaction rows into normalized monthly cohort retention table",
+      "parameters": [
+        "/sql",
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/datacleaning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-ANA-005",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.1",
+      "category": {
+        "ro": "Analiză de date",
+        "sr-Latn": "Analiza podataka",
+        "sr-Cyrl": "Анализа података",
+        "en": "Data Analysis"
+      },
+      "subcategory": {
+        "ro": "Calitate date",
+        "sr-Latn": "Kvalitet podataka",
+        "sr-Cyrl": "Квалитет података",
+        "en": "Data Quality"
+      },
+      "specialization": {
+        "ro": "Validare date",
+        "sr-Latn": "Validacija podataka",
+        "sr-Cyrl": "Валидација података",
+        "en": "Data Validation"
+      },
+      "command": "/datavalidation",
+      "name": {
+        "ro": "Validare date",
+        "sr-Latn": "Validacija podataka",
+        "sr-Cyrl": "Валидација података",
+        "en": "Data Validation"
+      },
+      "description": {
+        "ro": "Execută etapa analitică de validare date pentru a curăța, valida și extrage concluzii riguroase din seturi de date.",
+        "sr-Latn": "Sprovodi analitičku fazu «Validacija podataka» radi čišćenja, validacije i izvlačenja pouzdanih zaključaka iz skupova podataka.",
+        "sr-Cyrl": "Спроводи аналитичку фазу «Валидација података» ради чишћења, валидације и извлачења поузданих закључака из скупова података.",
+        "en": "Executes the data validation analytics workflow to clean, validate, and extract rigorous insights from datasets."
+      },
+      "purpose": {
+        "ro": "Asigură calitatea datelor și fundamentează deciziile pe evidență cantitativă (calitate date).",
+        "sr-Latn": "Obezbeđuje kvalitet podataka i zasniva odluke na kvantitativnim dokazima («Kvalitet podataka»).",
+        "sr-Cyrl": "Обезбеђује квалитет података и заснива одлуке на квантитативним доказима («Квалитет података»).",
+        "en": "Ensures data integrity and grounds decisions in quantitative evidence (data quality)."
+      },
+      "example": "/datavalidation define schema assertions checking ranges, uniqueness, and referential integrity",
+      "parameters": [
+        "/python",
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/datacleaning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-ANA-006",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.1",
+      "category": {
+        "ro": "Analiză de date",
+        "sr-Latn": "Analiza podataka",
+        "sr-Cyrl": "Анализа података",
+        "en": "Data Analysis"
+      },
+      "subcategory": {
+        "ro": "Statistică",
+        "sr-Latn": "Statistika",
+        "sr-Cyrl": "Статистика",
+        "en": "Statistics"
+      },
+      "specialization": {
+        "ro": "Analiză statistică",
+        "sr-Latn": "Statistička analiza",
+        "sr-Cyrl": "Статистичка анализа",
+        "en": "Statistical Analysis"
+      },
+      "command": "/statisticalanalysis",
+      "name": {
+        "ro": "Analiză statistică",
+        "sr-Latn": "Statistička analiza",
+        "sr-Cyrl": "Статистичка анализа",
+        "en": "Statistical Analysis"
+      },
+      "description": {
+        "ro": "Execută etapa analitică de analiză statistică pentru a curăța, valida și extrage concluzii riguroase din seturi de date.",
+        "sr-Latn": "Sprovodi analitičku fazu «Statistička analiza» radi čišćenja, validacije i izvlačenja pouzdanih zaključaka iz skupova podataka.",
+        "sr-Cyrl": "Спроводи аналитичку фазу «Статистичка анализа» ради чишћења, валидације и извлачења поузданих закључака из скупова података.",
+        "en": "Executes the statistical analysis analytics workflow to clean, validate, and extract rigorous insights from datasets."
+      },
+      "purpose": {
+        "ro": "Asigură calitatea datelor și fundamentează deciziile pe evidență cantitativă (statistică).",
+        "sr-Latn": "Obezbeđuje kvalitet podataka i zasniva odluke na kvantitativnim dokazima («Statistika»).",
+        "sr-Cyrl": "Обезбеђује квалитет података и заснива одлуке на квантитативним доказима («Статистика»).",
+        "en": "Ensures data integrity and grounds decisions in quantitative evidence (statistics)."
+      },
+      "example": "/statisticalanalysis perform two-tailed hypothesis test with confidence intervals and effect size",
+      "parameters": [
+        "/academic",
+        "/noassumptions"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/abtesting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-VIZ-001",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.2",
+      "category": {
+        "ro": "Vizualizare date",
+        "sr-Latn": "Vizuelizacija podataka",
+        "sr-Cyrl": "Визуелизација података",
+        "en": "Data Visualization"
+      },
+      "subcategory": {
+        "ro": "General",
+        "sr-Latn": "Opšte",
+        "sr-Cyrl": "Опште",
+        "en": "General"
+      },
+      "specialization": {
+        "ro": "Vizualizare de date",
+        "sr-Latn": "Vizuelizacija podataka",
+        "sr-Cyrl": "Визуелизација података",
+        "en": "Data Visualization"
+      },
+      "command": "/datavisualization",
+      "name": {
+        "ro": "Vizualizare de date",
+        "sr-Latn": "Vizuelizacija podataka",
+        "sr-Cyrl": "Визуелизација података",
+        "en": "Data Visualization"
+      },
+      "description": {
+        "ro": "Transformă datele cantitative în reprezentări vizuale clare prin vizualizare de date, facilitând interpretarea rapidă.",
+        "sr-Latn": "Pretvara kvantitativne podatke u jasne vizuelne prikaze pomoću «Vizuelizacija podataka», olakšavajući brzo tumačenje.",
+        "sr-Cyrl": "Претвара квантитативне податке у јасне визуелне приказе помоћу «Визуелизација података», олакшавајући брзо тумачење.",
+        "en": "Transforms quantitative datasets into clear data visualization visual representations for rapid insight discovery."
+      },
+      "purpose": {
+        "ro": "Comunică tendințe, distribuții și comparații complexe într-o formă imediat lizibilă (general).",
+        "sr-Latn": "Prikazuje trendove, distribucije i složena poređenja u odmah čitljivom obliku («Opšte»).",
+        "sr-Cyrl": "Приказује трендове, дистрибуције и сложена поређења у одмах читљивом облику («Опште»).",
+        "en": "Communicates complex trends, distributions, and comparisons in an immediately readable format (general)."
+      },
+      "example": "/datavisualization recommend the clearest chart types and colorblind-safe palette for SaaS metrics",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/editorialdataviz"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-VIZ-002",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.2",
+      "category": {
+        "ro": "Vizualizare date",
+        "sr-Latn": "Vizuelizacija podataka",
+        "sr-Cyrl": "Визуелизација података",
+        "en": "Data Visualization"
+      },
+      "subcategory": {
+        "ro": "Comparații",
+        "sr-Latn": "Poređenja",
+        "sr-Cyrl": "Поређења",
+        "en": "Comparisons"
+      },
+      "specialization": {
+        "ro": "Grafic cu bare (Bar Chart)",
+        "sr-Latn": "Stubičasti grafikon (Bar Chart)",
+        "sr-Cyrl": "Стубичасти графикон (Bar Chart)",
+        "en": "Bar Chart"
+      },
+      "command": "/barchart",
+      "name": {
+        "ro": "Grafic cu bare (Bar Chart)",
+        "sr-Latn": "Stubičasti grafikon (Bar Chart)",
+        "sr-Cyrl": "Стубичасти графикон (Bar Chart)",
+        "en": "Bar Chart"
+      },
+      "description": {
+        "ro": "Transformă datele cantitative în reprezentări vizuale clare prin grafic cu bare (Bar Chart), facilitând interpretarea rapidă.",
+        "sr-Latn": "Pretvara kvantitativne podatke u jasne vizuelne prikaze pomoću «Stubičasti grafikon (Bar Chart)», olakšavajući brzo tumačenje.",
+        "sr-Cyrl": "Претвара квантитативне податке у јасне визуелне приказе помоћу «Стубичасти графикон (Bar Chart)», олакшавајући брзо тумачење.",
+        "en": "Transforms quantitative datasets into clear bar chart visual representations for rapid insight discovery."
+      },
+      "purpose": {
+        "ro": "Comunică tendințe, distribuții și comparații complexe într-o formă imediat lizibilă (comparații).",
+        "sr-Latn": "Prikazuje trendove, distribucije i složena poređenja u odmah čitljivom obliku («Poređenja»).",
+        "sr-Cyrl": "Приказује трендове, дистрибуције и сложена поређења у одмах читљивом облику («Поређења»).",
+        "en": "Communicates complex trends, distributions, and comparisons in an immediately readable format (comparisons)."
+      },
+      "example": "/barchart build sorted horizontal bar chart comparing regional revenue with direct data labels",
+      "parameters": [
+        "/python",
+        "/charts"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/linechart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-VIZ-003",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.2",
+      "category": {
+        "ro": "Vizualizare date",
+        "sr-Latn": "Vizuelizacija podataka",
+        "sr-Cyrl": "Визуелизација података",
+        "en": "Data Visualization"
+      },
+      "subcategory": {
+        "ro": "Tendințe",
+        "sr-Latn": "Trendovi",
+        "sr-Cyrl": "Трендови",
+        "en": "Trends"
+      },
+      "specialization": {
+        "ro": "Grafic liniar (Line Chart)",
+        "sr-Latn": "Linijski grafikon (Line Chart)",
+        "sr-Cyrl": "Линијски графикон (Line Chart)",
+        "en": "Line Chart"
+      },
+      "command": "/linechart",
+      "name": {
+        "ro": "Grafic liniar (Line Chart)",
+        "sr-Latn": "Linijski grafikon (Line Chart)",
+        "sr-Cyrl": "Линијски графикон (Line Chart)",
+        "en": "Line Chart"
+      },
+      "description": {
+        "ro": "Transformă datele cantitative în reprezentări vizuale clare prin grafic liniar (Line Chart), facilitând interpretarea rapidă.",
+        "sr-Latn": "Pretvara kvantitativne podatke u jasne vizuelne prikaze pomoću «Linijski grafikon (Line Chart)», olakšavajući brzo tumačenje.",
+        "sr-Cyrl": "Претвара квантитативне податке у јасне визуелне приказе помоћу «Линијски графикон (Line Chart)», олакшавајући брзо тумачење.",
+        "en": "Transforms quantitative datasets into clear line chart visual representations for rapid insight discovery."
+      },
+      "purpose": {
+        "ro": "Comunică tendințe, distribuții și comparații complexe într-o formă imediat lizibilă (tendințe).",
+        "sr-Latn": "Prikazuje trendove, distribucije i složena poređenja u odmah čitljivom obliku («Trendovi»).",
+        "sr-Cyrl": "Приказује трендове, дистрибуције и сложена поређења у одмах читљивом облику («Трендови»).",
+        "en": "Communicates complex trends, distributions, and comparisons in an immediately readable format (trends)."
+      },
+      "example": "/linechart plot 24-month user growth trajectory with annotated milestone markers",
+      "parameters": [
+        "/python",
+        "/charts"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/timeseries"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-VIZ-004",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.2",
+      "category": {
+        "ro": "Vizualizare date",
+        "sr-Latn": "Vizuelizacija podataka",
+        "sr-Cyrl": "Визуелизација података",
+        "en": "Data Visualization"
+      },
+      "subcategory": {
+        "ro": "Proporții",
+        "sr-Latn": "Proporcije",
+        "sr-Cyrl": "Пропорције",
+        "en": "Proportions"
+      },
+      "specialization": {
+        "ro": "Grafic circular (Pie Chart)",
+        "sr-Latn": "Kružni grafikon (Pie Chart)",
+        "sr-Cyrl": "Кружни графикон (Pie Chart)",
+        "en": "Pie Chart"
+      },
+      "command": "/piechart",
+      "name": {
+        "ro": "Grafic circular (Pie Chart)",
+        "sr-Latn": "Kružni grafikon (Pie Chart)",
+        "sr-Cyrl": "Кружни графикон (Pie Chart)",
+        "en": "Pie Chart"
+      },
+      "description": {
+        "ro": "Transformă datele cantitative în reprezentări vizuale clare prin grafic circular (Pie Chart), facilitând interpretarea rapidă.",
+        "sr-Latn": "Pretvara kvantitativne podatke u jasne vizuelne prikaze pomoću «Kružni grafikon (Pie Chart)», olakšavajući brzo tumačenje.",
+        "sr-Cyrl": "Претвара квантитативне податке у јасне визуелне приказе помоћу «Кружни графикон (Pie Chart)», олакшавајући брзо тумачење.",
+        "en": "Transforms quantitative datasets into clear pie chart visual representations for rapid insight discovery."
+      },
+      "purpose": {
+        "ro": "Comunică tendințe, distribuții și comparații complexe într-o formă imediat lizibilă (proporții).",
+        "sr-Latn": "Prikazuje trendove, distribucije i složena poređenja u odmah čitljivom obliku («Proporcije»).",
+        "sr-Cyrl": "Приказује трендове, дистрибуције и сложена поређења у одмах читљивом облику («Пропорције»).",
+        "en": "Communicates complex trends, distributions, and comparisons in an immediately readable format (proportions)."
+      },
+      "example": "/piechart clean donut/pie breakdown of top 5 expense categories with clear percentage callouts",
+      "parameters": [
+        "/charts"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/barchart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-VIZ-005",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.2",
+      "category": {
+        "ro": "Vizualizare date",
+        "sr-Latn": "Vizuelizacija podataka",
+        "sr-Cyrl": "Визуелизација података",
+        "en": "Data Visualization"
+      },
+      "subcategory": {
+        "ro": "Corelații",
+        "sr-Latn": "Korelacije",
+        "sr-Cyrl": "Корелације",
+        "en": "Correlations"
+      },
+      "specialization": {
+        "ro": "Diagramă de dispersie (Scatter)",
+        "sr-Latn": "Dijagram rasipanja (Scatter Plot)",
+        "sr-Cyrl": "Дијаграм расипања (Scatter Plot)",
+        "en": "Scatter Plot"
+      },
+      "command": "/scatterplot",
+      "name": {
+        "ro": "Diagramă de dispersie (Scatter)",
+        "sr-Latn": "Dijagram rasipanja (Scatter Plot)",
+        "sr-Cyrl": "Дијаграм расипања (Scatter Plot)",
+        "en": "Scatter Plot"
+      },
+      "description": {
+        "ro": "Transformă datele cantitative în reprezentări vizuale clare prin diagramă de dispersie (Scatter), facilitând interpretarea rapidă.",
+        "sr-Latn": "Pretvara kvantitativne podatke u jasne vizuelne prikaze pomoću «Dijagram rasipanja (Scatter Plot)», olakšavajući brzo tumačenje.",
+        "sr-Cyrl": "Претвара квантитативне податке у јасне визуелне приказе помоћу «Дијаграм расипања (Scatter Plot)», олакшавајући брзо тумачење.",
+        "en": "Transforms quantitative datasets into clear scatter plot visual representations for rapid insight discovery."
+      },
+      "purpose": {
+        "ro": "Comunică tendințe, distribuții și comparații complexe într-o formă imediat lizibilă (corelații).",
+        "sr-Latn": "Prikazuje trendove, distribucije i složena poređenja u odmah čitljivom obliku («Korelacije»).",
+        "sr-Cyrl": "Приказује трендове, дистрибуције и сложена поређења у одмах читљивом облику («Корелације»).",
+        "en": "Communicates complex trends, distributions, and comparisons in an immediately readable format (correlations)."
+      },
+      "example": "/scatterplot visualize marketing spend vs. conversion rate with regression trendline",
+      "parameters": [
+        "/python",
+        "/charts"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/statisticalanalysis"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-VIZ-006",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.2",
+      "category": {
+        "ro": "Vizualizare date",
+        "sr-Latn": "Vizuelizacija podataka",
+        "sr-Cyrl": "Визуелизација података",
+        "en": "Data Visualization"
+      },
+      "subcategory": {
+        "ro": "Matrici și densitate",
+        "sr-Latn": "Matrice i gustina",
+        "sr-Cyrl": "Матрице и густина",
+        "en": "Matrices & Density"
+      },
+      "specialization": {
+        "ro": "Hartă termică (Heatmap)",
+        "sr-Latn": "Toplotna mapa (Heatmap)",
+        "sr-Cyrl": "Топлотна мапа (Heatmap)",
+        "en": "Heatmap"
+      },
+      "command": "/heatmap",
+      "name": {
+        "ro": "Hartă termică (Heatmap)",
+        "sr-Latn": "Toplotna mapa (Heatmap)",
+        "sr-Cyrl": "Топлотна мапа (Heatmap)",
+        "en": "Heatmap"
+      },
+      "description": {
+        "ro": "Transformă datele cantitative în reprezentări vizuale clare prin hartă termică (Heatmap), facilitând interpretarea rapidă.",
+        "sr-Latn": "Pretvara kvantitativne podatke u jasne vizuelne prikaze pomoću «Toplotna mapa (Heatmap)», olakšavajući brzo tumačenje.",
+        "sr-Cyrl": "Претвара квантитативне податке у јасне визуелне приказе помоћу «Топлотна мапа (Heatmap)», олакшавајући брзо тумачење.",
+        "en": "Transforms quantitative datasets into clear heatmap visual representations for rapid insight discovery."
+      },
+      "purpose": {
+        "ro": "Comunică tendințe, distribuții și comparații complexe într-o formă imediat lizibilă (matrici și densitate).",
+        "sr-Latn": "Prikazuje trendove, distribucije i složena poređenja u odmah čitljivom obliku («Matrice i gustina»).",
+        "sr-Cyrl": "Приказује трендове, дистрибуције и сложена поређења у одмах читљивом облику («Матрице и густина»).",
+        "en": "Communicates complex trends, distributions, and comparisons in an immediately readable format (matrices & density)."
+      },
+      "example": "/heatmap render correlation matrix heatmap and weekday-vs-hour website activity intensity",
+      "parameters": [
+        "/python",
+        "/charts"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/datavisualization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-VIZ-007",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.2",
+      "category": {
+        "ro": "Vizualizare date",
+        "sr-Latn": "Vizuelizacija podataka",
+        "sr-Cyrl": "Визуелизација података",
+        "en": "Data Visualization"
+      },
+      "subcategory": {
+        "ro": "Sinteze interactive",
+        "sr-Latn": "Interaktivni pregledi",
+        "sr-Cyrl": "Интерактивни прегледи",
+        "en": "Interactive Views"
+      },
+      "specialization": {
+        "ro": "Dashboard analitic",
+        "sr-Latn": "Analitička kontrolna tabla (Dashboard)",
+        "sr-Cyrl": "Аналитичка контролна табла (Dashboard)",
+        "en": "Analytics Dashboard"
+      },
+      "command": "/dashboard",
+      "name": {
+        "ro": "Dashboard analitic",
+        "sr-Latn": "Analitička kontrolna tabla (Dashboard)",
+        "sr-Cyrl": "Аналитичка контролна табла (Dashboard)",
+        "en": "Analytics Dashboard"
+      },
+      "description": {
+        "ro": "Transformă datele cantitative în reprezentări vizuale clare prin dashboard analitic, facilitând interpretarea rapidă.",
+        "sr-Latn": "Pretvara kvantitativne podatke u jasne vizuelne prikaze pomoću «Analitička kontrolna tabla (Dashboard)», olakšavajući brzo tumačenje.",
+        "sr-Cyrl": "Претвара квантитативне податке у јасне визуелне приказе помоћу «Аналитичка контролна табла (Dashboard)», олакшавајући брзо тумачење.",
+        "en": "Transforms quantitative datasets into clear analytics dashboard visual representations for rapid insight discovery."
+      },
+      "purpose": {
+        "ro": "Comunică tendințe, distribuții și comparații complexe într-o formă imediat lizibilă (sinteze interactive).",
+        "sr-Latn": "Prikazuje trendove, distribucije i složena poređenja u odmah čitljivom obliku («Interaktivni pregledi»).",
+        "sr-Cyrl": "Приказује трендове, дистрибуције и сложена поређења у одмах читљивом облику («Интерактивни прегледи»).",
+        "en": "Communicates complex trends, distributions, and comparisons in an immediately readable format (interactive views)."
+      },
+      "example": "/dashboard assemble interactive KPI summary dashboard with date-range slicer and drill-down views",
+      "parameters": [
+        "/webapp",
+        "/charts"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/dashboarddesign"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-MLN-001",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.3",
+      "category": {
+        "ro": "Machine Learning",
+        "sr-Latn": "Mašinsko učenje (Machine Learning)",
+        "sr-Cyrl": "Машинско учење (Machine Learning)",
+        "en": "Machine Learning"
+      },
+      "subcategory": {
+        "ro": "Flux ML",
+        "sr-Latn": "ML tok",
+        "sr-Cyrl": "ML ток",
+        "en": "ML Workflow"
+      },
+      "specialization": {
+        "ro": "Machine Learning general",
+        "sr-Latn": "Opšte mašinsko učenje",
+        "sr-Cyrl": "Опште машинско учење",
+        "en": "Machine Learning"
+      },
+      "command": "/machinelearning",
+      "name": {
+        "ro": "Machine Learning general",
+        "sr-Latn": "Opšte mašinsko učenje",
+        "sr-Cyrl": "Опште машинско учење",
+        "en": "Machine Learning"
+      },
+      "description": {
+        "ro": "Proiectează și evaluează modele de învățare automată prin machine learning general, cu atenție la generalizare și metrice corecte.",
+        "sr-Latn": "Projektuje i ocenjuje modele mašinskog učenja pomoću «Opšte mašinsko učenje», sa fokusom na generalizaciju i prave metrike.",
+        "sr-Cyrl": "Пројектује и оцењује моделе машинског учења помоћу «Опште машинско учење», са фокусом на генерализацију и праве метрике.",
+        "en": "Designs and evaluates machine learning pipelines for machine learning with emphasis on generalization and sound metrics."
+      },
+      "purpose": {
+        "ro": "Folosit în predicție, segmentare automată și sisteme decizionale bazate pe date (Flux ML).",
+        "sr-Latn": "Koristi se za predviđanje, automatsku segmentaciju i sisteme odlučivanja zasnovane na podacima («ML tok»).",
+        "sr-Cyrl": "Користи се за предвиђање, аутоматску сегментацију и системе одлучивања засноване на подацима («ML ток»).",
+        "en": "Used for predictive modeling, automated segmentation, and data-driven decision systems (ML workflow)."
+      },
+      "example": "/machinelearning end-to-end scikit-learn pipeline comparing baseline logistic regression vs gradient boosting",
+      "parameters": [
+        "/python",
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/modeltraining"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-MLN-002",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.3",
+      "category": {
+        "ro": "Machine Learning",
+        "sr-Latn": "Mašinsko učenje (Machine Learning)",
+        "sr-Cyrl": "Машинско учење (Machine Learning)",
+        "en": "Machine Learning"
+      },
+      "subcategory": {
+        "ro": "Învățare supervizată",
+        "sr-Latn": "Nadgledano učenje",
+        "sr-Cyrl": "Надгледано учење",
+        "en": "Supervised Learning"
+      },
+      "specialization": {
+        "ro": "Clasificare ML",
+        "sr-Latn": "ML klasifikacija",
+        "sr-Cyrl": "ML класификација",
+        "en": "ML Classification"
+      },
+      "command": "/classification",
+      "name": {
+        "ro": "Clasificare ML",
+        "sr-Latn": "ML klasifikacija",
+        "sr-Cyrl": "ML класификација",
+        "en": "ML Classification"
+      },
+      "description": {
+        "ro": "Proiectează și evaluează modele de învățare automată prin clasificare ML, cu atenție la generalizare și metrice corecte.",
+        "sr-Latn": "Projektuje i ocenjuje modele mašinskog učenja pomoću «ML klasifikacija», sa fokusom na generalizaciju i prave metrike.",
+        "sr-Cyrl": "Пројектује и оцењује моделе машинског учења помоћу «ML класификација», са фокусом на генерализацију и праве метрике.",
+        "en": "Designs and evaluates machine learning pipelines for ML classification with emphasis on generalization and sound metrics."
+      },
+      "purpose": {
+        "ro": "Folosit în predicție, segmentare automată și sisteme decizionale bazate pe date (învățare supervizată).",
+        "sr-Latn": "Koristi se za predviđanje, automatsku segmentaciju i sisteme odlučivanja zasnovane na podacima («Nadgledano učenje»).",
+        "sr-Cyrl": "Користи се за предвиђање, аутоматску сегментацију и системе одлучивања засноване на подацима («Надгледано учење»).",
+        "en": "Used for predictive modeling, automated segmentation, and data-driven decision systems (supervised learning)."
+      },
+      "example": "/classification build multi-class support ticket classifier with precision, recall, and F1 report",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/knowledgeclassification"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-MLN-003",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.3",
+      "category": {
+        "ro": "Machine Learning",
+        "sr-Latn": "Mašinsko učenje (Machine Learning)",
+        "sr-Cyrl": "Машинско учење (Machine Learning)",
+        "en": "Machine Learning"
+      },
+      "subcategory": {
+        "ro": "Învățare supervizată",
+        "sr-Latn": "Nadgledano učenje",
+        "sr-Cyrl": "Надгледано учење",
+        "en": "Supervised Learning"
+      },
+      "specialization": {
+        "ro": "Regresie predictivă",
+        "sr-Latn": "Prediktivna regresija",
+        "sr-Cyrl": "Предиктивна регресија",
+        "en": "Regression"
+      },
+      "command": "/regression",
+      "name": {
+        "ro": "Regresie predictivă",
+        "sr-Latn": "Prediktivna regresija",
+        "sr-Cyrl": "Предиктивна регресија",
+        "en": "Regression"
+      },
+      "description": {
+        "ro": "Proiectează și evaluează modele de învățare automată prin regresie predictivă, cu atenție la generalizare și metrice corecte.",
+        "sr-Latn": "Projektuje i ocenjuje modele mašinskog učenja pomoću «Prediktivna regresija», sa fokusom na generalizaciju i prave metrike.",
+        "sr-Cyrl": "Пројектује и оцењује моделе машинског учења помоћу «Предиктивна регресија», са фокусом на генерализацију и праве метрике.",
+        "en": "Designs and evaluates machine learning pipelines for regression with emphasis on generalization and sound metrics."
+      },
+      "purpose": {
+        "ro": "Folosit în predicție, segmentare automată și sisteme decizionale bazate pe date (învățare supervizată).",
+        "sr-Latn": "Koristi se za predviđanje, automatsku segmentaciju i sisteme odlučivanja zasnovane na podacima («Nadgledano učenje»).",
+        "sr-Cyrl": "Користи се за предвиђање, аутоматску сегментацију и системе одлучивања засноване на подацима («Надгледано учење»).",
+        "en": "Used for predictive modeling, automated segmentation, and data-driven decision systems (supervised learning)."
+      },
+      "example": "/regression model residential energy consumption using regularized regression and RMSE evaluation",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/forecasting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-MLN-004",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.3",
+      "category": {
+        "ro": "Machine Learning",
+        "sr-Latn": "Mašinsko učenje (Machine Learning)",
+        "sr-Cyrl": "Машинско учење (Machine Learning)",
+        "en": "Machine Learning"
+      },
+      "subcategory": {
+        "ro": "Învățare nesupervizată",
+        "sr-Latn": "Nenadgledano učenje",
+        "sr-Cyrl": "Ненадгледано учење",
+        "en": "Unsupervised Learning"
+      },
+      "specialization": {
+        "ro": "Clusterizare (Clustering)",
+        "sr-Latn": "Klasterovanje (Clustering)",
+        "sr-Cyrl": "Кластеровање (Цлустеринг)",
+        "en": "Clustering"
+      },
+      "command": "/clustering",
+      "name": {
+        "ro": "Clusterizare (Clustering)",
+        "sr-Latn": "Klasterovanje (Clustering)",
+        "sr-Cyrl": "Кластеровање (Цлустеринг)",
+        "en": "Clustering"
+      },
+      "description": {
+        "ro": "Proiectează și evaluează modele de învățare automată prin clusterizare (Clustering), cu atenție la generalizare și metrice corecte.",
+        "sr-Latn": "Projektuje i ocenjuje modele mašinskog učenja pomoću «Klasterovanje (Clustering)», sa fokusom na generalizaciju i prave metrike.",
+        "sr-Cyrl": "Пројектује и оцењује моделе машинског учења помоћу «Кластеровање (Цлустеринг)», са фокусом на генерализацију и праве метрике.",
+        "en": "Designs and evaluates machine learning pipelines for clustering with emphasis on generalization and sound metrics."
+      },
+      "purpose": {
+        "ro": "Folosit în predicție, segmentare automată și sisteme decizionale bazate pe date (învățare nesupervizată).",
+        "sr-Latn": "Koristi se za predviđanje, automatsku segmentaciju i sisteme odlučivanja zasnovane na podacima («Nenadgledano učenje»).",
+        "sr-Cyrl": "Користи се за предвиђање, аутоматску сегментацију и системе одлучивања засноване на подацима («Ненадгледано учење»).",
+        "en": "Used for predictive modeling, automated segmentation, and data-driven decision systems (unsupervised learning)."
+      },
+      "example": "/clustering segment customer purchasing behavior via k-means and silhouette score selection",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/customersegmentation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-MLN-005",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.3",
+      "category": {
+        "ro": "Machine Learning",
+        "sr-Latn": "Mašinsko učenje (Machine Learning)",
+        "sr-Cyrl": "Машинско учење (Machine Learning)",
+        "en": "Machine Learning"
+      },
+      "subcategory": {
+        "ro": "Pregătire model",
+        "sr-Latn": "Priprema modela",
+        "sr-Cyrl": "Припрема модела",
+        "en": "Model Prep"
+      },
+      "specialization": {
+        "ro": "Ingineria caracteristicilor",
+        "sr-Latn": "Inženjering obeležja (Feature Engineering)",
+        "sr-Cyrl": "Инжењеринг обележја (Feature Engineering)",
+        "en": "Feature Engineering"
+      },
+      "command": "/featureengineering",
+      "name": {
+        "ro": "Ingineria caracteristicilor",
+        "sr-Latn": "Inženjering obeležja (Feature Engineering)",
+        "sr-Cyrl": "Инжењеринг обележја (Feature Engineering)",
+        "en": "Feature Engineering"
+      },
+      "description": {
+        "ro": "Proiectează și evaluează modele de învățare automată prin ingineria caracteristicilor, cu atenție la generalizare și metrice corecte.",
+        "sr-Latn": "Projektuje i ocenjuje modele mašinskog učenja pomoću «Inženjering obeležja (Feature Engineering)», sa fokusom na generalizaciju i prave metrike.",
+        "sr-Cyrl": "Пројектује и оцењује моделе машинског учења помоћу «Инжењеринг обележја (Feature Engineering)», са фокусом на генерализацију и праве метрике.",
+        "en": "Designs and evaluates machine learning pipelines for feature engineering with emphasis on generalization and sound metrics."
+      },
+      "purpose": {
+        "ro": "Folosit în predicție, segmentare automată și sisteme decizionale bazate pe date (pregătire model).",
+        "sr-Latn": "Koristi se za predviđanje, automatsku segmentaciju i sisteme odlučivanja zasnovane na podacima («Priprema modela»).",
+        "sr-Cyrl": "Користи се за предвиђање, аутоматску сегментацију и системе одлучивања засноване на подацима («Припрема модела»).",
+        "en": "Used for predictive modeling, automated segmentation, and data-driven decision systems (model prep)."
+      },
+      "example": "/featureengineering derive lag features, cyclical date encodings, and target-leakage checks",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/datatransformation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-MLN-006",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.3",
+      "category": {
+        "ro": "Machine Learning",
+        "sr-Latn": "Mašinsko učenje (Machine Learning)",
+        "sr-Cyrl": "Машинско учење (Machine Learning)",
+        "en": "Machine Learning"
+      },
+      "subcategory": {
+        "ro": "Antrenare",
+        "sr-Latn": "Treniranje",
+        "sr-Cyrl": "Тренирање",
+        "en": "Training"
+      },
+      "specialization": {
+        "ro": "Antrenare model",
+        "sr-Latn": "Treniranje modela",
+        "sr-Cyrl": "Тренирање модела",
+        "en": "Model Training"
+      },
+      "command": "/modeltraining",
+      "name": {
+        "ro": "Antrenare model",
+        "sr-Latn": "Treniranje modela",
+        "sr-Cyrl": "Тренирање модела",
+        "en": "Model Training"
+      },
+      "description": {
+        "ro": "Proiectează și evaluează modele de învățare automată prin antrenare model, cu atenție la generalizare și metrice corecte.",
+        "sr-Latn": "Projektuje i ocenjuje modele mašinskog učenja pomoću «Treniranje modela», sa fokusom na generalizaciju i prave metrike.",
+        "sr-Cyrl": "Пројектује и оцењује моделе машинског учења помоћу «Тренирање модела», са фокусом на генерализацију и праве метрике.",
+        "en": "Designs and evaluates machine learning pipelines for model training with emphasis on generalization and sound metrics."
+      },
+      "purpose": {
+        "ro": "Folosit în predicție, segmentare automată și sisteme decizionale bazate pe date (antrenare).",
+        "sr-Latn": "Koristi se za predviđanje, automatsku segmentaciju i sisteme odlučivanja zasnovane na podacima («Treniranje»).",
+        "sr-Cyrl": "Користи се за предвиђање, аутоматску сегментацију и системе одлучивања засноване на подацима («Тренирање»).",
+        "en": "Used for predictive modeling, automated segmentation, and data-driven decision systems (training)."
+      },
+      "example": "/modeltraining structure reproducible cross-validation training loop with hyperparameter tuning",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/modelvalidation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-MLN-007",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.3",
+      "category": {
+        "ro": "Machine Learning",
+        "sr-Latn": "Mašinsko učenje (Machine Learning)",
+        "sr-Cyrl": "Машинско учење (Machine Learning)",
+        "en": "Machine Learning"
+      },
+      "subcategory": {
+        "ro": "Evaluare",
+        "sr-Latn": "Evaluacija",
+        "sr-Cyrl": "Евалуација",
+        "en": "Evaluation"
+      },
+      "specialization": {
+        "ro": "Validare model",
+        "sr-Latn": "Validacija modela",
+        "sr-Cyrl": "Валидација модела",
+        "en": "Model Validation"
+      },
+      "command": "/modelvalidation",
+      "name": {
+        "ro": "Validare model",
+        "sr-Latn": "Validacija modela",
+        "sr-Cyrl": "Валидација модела",
+        "en": "Model Validation"
+      },
+      "description": {
+        "ro": "Proiectează și evaluează modele de învățare automată prin validare model, cu atenție la generalizare și metrice corecte.",
+        "sr-Latn": "Projektuje i ocenjuje modele mašinskog učenja pomoću «Validacija modela», sa fokusom na generalizaciju i prave metrike.",
+        "sr-Cyrl": "Пројектује и оцењује моделе машинског учења помоћу «Валидација модела», са фокусом на генерализацију и праве метрике.",
+        "en": "Designs and evaluates machine learning pipelines for model validation with emphasis on generalization and sound metrics."
+      },
+      "purpose": {
+        "ro": "Folosit în predicție, segmentare automată și sisteme decizionale bazate pe date (evaluare).",
+        "sr-Latn": "Koristi se za predviđanje, automatsku segmentaciju i sisteme odlučivanja zasnovane na podacima («Evaluacija»).",
+        "sr-Cyrl": "Користи се за предвиђање, аутоматску сегментацију и системе одлучивања засноване на подацима («Евалуација»).",
+        "en": "Used for predictive modeling, automated segmentation, and data-driven decision systems (evaluation)."
+      },
+      "example": "/modelvalidation audit model for overfitting, class imbalance, calibration, and slice performance",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/modeltraining"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-DPL-001",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.4",
+      "category": {
+        "ro": "Deep Learning",
+        "sr-Latn": "Duboko učenje (Deep Learning)",
+        "sr-Cyrl": "Дубоко учење (Deep Learning)",
+        "en": "Deep Learning"
+      },
+      "subcategory": {
+        "ro": "Rețele neurale",
+        "sr-Latn": "Neuronske mreže",
+        "sr-Cyrl": "Неуронске мреже",
+        "en": "Neural Systems"
+      },
+      "specialization": {
+        "ro": "Deep Learning general",
+        "sr-Latn": "Opšte duboko učenje",
+        "sr-Cyrl": "Опште дубоко учење",
+        "en": "Deep Learning"
+      },
+      "command": "/deeplearning",
+      "name": {
+        "ro": "Deep Learning general",
+        "sr-Latn": "Opšte duboko učenje",
+        "sr-Cyrl": "Опште дубоко учење",
+        "en": "Deep Learning"
+      },
+      "description": {
+        "ro": "Arhitecturează și optimizează rețele neurale avansate prin deep learning general, de la reprezentări vectoriale până la inferență.",
+        "sr-Latn": "Projektuje i optimizuje napredne neuronske mreže kroz «Opšte duboko učenje», od vektorskih prikaza do inferencije.",
+        "sr-Cyrl": "Пројектује и оптимизује напредне неуронске мреже кроз «Опште дубоко учење», од векторских приказа до инференције.",
+        "en": "Architects and optimizes neural systems via deep learning, from vector representations to efficient inference."
+      },
+      "purpose": {
+        "ro": "Destinat aplicațiilor avansate de viziune, procesare de limbaj natural și modele generative (rețele neurale).",
+        "sr-Latn": "Namenjeno naprednim primenama u računarskom vidu, obradi jezika i generativnim modelima («Neuronske mreže»).",
+        "sr-Cyrl": "Намењено напредним применама у рачунарском виду, обради језика и генеративним моделима («Неуронске мреже»).",
+        "en": "Built for advanced vision, NLP, semantic search, and generative AI applications (neural systems)."
+      },
+      "example": "/deeplearning design PyTorch training pipeline with mixed precision and cosine learning-rate decay",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/neuralnetwork"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-DPL-002",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.4",
+      "category": {
+        "ro": "Deep Learning",
+        "sr-Latn": "Duboko učenje (Deep Learning)",
+        "sr-Cyrl": "Дубоко учење (Deep Learning)",
+        "en": "Deep Learning"
+      },
+      "subcategory": {
+        "ro": "Rețele neurale",
+        "sr-Latn": "Neuronske mreže",
+        "sr-Cyrl": "Неуронске мреже",
+        "en": "Neural Systems"
+      },
+      "specialization": {
+        "ro": "Rețea neurală",
+        "sr-Latn": "Neuronska mreža",
+        "sr-Cyrl": "Неуронска мрежа",
+        "en": "Neural Network"
+      },
+      "command": "/neuralnetwork",
+      "name": {
+        "ro": "Rețea neurală",
+        "sr-Latn": "Neuronska mreža",
+        "sr-Cyrl": "Неуронска мрежа",
+        "en": "Neural Network"
+      },
+      "description": {
+        "ro": "Arhitecturează și optimizează rețele neurale avansate prin rețea neurală, de la reprezentări vectoriale până la inferență.",
+        "sr-Latn": "Projektuje i optimizuje napredne neuronske mreže kroz «Neuronska mreža», od vektorskih prikaza do inferencije.",
+        "sr-Cyrl": "Пројектује и оптимизује напредне неуронске мреже кроз «Неуронска мрежа», од векторских приказа до инференције.",
+        "en": "Architects and optimizes neural systems via neural network, from vector representations to efficient inference."
+      },
+      "purpose": {
+        "ro": "Destinat aplicațiilor avansate de viziune, procesare de limbaj natural și modele generative (rețele neurale).",
+        "sr-Latn": "Namenjeno naprednim primenama u računarskom vidu, obradi jezika i generativnim modelima («Neuronske mreže»).",
+        "sr-Cyrl": "Намењено напредним применама у рачунарском виду, обради језика и генеративним моделима («Неуронске мреже»).",
+        "en": "Built for advanced vision, NLP, semantic search, and generative AI applications (neural systems)."
+      },
+      "example": "/neuralnetwork explain backpropagation and design a clean multilayer perceptron for tabular data",
+      "parameters": [
+        "/python",
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/deeplearning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-DPL-003",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.4",
+      "category": {
+        "ro": "Deep Learning",
+        "sr-Latn": "Duboko učenje (Deep Learning)",
+        "sr-Cyrl": "Дубоко учење (Deep Learning)",
+        "en": "Deep Learning"
+      },
+      "subcategory": {
+        "ro": "Viziune AI",
+        "sr-Latn": "Računarski vid",
+        "sr-Cyrl": "Рачунарски вид",
+        "en": "Computer Vision"
+      },
+      "specialization": {
+        "ro": "Rețea convoluțională (CNN)",
+        "sr-Latn": "Konvoluciona mreža (CNN)",
+        "sr-Cyrl": "Конволуциона мрежа (CNN)",
+        "en": "Convolutional Neural Network"
+      },
+      "command": "/cnn",
+      "name": {
+        "ro": "Rețea convoluțională (CNN)",
+        "sr-Latn": "Konvoluciona mreža (CNN)",
+        "sr-Cyrl": "Конволуциона мрежа (CNN)",
+        "en": "Convolutional Neural Network"
+      },
+      "description": {
+        "ro": "Arhitecturează și optimizează rețele neurale avansate prin rețea convoluțională (CNN), de la reprezentări vectoriale până la inferență.",
+        "sr-Latn": "Projektuje i optimizuje napredne neuronske mreže kroz «Konvoluciona mreža (CNN)», od vektorskih prikaza do inferencije.",
+        "sr-Cyrl": "Пројектује и оптимизује напредне неуронске мреже кроз «Конволуциона мрежа (CNN)», од векторских приказа до инференције.",
+        "en": "Architects and optimizes neural systems via convolutional neural network, from vector representations to efficient inference."
+      },
+      "purpose": {
+        "ro": "Destinat aplicațiilor avansate de viziune, procesare de limbaj natural și modele generative (viziune AI).",
+        "sr-Latn": "Namenjeno naprednim primenama u računarskom vidu, obradi jezika i generativnim modelima («Računarski vid»).",
+        "sr-Cyrl": "Намењено напредним применама у рачунарском виду, обради језика и генеративним моделима («Рачунарски вид»).",
+        "en": "Built for advanced vision, NLP, semantic search, and generative AI applications (computer vision)."
+      },
+      "example": "/cnn fine-tune pretrained vision backbone for automated manufacturing defect inspection",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/deeplearning"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-DPL-004",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.4",
+      "category": {
+        "ro": "Deep Learning",
+        "sr-Latn": "Duboko učenje (Deep Learning)",
+        "sr-Cyrl": "Дубоко учење (Deep Learning)",
+        "en": "Deep Learning"
+      },
+      "subcategory": {
+        "ro": "NLP & Secvențe",
+        "sr-Latn": "NLP i sekvence",
+        "sr-Cyrl": "NLP и секвенце",
+        "en": "NLP & Sequences"
+      },
+      "specialization": {
+        "ro": "Arhitectură Transformer",
+        "sr-Latn": "Transformer arhitektura",
+        "sr-Cyrl": "Transformer архитектура",
+        "en": "Transformer Architecture"
+      },
+      "command": "/transformer",
+      "name": {
+        "ro": "Arhitectură Transformer",
+        "sr-Latn": "Transformer arhitektura",
+        "sr-Cyrl": "Transformer архитектура",
+        "en": "Transformer Architecture"
+      },
+      "description": {
+        "ro": "Arhitecturează și optimizează rețele neurale avansate prin arhitectură transformer, de la reprezentări vectoriale până la inferență.",
+        "sr-Latn": "Projektuje i optimizuje napredne neuronske mreže kroz «Transformer arhitektura», od vektorskih prikaza do inferencije.",
+        "sr-Cyrl": "Пројектује и оптимизује напредне неуронске мреже кроз «Transformer архитектура», од векторских приказа до инференције.",
+        "en": "Architects and optimizes neural systems via transformer architecture, from vector representations to efficient inference."
+      },
+      "purpose": {
+        "ro": "Destinat aplicațiilor avansate de viziune, procesare de limbaj natural și modele generative (NLP & secvențe).",
+        "sr-Latn": "Namenjeno naprednim primenama u računarskom vidu, obradi jezika i generativnim modelima («NLP i sekvence»).",
+        "sr-Cyrl": "Намењено напредним применама у рачунарском виду, обради језика и генеративним моделима («NLP и секвенце»).",
+        "en": "Built for advanced vision, NLP, semantic search, and generative AI applications (NLP & sequences)."
+      },
+      "example": "/transformer explain multi-head self-attention with a concise annotated PyTorch implementation",
+      "parameters": [
+        "/python",
+        "/technical"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/embeddings"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-DPL-005",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.4",
+      "category": {
+        "ro": "Deep Learning",
+        "sr-Latn": "Duboko učenje (Deep Learning)",
+        "sr-Cyrl": "Дубоко учење (Deep Learning)",
+        "en": "Deep Learning"
+      },
+      "subcategory": {
+        "ro": "Căutare semantică",
+        "sr-Latn": "Semantička pretraga",
+        "sr-Cyrl": "Семантичка претрага",
+        "en": "Semantic Search"
+      },
+      "specialization": {
+        "ro": "Reprezentări vectoriale (Embeddings)",
+        "sr-Latn": "Vektorski prikazi (Embeddings)",
+        "sr-Cyrl": "Векторски прикази (Embeddings)",
+        "en": "Embeddings"
+      },
+      "command": "/embeddings",
+      "name": {
+        "ro": "Reprezentări vectoriale (Embeddings)",
+        "sr-Latn": "Vektorski prikazi (Embeddings)",
+        "sr-Cyrl": "Векторски прикази (Embeddings)",
+        "en": "Embeddings"
+      },
+      "description": {
+        "ro": "Arhitecturează și optimizează rețele neurale avansate prin reprezentări vectoriale (Embeddings), de la reprezentări vectoriale până la inferență.",
+        "sr-Latn": "Projektuje i optimizuje napredne neuronske mreže kroz «Vektorski prikazi (Embeddings)», od vektorskih prikaza do inferencije.",
+        "sr-Cyrl": "Пројектује и оптимизује напредне неуронске мреже кроз «Векторски прикази (Embeddings)», од векторских приказа до инференције.",
+        "en": "Architects and optimizes neural systems via embeddings, from vector representations to efficient inference."
+      },
+      "purpose": {
+        "ro": "Destinat aplicațiilor avansate de viziune, procesare de limbaj natural și modele generative (căutare semantică).",
+        "sr-Latn": "Namenjeno naprednim primenama u računarskom vidu, obradi jezika i generativnim modelima («Semantička pretraga»).",
+        "sr-Cyrl": "Намењено напредним применама у рачунарском виду, обради језика и генеративним моделима («Семантичка претрага»).",
+        "en": "Built for advanced vision, NLP, semantic search, and generative AI applications (semantic search)."
+      },
+      "example": "/embeddings build semantic search index comparing cosine similarity across multilingual catalog items",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/knowledgebase"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-DPL-006",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.4",
+      "category": {
+        "ro": "Deep Learning",
+        "sr-Latn": "Duboko učenje (Deep Learning)",
+        "sr-Cyrl": "Дубоко учење (Deep Learning)",
+        "en": "Deep Learning"
+      },
+      "subcategory": {
+        "ro": "Adaptare model",
+        "sr-Latn": "Prilagođavanje modela",
+        "sr-Cyrl": "Прилагођавање модела",
+        "en": "Model Adaptation"
+      },
+      "specialization": {
+        "ro": "Ajustare fină (Fine-Tuning)",
+        "sr-Latn": "Fino podešavanje (Fine-Tuning)",
+        "sr-Cyrl": "Фино подешавање (Фине-Тунинг)",
+        "en": "Fine-Tuning"
+      },
+      "command": "/finetuning",
+      "name": {
+        "ro": "Ajustare fină (Fine-Tuning)",
+        "sr-Latn": "Fino podešavanje (Fine-Tuning)",
+        "sr-Cyrl": "Фино подешавање (Фине-Тунинг)",
+        "en": "Fine-Tuning"
+      },
+      "description": {
+        "ro": "Arhitecturează și optimizează rețele neurale avansate prin ajustare fină (Fine-Tuning), de la reprezentări vectoriale până la inferență.",
+        "sr-Latn": "Projektuje i optimizuje napredne neuronske mreže kroz «Fino podešavanje (Fine-Tuning)», od vektorskih prikaza do inferencije.",
+        "sr-Cyrl": "Пројектује и оптимизује напредне неуронске мреже кроз «Фино подешавање (Фине-Тунинг)», од векторских приказа до инференције.",
+        "en": "Architects and optimizes neural systems via Fine-Tuning, from vector representations to efficient inference."
+      },
+      "purpose": {
+        "ro": "Destinat aplicațiilor avansate de viziune, procesare de limbaj natural și modele generative (adaptare model).",
+        "sr-Latn": "Namenjeno naprednim primenama u računarskom vidu, obradi jezika i generativnim modelima («Prilagođavanje modela»).",
+        "sr-Cyrl": "Намењено напредним применама у рачунарском виду, обради језика и генеративним моделима («Прилагођавање модела»).",
+        "en": "Built for advanced vision, NLP, semantic search, and generative AI applications (model adaptation)."
+      },
+      "example": "/finetuning prepare LoRA fine-tuning dataset format, evaluation holdout, and overfitting safeguards",
+      "parameters": [
+        "/detailed"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/modeltraining"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-DPL-007",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.4",
+      "category": {
+        "ro": "Deep Learning",
+        "sr-Latn": "Duboko učenje (Deep Learning)",
+        "sr-Cyrl": "Дубоко учење (Deep Learning)",
+        "en": "Deep Learning"
+      },
+      "subcategory": {
+        "ro": "Producție AI",
+        "sr-Latn": "AI produkcija",
+        "sr-Cyrl": "AI продукција",
+        "en": "Production AI"
+      },
+      "specialization": {
+        "ro": "Optimizare inferență",
+        "sr-Latn": "Optimizacija inferencije",
+        "sr-Cyrl": "Оптимизација инференције",
+        "en": "Model Inference"
+      },
+      "command": "/inference",
+      "name": {
+        "ro": "Optimizare inferență",
+        "sr-Latn": "Optimizacija inferencije",
+        "sr-Cyrl": "Оптимизација инференције",
+        "en": "Model Inference"
+      },
+      "description": {
+        "ro": "Arhitecturează și optimizează rețele neurale avansate prin optimizare inferență, de la reprezentări vectoriale până la inferență.",
+        "sr-Latn": "Projektuje i optimizuje napredne neuronske mreže kroz «Optimizacija inferencije», od vektorskih prikaza do inferencije.",
+        "sr-Cyrl": "Пројектује и оптимизује напредне неуронске мреже кроз «Оптимизација инференције», од векторских приказа до инференције.",
+        "en": "Architects and optimizes neural systems via model inference, from vector representations to efficient inference."
+      },
+      "purpose": {
+        "ro": "Destinat aplicațiilor avansate de viziune, procesare de limbaj natural și modele generative (producție AI).",
+        "sr-Latn": "Namenjeno naprednim primenama u računarskom vidu, obradi jezika i generativnim modelima («AI produkcija»).",
+        "sr-Cyrl": "Намењено напредним применама у рачунарском виду, обради језика и генеративним моделима («AI продукција»).",
+        "en": "Built for advanced vision, NLP, semantic search, and generative AI applications (production AI)."
+      },
+      "example": "/inference benchmark quantization, batching, and KV-cache strategies to cut latency",
+      "parameters": [
+        "/technical"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/performanceoptimization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-PRD-001",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.5",
+      "category": {
+        "ro": "Predicție și optimizare",
+        "sr-Latn": "Predviđanje i optimizacija",
+        "sr-Cyrl": "Предвиђање и оптимизација",
+        "en": "Prediction & Optimization"
+      },
+      "subcategory": {
+        "ro": "Predicție",
+        "sr-Latn": "Predviđanje",
+        "sr-Cyrl": "Предвиђање",
+        "en": "Prediction"
+      },
+      "specialization": {
+        "ro": "Prognoză predictivă",
+        "sr-Latn": "Prediktivno prognoziranje",
+        "sr-Cyrl": "Предиктивно прогнозирање",
+        "en": "Forecasting"
+      },
+      "command": "/forecasting",
+      "name": {
+        "ro": "Prognoză predictivă",
+        "sr-Latn": "Prediktivno prognoziranje",
+        "sr-Cyrl": "Предиктивно прогнозирање",
+        "en": "Forecasting"
+      },
+      "description": {
+        "ro": "Aplică metode cantitative de prognoză predictivă pentru estimarea tendințelor viitoare, detecția anomaliilor și alocarea optimă a resurselor.",
+        "sr-Latn": "Primenjuje kvantitativne metode za «Prediktivno prognoziranje» radi procene budućih trendova, otkrivanja anomalija i optimalne raspodele resursa.",
+        "sr-Cyrl": "Примењује квантитативне методе за «Предиктивно прогнозирање» ради процене будућих трендова, откривања аномалија и оптималне расподеле ресурса.",
+        "en": "Applies quantitative forecasting methods to forecast future trends, detect anomalies, and optimize resource allocation."
+      },
+      "purpose": {
+        "ro": "Susține planificarea strategică, managementul riscului și operațiunile bazate pe date (predicție).",
+        "sr-Latn": "Podržava strateško planiranje, upravljanje rizikom i operacije zasnovane na podacima («Predviđanje»).",
+        "sr-Cyrl": "Подржава стратешко планирање, управљање ризиком и операције засноване на подацима («Предвиђање»).",
+        "en": "Supports strategic planning, risk management, and data-driven operations (prediction)."
+      },
+      "example": "/forecasting forecast next 12 months of seasonal demand with 80% and 95% prediction intervals",
+      "parameters": [
+        "/python",
+        "/linechart"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/timeseries",
+        "/demandforecast"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-PRD-002",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.5",
+      "category": {
+        "ro": "Predicție și optimizare",
+        "sr-Latn": "Predviđanje i optimizacija",
+        "sr-Cyrl": "Предвиђање и оптимизација",
+        "en": "Prediction & Optimization"
+      },
+      "subcategory": {
+        "ro": "Predicție",
+        "sr-Latn": "Predviđanje",
+        "sr-Cyrl": "Предвиђање",
+        "en": "Prediction"
+      },
+      "specialization": {
+        "ro": "Analiză serii temporale",
+        "sr-Latn": "Analiza vremenskih serija",
+        "sr-Cyrl": "Анализа временских серија",
+        "en": "Time Series Analysis"
+      },
+      "command": "/timeseries",
+      "name": {
+        "ro": "Analiză serii temporale",
+        "sr-Latn": "Analiza vremenskih serija",
+        "sr-Cyrl": "Анализа временских серија",
+        "en": "Time Series Analysis"
+      },
+      "description": {
+        "ro": "Aplică metode cantitative de analiză serii temporale pentru estimarea tendințelor viitoare, detecția anomaliilor și alocarea optimă a resurselor.",
+        "sr-Latn": "Primenjuje kvantitativne metode za «Analiza vremenskih serija» radi procene budućih trendova, otkrivanja anomalija i optimalne raspodele resursa.",
+        "sr-Cyrl": "Примењује квантитативне методе за «Анализа временских серија» ради процене будућих трендова, откривања аномалија и оптималне расподеле ресурса.",
+        "en": "Applies quantitative time series analysis methods to forecast future trends, detect anomalies, and optimize resource allocation."
+      },
+      "purpose": {
+        "ro": "Susține planificarea strategică, managementul riscului și operațiunile bazate pe date (predicție).",
+        "sr-Latn": "Podržava strateško planiranje, upravljanje rizikom i operacije zasnovane na podacima («Predviđanje»).",
+        "sr-Cyrl": "Подржава стратешко планирање, управљање ризиком и операције засноване на подацима («Предвиђање»).",
+        "en": "Supports strategic planning, risk management, and data-driven operations (prediction)."
+      },
+      "example": "/timeseries decompose daily electricity usage into trend, weekly seasonality, and residuals",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/forecasting"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-PRD-003",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.5",
+      "category": {
+        "ro": "Predicție și optimizare",
+        "sr-Latn": "Predviđanje i optimizacija",
+        "sr-Cyrl": "Предвиђање и оптимизација",
+        "en": "Prediction & Optimization"
+      },
+      "subcategory": {
+        "ro": "Monitorizare date",
+        "sr-Latn": "Praćenje podataka",
+        "sr-Cyrl": "Праћење података",
+        "en": "Data Monitoring"
+      },
+      "specialization": {
+        "ro": "Detecție anomalii",
+        "sr-Latn": "Detekcija anomalija",
+        "sr-Cyrl": "Детекција аномалија",
+        "en": "Anomaly Detection"
+      },
+      "command": "/anomalydetection",
+      "name": {
+        "ro": "Detecție anomalii",
+        "sr-Latn": "Detekcija anomalija",
+        "sr-Cyrl": "Детекција аномалија",
+        "en": "Anomaly Detection"
+      },
+      "description": {
+        "ro": "Aplică metode cantitative de detecție anomalii pentru estimarea tendințelor viitoare, detecția anomaliilor și alocarea optimă a resurselor.",
+        "sr-Latn": "Primenjuje kvantitativne metode za «Detekcija anomalija» radi procene budućih trendova, otkrivanja anomalija i optimalne raspodele resursa.",
+        "sr-Cyrl": "Примењује квантитативне методе за «Детекција аномалија» ради процене будућих трендова, откривања аномалија и оптималне расподеле ресурса.",
+        "en": "Applies quantitative anomaly detection methods to forecast future trends, detect anomalies, and optimize resource allocation."
+      },
+      "purpose": {
+        "ro": "Susține planificarea strategică, managementul riscului și operațiunile bazate pe date (monitorizare date).",
+        "sr-Latn": "Podržava strateško planiranje, upravljanje rizikom i operacije zasnovane na podacima («Praćenje podataka»).",
+        "sr-Cyrl": "Подржава стратешко планирање, управљање ризиком и операције засноване на подацима («Праћење података»).",
+        "en": "Supports strategic planning, risk management, and data-driven operations (data monitoring)."
+      },
+      "example": "/anomalydetection flag unusual payment spikes or sensor drifts using Isolation Forest",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/monitoring"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-PRD-004",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.5",
+      "category": {
+        "ro": "Predicție și optimizare",
+        "sr-Latn": "Predviđanje i optimizacija",
+        "sr-Cyrl": "Предвиђање и оптимизација",
+        "en": "Prediction & Optimization"
+      },
+      "subcategory": {
+        "ro": "Optimizare",
+        "sr-Latn": "Optimizacija",
+        "sr-Cyrl": "Оптимизација",
+        "en": "Optimization"
+      },
+      "specialization": {
+        "ro": "Optimizare matematică",
+        "sr-Latn": "Matematička optimizacija",
+        "sr-Cyrl": "Математичка оптимизација",
+        "en": "Mathematical Optimization"
+      },
+      "command": "/optimization",
+      "name": {
+        "ro": "Optimizare matematică",
+        "sr-Latn": "Matematička optimizacija",
+        "sr-Cyrl": "Математичка оптимизација",
+        "en": "Mathematical Optimization"
+      },
+      "description": {
+        "ro": "Aplică metode cantitative de optimizare matematică pentru estimarea tendințelor viitoare, detecția anomaliilor și alocarea optimă a resurselor.",
+        "sr-Latn": "Primenjuje kvantitativne metode za «Matematička optimizacija» radi procene budućih trendova, otkrivanja anomalija i optimalne raspodele resursa.",
+        "sr-Cyrl": "Примењује квантитативне методе за «Математичка оптимизација» ради процене будућих трендова, откривања аномалија и оптималне расподеле ресурса.",
+        "en": "Applies quantitative mathematical optimization methods to forecast future trends, detect anomalies, and optimize resource allocation."
+      },
+      "purpose": {
+        "ro": "Susține planificarea strategică, managementul riscului și operațiunile bazate pe date (optimizare).",
+        "sr-Latn": "Podržava strateško planiranje, upravljanje rizikom i operacije zasnovane na podacima («Optimizacija»).",
+        "sr-Cyrl": "Подржава стратешко планирање, управљање ризиком и операције засноване на подацима («Оптимизација»).",
+        "en": "Supports strategic planning, risk management, and data-driven operations (optimization)."
+      },
+      "example": "/optimization formulate linear programming model minimizing delivery fleet mileage under capacity limits",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/logisticsoptimization"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-PRD-005",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.5",
+      "category": {
+        "ro": "Predicție și optimizare",
+        "sr-Latn": "Predviđanje i optimizacija",
+        "sr-Cyrl": "Предвиђање и оптимизација",
+        "en": "Prediction & Optimization"
+      },
+      "subcategory": {
+        "ro": "Evaluare risc",
+        "sr-Latn": "Procena rizika",
+        "sr-Cyrl": "Процена ризика",
+        "en": "Risk Assessment"
+      },
+      "specialization": {
+        "ro": "Modelare de risc",
+        "sr-Latn": "Modelovanje rizika",
+        "sr-Cyrl": "Моделовање ризика",
+        "en": "Risk Modeling"
+      },
+      "command": "/riskmodeling",
+      "name": {
+        "ro": "Modelare de risc",
+        "sr-Latn": "Modelovanje rizika",
+        "sr-Cyrl": "Моделовање ризика",
+        "en": "Risk Modeling"
+      },
+      "description": {
+        "ro": "Aplică metode cantitative de modelare de risc pentru estimarea tendințelor viitoare, detecția anomaliilor și alocarea optimă a resurselor.",
+        "sr-Latn": "Primenjuje kvantitativne metode za «Modelovanje rizika» radi procene budućih trendova, otkrivanja anomalija i optimalne raspodele resursa.",
+        "sr-Cyrl": "Примењује квантитативне методе за «Моделовање ризика» ради процене будућих трендова, откривања аномалија и оптималне расподеле ресурса.",
+        "en": "Applies quantitative risk modeling methods to forecast future trends, detect anomalies, and optimize resource allocation."
+      },
+      "purpose": {
+        "ro": "Susține planificarea strategică, managementul riscului și operațiunile bazate pe date (evaluare risc).",
+        "sr-Latn": "Podržava strateško planiranje, upravljanje rizikom i operacije zasnovane na podacima («Procena rizika»).",
+        "sr-Cyrl": "Подржава стратешко планирање, управљање ризиком и операције засноване на подацима («Процена ризика»).",
+        "en": "Supports strategic planning, risk management, and data-driven operations (risk assessment)."
+      },
+      "example": "/riskmodeling build Monte Carlo probability distribution for project cost and schedule risk",
+      "parameters": [
+        "/python",
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/simulation"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "DAT-PRD-006",
+      "domain_id": "10",
+      "domain_code": "DAT",
+      "domain": {
+        "ro": "Data Science și analiză de date",
+        "sr-Latn": "Nauka o podacima i analitika",
+        "sr-Cyrl": "Наука о подацима и аналитика",
+        "en": "AI Data Science & Analytics"
+      },
+      "domain_group": "domain",
+      "category_id": "10.5",
+      "category": {
+        "ro": "Predicție și optimizare",
+        "sr-Latn": "Predviđanje i optimizacija",
+        "sr-Cyrl": "Предвиђање и оптимизација",
+        "en": "Prediction & Optimization"
+      },
+      "subcategory": {
+        "ro": "Modelare dinamică",
+        "sr-Latn": "Dinamičko modelovanje",
+        "sr-Cyrl": "Динамичко моделовање",
+        "en": "Dynamic Modeling"
+      },
+      "specialization": {
+        "ro": "Simulare scenarii",
+        "sr-Latn": "Simulacija scenarija",
+        "sr-Cyrl": "Симулација сценарија",
+        "en": "Simulation"
+      },
+      "command": "/simulation",
+      "name": {
+        "ro": "Simulare scenarii",
+        "sr-Latn": "Simulacija scenarija",
+        "sr-Cyrl": "Симулација сценарија",
+        "en": "Simulation"
+      },
+      "description": {
+        "ro": "Aplică metode cantitative de simulare scenarii pentru estimarea tendințelor viitoare, detecția anomaliilor și alocarea optimă a resurselor.",
+        "sr-Latn": "Primenjuje kvantitativne metode za «Simulacija scenarija» radi procene budućih trendova, otkrivanja anomalija i optimalne raspodele resursa.",
+        "sr-Cyrl": "Примењује квантитативне методе за «Симулација сценарија» ради процене будућих трендова, откривања аномалија и оптималне расподеле ресурса.",
+        "en": "Applies quantitative simulation methods to forecast future trends, detect anomalies, and optimize resource allocation."
+      },
+      "purpose": {
+        "ro": "Susține planificarea strategică, managementul riscului și operațiunile bazate pe date (modelare dinamică).",
+        "sr-Latn": "Podržava strateško planiranje, upravljanje rizikom i operacije zasnovane na podacima («Dinamičko modelovanje»).",
+        "sr-Cyrl": "Подржава стратешко планирање, управљање ризиком и операције засноване на подацима («Динамичко моделовање»).",
+        "en": "Supports strategic planning, risk management, and data-driven operations (dynamic modeling)."
+      },
+      "example": "/simulation run discrete-event queue simulation evaluating staffing levels during peak hours",
+      "parameters": [
+        "/python"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor"
+      ],
+      "synonyms": [
+        "/riskmodeling"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

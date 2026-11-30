@@ -1,0 +1,1147 @@
+{
+  "category_id": "01.3",
+  "count": 14,
+  "commands": [
+    {
+      "id": "IMG-ILL-001",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.3",
+      "category": {
+        "ro": "Desen și ilustrație",
+        "sr-Latn": "Crtež i ilustracija",
+        "sr-Cyrl": "Цртеж и илустрација",
+        "en": "Drawing & Illustration"
+      },
+      "subcategory": {
+        "ro": "Desen clasic",
+        "sr-Latn": "Klasičan crtež",
+        "sr-Cyrl": "Класичан цртеж",
+        "en": "Traditional Drawing"
+      },
+      "specialization": {
+        "ro": "Schiță în creion",
+        "sr-Latn": "Skica olovkom",
+        "sr-Cyrl": "Скица оловком",
+        "en": "Pencil Sketch"
+      },
+      "command": "/pencilsketch",
+      "name": {
+        "ro": "Schiță în creion",
+        "sr-Latn": "Skica olovkom",
+        "sr-Cyrl": "Скица оловком",
+        "en": "Pencil Sketch"
+      },
+      "description": {
+        "ro": "Creează o compoziție grafică în tehnica de schiță în creion, punând accent pe linie, hașură, contrast și claritate ilustrativă.",
+        "sr-Latn": "Kreira grafičku kompoziciju u tehnici «Skica olovkom», sa naglaskom na liniju, šrafuru, kontrast i ilustrativnu jasnoću.",
+        "sr-Cyrl": "Креира графичку композицију у техници «Скица оловком», са нагласком на линију, шрафуру, контраст и илустративну јасноћу.",
+        "en": "Creates a graphic work in pencil sketch technique, emphasizing line weight, shading, contrast, and illustrative clarity."
+      },
+      "purpose": {
+        "ro": "Potrivit pentru ilustrație editorială, cărți, schițe conceptuale și grafică tipărită din categoria desen clasic.",
+        "sr-Latn": "Pogodno za uređivačke ilustracije, knjige, konceptualne skice i štampanu grafiku u kategoriji «Klasičan crtež».",
+        "sr-Cyrl": "Погодно за уређивачке илустрације, књиге, концептуалне скице и штампану графику у категорији «Класичан цртеж».",
+        "en": "Well suited for editorial illustration, publishing, concept sketches, and print graphics in traditional drawing."
+      },
+      "example": "/pencilsketch architectural courtyard study, delicate graphite shading on textured sketchbook paper",
+      "parameters": [
+        "/4:5",
+        "/papertexture"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/charcoal"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ILL-002",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.3",
+      "category": {
+        "ro": "Desen și ilustrație",
+        "sr-Latn": "Crtež i ilustracija",
+        "sr-Cyrl": "Цртеж и илустрација",
+        "en": "Drawing & Illustration"
+      },
+      "subcategory": {
+        "ro": "Desen clasic",
+        "sr-Latn": "Klasičan crtež",
+        "sr-Cyrl": "Класичан цртеж",
+        "en": "Traditional Drawing"
+      },
+      "specialization": {
+        "ro": "Desen în cărbune",
+        "sr-Latn": "Crtež ugljem",
+        "sr-Cyrl": "Цртеж угљем",
+        "en": "Charcoal Drawing"
+      },
+      "command": "/charcoal",
+      "name": {
+        "ro": "Desen în cărbune",
+        "sr-Latn": "Crtež ugljem",
+        "sr-Cyrl": "Цртеж угљем",
+        "en": "Charcoal Drawing"
+      },
+      "description": {
+        "ro": "Creează o compoziție grafică în tehnica de desen în cărbune, punând accent pe linie, hașură, contrast și claritate ilustrativă.",
+        "sr-Latn": "Kreira grafičku kompoziciju u tehnici «Crtež ugljem», sa naglaskom na liniju, šrafuru, kontrast i ilustrativnu jasnoću.",
+        "sr-Cyrl": "Креира графичку композицију у техници «Цртеж угљем», са нагласком на линију, шрафуру, контраст и илустративну јасноћу.",
+        "en": "Creates a graphic work in charcoal drawing technique, emphasizing line weight, shading, contrast, and illustrative clarity."
+      },
+      "purpose": {
+        "ro": "Potrivit pentru ilustrație editorială, cărți, schițe conceptuale și grafică tipărită din categoria desen clasic.",
+        "sr-Latn": "Pogodno za uređivačke ilustracije, knjige, konceptualne skice i štampanu grafiku u kategoriji «Klasičan crtež».",
+        "sr-Cyrl": "Погодно за уређивачке илустрације, књиге, концептуалне скице и штампану графику у категорији «Класичан цртеж».",
+        "en": "Well suited for editorial illustration, publishing, concept sketches, and print graphics in traditional drawing."
+      },
+      "example": "/charcoal expressive portrait study with smoky gradients and crisp white chalk highlights",
+      "parameters": [
+        "/4:5",
+        "/dramaticlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/pencilsketch"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ILL-003",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.3",
+      "category": {
+        "ro": "Desen și ilustrație",
+        "sr-Latn": "Crtež i ilustracija",
+        "sr-Cyrl": "Цртеж и илустрација",
+        "en": "Drawing & Illustration"
+      },
+      "subcategory": {
+        "ro": "Desen clasic",
+        "sr-Latn": "Klasičan crtež",
+        "sr-Cyrl": "Класичан цртеж",
+        "en": "Traditional Drawing"
+      },
+      "specialization": {
+        "ro": "Desen în cerneală",
+        "sr-Latn": "Crtež tušem",
+        "sr-Cyrl": "Цртеж тушем",
+        "en": "Ink Drawing"
+      },
+      "command": "/inkdrawing",
+      "name": {
+        "ro": "Desen în cerneală",
+        "sr-Latn": "Crtež tušem",
+        "sr-Cyrl": "Цртеж тушем",
+        "en": "Ink Drawing"
+      },
+      "description": {
+        "ro": "Creează o compoziție grafică în tehnica de desen în cerneală, punând accent pe linie, hașură, contrast și claritate ilustrativă.",
+        "sr-Latn": "Kreira grafičku kompoziciju u tehnici «Crtež tušem», sa naglaskom na liniju, šrafuru, kontrast i ilustrativnu jasnoću.",
+        "sr-Cyrl": "Креира графичку композицију у техници «Цртеж тушем», са нагласком на линију, шрафуру, контраст и илустративну јасноћу.",
+        "en": "Creates a graphic work in ink drawing technique, emphasizing line weight, shading, contrast, and illustrative clarity."
+      },
+      "purpose": {
+        "ro": "Potrivit pentru ilustrație editorială, cărți, schițe conceptuale și grafică tipărită din categoria desen clasic.",
+        "sr-Latn": "Pogodno za uređivačke ilustracije, knjige, konceptualne skice i štampanu grafiku u kategoriji «Klasičan crtež».",
+        "sr-Cyrl": "Погодно за уређивачке илустрације, књиге, концептуалне скице и штампану графику у категорији «Класичан цртеж».",
+        "en": "Well suited for editorial illustration, publishing, concept sketches, and print graphics in traditional drawing."
+      },
+      "example": "/inkdrawing botanical oak branch in black India ink, intricate crosshatching on cream paper",
+      "parameters": [
+        "/4:5",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/lineart",
+        "/engraving"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ILL-004",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.3",
+      "category": {
+        "ro": "Desen și ilustrație",
+        "sr-Latn": "Crtež i ilustracija",
+        "sr-Cyrl": "Цртеж и илустрација",
+        "en": "Drawing & Illustration"
+      },
+      "subcategory": {
+        "ro": "Desen tehnic",
+        "sr-Latn": "Tehnički crtež",
+        "sr-Cyrl": "Технички цртеж",
+        "en": "Technical Drafting"
+      },
+      "specialization": {
+        "ro": "Desen tehnic",
+        "sr-Latn": "Tehnički crtež",
+        "sr-Cyrl": "Технички цртеж",
+        "en": "Technical Drawing"
+      },
+      "command": "/technicaldrawing",
+      "name": {
+        "ro": "Desen tehnic",
+        "sr-Latn": "Tehnički crtež",
+        "sr-Cyrl": "Технички цртеж",
+        "en": "Technical Drawing"
+      },
+      "description": {
+        "ro": "Creează o compoziție grafică în tehnica de desen tehnic, punând accent pe linie, hașură, contrast și claritate ilustrativă.",
+        "sr-Latn": "Kreira grafičku kompoziciju u tehnici «Tehnički crtež», sa naglaskom na liniju, šrafuru, kontrast i ilustrativnu jasnoću.",
+        "sr-Cyrl": "Креира графичку композицију у техници «Технички цртеж», са нагласком на линију, шрафуру, контраст и илустративну јасноћу.",
+        "en": "Creates a graphic work in technical drawing technique, emphasizing line weight, shading, contrast, and illustrative clarity."
+      },
+      "purpose": {
+        "ro": "Potrivit pentru ilustrație editorială, cărți, schițe conceptuale și grafică tipărită din categoria desen tehnic.",
+        "sr-Latn": "Pogodno za uređivačke ilustracije, knjige, konceptualne skice i štampanu grafiku u kategoriji «Tehnički crtež».",
+        "sr-Cyrl": "Погодно за уређивачке илустрације, књиге, концептуалне скице и штампану графику у категорији «Технички цртеж».",
+        "en": "Well suited for editorial illustration, publishing, concept sketches, and print graphics in technical drafting."
+      },
+      "example": "/technicaldrawing exploded orthographic view of an electric bicycle hub motor, clean dimensions",
+      "parameters": [
+        "/16:9",
+        "/whitebackground",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/vintageblueprint"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ILL-005",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.3",
+      "category": {
+        "ro": "Desen și ilustrație",
+        "sr-Latn": "Crtež i ilustracija",
+        "sr-Cyrl": "Цртеж и илустрација",
+        "en": "Drawing & Illustration"
+      },
+      "subcategory": {
+        "ro": "Ilustrație",
+        "sr-Latn": "Ilustracija",
+        "sr-Cyrl": "Илустрација",
+        "en": "Illustration"
+      },
+      "specialization": {
+        "ro": "Ilustrație editorială",
+        "sr-Latn": "Uređivačka ilustracija",
+        "sr-Cyrl": "Уређивачка илустрација",
+        "en": "Editorial Illustration"
+      },
+      "command": "/editorialillustration",
+      "name": {
+        "ro": "Ilustrație editorială",
+        "sr-Latn": "Uređivačka ilustracija",
+        "sr-Cyrl": "Уређивачка илустрација",
+        "en": "Editorial Illustration"
+      },
+      "description": {
+        "ro": "Creează o compoziție grafică în tehnica de ilustrație editorială, punând accent pe linie, hașură, contrast și claritate ilustrativă.",
+        "sr-Latn": "Kreira grafičku kompoziciju u tehnici «Uređivačka ilustracija», sa naglaskom na liniju, šrafuru, kontrast i ilustrativnu jasnoću.",
+        "sr-Cyrl": "Креира графичку композицију у техници «Уређивачка илустрација», са нагласком на линију, шрафуру, контраст и илустративну јасноћу.",
+        "en": "Creates a graphic work in editorial illustration technique, emphasizing line weight, shading, contrast, and illustrative clarity."
+      },
+      "purpose": {
+        "ro": "Potrivit pentru ilustrație editorială, cărți, schițe conceptuale și grafică tipărită din categoria ilustrație.",
+        "sr-Latn": "Pogodno za uređivačke ilustracije, knjige, konceptualne skice i štampanu grafiku u kategoriji «Ilustracija».",
+        "sr-Cyrl": "Погодно за уређивачке илустрације, књиге, концептуалне скице и штампану графику у категорији «Илустрација».",
+        "en": "Well suited for editorial illustration, publishing, concept sketches, and print graphics in illustration."
+      },
+      "example": "/editorialillustration conceptual metaphor of human-AI collaboration for magazine feature cover",
+      "parameters": [
+        "/4:5",
+        "/consistentstyle"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/storybookillustration"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ILL-006",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.3",
+      "category": {
+        "ro": "Desen și ilustrație",
+        "sr-Latn": "Crtež i ilustracija",
+        "sr-Cyrl": "Цртеж и илустрација",
+        "en": "Drawing & Illustration"
+      },
+      "subcategory": {
+        "ro": "Grafică digitală curată",
+        "sr-Latn": "Čista digitalna grafika",
+        "sr-Cyrl": "Чиста дигитална графика",
+        "en": "Clean Digital Graphic"
+      },
+      "specialization": {
+        "ro": "Artă vectorială",
+        "sr-Latn": "Vektorska grafika",
+        "sr-Cyrl": "Векторска графика",
+        "en": "Vector Art"
+      },
+      "command": "/vectorart",
+      "name": {
+        "ro": "Artă vectorială",
+        "sr-Latn": "Vektorska grafika",
+        "sr-Cyrl": "Векторска графика",
+        "en": "Vector Art"
+      },
+      "description": {
+        "ro": "Creează o compoziție grafică în tehnica de artă vectorială, punând accent pe linie, hașură, contrast și claritate ilustrativă.",
+        "sr-Latn": "Kreira grafičku kompoziciju u tehnici «Vektorska grafika», sa naglaskom na liniju, šrafuru, kontrast i ilustrativnu jasnoću.",
+        "sr-Cyrl": "Креира графичку композицију у техници «Векторска графика», са нагласком на линију, шрафуру, контраст и илустративну јасноћу.",
+        "en": "Creates a graphic work in vector Art technique, emphasizing line weight, shading, contrast, and illustrative clarity."
+      },
+      "purpose": {
+        "ro": "Potrivit pentru ilustrație editorială, cărți, schițe conceptuale și grafică tipărită din categoria grafică digitală curată.",
+        "sr-Latn": "Pogodno za uređivačke ilustracije, knjige, konceptualne skice i štampanu grafiku u kategoriji «Čista digitalna grafika».",
+        "sr-Cyrl": "Погодно за уређивачке илустрације, књиге, концептуалне скице и штампану графику у категорији «Чиста дигитална графика».",
+        "en": "Well suited for editorial illustration, publishing, concept sketches, and print graphics in clean digital graphic."
+      },
+      "example": "/vectorart flat geometric mountain badge emblem, clean Bezier curves, bold 4-color palette",
+      "parameters": [
+        "/1:1",
+        "/whitebackground"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/lineart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ILL-007",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.3",
+      "category": {
+        "ro": "Desen și ilustrație",
+        "sr-Latn": "Crtež i ilustracija",
+        "sr-Cyrl": "Цртеж и илустрација",
+        "en": "Drawing & Illustration"
+      },
+      "subcategory": {
+        "ro": "Desen liniar",
+        "sr-Latn": "Linijski crtež",
+        "sr-Cyrl": "Линијски цртеж",
+        "en": "Line Work"
+      },
+      "specialization": {
+        "ro": "Line Art",
+        "sr-Latn": "Line Art (Linijski crtež)",
+        "sr-Cyrl": "Line Art (Линијски цртеж)",
+        "en": "Line Art"
+      },
+      "command": "/lineart",
+      "name": {
+        "ro": "Line Art",
+        "sr-Latn": "Line Art (Linijski crtež)",
+        "sr-Cyrl": "Line Art (Линијски цртеж)",
+        "en": "Line Art"
+      },
+      "description": {
+        "ro": "Creează o compoziție grafică în tehnica de line Art, punând accent pe linie, hașură, contrast și claritate ilustrativă.",
+        "sr-Latn": "Kreira grafičku kompoziciju u tehnici «Line Art (Linijski crtež)», sa naglaskom na liniju, šrafuru, kontrast i ilustrativnu jasnoću.",
+        "sr-Cyrl": "Креира графичку композицију у техници «Line Art (Линијски цртеж)», са нагласком на линију, шрафуру, контраст и илустративну јасноћу.",
+        "en": "Creates a graphic work in line Art technique, emphasizing line weight, shading, contrast, and illustrative clarity."
+      },
+      "purpose": {
+        "ro": "Potrivit pentru ilustrație editorială, cărți, schițe conceptuale și grafică tipărită din categoria desen liniar.",
+        "sr-Latn": "Pogodno za uređivačke ilustracije, knjige, konceptualne skice i štampanu grafiku u kategoriji «Linijski crtež».",
+        "sr-Cyrl": "Погодно за уређивачке илустрације, књиге, концептуалне скице и штампану графику у категорији «Линијски цртеж».",
+        "en": "Well suited for editorial illustration, publishing, concept sketches, and print graphics in line work."
+      },
+      "example": "/lineart clean monoline illustration of vintage espresso machine, crisp black strokes on white",
+      "parameters": [
+        "/1:1",
+        "/whitebackground"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/inkdrawing",
+        "/vectorart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ILL-008",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.3",
+      "category": {
+        "ro": "Desen și ilustrație",
+        "sr-Latn": "Crtež i ilustracija",
+        "sr-Cyrl": "Цртеж и илустрација",
+        "en": "Drawing & Illustration"
+      },
+      "subcategory": {
+        "ro": "Gravură și tipar",
+        "sr-Latn": "Gravura i štampa",
+        "sr-Cyrl": "Гравура и штампа",
+        "en": "Printmaking"
+      },
+      "specialization": {
+        "ro": "Gravură",
+        "sr-Latn": "Gravura",
+        "sr-Cyrl": "Гравура",
+        "en": "Engraving"
+      },
+      "command": "/engraving",
+      "name": {
+        "ro": "Gravură",
+        "sr-Latn": "Gravura",
+        "sr-Cyrl": "Гравура",
+        "en": "Engraving"
+      },
+      "description": {
+        "ro": "Creează o compoziție grafică în tehnica de gravură, punând accent pe linie, hașură, contrast și claritate ilustrativă.",
+        "sr-Latn": "Kreira grafičku kompoziciju u tehnici «Gravura», sa naglaskom na liniju, šrafuru, kontrast i ilustrativnu jasnoću.",
+        "sr-Cyrl": "Креира графичку композицију у техници «Гравура», са нагласком на линију, шрафуру, контраст и илустративну јасноћу.",
+        "en": "Creates a graphic work in engraving technique, emphasizing line weight, shading, contrast, and illustrative clarity."
+      },
+      "purpose": {
+        "ro": "Potrivit pentru ilustrație editorială, cărți, schițe conceptuale și grafică tipărită din categoria gravură și tipar.",
+        "sr-Latn": "Pogodno za uređivačke ilustracije, knjige, konceptualne skice i štampanu grafiku u kategoriji «Gravura i štampa».",
+        "sr-Cyrl": "Погодно за уређивачке илустрације, књиге, концептуалне скице и штампану графику у категорији «Гравура и штампа».",
+        "en": "Well suited for editorial illustration, publishing, concept sketches, and print graphics in printmaking."
+      },
+      "example": "/engraving 19th-century copperplate celestial map with fine burin linework and ornate compass",
+      "parameters": [
+        "/4:5",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/woodcut",
+        "/linocut"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ILL-009",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.3",
+      "category": {
+        "ro": "Desen și ilustrație",
+        "sr-Latn": "Crtež i ilustracija",
+        "sr-Cyrl": "Цртеж и илустрација",
+        "en": "Drawing & Illustration"
+      },
+      "subcategory": {
+        "ro": "Gravură și tipar",
+        "sr-Latn": "Gravura i štampa",
+        "sr-Cyrl": "Гравура и штампа",
+        "en": "Printmaking"
+      },
+      "specialization": {
+        "ro": "Xilogravură (Woodcut)",
+        "sr-Latn": "Drvorez (Woodcut)",
+        "sr-Cyrl": "Дрворез (Wоодцут)",
+        "en": "Woodcut"
+      },
+      "command": "/woodcut",
+      "name": {
+        "ro": "Xilogravură (Woodcut)",
+        "sr-Latn": "Drvorez (Woodcut)",
+        "sr-Cyrl": "Дрворез (Wоодцут)",
+        "en": "Woodcut"
+      },
+      "description": {
+        "ro": "Creează o compoziție grafică în tehnica de xilogravură (Woodcut), punând accent pe linie, hașură, contrast și claritate ilustrativă.",
+        "sr-Latn": "Kreira grafičku kompoziciju u tehnici «Drvorez (Woodcut)», sa naglaskom na liniju, šrafuru, kontrast i ilustrativnu jasnoću.",
+        "sr-Cyrl": "Креира графичку композицију у техници «Дрворез (Wоодцут)», са нагласком на линију, шрафуру, контраст и илустративну јасноћу.",
+        "en": "Creates a graphic work in woodcut technique, emphasizing line weight, shading, contrast, and illustrative clarity."
+      },
+      "purpose": {
+        "ro": "Potrivit pentru ilustrație editorială, cărți, schițe conceptuale și grafică tipărită din categoria gravură și tipar.",
+        "sr-Latn": "Pogodno za uređivačke ilustracije, knjige, konceptualne skice i štampanu grafiku u kategoriji «Gravura i štampa».",
+        "sr-Cyrl": "Погодно за уређивачке илустрације, књиге, концептуалне скице и штампану графику у категорији «Гравура и штампа».",
+        "en": "Well suited for editorial illustration, publishing, concept sketches, and print graphics in printmaking."
+      },
+      "example": "/woodcut folkloric woodland owl perched on pine branch, bold carved black-and-cream contrast",
+      "parameters": [
+        "/4:5",
+        "/papertexture"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/linocut",
+        "/engraving"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ILL-010",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.3",
+      "category": {
+        "ro": "Desen și ilustrație",
+        "sr-Latn": "Crtež i ilustracija",
+        "sr-Cyrl": "Цртеж и илустрација",
+        "en": "Drawing & Illustration"
+      },
+      "subcategory": {
+        "ro": "Gravură și tipar",
+        "sr-Latn": "Gravura i štampa",
+        "sr-Cyrl": "Гравура и штампа",
+        "en": "Printmaking"
+      },
+      "specialization": {
+        "ro": "Linogravură (Linocut)",
+        "sr-Latn": "Linorez (Linocut)",
+        "sr-Cyrl": "Линорез (Линоцут)",
+        "en": "Linocut"
+      },
+      "command": "/linocut",
+      "name": {
+        "ro": "Linogravură (Linocut)",
+        "sr-Latn": "Linorez (Linocut)",
+        "sr-Cyrl": "Линорез (Линоцут)",
+        "en": "Linocut"
+      },
+      "description": {
+        "ro": "Creează o compoziție grafică în tehnica de linogravură (Linocut), punând accent pe linie, hașură, contrast și claritate ilustrativă.",
+        "sr-Latn": "Kreira grafičku kompoziciju u tehnici «Linorez (Linocut)», sa naglaskom na liniju, šrafuru, kontrast i ilustrativnu jasnoću.",
+        "sr-Cyrl": "Креира графичку композицију у техници «Линорез (Линоцут)», са нагласком на линију, шрафуру, контраст и илустративну јасноћу.",
+        "en": "Creates a graphic work in linocut technique, emphasizing line weight, shading, contrast, and illustrative clarity."
+      },
+      "purpose": {
+        "ro": "Potrivit pentru ilustrație editorială, cărți, schițe conceptuale și grafică tipărită din categoria gravură și tipar.",
+        "sr-Latn": "Pogodno za uređivačke ilustracije, knjige, konceptualne skice i štampanu grafiku u kategoriji «Gravura i štampa».",
+        "sr-Cyrl": "Погодно за уређивачке илустрације, књиге, концептуалне скице и штампану графику у категорији «Гравура и штампа».",
+        "en": "Well suited for editorial illustration, publishing, concept sketches, and print graphics in printmaking."
+      },
+      "example": "/linocut Mediterranean olive grove print in deep indigo ink on handmade cotton paper",
+      "parameters": [
+        "/4:5",
+        "/papertexture"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/woodcut"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ILL-011",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.3",
+      "category": {
+        "ro": "Desen și ilustrație",
+        "sr-Latn": "Crtež i ilustracija",
+        "sr-Cyrl": "Цртеж и илустрација",
+        "en": "Drawing & Illustration"
+      },
+      "subcategory": {
+        "ro": "Bandă desenată",
+        "sr-Latn": "Strip i animacija",
+        "sr-Cyrl": "Стрип и анимација",
+        "en": "Comics & Sequential Art"
+      },
+      "specialization": {
+        "ro": "Manga",
+        "sr-Latn": "Manga stil",
+        "sr-Cyrl": "Manga стил",
+        "en": "Manga"
+      },
+      "command": "/manga",
+      "name": {
+        "ro": "Manga",
+        "sr-Latn": "Manga stil",
+        "sr-Cyrl": "Manga стил",
+        "en": "Manga"
+      },
+      "description": {
+        "ro": "Creează o compoziție grafică în tehnica de Manga, punând accent pe linie, hașură, contrast și claritate ilustrativă.",
+        "sr-Latn": "Kreira grafičku kompoziciju u tehnici «Manga stil», sa naglaskom na liniju, šrafuru, kontrast i ilustrativnu jasnoću.",
+        "sr-Cyrl": "Креира графичку композицију у техници «Manga стил», са нагласком на линију, шрафуру, контраст и илустративну јасноћу.",
+        "en": "Creates a graphic work in Manga technique, emphasizing line weight, shading, contrast, and illustrative clarity."
+      },
+      "purpose": {
+        "ro": "Potrivit pentru ilustrație editorială, cărți, schițe conceptuale și grafică tipărită din categoria bandă desenată.",
+        "sr-Latn": "Pogodno za uređivačke ilustracije, knjige, konceptualne skice i štampanu grafiku u kategoriji «Strip i animacija».",
+        "sr-Cyrl": "Погодно за уређивачке илустрације, књиге, концептуалне скице и штампану графику у категорији «Стрип и анимација».",
+        "en": "Well suited for editorial illustration, publishing, concept sketches, and print graphics in comics & sequential Art."
+      },
+      "example": "/manga dynamic shonen rooftop duel scene, crisp screentone shading and dramatic speed lines",
+      "parameters": [
+        "/4:5",
+        "/highdetail"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/anime",
+        "/comicart"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ILL-012",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.3",
+      "category": {
+        "ro": "Desen și ilustrație",
+        "sr-Latn": "Crtež i ilustracija",
+        "sr-Cyrl": "Цртеж и илустрација",
+        "en": "Drawing & Illustration"
+      },
+      "subcategory": {
+        "ro": "Bandă desenată",
+        "sr-Latn": "Strip i animacija",
+        "sr-Cyrl": "Стрип и анимација",
+        "en": "Comics & Sequential Art"
+      },
+      "specialization": {
+        "ro": "Anime",
+        "sr-Latn": "Anime stil",
+        "sr-Cyrl": "Anime стил",
+        "en": "Anime"
+      },
+      "command": "/anime",
+      "name": {
+        "ro": "Anime",
+        "sr-Latn": "Anime stil",
+        "sr-Cyrl": "Anime стил",
+        "en": "Anime"
+      },
+      "description": {
+        "ro": "Creează o compoziție grafică în tehnica de Anime, punând accent pe linie, hașură, contrast și claritate ilustrativă.",
+        "sr-Latn": "Kreira grafičku kompoziciju u tehnici «Anime stil», sa naglaskom na liniju, šrafuru, kontrast i ilustrativnu jasnoću.",
+        "sr-Cyrl": "Креира графичку композицију у техници «Anime стил», са нагласком на линију, шрафуру, контраст и илустративну јасноћу.",
+        "en": "Creates a graphic work in Anime technique, emphasizing line weight, shading, contrast, and illustrative clarity."
+      },
+      "purpose": {
+        "ro": "Potrivit pentru ilustrație editorială, cărți, schițe conceptuale și grafică tipărită din categoria bandă desenată.",
+        "sr-Latn": "Pogodno za uređivačke ilustracije, knjige, konceptualne skice i štampanu grafiku u kategoriji «Strip i animacija».",
+        "sr-Cyrl": "Погодно за уређивачке илустрације, књиге, концептуалне скице и штампану графику у категорији «Стрип и анимација».",
+        "en": "Well suited for editorial illustration, publishing, concept sketches, and print graphics in comics & sequential Art."
+      },
+      "example": "/anime peaceful train station overlooking seaside hills at sunset, luminous cel-shaded clouds",
+      "parameters": [
+        "/16:9",
+        "/goldenhour"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/manga"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ILL-013",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.3",
+      "category": {
+        "ro": "Desen și ilustrație",
+        "sr-Latn": "Crtež i ilustracija",
+        "sr-Cyrl": "Цртеж и илустрација",
+        "en": "Drawing & Illustration"
+      },
+      "subcategory": {
+        "ro": "Bandă desenată",
+        "sr-Latn": "Strip i animacija",
+        "sr-Cyrl": "Стрип и анимација",
+        "en": "Comics & Sequential Art"
+      },
+      "specialization": {
+        "ro": "Artă de benzi desenate",
+        "sr-Latn": "Strip ilustracija",
+        "sr-Cyrl": "Стрип илустрација",
+        "en": "Comic Art"
+      },
+      "command": "/comicart",
+      "name": {
+        "ro": "Artă de benzi desenate",
+        "sr-Latn": "Strip ilustracija",
+        "sr-Cyrl": "Стрип илустрација",
+        "en": "Comic Art"
+      },
+      "description": {
+        "ro": "Creează o compoziție grafică în tehnica de artă de benzi desenate, punând accent pe linie, hașură, contrast și claritate ilustrativă.",
+        "sr-Latn": "Kreira grafičku kompoziciju u tehnici «Strip ilustracija», sa naglaskom na liniju, šrafuru, kontrast i ilustrativnu jasnoću.",
+        "sr-Cyrl": "Креира графичку композицију у техници «Стрип илустрација», са нагласком на линију, шрафуру, контраст и илустративну јасноћу.",
+        "en": "Creates a graphic work in comic Art technique, emphasizing line weight, shading, contrast, and illustrative clarity."
+      },
+      "purpose": {
+        "ro": "Potrivit pentru ilustrație editorială, cărți, schițe conceptuale și grafică tipărită din categoria bandă desenată.",
+        "sr-Latn": "Pogodno za uređivačke ilustracije, knjige, konceptualne skice i štampanu grafiku u kategoriji «Strip i animacija».",
+        "sr-Cyrl": "Погодно за уређивачке илустрације, књиге, концептуалне скице и штампану графику у категорији «Стрип и анимација».",
+        "en": "Well suited for editorial illustration, publishing, concept sketches, and print graphics in comics & sequential Art."
+      },
+      "example": "/comicart retro superhero leaping between Art Deco skyscrapers, inked outlines and vibrant colors",
+      "parameters": [
+        "/4:5",
+        "/dynamicmotion"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/popart",
+        "/manga"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "IMG-ILL-014",
+      "domain_id": "01",
+      "domain_code": "IMG",
+      "domain": {
+        "ro": "Generare imagini AI",
+        "sr-Latn": "Generisanje AI slika",
+        "sr-Cyrl": "Генерисање AI слика",
+        "en": "AI Image Generation"
+      },
+      "domain_group": "domain",
+      "category_id": "01.3",
+      "category": {
+        "ro": "Desen și ilustrație",
+        "sr-Latn": "Crtež i ilustracija",
+        "sr-Cyrl": "Цртеж и илустрација",
+        "en": "Drawing & Illustration"
+      },
+      "subcategory": {
+        "ro": "Ilustrație",
+        "sr-Latn": "Ilustracija",
+        "sr-Cyrl": "Илустрација",
+        "en": "Illustration"
+      },
+      "specialization": {
+        "ro": "Ilustrație de carte pentru copii",
+        "sr-Latn": "Ilustracija za slikovnice",
+        "sr-Cyrl": "Илустрација за сликовнице",
+        "en": "Storybook Illustration"
+      },
+      "command": "/storybookillustration",
+      "name": {
+        "ro": "Ilustrație de carte pentru copii",
+        "sr-Latn": "Ilustracija za slikovnice",
+        "sr-Cyrl": "Илустрација за сликовнице",
+        "en": "Storybook Illustration"
+      },
+      "description": {
+        "ro": "Creează o compoziție grafică în tehnica de ilustrație de carte pentru copii, punând accent pe linie, hașură, contrast și claritate ilustrativă.",
+        "sr-Latn": "Kreira grafičku kompoziciju u tehnici «Ilustracija za slikovnice», sa naglaskom na liniju, šrafuru, kontrast i ilustrativnu jasnoću.",
+        "sr-Cyrl": "Креира графичку композицију у техници «Илустрација за сликовнице», са нагласком на линију, шрафуру, контраст и илустративну јасноћу.",
+        "en": "Creates a graphic work in storybook illustration technique, emphasizing line weight, shading, contrast, and illustrative clarity."
+      },
+      "purpose": {
+        "ro": "Potrivit pentru ilustrație editorială, cărți, schițe conceptuale și grafică tipărită din categoria ilustrație.",
+        "sr-Latn": "Pogodno za uređivačke ilustracije, knjige, konceptualne skice i štampanu grafiku u kategoriji «Ilustracija».",
+        "sr-Cyrl": "Погодно за уређивачке илустрације, књиге, концептуалне скице и штампану графику у категорији «Илустрација».",
+        "en": "Well suited for editorial illustration, publishing, concept sketches, and print graphics in illustration."
+      },
+      "example": "/storybookillustration whimsical fox librarian reading under glowing lantern tree, warm painterly charm",
+      "parameters": [
+        "/4:5",
+        "/softlighting"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "Midjourney",
+        "DALL-E 3",
+        "Flux",
+        "Stable Diffusion",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/editorialillustration"
+      ],
+      "restrictions": {
+        "ro": "Rezultatul depinde de claritatea contextului oferit; combinați cu parametri pentru control precis.",
+        "sr-Latn": "Rezultat zavisi od jasnoće datog konteksta; kombinujte sa parametrima za preciznu kontrolu.",
+        "sr-Cyrl": "Резултат зависи од јасноће датог контекста; комбинујте са параметрима за прецизну контролу.",
+        "en": "Output quality depends on prompt specificity; pair with modifiers for tighter control."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,1512 @@
+{
+  "domain": {
+    "num": "22",
+    "code": "HLT",
+    "folder": "22-HEALTH-WELLNESS",
+    "group": "domain",
+    "name": {
+      "ro": "Sănătate, wellness și fitness",
+      "sr-Latn": "Zdravlje, velnes i fitnes",
+      "sr-Cyrl": "Здравље, велнес и фитнес",
+      "en": "AI Health, Wellness & Fitness"
+    },
+    "default_class": "UNIVERSAL PROMPT",
+    "default_platforms": [
+      "ChatGPT",
+      "Claude",
+      "Gemini"
+    ],
+    "domain_warning": {
+      "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+      "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+      "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+      "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+    }
+  },
+  "count": 19,
+  "commands": [
+    {
+      "id": "HLT-FIT-001",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.1",
+      "category": {
+        "ro": "Fitness și antrenament",
+        "sr-Latn": "Fitnes i trening",
+        "sr-Cyrl": "Фитнес и тренинг",
+        "en": "Fitness"
+      },
+      "subcategory": {
+        "ro": "Antrenament",
+        "sr-Latn": "Trening",
+        "sr-Cyrl": "Тренинг",
+        "en": "Training"
+      },
+      "specialization": {
+        "ro": "Planificare antrenamente",
+        "sr-Latn": "Planiranje treninga",
+        "sr-Cyrl": "Планирање тренинга",
+        "en": "Workout Planning"
+      },
+      "command": "/workoutplanning",
+      "name": {
+        "ro": "Planificare antrenamente",
+        "sr-Latn": "Planiranje treninga",
+        "sr-Cyrl": "Планирање тренинга",
+        "en": "Workout Planning"
+      },
+      "description": {
+        "ro": "Organizează programe structurate de planificare antrenamente, adaptate nivelului fizic, echipamentului și recuperării.",
+        "sr-Latn": "Organizuje strukturisane programe za «Planiranje treninga», prilagođene fizičkoj spremnosti, opremi i oporavku.",
+        "sr-Cyrl": "Организује структурисане програме за «Планирање тренинга», прилагођене физичкој спремности, опреми и опоравку.",
+        "en": "Organizes structured workout planning programs tailored to fitness level, equipment, and recovery."
+      },
+      "purpose": {
+        "ro": "Ajută la planificarea consecventă a antrenamentelor și progresului sportiv (antrenament).",
+        "sr-Latn": "Pomaže u doslednom planiranju treninga i praćenju sportskog napretka («Trening»).",
+        "sr-Cyrl": "Помаже у доследном планирању тренинга и праћењу спортског напретка («Тренинг»).",
+        "en": "Supports consistent exercise planning, safe technique education, and progress tracking (training)."
+      },
+      "example": "/workoutplanning build a 3-day full-body bodyweight and dumbbell weekly routine with warm-up",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/fitnessprogram"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "HLT-FIT-002",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.1",
+      "category": {
+        "ro": "Fitness și antrenament",
+        "sr-Latn": "Fitnes i trening",
+        "sr-Cyrl": "Фитнес и тренинг",
+        "en": "Fitness"
+      },
+      "subcategory": {
+        "ro": "Antrenament",
+        "sr-Latn": "Trening",
+        "sr-Cyrl": "Тренинг",
+        "en": "Training"
+      },
+      "specialization": {
+        "ro": "Program fitness complet",
+        "sr-Latn": "Kompletan fitnes program",
+        "sr-Cyrl": "Комплетан фитнес програм",
+        "en": "Fitness Program"
+      },
+      "command": "/fitnessprogram",
+      "name": {
+        "ro": "Program fitness complet",
+        "sr-Latn": "Kompletan fitnes program",
+        "sr-Cyrl": "Комплетан фитнес програм",
+        "en": "Fitness Program"
+      },
+      "description": {
+        "ro": "Organizează programe structurate de program fitness complet, adaptate nivelului fizic, echipamentului și recuperării.",
+        "sr-Latn": "Organizuje strukturisane programe za «Kompletan fitnes program», prilagođene fizičkoj spremnosti, opremi i oporavku.",
+        "sr-Cyrl": "Организује структурисане програме за «Комплетан фитнес програм», прилагођене физичкој спремности, опреми и опоравку.",
+        "en": "Organizes structured fitness program programs tailored to fitness level, equipment, and recovery."
+      },
+      "purpose": {
+        "ro": "Ajută la planificarea consecventă a antrenamentelor și progresului sportiv (antrenament).",
+        "sr-Latn": "Pomaže u doslednom planiranju treninga i praćenju sportskog napretka («Trening»).",
+        "sr-Cyrl": "Помаже у доследном планирању тренинга и праћењу спортског напретка («Тренинг»).",
+        "en": "Supports consistent exercise planning, safe technique education, and progress tracking (training)."
+      },
+      "example": "/fitnessprogram design an 8-week progressive beginner 5K running plan alternating walk/jog intervals",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/workoutplanning"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "HLT-FIT-003",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.1",
+      "category": {
+        "ro": "Fitness și antrenament",
+        "sr-Latn": "Fitnes i trening",
+        "sr-Cyrl": "Фитнес и тренинг",
+        "en": "Fitness"
+      },
+      "subcategory": {
+        "ro": "Tehnică",
+        "sr-Latn": "Tehnika",
+        "sr-Cyrl": "Техника",
+        "en": "Technique"
+      },
+      "specialization": {
+        "ro": "Ghid execuție exerciții",
+        "sr-Latn": "Vodič za izvođenje vežbi",
+        "sr-Cyrl": "Водич за извођење вежби",
+        "en": "Exercise Guide"
+      },
+      "command": "/exerciseguide",
+      "name": {
+        "ro": "Ghid execuție exerciții",
+        "sr-Latn": "Vodič za izvođenje vežbi",
+        "sr-Cyrl": "Водич за извођење вежби",
+        "en": "Exercise Guide"
+      },
+      "description": {
+        "ro": "Organizează programe structurate de ghid execuție exerciții, adaptate nivelului fizic, echipamentului și recuperării.",
+        "sr-Latn": "Organizuje strukturisane programe za «Vodič za izvođenje vežbi», prilagođene fizičkoj spremnosti, opremi i oporavku.",
+        "sr-Cyrl": "Организује структурисане програме за «Водич за извођење вежби», прилагођене физичкој спремности, опреми и опоравку.",
+        "en": "Organizes structured exercise guide programs tailored to fitness level, equipment, and recovery."
+      },
+      "purpose": {
+        "ro": "Ajută la planificarea consecventă a antrenamentelor și progresului sportiv (tehnică).",
+        "sr-Latn": "Pomaže u doslednom planiranju treninga i praćenju sportskog napretka («Tehnika»).",
+        "sr-Cyrl": "Помаже у доследном планирању тренинга и праћењу спортског напретка («Техника»).",
+        "en": "Supports consistent exercise planning, safe technique education, and progress tracking (technique)."
+      },
+      "example": "/exerciseguide list proper posture cues, breathing rhythm, and common form mistakes for Romanian deadlifts",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/workoutplanning"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "HLT-FIT-004",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.1",
+      "category": {
+        "ro": "Fitness și antrenament",
+        "sr-Latn": "Fitnes i trening",
+        "sr-Cyrl": "Фитнес и тренинг",
+        "en": "Fitness"
+      },
+      "subcategory": {
+        "ro": "Monitorizare",
+        "sr-Latn": "Praćenje",
+        "sr-Cyrl": "Праћење",
+        "en": "Tracking"
+      },
+      "specialization": {
+        "ro": "Analiză volum antrenament",
+        "sr-Latn": "Analiza treninga",
+        "sr-Cyrl": "Анализа тренинга",
+        "en": "Training Analysis"
+      },
+      "command": "/traininganalysis",
+      "name": {
+        "ro": "Analiză volum antrenament",
+        "sr-Latn": "Analiza treninga",
+        "sr-Cyrl": "Анализа тренинга",
+        "en": "Training Analysis"
+      },
+      "description": {
+        "ro": "Organizează programe structurate de analiză volum antrenament, adaptate nivelului fizic, echipamentului și recuperării.",
+        "sr-Latn": "Organizuje strukturisane programe za «Analiza treninga», prilagođene fizičkoj spremnosti, opremi i oporavku.",
+        "sr-Cyrl": "Организује структурисане програме за «Анализа тренинга», прилагођене физичкој спремности, опреми и опоравку.",
+        "en": "Organizes structured training analysis programs tailored to fitness level, equipment, and recovery."
+      },
+      "purpose": {
+        "ro": "Ajută la planificarea consecventă a antrenamentelor și progresului sportiv (monitorizare).",
+        "sr-Latn": "Pomaže u doslednom planiranju treninga i praćenju sportskog napretka («Praćenje»).",
+        "sr-Cyrl": "Помаже у доследном планирању тренинга и праћењу спортског напретка («Праћење»).",
+        "en": "Supports consistent exercise planning, safe technique education, and progress tracking (tracking)."
+      },
+      "example": "/traininganalysis review weekly running mileage and heart-rate zones to spot overtraining fatigue",
+      "parameters": [
+        "/structuredreport"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/fitnessprogress"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "HLT-FIT-005",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.1",
+      "category": {
+        "ro": "Fitness și antrenament",
+        "sr-Latn": "Fitnes i trening",
+        "sr-Cyrl": "Фитнес и тренинг",
+        "en": "Fitness"
+      },
+      "subcategory": {
+        "ro": "Monitorizare",
+        "sr-Latn": "Praćenje",
+        "sr-Cyrl": "Праћење",
+        "en": "Tracking"
+      },
+      "specialization": {
+        "ro": "Urmărire progres fitness",
+        "sr-Latn": "Praćenje fitnes napretka",
+        "sr-Cyrl": "Праћење фитнес напретка",
+        "en": "Fitness Progress"
+      },
+      "command": "/fitnessprogress",
+      "name": {
+        "ro": "Urmărire progres fitness",
+        "sr-Latn": "Praćenje fitnes napretka",
+        "sr-Cyrl": "Праћење фитнес напретка",
+        "en": "Fitness Progress"
+      },
+      "description": {
+        "ro": "Organizează programe structurate de urmărire progres fitness, adaptate nivelului fizic, echipamentului și recuperării.",
+        "sr-Latn": "Organizuje strukturisane programe za «Praćenje fitnes napretka», prilagođene fizičkoj spremnosti, opremi i oporavku.",
+        "sr-Cyrl": "Организује структурисане програме за «Праћење фитнес напретка», прилагођене физичкој спремности, опреми и опоравку.",
+        "en": "Organizes structured fitness progress programs tailored to fitness level, equipment, and recovery."
+      },
+      "purpose": {
+        "ro": "Ajută la planificarea consecventă a antrenamentelor și progresului sportiv (monitorizare).",
+        "sr-Latn": "Pomaže u doslednom planiranju treninga i praćenju sportskog napretka («Praćenje»).",
+        "sr-Cyrl": "Помаже у доследном планирању тренинга и праћењу спортског напретка («Праћење»).",
+        "en": "Supports consistent exercise planning, safe technique education, and progress tracking (tracking)."
+      },
+      "example": "/fitnessprogress create a simple weekly log template tracking strength reps, pace, sleep, and energy",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/habittracking"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "HLT-NUT-001",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.2",
+      "category": {
+        "ro": "Nutriție și alimentație",
+        "sr-Latn": "Ishrana i nutricionizam",
+        "sr-Cyrl": "Исхрана и нутриционизам",
+        "en": "Nutrition"
+      },
+      "subcategory": {
+        "ro": "Plan alimentar",
+        "sr-Latn": "Plan ishrane",
+        "sr-Cyrl": "План исхране",
+        "en": "Meal Prep"
+      },
+      "specialization": {
+        "ro": "Planificare mese",
+        "sr-Latn": "Planiranje obroka",
+        "sr-Cyrl": "Планирање оброка",
+        "en": "Meal Planning"
+      },
+      "command": "/mealplanning",
+      "name": {
+        "ro": "Planificare mese",
+        "sr-Latn": "Planiranje obroka",
+        "sr-Cyrl": "Планирање оброка",
+        "en": "Meal Planning"
+      },
+      "description": {
+        "ro": "Sprijină organizarea alimentației zilnice prin planificare mese, cu accent pe echilibru nutrițional și ingrediente practice.",
+        "sr-Latn": "Pomaže organizaciju svakodnevne ishrane kroz «Planiranje obroka», uz naglasak na nutritivnu ravnotežu i praktične namirnice.",
+        "sr-Cyrl": "Помаже организацију свакодневне исхране кроз «Планирање оброка», уз нагласак на нутритивну равнотежу и практичне намирнице.",
+        "en": "Supports everyday meal organization via meal planning, emphasizing nutritional balance and practical ingredients."
+      },
+      "purpose": {
+        "ro": "Simplifică gătitul acasă, listele de cumpărături și estimările informative (plan alimentar).",
+        "sr-Latn": "Pojednostavljuje kućno kuvanje, spiskove za kupovinu i informativne procene («Plan ishrane»).",
+        "sr-Cyrl": "Поједностављује кућно кување, спискове за куповину и информативне процене («План исхране»).",
+        "en": "Simplifies home meal prep, grocery shopping, and educational nutrition planning (meal prep)."
+      },
+      "example": "/mealplanning create a balanced 5-day Mediterranean weekday meal plan using overlapping ingredients",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/groceryplanning"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "HLT-NUT-002",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.2",
+      "category": {
+        "ro": "Nutriție și alimentație",
+        "sr-Latn": "Ishrana i nutricionizam",
+        "sr-Cyrl": "Исхрана и нутриционизам",
+        "en": "Nutrition"
+      },
+      "subcategory": {
+        "ro": "Macronutrienți",
+        "sr-Latn": "Makronutrijenti",
+        "sr-Cyrl": "Макронутријенти",
+        "en": "Macronutrients"
+      },
+      "specialization": {
+        "ro": "Analiză nutrițională informativă",
+        "sr-Latn": "Informativna nutritivna analiza",
+        "sr-Cyrl": "Информативна нутритивна анализа",
+        "en": "Nutrition Analysis"
+      },
+      "command": "/nutritionanalysis",
+      "name": {
+        "ro": "Analiză nutrițională informativă",
+        "sr-Latn": "Informativna nutritivna analiza",
+        "sr-Cyrl": "Информативна нутритивна анализа",
+        "en": "Nutrition Analysis"
+      },
+      "description": {
+        "ro": "Sprijină organizarea alimentației zilnice prin analiză nutrițională informativă, cu accent pe echilibru nutrițional și ingrediente practice.",
+        "sr-Latn": "Pomaže organizaciju svakodnevne ishrane kroz «Informativna nutritivna analiza», uz naglasak na nutritivnu ravnotežu i praktične namirnice.",
+        "sr-Cyrl": "Помаже организацију свакодневне исхране кроз «Информативна нутритивна анализа», уз нагласак на нутритивну равнотежу и практичне намирнице.",
+        "en": "Supports everyday meal organization via nutrition analysis, emphasizing nutritional balance and practical ingredients."
+      },
+      "purpose": {
+        "ro": "Simplifică gătitul acasă, listele de cumpărături și estimările informative (macronutrienți).",
+        "sr-Latn": "Pojednostavljuje kućno kuvanje, spiskove za kupovinu i informativne procene («Makronutrijenti»).",
+        "sr-Cyrl": "Поједностављује кућно кување, спискове за куповину и информативне процене («Макронутријенти»).",
+        "en": "Simplifies home meal prep, grocery shopping, and educational nutrition planning (macronutrients)."
+      },
+      "example": "/nutritionanalysis estimate protein, fiber, carbs, and healthy fats breakdown for this sample day",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/calorieestimation"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "HLT-NUT-003",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.2",
+      "category": {
+        "ro": "Nutriție și alimentație",
+        "sr-Latn": "Ishrana i nutricionizam",
+        "sr-Cyrl": "Исхрана и нутриционизам",
+        "en": "Nutrition"
+      },
+      "subcategory": {
+        "ro": "Gătit",
+        "sr-Latn": "Kuvanje",
+        "sr-Cyrl": "Кување",
+        "en": "Cooking"
+      },
+      "specialization": {
+        "ro": "Generare rețete",
+        "sr-Latn": "Generisanje recepata",
+        "sr-Cyrl": "Генерисање рецепата",
+        "en": "Recipe Generation"
+      },
+      "command": "/recipegeneration",
+      "name": {
+        "ro": "Generare rețete",
+        "sr-Latn": "Generisanje recepata",
+        "sr-Cyrl": "Генерисање рецепата",
+        "en": "Recipe Generation"
+      },
+      "description": {
+        "ro": "Sprijină organizarea alimentației zilnice prin generare rețete, cu accent pe echilibru nutrițional și ingrediente practice.",
+        "sr-Latn": "Pomaže organizaciju svakodnevne ishrane kroz «Generisanje recepata», uz naglasak na nutritivnu ravnotežu i praktične namirnice.",
+        "sr-Cyrl": "Помаже организацију свакодневне исхране кроз «Генерисање рецепата», уз нагласак на нутритивну равнотежу и практичне намирнице.",
+        "en": "Supports everyday meal organization via recipe generation, emphasizing nutritional balance and practical ingredients."
+      },
+      "purpose": {
+        "ro": "Simplifică gătitul acasă, listele de cumpărături și estimările informative (gătit).",
+        "sr-Latn": "Pojednostavljuje kućno kuvanje, spiskove za kupovinu i informativne procene («Kuvanje»).",
+        "sr-Cyrl": "Поједностављује кућно кување, спискове за куповину и информативне процене («Кување»).",
+        "en": "Simplifies home meal prep, grocery shopping, and educational nutrition planning (cooking)."
+      },
+      "example": "/recipegeneration create a 25-minute high-protein lentil and roasted vegetable dinner recipe",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/mealplanning"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "HLT-NUT-004",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.2",
+      "category": {
+        "ro": "Nutriție și alimentație",
+        "sr-Latn": "Ishrana i nutricionizam",
+        "sr-Cyrl": "Исхрана и нутриционизам",
+        "en": "Nutrition"
+      },
+      "subcategory": {
+        "ro": "Macronutrienți",
+        "sr-Latn": "Makronutrijenti",
+        "sr-Cyrl": "Макронутријенти",
+        "en": "Macronutrients"
+      },
+      "specialization": {
+        "ro": "Estimare calorii (Informativă)",
+        "sr-Latn": "Informativna procena kalorija",
+        "sr-Cyrl": "Информативна процена калорија",
+        "en": "Calorie Estimation"
+      },
+      "command": "/calorieestimation",
+      "name": {
+        "ro": "Estimare calorii (Informativă)",
+        "sr-Latn": "Informativna procena kalorija",
+        "sr-Cyrl": "Информативна процена калорија",
+        "en": "Calorie Estimation"
+      },
+      "description": {
+        "ro": "Sprijină organizarea alimentației zilnice prin estimare calorii (Informativă), cu accent pe echilibru nutrițional și ingrediente practice.",
+        "sr-Latn": "Pomaže organizaciju svakodnevne ishrane kroz «Informativna procena kalorija», uz naglasak na nutritivnu ravnotežu i praktične namirnice.",
+        "sr-Cyrl": "Помаже организацију свакодневне исхране кроз «Информативна процена калорија», уз нагласак на нутритивну равнотежу и практичне намирнице.",
+        "en": "Supports everyday meal organization via calorie estimation, emphasizing nutritional balance and practical ingredients."
+      },
+      "purpose": {
+        "ro": "Simplifică gătitul acasă, listele de cumpărături și estimările informative (macronutrienți).",
+        "sr-Latn": "Pojednostavljuje kućno kuvanje, spiskove za kupovinu i informativne procene («Makronutrijenti»).",
+        "sr-Cyrl": "Поједностављује кућно кување, спискове за куповину и информативне процене («Макронутријенти»).",
+        "en": "Simplifies home meal prep, grocery shopping, and educational nutrition planning (macronutrients)."
+      },
+      "example": "/calorieestimation approximate serving calories and macros for homemade oatmeal with walnuts and berries",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/nutritionanalysis"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "HLT-NUT-005",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.2",
+      "category": {
+        "ro": "Nutriție și alimentație",
+        "sr-Latn": "Ishrana i nutricionizam",
+        "sr-Cyrl": "Исхрана и нутриционизам",
+        "en": "Nutrition"
+      },
+      "subcategory": {
+        "ro": "Plan alimentar",
+        "sr-Latn": "Plan ishrane",
+        "sr-Cyrl": "План исхране",
+        "en": "Meal Prep"
+      },
+      "specialization": {
+        "ro": "Listă cumpărături organizată",
+        "sr-Latn": "Organizovani spisak za kupovinu",
+        "sr-Cyrl": "Организовани списак за куповину",
+        "en": "Grocery Planning"
+      },
+      "command": "/groceryplanning",
+      "name": {
+        "ro": "Listă cumpărături organizată",
+        "sr-Latn": "Organizovani spisak za kupovinu",
+        "sr-Cyrl": "Организовани списак за куповину",
+        "en": "Grocery Planning"
+      },
+      "description": {
+        "ro": "Sprijină organizarea alimentației zilnice prin listă cumpărături organizată, cu accent pe echilibru nutrițional și ingrediente practice.",
+        "sr-Latn": "Pomaže organizaciju svakodnevne ishrane kroz «Organizovani spisak za kupovinu», uz naglasak na nutritivnu ravnotežu i praktične namirnice.",
+        "sr-Cyrl": "Помаже организацију свакодневне исхране кроз «Организовани списак за куповину», уз нагласак на нутритивну равнотежу и практичне намирнице.",
+        "en": "Supports everyday meal organization via grocery planning, emphasizing nutritional balance and practical ingredients."
+      },
+      "purpose": {
+        "ro": "Simplifică gătitul acasă, listele de cumpărături și estimările informative (plan alimentar).",
+        "sr-Latn": "Pojednostavljuje kućno kuvanje, spiskove za kupovinu i informativne procene («Plan ishrane»).",
+        "sr-Cyrl": "Поједностављује кућно кување, спискове за куповину и информативне процене («План исхране»).",
+        "en": "Simplifies home meal prep, grocery shopping, and educational nutrition planning (meal prep)."
+      },
+      "example": "/groceryplanning consolidate 5 dinner recipes into one categorized supermarket checklist minimizing waste",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/mealplanning"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "HLT-WLN-001",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.3",
+      "category": {
+        "ro": "Wellness și echilibru",
+        "sr-Latn": "Velnes i ravnoteža",
+        "sr-Cyrl": "Велнес и равнотежа",
+        "en": "Wellness"
+      },
+      "subcategory": {
+        "ro": "Echilibru",
+        "sr-Latn": "Ravnoteža",
+        "sr-Cyrl": "Равнотежа",
+        "en": "Balance"
+      },
+      "specialization": {
+        "ro": "Plan wellness personal",
+        "sr-Latn": "Lični velnes plan",
+        "sr-Cyrl": "Лични велнес план",
+        "en": "Wellness Planning"
+      },
+      "command": "/wellnessplanning",
+      "name": {
+        "ro": "Plan wellness personal",
+        "sr-Latn": "Lični velnes plan",
+        "sr-Cyrl": "Лични велнес план",
+        "en": "Wellness Planning"
+      },
+      "description": {
+        "ro": "Propune practici zilnice blânde și informații educaționale pentru plan wellness personal.",
+        "sr-Latn": "Predlaže blage svakodnevne prakse i edukativne smernice za «Lični velnes plan».",
+        "sr-Cyrl": "Предлаже благе свакодневне праксе и едукативне смернице за «Лични велнес план».",
+        "en": "Suggests gentle daily habits and educational routines for wellness planning."
+      },
+      "purpose": {
+        "ro": "Susține odihna, claritatea mentală și gestionarea stresului cotidian (echilibru).",
+        "sr-Latn": "Podržava odmor, mentalnu jasnoću i upravljanje svakodnevnim stresom («Ravnoteža»).",
+        "sr-Cyrl": "Подржава одмор, менталну јасноћу и управљање свакодневним стресом («Равнотежа»).",
+        "en": "Supports restorative rest, mental clarity, and everyday stress resilience (balance)."
+      },
+      "example": "/wellnessplanning build a gentle morning and evening wind-down routine supporting sustainable energy",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/habittracking"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "HLT-WLN-002",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.3",
+      "category": {
+        "ro": "Wellness și echilibru",
+        "sr-Latn": "Velnes i ravnoteža",
+        "sr-Cyrl": "Велнес и равнотежа",
+        "en": "Wellness"
+      },
+      "subcategory": {
+        "ro": "Odihnă",
+        "sr-Latn": "Odmor",
+        "sr-Cyrl": "Одмор",
+        "en": "Rest"
+      },
+      "specialization": {
+        "ro": "Educație igiena somnului",
+        "sr-Latn": "Edukacija o higijeni sna",
+        "sr-Cyrl": "Едукација о хигијени сна",
+        "en": "Sleep Education"
+      },
+      "command": "/sleepeducation",
+      "name": {
+        "ro": "Educație igiena somnului",
+        "sr-Latn": "Edukacija o higijeni sna",
+        "sr-Cyrl": "Едукација о хигијени сна",
+        "en": "Sleep Education"
+      },
+      "description": {
+        "ro": "Propune practici zilnice blânde și informații educaționale pentru educație igiena somnului.",
+        "sr-Latn": "Predlaže blage svakodnevne prakse i edukativne smernice za «Edukacija o higijeni sna».",
+        "sr-Cyrl": "Предлаже благе свакодневне праксе и едукативне смернице за «Едукација о хигијени сна».",
+        "en": "Suggests gentle daily habits and educational routines for sleep education."
+      },
+      "purpose": {
+        "ro": "Susține odihna, claritatea mentală și gestionarea stresului cotidian (odihnă).",
+        "sr-Latn": "Podržava odmor, mentalnu jasnoću i upravljanje svakodnevnim stresom («Odmor»).",
+        "sr-Cyrl": "Подржава одмор, менталну јасноћу и управљање свакодневним стресом («Одмор»).",
+        "en": "Supports restorative rest, mental clarity, and everyday stress resilience (rest)."
+      },
+      "example": "/sleepeducation summarize evidence-based sleep hygiene habits around light exposure, caffeine, and routine",
+      "parameters": [
+        "/bulletpoints"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/wellnessplanning"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "HLT-WLN-003",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.3",
+      "category": {
+        "ro": "Wellness și echilibru",
+        "sr-Latn": "Velnes i ravnoteža",
+        "sr-Cyrl": "Велнес и равнотежа",
+        "en": "Wellness"
+      },
+      "subcategory": {
+        "ro": "Claritate mentală",
+        "sr-Latn": "Mentalna jasnoća",
+        "sr-Cyrl": "Ментална јасноћа",
+        "en": "Mental Clarity"
+      },
+      "specialization": {
+        "ro": "Practici Mindfulness",
+        "sr-Latn": "Mindfulness praksa",
+        "sr-Cyrl": "Миндфулнесс пракса",
+        "en": "Mindfulness"
+      },
+      "command": "/mindfulness",
+      "name": {
+        "ro": "Practici Mindfulness",
+        "sr-Latn": "Mindfulness praksa",
+        "sr-Cyrl": "Миндфулнесс пракса",
+        "en": "Mindfulness"
+      },
+      "description": {
+        "ro": "Propune practici zilnice blânde și informații educaționale pentru practici mindfulness.",
+        "sr-Latn": "Predlaže blage svakodnevne prakse i edukativne smernice za «Mindfulness praksa».",
+        "sr-Cyrl": "Предлаже благе свакодневне праксе и едукативне смернице за «Миндфулнесс пракса».",
+        "en": "Suggests gentle daily habits and educational routines for mindfulness."
+      },
+      "purpose": {
+        "ro": "Susține odihna, claritatea mentală și gestionarea stresului cotidian (claritate mentală).",
+        "sr-Latn": "Podržava odmor, mentalnu jasnoću i upravljanje svakodnevnim stresom («Mentalna jasnoća»).",
+        "sr-Cyrl": "Подржава одмор, менталну јасноћу и управљање свакодневним стресом («Ментална јасноћа»).",
+        "en": "Supports restorative rest, mental clarity, and everyday stress resilience (mental clarity)."
+      },
+      "example": "/mindfulness script a calm 5-minute guided breathing and grounding exercise between work sessions",
+      "parameters": [
+        "/short"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/relaxation"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "HLT-WLN-004",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.3",
+      "category": {
+        "ro": "Wellness și echilibru",
+        "sr-Latn": "Velnes i ravnoteža",
+        "sr-Cyrl": "Велнес и равнотежа",
+        "en": "Wellness"
+      },
+      "subcategory": {
+        "ro": "Odihnă",
+        "sr-Latn": "Odmor",
+        "sr-Cyrl": "Одмор",
+        "en": "Rest"
+      },
+      "specialization": {
+        "ro": "Tehnici de relaxare",
+        "sr-Latn": "Tehnike opuštanja",
+        "sr-Cyrl": "Технике опуштања",
+        "en": "Relaxation Techniques"
+      },
+      "command": "/relaxation",
+      "name": {
+        "ro": "Tehnici de relaxare",
+        "sr-Latn": "Tehnike opuštanja",
+        "sr-Cyrl": "Технике опуштања",
+        "en": "Relaxation Techniques"
+      },
+      "description": {
+        "ro": "Propune practici zilnice blânde și informații educaționale pentru tehnici de relaxare.",
+        "sr-Latn": "Predlaže blage svakodnevne prakse i edukativne smernice za «Tehnike opuštanja».",
+        "sr-Cyrl": "Предлаже благе свакодневне праксе и едукативне смернице за «Технике опуштања».",
+        "en": "Suggests gentle daily habits and educational routines for relaxation techniques."
+      },
+      "purpose": {
+        "ro": "Susține odihna, claritatea mentală și gestionarea stresului cotidian (odihnă).",
+        "sr-Latn": "Podržava odmor, mentalnu jasnoću i upravljanje svakodnevnim stresom («Odmor»).",
+        "sr-Cyrl": "Подржава одмор, менталну јасноћу и управљање свакодневним стресом («Одмор»).",
+        "en": "Supports restorative rest, mental clarity, and everyday stress resilience (rest)."
+      },
+      "example": "/relaxation explain progressive muscle relaxation step by step for releasing shoulder tension",
+      "parameters": [
+        "/stepbystep"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/mindfulness"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "HLT-WLN-005",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.3",
+      "category": {
+        "ro": "Wellness și echilibru",
+        "sr-Latn": "Velnes i ravnoteža",
+        "sr-Cyrl": "Велнес и равнотежа",
+        "en": "Wellness"
+      },
+      "subcategory": {
+        "ro": "Echilibru",
+        "sr-Latn": "Ravnoteža",
+        "sr-Cyrl": "Равнотежа",
+        "en": "Balance"
+      },
+      "specialization": {
+        "ro": "Gestionarea stresului",
+        "sr-Latn": "Upravljanje stresom",
+        "sr-Cyrl": "Управљање стресом",
+        "en": "Stress Management"
+      },
+      "command": "/stressmanagement",
+      "name": {
+        "ro": "Gestionarea stresului",
+        "sr-Latn": "Upravljanje stresom",
+        "sr-Cyrl": "Управљање стресом",
+        "en": "Stress Management"
+      },
+      "description": {
+        "ro": "Propune practici zilnice blânde și informații educaționale pentru gestionarea stresului.",
+        "sr-Latn": "Predlaže blage svakodnevne prakse i edukativne smernice za «Upravljanje stresom».",
+        "sr-Cyrl": "Предлаже благе свакодневне праксе и едукативне смернице за «Управљање стресом».",
+        "en": "Suggests gentle daily habits and educational routines for stress management."
+      },
+      "purpose": {
+        "ro": "Susține odihna, claritatea mentală și gestionarea stresului cotidian (echilibru).",
+        "sr-Latn": "Podržava odmor, mentalnu jasnoću i upravljanje svakodnevnim stresom («Ravnoteža»).",
+        "sr-Cyrl": "Подржава одмор, менталну јасноћу и управљање свакодневним стресом («Равнотежа»).",
+        "en": "Supports restorative rest, mental clarity, and everyday stress resilience (balance)."
+      },
+      "example": "/stressmanagement organize practical cognitive reframing prompts and boundary habits for busy weeks",
+      "parameters": [
+        "/bulletpoints"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/wellnessplanning"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "HLT-MED-001",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.4",
+      "category": {
+        "ro": "Informații medicale (Educaționale)",
+        "sr-Latn": "Medicinske informacije (Edukativne)",
+        "sr-Cyrl": "Медицинске информације (Едукативне)",
+        "en": "Medical Information (Educational)"
+      },
+      "subcategory": {
+        "ro": "Informare",
+        "sr-Latn": "Informisanje",
+        "sr-Cyrl": "Информисање",
+        "en": "Education"
+      },
+      "specialization": {
+        "ro": "Educație medicală generală",
+        "sr-Latn": "Opšta medicinska edukacija",
+        "sr-Cyrl": "Општа медицинска едукација",
+        "en": "Medical Education"
+      },
+      "command": "/medicaleducation",
+      "name": {
+        "ro": "Educație medicală generală",
+        "sr-Latn": "Opšta medicinska edukacija",
+        "sr-Cyrl": "Општа медицинска едукација",
+        "en": "Medical Education"
+      },
+      "description": {
+        "ro": "Clarifică terminologia și organizează informații educaționale pentru educație medicală generală, exclusiv în scop informativ.",
+        "sr-Latn": "Pojašnjava terminologiju i organizuje edukativne informacije za «Opšta medicinska edukacija», isključivo u informativne svrhe.",
+        "sr-Cyrl": "Појашњава терминологију и организује едукативне информације за «Општа медицинска едукација», искључиво у информативне сврхе.",
+        "en": "Clarifies terminology and organizes educational health information for medical education strictly for general literacy."
+      },
+      "purpose": {
+        "ro": "Ajută pacienții să înțeleagă termeni medicali și să pregătească întrebări pentru medic (informare).",
+        "sr-Latn": "Pomaže pacijentima da razumeju medicinske pojmove i pripreme pitanja za lekara («Informisanje»).",
+        "sr-Cyrl": "Помаже пацијентима да разумеју медицинске појмове и припреме питања за лекара («Информисање»).",
+        "en": "Helps readers understand medical terms and prepare informed questions for licensed clinicians (education)."
+      },
+      "example": "/medicaleducation explain how blood-pressure systolic and diastolic readings work in plain language",
+      "parameters": [
+        "/beginner"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/healthliteracy"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "HLT-MED-002",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.4",
+      "category": {
+        "ro": "Informații medicale (Educaționale)",
+        "sr-Latn": "Medicinske informacije (Edukativne)",
+        "sr-Cyrl": "Медицинске информације (Едукативне)",
+        "en": "Medical Information (Educational)"
+      },
+      "subcategory": {
+        "ro": "Terminologie",
+        "sr-Latn": "Terminologija",
+        "sr-Cyrl": "Терминологија",
+        "en": "Terminology"
+      },
+      "specialization": {
+        "ro": "Dicționar termeni medicali",
+        "sr-Latn": "Rečnik medicinskih pojmova",
+        "sr-Cyrl": "Речник медицинских појмова",
+        "en": "Medical Terminology"
+      },
+      "command": "/medicalterminology",
+      "name": {
+        "ro": "Dicționar termeni medicali",
+        "sr-Latn": "Rečnik medicinskih pojmova",
+        "sr-Cyrl": "Речник медицинских појмова",
+        "en": "Medical Terminology"
+      },
+      "description": {
+        "ro": "Clarifică terminologia și organizează informații educaționale pentru dicționar termeni medicali, exclusiv în scop informativ.",
+        "sr-Latn": "Pojašnjava terminologiju i organizuje edukativne informacije za «Rečnik medicinskih pojmova», isključivo u informativne svrhe.",
+        "sr-Cyrl": "Појашњава терминологију и организује едукативне информације за «Речник медицинских појмова», искључиво у информативне сврхе.",
+        "en": "Clarifies terminology and organizes educational health information for medical terminology strictly for general literacy."
+      },
+      "purpose": {
+        "ro": "Ajută pacienții să înțeleagă termeni medicali și să pregătească întrebări pentru medic (terminologie).",
+        "sr-Latn": "Pomaže pacijentima da razumeju medicinske pojmove i pripreme pitanja za lekara («Terminologija»).",
+        "sr-Cyrl": "Помаже пацијентима да разумеју медицинске појмове и припреме питања за лекара («Терминологија»).",
+        "en": "Helps readers understand medical terms and prepare informed questions for licensed clinicians (terminology)."
+      },
+      "example": "/medicalterminology explain common Greek/Latin medical prefixes and suffixes in an easy reference table",
+      "parameters": [
+        "/table"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/medicaleducation"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "HLT-MED-003",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.4",
+      "category": {
+        "ro": "Informații medicale (Educaționale)",
+        "sr-Latn": "Medicinske informacije (Edukativne)",
+        "sr-Cyrl": "Медицинске информације (Едукативне)",
+        "en": "Medical Information (Educational)"
+      },
+      "subcategory": {
+        "ro": "Informare",
+        "sr-Latn": "Informisanje",
+        "sr-Cyrl": "Информисање",
+        "en": "Education"
+      },
+      "specialization": {
+        "ro": "Alfabetizare în sănătate",
+        "sr-Latn": "Zdravstvena pismenost",
+        "sr-Cyrl": "Здравствена писменост",
+        "en": "Health Literacy"
+      },
+      "command": "/healthliteracy",
+      "name": {
+        "ro": "Alfabetizare în sănătate",
+        "sr-Latn": "Zdravstvena pismenost",
+        "sr-Cyrl": "Здравствена писменост",
+        "en": "Health Literacy"
+      },
+      "description": {
+        "ro": "Clarifică terminologia și organizează informații educaționale pentru alfabetizare în sănătate, exclusiv în scop informativ.",
+        "sr-Latn": "Pojašnjava terminologiju i organizuje edukativne informacije za «Zdravstvena pismenost», isključivo u informativne svrhe.",
+        "sr-Cyrl": "Појашњава терминологију и организује едукативне информације за «Здравствена писменост», искључиво у информативне сврхе.",
+        "en": "Clarifies terminology and organizes educational health information for health literacy strictly for general literacy."
+      },
+      "purpose": {
+        "ro": "Ajută pacienții să înțeleagă termeni medicali și să pregătească întrebări pentru medic (informare).",
+        "sr-Latn": "Pomaže pacijentima da razumeju medicinske pojmove i pripreme pitanja za lekara («Informisanje»).",
+        "sr-Cyrl": "Помаже пацијентима да разумеју медицинске појмове и припреме питања за лекара («Информисање»).",
+        "en": "Helps readers understand medical terms and prepare informed questions for licensed clinicians (education)."
+      },
+      "example": "/healthliteracy prepare a clear checklist of 8 questions to ask a specialist during an annual checkup",
+      "parameters": [
+        "/checklist"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/medicaleducation"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "HLT-MED-004",
+      "domain_id": "22",
+      "domain_code": "HLT",
+      "domain": {
+        "ro": "Sănătate, wellness și fitness",
+        "sr-Latn": "Zdravlje, velnes i fitnes",
+        "sr-Cyrl": "Здравље, велнес и фитнес",
+        "en": "AI Health, Wellness & Fitness"
+      },
+      "domain_group": "domain",
+      "category_id": "22.4",
+      "category": {
+        "ro": "Informații medicale (Educaționale)",
+        "sr-Latn": "Medicinske informacije (Edukativne)",
+        "sr-Cyrl": "Медицинске информације (Едукативне)",
+        "en": "Medical Information (Educational)"
+      },
+      "subcategory": {
+        "ro": "Organizare",
+        "sr-Latn": "Organizacija",
+        "sr-Cyrl": "Организација",
+        "en": "Organization"
+      },
+      "specialization": {
+        "ro": "Rezumat documente medicale",
+        "sr-Latn": "Sažetak medicinske dokumentacije",
+        "sr-Cyrl": "Сажетак медицинске документације",
+        "en": "Medical Document Summary"
+      },
+      "command": "/medicaldocumentsummary",
+      "name": {
+        "ro": "Rezumat documente medicale",
+        "sr-Latn": "Sažetak medicinske dokumentacije",
+        "sr-Cyrl": "Сажетак медицинске документације",
+        "en": "Medical Document Summary"
+      },
+      "description": {
+        "ro": "Clarifică terminologia și organizează informații educaționale pentru rezumat documente medicale, exclusiv în scop informativ.",
+        "sr-Latn": "Pojašnjava terminologiju i organizuje edukativne informacije za «Sažetak medicinske dokumentacije», isključivo u informativne svrhe.",
+        "sr-Cyrl": "Појашњава терминологију и организује едукативне информације за «Сажетак медицинске документације», искључиво у информативне сврхе.",
+        "en": "Clarifies terminology and organizes educational health information for medical document summary strictly for general literacy."
+      },
+      "purpose": {
+        "ro": "Ajută pacienții să înțeleagă termeni medicali și să pregătească întrebări pentru medic (organizare).",
+        "sr-Latn": "Pomaže pacijentima da razumeju medicinske pojmove i pripreme pitanja za lekara («Organizacija»).",
+        "sr-Cyrl": "Помаже пацијентима да разумеју медицинске појмове и припреме питања за лекара («Организација»).",
+        "en": "Helps readers understand medical terms and prepare informed questions for licensed clinicians (organization)."
+      },
+      "example": "/medicaldocumentsummary organize discharge instructions and follow-up dates into a clear calendar checklist",
+      "parameters": [
+        "/checklist",
+        "/noassumptions"
+      ],
+      "compatibility_class": "UNIVERSAL PROMPT",
+      "compatibility_note": {
+        "ro": "Prompt descriptiv universal. Nu este o comandă slash nativă; se extinde în instrucțiuni naturale pe orice platformă AI.",
+        "sr-Latn": "Univerzalni opisni prompt. Nije izvorna slash komanda; proširuje se u prirodne instrukcije na svakoj AI platformi.",
+        "sr-Cyrl": "Универзални описни промпт. Није изворна сласх команда; проширује се у природне инструкције на свакој AI платформи.",
+        "en": "Universal descriptive prompt. Not a native slash command; expands into natural-language instructions across AI platforms."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/summarize"
+      ],
+      "restrictions": {
+        "ro": "Atenție: Aceste comenzi sunt destinate exclusiv informării și organizării personale, nu diagnosticului sau tratamentului medical.",
+        "sr-Latn": "Upozorenje: Ove komande služe isključivo za informisanje i organizaciju, ne za medicinsku dijagnozu ili lečenje.",
+        "sr-Cyrl": "Упозорење: Ове команде служе искључиво за информисање и организацију, не за медицинску дијагнозу или лечење.",
+        "en": "Disclaimer: These commands are strictly for education and personal planning, not medical diagnosis or treatment."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    }
+  ]
+}

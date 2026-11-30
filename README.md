@@ -1,0 +1,57 @@
+# Universal AI Commands
+
+A self-contained single-file web application and structured JSON database cataloging **1,012 unique, standardized AI commands** across **30 domains** and **136 categories**, strictly separated from **54 verified real native platform commands and parameters** (Domain 30). Runs offline in a single HTML file with zero external dependencies, zero tracking, and four built-in languages (`EN`, `RO`, `SR` Ekavica Latin, `SR` Ekavica Cyrillic).
+
+- **Live app**: https://tekideki.github.io/Universal-AI-Commands/
+- **Part of**: https://freehtml.dev/
+
+## Highlights
+
+- **1,012 unique commands** with 0 duplicates, strict naming compliance (`/[lowercase]`, no spaces, no typos), and 15 structured metadata fields per command.
+- **30 domains & 136 categories**: Image Generation (124), Video Generation (45), Audio & Music (56), Writing & Text (49), Coding & Dev (59), Data & Analytics (33), Design & UI/UX (32), 3D/AR/VR (24), Marketing (25), Business & Productivity (33), Education, Science, Finance, E-Commerce, Gaming, Social Media, Security, DevOps, Automation, Legal (with legal disclaimer), HR, Health (with medical disclaimer), Architecture, Travel, Culinary, Personal Productivity, Prompt Engineering, Universal Controls (50), Parameters & Modifiers (55), and Verified Platform-Specific Native Syntax (54).
+- **Strict separation of Domain 30**: Verified native syntax for Midjourney (`--ar`, `--stylize`, `--chaos`, `--sref`, `--cref`, `/imagine`, `/blend`), Stable Diffusion / ComfyUI (`(word:1.3)`, `CFG Scale`, `ControlNet`, `IP-Adapter`), ChatGPT, Claude / Claude Code (`/compact`, `/clear`, `/review`, `/init`), Cursor (`@codebase`, `@docs`, `@web`, `.cursorrules`), GitHub Copilot (`/explain`, `/fix`, `/tests`), Suno (`[Verse]`, `[Chorus]`, `[Instrumental]`), Udio, ElevenLabs, Runway Gen-3/Gen-4, Sora, Kling, Luma, DALL-E, and Ideogram is isolated from descriptive catalog commands.
+- **Interactive Prompt Builder**: Stack multiple commands, set subject and parameters, preview combined prompts, and copy in one click.
+- **Built-in Utilities**: Instant search with `/` hotkey, multi-faceted filters (domain, category, subcategory, compatibility class, platform, difficulty), side-by-side comparison matrix, favorites, personal history, custom command creator, live Part VI duplicate/rule validator, dark/light themes, print stylesheet, and one-click export (`JSON`, `CSV`, `Markdown`, `Print/PDF`).
+- **Four languages (`EN | RO | SR | ЋИР`)**: Default English UI with full translations in Romanian, Serbian Ekavica Latin, and Serbian Ekavica Cyrillic while keeping every `/command` and native syntax token in its original form.
+
+## Repository Structure
+
+```text
+Universal-AI-Commands/
+├── index.html                  # Standalone single-file web app (zero external deps)
+├── manifest.json               # PWA web app manifest
+├── sw.js                       # Offline-first service worker
+├── icon.svg / icon-*.png       # App icons & Open Graph preview (og.png)
+├── DATABASE/                   # Master JSON databases (commands, categories, platforms, synonyms, changelog)
+├── DOCUMENTATION/              # Master Markdown catalog, naming standard, compatibility matrix, changelog
+├── 01-IMAGE-GENERATION/ ...    # Per-domain JSON folders (01 through 30)
+├── scripts/                    # Python build, validation, transliteration & HTML generator pipeline
+├── tests/                      # Static audit (Python) and runtime hydration/integrity suite (Node.js)
+├── LICENSE                     # Apache License 2.0
+└── README.md
+```
+
+## Rebuild & Verify
+
+Requirements: Python 3.10+ (Pillow for icon regeneration) and Node.js 18+.
+
+```bash
+# Regenerate JSON databases, per-domain folders, Markdown docs and index.html
+python3 scripts/build_all.py
+
+# Regenerate PNG icons and Open Graph preview card
+python3 make_icons.py
+
+# Run static SEO/PWA/CSP/em-dash audit and Node.js hydration & integrity tests
+python3 tests/static_audit.py
+node tests/core-test.cjs
+```
+
+## Disclaimers
+
+- **Domain 20 (Legal / Compliance)**: Informative and structural prompts only. Outputs do not replace qualified legal advice.
+- **Domain 22 (Health / Wellness)**: Informational wellness prompts only. Not intended for medical diagnosis or treatment.
+
+## License
+
+Copyright 2026 Kristian Mario Mišković. Licensed under the [Apache License, Version 2.0](LICENSE).
