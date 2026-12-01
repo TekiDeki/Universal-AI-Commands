@@ -61,6 +61,7 @@ def main() -> None:
         "DOCUMENTATION/MASTER-CATALOG.md",
         "scripts/uac.mjs",
         "package.json",
+        ".github/workflows/release.yml",
     ]:
         check((ROOT / req).exists(), f"Missing required file: {req}")
 

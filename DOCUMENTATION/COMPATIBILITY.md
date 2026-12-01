@@ -1,4 +1,4 @@
-# Ghid de Compatibilitate - UNIVERSAL AI COMMANDS v1.6.0
+# Ghid de Compatibilitate - UNIVERSAL AI COMMANDS v1.7.0
 
 O regulă fundamentală a acestui catalog este **să nu amestecăm niciodată comenzile descriptive create de noi cu sintaxa nativă reală a platformelor AI**.
 

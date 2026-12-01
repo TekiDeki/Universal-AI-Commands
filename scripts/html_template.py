@@ -75,10 +75,10 @@ def build_html(payload: dict) -> str:
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Universal AI prompt studio & zero-dep CLI: 1,034 commands across 30 domains, 76 verified native flags, Prompt Optimizer, Live Linter (0-100), Workspaces, 5 Compilers + cURL export, 14 Workflows, 12 Profiles, Diff A/B & Team Packs.">
+<meta name="description" content="Universal AI prompt studio & zero-dep CLI: 1,034 commands across 30 domains, 76 verified native flags, Prompt Optimizer, Live Linter (0-100), Fuzzy Search, Prompt History, 5 Compilers + SDK/MCP Code Export (cURL/Python/TS/MCP), 8 AI Configs & 14 Workflows.">
 <meta name="theme-color" content="#f6f7fb">
 <meta property="og:title" content="Universal AI Commands - The Complete AI Prompt & Command Studio">
-<meta property="og:description" content="1,034 unique AI commands across 30 domains with Prompt Optimizer, Live Linter (0-100), Workspaces, Multi-Platform Compiler + API cURL export, 14 Workflows, 12 System Profiles, Diff A/B, Team Packs & zero-dep CLI.">
+<meta property="og:description" content="1,034 unique AI commands across 30 domains with Prompt Optimizer, Live Linter (0-100), Fuzzy Search, Prompt History, Workspaces, SDK/MCP Code Export (cURL/Python/TS/MCP), 8 AI Config formats (AGENTS.md, CLAUDE.md, GEMINI.md, .windsurfrules, .cursorrules, Copilot) & zero-dep CLI.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://tekideki.github.io/Universal-AI-Commands/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -728,6 +728,7 @@ code.inline {{
       <button class="btn" id="btn-aiconfig"><span id="ui-aiconfig">AI Config</span></button>
       <button class="btn" id="btn-add-cmd">+ <span id="ui-add-cmd">Add Command</span></button>
       <button class="btn" id="btn-audit"><span id="ui-audit">Validator</span></button>
+      <button class="btn" id="btn-print-sheet" title="Print / Save PDF Cheatsheet"><span id="ui-print-sheet">Print / PDF</span></button>
       <button class="btn" id="btn-export-menu"><span id="ui-export">Export</span></button>
       <button class="btn btn-icon" id="btn-theme" title="Toggle Dark/Light">◐</button>
     </div>
@@ -866,12 +867,18 @@ code.inline {{
           <span id="pb-token-meter" class="char-meter">0 tok · 0 chars</span>
           <button class="btn btn-sm" id="pb-cap-a" title="Send compiled output to Diff Slot A">Diff A</button>
           <button class="btn btn-sm" id="pb-cap-b" title="Send compiled output to Diff Slot B">Diff B</button>
-          <select id="pb-curl-provider" class="filter-select" style="width:auto;padding:4px 8px;font-size:12px;" title="API cURL Provider">
-            <option value="openai">cURL: OpenAI</option>
-            <option value="anthropic">cURL: Anthropic</option>
-            <option value="gemini">cURL: Gemini</option>
+          <select id="pb-curl-provider" class="filter-select" style="width:auto;padding:4px 8px;font-size:12px;" title="API Provider">
+            <option value="openai">OpenAI</option>
+            <option value="anthropic">Anthropic</option>
+            <option value="gemini">Gemini</option>
           </select>
-          <button class="btn btn-sm" id="pb-copy-curl">Copy cURL</button>
+          <select id="pb-code-lang" class="filter-select" style="width:auto;padding:4px 8px;font-size:12px;" title="Code Export Format">
+            <option value="curl">cURL</option>
+            <option value="python">Python SDK</option>
+            <option value="ts">TypeScript</option>
+            <option value="mcp">MCP JSON</option>
+          </select>
+          <button class="btn btn-sm" id="pb-copy-curl">Copy Code</button>
           <button class="btn btn-sm btn-primary" id="pb-copy-compiled">Copy Compiled</button>
         </div>
       </div>
@@ -884,6 +891,17 @@ code.inline {{
       </div>
       <div id="pb-compiled-note" style="font-size:12px;color:var(--text-muted);margin-bottom:6px;"></div>
       <textarea id="pb-out-compiled" class="prompt-output" style="min-height:150px;" readonly></textarea>
+    </div>
+
+    <div class="compiler-box" id="pb-history-box" style="margin-top:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+        <strong id="pb-hist-title" style="font-size:13.5px;">4. Local Prompt History &amp; Snapshots</strong>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button class="btn btn-sm btn-primary" id="pb-save-hist">+ Save Snapshot</button>
+          <button class="btn btn-sm" id="pb-clear-hist">Clear History</button>
+        </div>
+      </div>
+      <div id="pb-history-list" style="display:grid;gap:6px;"></div>
     </div>
   </div>
 </div>
@@ -1241,6 +1259,8 @@ code.inline {{
           <select id="ac-format" class="filter-select" style="width:auto;display:inline-block;margin-left:6px;">
             <option value="claude">CLAUDE.md (Claude Code)</option>
             <option value="agents">AGENTS.md (OpenAI Codex / Universal Agents)</option>
+            <option value="gemini">GEMINI.md (Google Gemini CLI)</option>
+            <option value="windsurf">.windsurfrules (Windsurf Cascade)</option>
             <option value="cursor">.cursorrules (Cursor IDE)</option>
             <option value="copilot">.github/copilot-instructions.md (GitHub Copilot)</option>
             <option value="chatgpt">ChatGPT Custom Instructions (1,500 char limit)</option>
@@ -1438,6 +1458,7 @@ code.inline {{
       pkMergeOk: "Fuziune reușită!", pkPackTooLarge: "Pachetul depășește limita URL; folosește Download .uac.json.",
       wsLabel: "Workspace:", wsSave: "+ Salvează Workspace", wsDelete: "Șterge", linterTitle: "Prompt Quality Linter",
       stTabOpt: "Optimizator Prompt", kmTitle: "Scurtături Tastatură",
+      printSheet: "Tipărește / PDF", pbHistTitle: "4. Istoric Local & Snapshot-uri Prompt", pbSaveSnap: "+ Salvează Snapshot", pbClearHist: "Șterge Istoric", pbEmptyHist: "Niciun snapshot salvat încă. Apasă «+ Salvează Snapshot» pentru a păstra variantele tale.", pbCopyCode: "Copiază Cod",
       pbTitle: "Generator Prompt Combinat (Prompt Builder)",
       pbDesc: "Combină comenzi descriptive, controale universale (D28), parametri (D29) și sintaxă reală de platformă (D30). Obții atât forma compactă cu /, cât și versiunea extinsă universală în limbaj natural.",
       pbAdd: "Adaugă", pbClear: "Golește", pbSubject: "Subiectul / Tema promptului tău",
@@ -1526,6 +1547,7 @@ code.inline {{
       pkMergeOk: "Paket uspešno spojen!", pkPackTooLarge: "Paket je prevelik za URL; preuzmite .uac.json.",
       wsLabel: "Radni prostor:", wsSave: "+ Sačuvaj prostor", wsDelete: "Obriši", linterTitle: "Prompt Quality Linter",
       stTabOpt: "Optimizator prompta", kmTitle: "Prečice na tastaturi",
+      printSheet: "Štampaj / PDF", pbHistTitle: "4. Lokalna istorija i snimci prompta", pbSaveSnap: "+ Sačuvaj snimak", pbClearHist: "Obriši istoriju", pbEmptyHist: "Još nema sačuvanih snimaka. Klikni «+ Sačuvaj snimak» da zapamtiš verzije.", pbCopyCode: "Kopiraj kod",
       pbTitle: "Generator kombinovanog prompta (Prompt Builder)",
       pbDesc: "Spoji opisne komande, univerzalne kontrole (D28), parametre (D29) i stvarnu sintaksu platformi (D30). Dobijaš i sažet oblik sa / i prošireni univerzalni prompt na prirodnom jeziku.",
       pbAdd: "Dodaj", pbClear: "Očisti", pbSubject: "Tema / Predmet tvog prompta",
@@ -1614,6 +1636,7 @@ code.inline {{
       pkMergeOk: "Пакет успешно спојен!", pkPackTooLarge: "Пакет је превелик за URL; преузмите .uac.json.",
       wsLabel: "Радни простор:", wsSave: "+ Сачувај простор", wsDelete: "Обриши", linterTitle: "Prompt Quality Linter",
       stTabOpt: "Оптимизатор промпта", kmTitle: "Пречице на тастатури",
+      printSheet: "Штампај / PDF", pbHistTitle: "4. Локална историја и снимци промпта", pbSaveSnap: "+ Сачувај снимак", pbClearHist: "Обриши историју", pbEmptyHist: "Још нема сачуваних снимака. Кликни «+ Сачувај снимак» да запамтиш верзије.", pbCopyCode: "Копирај код",
       pbTitle: "Генератор комбинованог промпта (Prompt Builder)",
       pbDesc: "Споји описне команде, универзалне контроле (D28), параметре (D29) и стварну синтаксу платформи (D30). Добијаш и сажет облик са / и проширени универзални промпт на природном језику.",
       pbAdd: "Додај", pbClear: "Очисти", pbSubject: "Тема / Предмет твог промпта",
@@ -1702,6 +1725,7 @@ code.inline {{
       pkMergeOk: "Pack merged successfully!", pkPackTooLarge: "Pack is too large for URL hash; use Download .uac.json.",
       wsLabel: "Workspace:", wsSave: "+ Save Workspace", wsDelete: "Delete", linterTitle: "Prompt Quality Linter",
       stTabOpt: "Prompt Optimizer", kmTitle: "Keyboard Shortcuts",
+      printSheet: "Print / PDF", pbHistTitle: "4. Local Prompt History & Snapshots", pbSaveSnap: "+ Save Snapshot", pbClearHist: "Clear History", pbEmptyHist: "No snapshots saved yet. Click «+ Save Snapshot» to keep prompt versions locally.", pbCopyCode: "Copy Code",
       pbTitle: "Combined Prompt Generator (Prompt Builder)",
       pbDesc: "Combine descriptive commands, universal controls (D28), modifiers (D29), and real platform syntax (D30). Produces both compact slash syntax and expanded natural-language prompts.",
       pbAdd: "Add", pbClear: "Clear", pbSubject: "Your Prompt Subject / Topic",
@@ -1768,6 +1792,7 @@ code.inline {{
     favorites: new Set(store.get("uac_favs", [])),
     customCommands: store.get("uac_custom", []),
     userHistory: store.get("uac_history", []),
+    promptHistory: store.get("uac_prompt_hist", []),
     compareIds: [],
     builderIds: store.get("uac_builder", []),
     compilerTarget: store.get("uac_target", "midjourney"),
@@ -1907,6 +1932,11 @@ code.inline {{
     $("ws-delete").textContent = t.wsDelete;
     $("st-tab-opt").textContent = t.stTabOpt;
     $("km-title").textContent = t.kmTitle;
+    $("ui-print-sheet").textContent = t.printSheet;
+    $("pb-hist-title").textContent = t.pbHistTitle;
+    $("pb-save-hist").textContent = t.pbSaveSnap;
+    $("pb-clear-hist").textContent = t.pbClearHist;
+    $("pb-copy-curl").textContent = t.pbCopyCode;
   }}
 
   function getFiltered() {{
@@ -1933,7 +1963,7 @@ code.inline {{
           (c.platforms || []).join(" "),
           c.example
         ].join(" ").toLowerCase();
-        if (!hay.includes(q) && !(qNoSlash && hay.includes(qNoSlash))) return false;
+        if (!hay.includes(q) && !(qNoSlash && hay.includes(qNoSlash)) && !fuzzyTokenMatch(q, hay)) return false;
       }}
       return true;
     }});
@@ -2430,6 +2460,16 @@ code.inline {{
       const lines = list.map(c => `- ${{c.command}}: ${{c.description.en}}`).join("\\n");
       const content = `# .cursorrules - Universal AI Commands\\n# Generated from https://tekideki.github.io/Universal-AI-Commands/\\n${{roleHeader}}\\nWhen the user writes any of these slash commands in chat or Composer, immediately apply its directive:\\n\\n${{lines}}\\n\\nGeneral standards:\\n- Do not invent facts or unobserved file paths.\\n- Keep diffs minimal, tested, and readable.\\n`;
       return {{ filename: ".cursorrules", mime: "text/plain", content }};
+    }}
+    if (format === "gemini") {{
+      const rows = list.map(c => "- `" + c.command + "` (" + c.name.en + "): " + c.description.en).join("\\n");
+      const content = `# GEMINI.md - Universal AI Commands Context\\n${{roleHeader}}\\n## Slash Command Directives\\nApply each directive strictly whenever included in a prompt:\\n\\n${{rows}}\\n\\n## Guardrails\\n- Never invent facts, files, APIs, or unobserved tool outputs.\\n- Preserve Domain 30 native platform syntax verbatim.\\n- Generated with Universal AI Commands v${{DATA.meta.version}} (https://tekideki.github.io/Universal-AI-Commands/)\\n`;
+      return {{ filename: "GEMINI.md", mime: "text/markdown", content }};
+    }}
+    if (format === "windsurf") {{
+      const lines = list.map(c => `- ${{c.command}}: ${{c.description.en}}`).join("\\n");
+      const content = `# .windsurfrules - Universal AI Commands\\n# Generated from https://tekideki.github.io/Universal-AI-Commands/\\n${{roleHeader}}\\nWhen the user writes any of these slash commands in Cascade, apply its directive immediately:\\n\\n${{lines}}\\n\\nGeneral standards:\\n- Verify assumptions before editing files.\\n- Keep diffs focused and tested.\\n`;
+      return {{ filename: ".windsurfrules", mime: "text/plain", content }};
     }}
     if (format === "chatgpt") {{
       const roleLine = profile ? `Role: ${{profile.title}} - ${{profile.role}}\\n\\n` : "";
@@ -3101,6 +3141,81 @@ code.inline {{
     return `curl https://api.openai.com/v1/chat/completions \\\\\\n  -H "Authorization: Bearer $OPENAI_API_KEY" \\\\\\n  -H "Content-Type: application/json" \\\\\\n  -d '${{body.replace(/'/g, "'\\\\''")}}'`;
   }}
 
+  // === v1.7 MULTI-LANGUAGE SDK & MCP CODE EXPORTER + FUZZY TYPO-TOLERANT SEARCH ===
+  function generateApiSnippet(provider, lang, promptText, systemText) {{
+    const userMsg = String(promptText || "").trim() || "Describe your task here.";
+    const sysMsg = String(systemText || "Follow all directives accurately without inventing facts.").trim();
+    if (!lang || lang === "curl") return generateApiCurl(provider, userMsg, sysMsg);
+
+    if (lang === "mcp") {{
+      return JSON.stringify({{
+        jsonrpc: "2.0",
+        method: "prompts/get",
+        params: {{
+          name: "uac_compiled_prompt",
+          arguments: {{ provider, system: sysMsg, prompt: userMsg }}
+        }}
+      }}, null, 2);
+    }}
+
+    if (lang === "python") {{
+      if (provider === "anthropic") {{
+        return `import os\\nfrom anthropic import Anthropic\\n\\nclient = Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])\\nmsg = client.messages.create(\\n    model="claude-sonnet-4-5",\\n    max_tokens=2048,\\n    system=${{JSON.stringify(sysMsg)}},\\n    messages=[{{"role": "user", "content": ${{JSON.stringify(userMsg)}}}}],\\n)\\nprint(msg.content[0].text)`;
+      }}
+      if (provider === "gemini") {{
+        return `import os\\nfrom google import genai\\nfrom google.genai import types\\n\\nclient = genai.Client(api_key=os.environ["GEMINI_API_KEY"])\\nresp = client.models.generate_content(\\n    model="gemini-2.5-flash",\\n    contents=${{JSON.stringify(userMsg)}},\\n    config=types.GenerateContentConfig(system_instruction=${{JSON.stringify(sysMsg)}}),\\n)\\nprint(resp.text)`;
+      }}
+      return `import os\\nfrom openai import OpenAI\\n\\nclient = OpenAI(api_key=os.environ["OPENAI_API_KEY"])\\nresp = client.chat.completions.create(\\n    model="gpt-4.1",\\n    messages=[\\n        {{"role": "system", "content": ${{JSON.stringify(sysMsg)}}}},\\n        {{"role": "user", "content": ${{JSON.stringify(userMsg)}}}},\\n    ],\\n)\\nprint(resp.choices[0].message.content)`;
+    }}
+
+    if (lang === "ts") {{
+      if (provider === "anthropic") {{
+        return `const res = await fetch("https://api.anthropic.com/v1/messages", {{\\n  method: "POST",\\n  headers: {{\\n    "x-api-key": process.env.ANTHROPIC_API_KEY ?? "",\\n    "anthropic-version": "2023-06-01",\\n    "content-type": "application/json",\\n  }},\\n  body: JSON.stringify({{\\n    model: "claude-sonnet-4-5",\\n    max_tokens: 2048,\\n    system: ${{JSON.stringify(sysMsg)}},\\n    messages: [{{ role: "user", content: ${{JSON.stringify(userMsg)}} }}],\\n  }}),\\n}});\\nconsole.log(await res.json());`;
+      }}
+      if (provider === "gemini") {{
+        return `const res = await fetch(\\n  \\`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=\\${{process.env.GEMINI_API_KEY ?? ""}}\\`,\\n  {{\\n    method: "POST",\\n    headers: {{ "Content-Type": "application/json" }},\\n    body: JSON.stringify({{\\n      system_instruction: {{ parts: [{{ text: ${{JSON.stringify(sysMsg)}} }}] }},\\n      contents: [{{ role: "user", parts: [{{ text: ${{JSON.stringify(userMsg)}} }}] }}],\\n    }}),\\n  }}\\n);\\nconsole.log(await res.json());`;
+      }}
+      return `const res = await fetch("https://api.openai.com/v1/chat/completions", {{\\n  method: "POST",\\n  headers: {{\\n    Authorization: \\`Bearer \\${{process.env.OPENAI_API_KEY ?? ""}}\\`,\\n    "Content-Type": "application/json",\\n  }},\\n  body: JSON.stringify({{\\n    model: "gpt-4.1",\\n    messages: [\\n      {{ role: "system", content: ${{JSON.stringify(sysMsg)}} }},\\n      {{ role: "user", content: ${{JSON.stringify(userMsg)}} }},\\n    ],\\n  }}),\\n}});\\nconsole.log(await res.json());`;
+    }}
+
+    return generateApiCurl(provider, userMsg, sysMsg);
+  }}
+
+  function editDistMax1(a, b) {{
+    const la = a.length, lb = b.length;
+    if (Math.abs(la - lb) > 1) return false;
+    let i = 0, j = 0, diffs = 0;
+    while (i < la && j < lb) {{
+      if (a[i] === b[j]) {{ i++; j++; continue; }}
+      diffs++;
+      if (diffs > 1) return false;
+      if (i + 1 < la && j + 1 < lb && a[i] === b[j + 1] && a[i + 1] === b[j]) {{ i += 2; j += 2; continue; }}
+      if (la > lb) i++;
+      else if (lb > la) j++;
+      else {{ i++; j++; }}
+    }}
+    if (i < la || j < lb) diffs++;
+    return diffs <= 1;
+  }}
+
+  function fuzzyTokenMatch(query, haystack) {{
+    const q = String(query || "").trim().toLowerCase();
+    const h = String(haystack || "").toLowerCase();
+    if (!q) return true;
+    if (h.includes(q)) return true;
+    const words = h.split(/[^a-z0-9\\/_:-]+/).filter(Boolean);
+    const qTokens = q.split(/\\s+/).filter(Boolean);
+    return qTokens.every(qt => {{
+      const clean = qt.replace(/^\\//, "");
+      if (h.includes(qt) || (clean && h.includes(clean))) return true;
+      if (clean.length < 4) return false;
+      return words.some(w => {{
+        const cw = w.replace(/^\\//, "");
+        return cw.length >= 4 && editDistMax1(clean, cw);
+      }});
+    }});
+  }}
+
   function encodePackHash(pack) {{
     const payload = JSON.stringify(pack);
     const bytes = new TextEncoder().encode(payload);
@@ -3226,6 +3341,31 @@ code.inline {{
       </div>
       <div class="limit-pills">${{pillsHtml}}</div>
     `;
+
+    // v1.7 Local Prompt History & Snapshots
+    renderPromptHistory();
+  }}
+
+  function renderPromptHistory() {{
+    const t = T();
+    const list = state.promptHistory || [];
+    const el = $("pb-history-list");
+    if (!list.length) {{
+      el.innerHTML = `<span style="color:var(--text-soft);font-size:12.5px;">${{esc(t.pbEmptyHist)}}</span>`;
+      return;
+    }}
+    el.innerHTML = list.map((item, idx) => `
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding:6px 10px;border:1px solid var(--border);border-radius:8px;background:var(--surface);">
+        <div style="min-width:0;flex:1;">
+          <div style="font-size:12.5px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${{esc(item.subject || "(No subject)")}}</div>
+          <div style="font-size:11px;color:var(--text-muted);">${{esc(item.ts)}} · ${{esc(String(item.target || "llm").toUpperCase())}} · ${{(item.builderIds || []).length}} cmds · Score ${{item.score || 0}}/100</div>
+        </div>
+        <div style="display:flex;gap:4px;flex-shrink:0;">
+          <button class="btn btn-sm btn-primary" data-hist-restore="${{idx}}">Restore</button>
+          <button class="btn btn-sm" data-hist-copy="${{idx}}">Copy</button>
+          <button class="btn btn-sm" data-hist-del="${{idx}}">×</button>
+        </div>
+      </div>`).join("");
   }}
 
   function renderAiConfig() {{
@@ -3268,8 +3408,8 @@ code.inline {{
     const q = $("palette-input").value.trim().toLowerCase();
     const all = allCommands();
     const matches = !q ? all.slice(0, 12) : all.filter(c => {{
-      const hay = (c.command + " " + L(c.name) + " " + L(c.description) + " " + (c.platforms || []).join(" ")).toLowerCase();
-      return hay.includes(q);
+      const hay = (c.command + " " + L(c.name) + " " + L(c.description) + " " + (c.platforms || []).join(" ") + " " + (c.synonyms || []).join(" ")).toLowerCase();
+      return hay.includes(q) || fuzzyTokenMatch(q, hay);
     }}).slice(0, 20);
     state.paletteResults = matches;
     if (state.paletteIndex >= matches.length) state.paletteIndex = 0;
@@ -3501,6 +3641,8 @@ code.inline {{
             <button class="btn btn-sm btn-primary" data-prof-load="${{esc(p.id)}}">${{esc(t.stLoadBuilder)}}</button>
             <button class="btn btn-sm" data-prof-exp="${{esc(p.id)}}" data-fmt="agents">AGENTS.md</button>
             <button class="btn btn-sm" data-prof-exp="${{esc(p.id)}}" data-fmt="claude">CLAUDE.md</button>
+            <button class="btn btn-sm" data-prof-exp="${{esc(p.id)}}" data-fmt="gemini">GEMINI.md</button>
+            <button class="btn btn-sm" data-prof-exp="${{esc(p.id)}}" data-fmt="windsurf">.windsurfrules</button>
             <button class="btn btn-sm" data-prof-exp="${{esc(p.id)}}" data-fmt="cursor">.cursorrules</button>
             <button class="btn btn-sm" data-prof-exp="${{esc(p.id)}}" data-fmt="copilot">Copilot</button>
           </div>
@@ -4007,10 +4149,72 @@ code.inline {{
   $("pb-copy-compiled").addEventListener("click", () => copyText($("pb-out-compiled").value));
   $("pb-copy-curl").addEventListener("click", () => {{
     const provider = $("pb-curl-provider").value;
+    const lang = $("pb-code-lang").value;
     const compiledText = $("pb-out-compiled").value || $("pb-subject").value;
-    const curlStr = generateApiCurl(provider, compiledText, "Follow every Universal AI Command directive strictly without inventing facts.");
-    copyText(curlStr);
-    showToast(`Copied ${{provider.toUpperCase()}} cURL!`);
+    const codeStr = generateApiSnippet(provider, lang, compiledText, "Follow every Universal AI Command directive strictly without inventing facts.");
+    copyText(codeStr);
+    showToast(`Copied ${{provider.toUpperCase()}} (${{lang.toUpperCase()}})!`);
+  }});
+
+  // v1.7 Print / PDF Cheatsheet & Prompt History Snapshots
+  $("btn-print-sheet").addEventListener("click", () => {{
+    if (state.view !== "catalog") switchView("catalog");
+    setTimeout(() => window.print(), 120);
+  }});
+  $("pb-save-hist").addEventListener("click", () => {{
+    const subj = $("pb-subject").value.trim();
+    const compiled = $("pb-out-compiled").value;
+    const cmds = allCommands();
+    const selected = state.builderIds.map(id => cmds.find(c => c.id === id)).filter(Boolean);
+    const lint = lintPrompt(subj, selected, state.compilerTarget);
+    const entry = {{
+      ts: new Date().toISOString().slice(0, 16).replace("T", " "),
+      subject: subj,
+      target: state.compilerTarget,
+      builderIds: [...state.builderIds],
+      score: lint.score,
+      compiled
+    }};
+    state.promptHistory = [entry, ...(state.promptHistory || [])].slice(0, 30);
+    store.set("uac_prompt_hist", state.promptHistory);
+    renderPromptHistory();
+    showToast("Prompt snapshot saved locally!");
+  }});
+  $("pb-clear-hist").addEventListener("click", () => {{
+    if (!(state.promptHistory || []).length) return;
+    state.promptHistory = [];
+    store.set("uac_prompt_hist", []);
+    renderPromptHistory();
+    showToast("Prompt history cleared.");
+  }});
+  $("pb-history-list").addEventListener("click", e => {{
+    const rBtn = e.target.closest("[data-hist-restore]");
+    if (rBtn) {{
+      const item = (state.promptHistory || [])[Number(rBtn.dataset.histRestore)];
+      if (!item) return;
+      state.builderIds = [...(item.builderIds || [])];
+      state.compilerTarget = item.target || "llm";
+      $("pb-subject").value = item.subject || "";
+      store.set("uac_builder", state.builderIds);
+      store.set("uac_target", state.compilerTarget);
+      renderBuilder();
+      renderStats();
+      showToast("Snapshot restored!");
+      return;
+    }}
+    const cBtn = e.target.closest("[data-hist-copy]");
+    if (cBtn) {{
+      const item = (state.promptHistory || [])[Number(cBtn.dataset.histCopy)];
+      if (item && item.compiled) copyText(item.compiled);
+      return;
+    }}
+    const dBtn = e.target.closest("[data-hist-del]");
+    if (dBtn) {{
+      const idx = Number(dBtn.dataset.histDel);
+      state.promptHistory = (state.promptHistory || []).filter((_, i) => i !== idx);
+      store.set("uac_prompt_hist", state.promptHistory);
+      renderPromptHistory();
+    }}
   }});
 
   // v1.6 Prompt Optimizer & Keyboard Shortcuts listeners

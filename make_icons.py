@@ -102,9 +102,9 @@ def make_og() -> Image.Image:
     f_foot = load_font(21, bold=False, mono=True)
 
     draw.text((256, 110), "Universal AI Commands", fill=(255, 255, 255, 255), font=f_title)
-    draw.text((256, 184), "Master Catalog v1.6.0 - Prompt Optimizer, Studio & CLI", fill=(203, 213, 225, 255), font=f_sub)
+    draw.text((256, 184), "Master Catalog v1.7.0 - Offline Prompt Studio, SDK/MCP & CLI", fill=(203, 213, 225, 255), font=f_sub)
 
-    pills = ["1,034 Commands", "Prompt Optimizer", "Linter 0-100", "API cURL + CLI", "14 Workflows + 12 Profiles"]
+    pills = ["1,034 Commands", "Optimizer + Linter", "SDK & MCP Export", "8 AI Configs + CLI", "Fuzzy Search + History"]
     px = 100
     py = 294
     for label in pills:

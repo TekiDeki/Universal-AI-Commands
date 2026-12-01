@@ -6,7 +6,10 @@
  *   node scripts/uac.mjs search <query> [--domain 30] [--limit 10] [--json]
  *   node scripts/uac.mjs show </command> [--lang en|ro|sr-Latn|sr-Cyrl]
  *   node scripts/uac.mjs compile --target <midjourney|sd|llm|suno|video> --subject "..." /cmd1 /cmd2
- *   node scripts/uac.mjs export-config --format <agents|claude|cursor|copilot|chatgpt|api> [--out FILE] [/cmd1 ...]
+ *   node scripts/uac.mjs lint --target <llm|midjourney|sd|suno|video> --subject "..." /cmd1 /cmd2
+ *   node scripts/uac.mjs optimize "<raw prompt text>" [--json]
+ *   node scripts/uac.mjs snippet --provider <openai|anthropic|gemini> --lang <curl|python|ts|mcp> --subject "..." /cmd1 /cmd2
+ *   node scripts/uac.mjs export-config --format <agents|claude|cursor|copilot|gemini|windsurf|chatgpt|api> [--out FILE] [/cmd1 ...]
  */
 
 import fs from "node:fs";
@@ -111,6 +114,14 @@ function buildConfig(format, cmds, version) {
   if (format === "cursor") {
     const rows = cmds.map((c) => `- ${c.command}: ${c.description.en}`).join("\n");
     return `# .cursorrules - Universal AI Commands\n\n${rows}\n`;
+  }
+  if (format === "gemini") {
+    const rows = cmds.map((c) => `- \`${c.command}\` (${c.name.en}): ${c.description.en}`).join("\n");
+    return `# GEMINI.md - Universal AI Commands Context\n\n## Slash Command Directives\nApply each directive strictly whenever included in a prompt:\n\n${rows}\n\n## Guardrails\n- Never invent facts, files, APIs, or unobserved tool outputs.\n- Preserve Domain 30 native platform syntax verbatim.\n- Generated with Universal AI Commands v${version}.\n`;
+  }
+  if (format === "windsurf") {
+    const rows = cmds.map((c) => `- ${c.command}: ${c.description.en}`).join("\n");
+    return `# .windsurfrules - Universal AI Commands\n# Generated with Universal AI Commands v${version}\n\nApply these slash command directives whenever present in Cascade:\n\n${rows}\n`;
   }
   if (format === "chatgpt") {
     return `Interpret these slash commands whenever present:\n\n${cmds.map((c) => `${c.command} = ${c.description.en}`).join("\n")}\n`;
@@ -217,6 +228,93 @@ function optimizeRawPromptCli(rawText, db) {
   return { target, extracted: extracted.map((c) => c.command), upgrades: upgrades.map((c) => c.command), score: lint.score, grade: lint.grade, compiled };
 }
 
+function editDistMax1(a, b) {
+  const la = a.length, lb = b.length;
+  if (Math.abs(la - lb) > 1) return false;
+  let i = 0, j = 0, diffs = 0;
+  while (i < la && j < lb) {
+    if (a[i] === b[j]) { i++; j++; continue; }
+    diffs++;
+    if (diffs > 1) return false;
+    if (i + 1 < la && j + 1 < lb && a[i] === b[j + 1] && a[i + 1] === b[j]) { i += 2; j += 2; continue; }
+    if (la > lb) i++;
+    else if (lb > la) j++;
+    else { i++; j++; }
+  }
+  if (i < la || j < lb) diffs++;
+  return diffs <= 1;
+}
+
+function fuzzyMatchCli(query, text) {
+  const q = String(query || "").trim().toLowerCase();
+  const t = String(text || "").toLowerCase();
+  if (!q) return true;
+  if (t.includes(q)) return true;
+  const words = t.split(/[^a-z0-9/_:-]+/).filter(Boolean);
+  const qTokens = q.split(/\s+/).filter(Boolean);
+  return qTokens.every((qt) => {
+    const clean = qt.replace(/^\//, "");
+    if (t.includes(qt) || (clean && t.includes(clean))) return true;
+    if (clean.length < 4) return false;
+    return words.some((w) => {
+      const cw = w.replace(/^\//, "");
+      return cw.length >= 4 && editDistMax1(clean, cw);
+    });
+  });
+}
+
+function generateSnippetCli(provider, lang, promptText, systemText) {
+  const userMsg = String(promptText || "").trim() || "Describe your task here.";
+  const sysMsg = String(systemText || "Follow all directives accurately without inventing facts.").trim();
+
+  if (lang === "mcp") {
+    return JSON.stringify(
+      {
+        jsonrpc: "2.0",
+        method: "prompts/get",
+        params: {
+          name: "uac_compiled_prompt",
+          arguments: { provider, system: sysMsg, prompt: userMsg },
+        },
+      },
+      null,
+      2
+    );
+  }
+
+  if (lang === "python") {
+    if (provider === "anthropic") {
+      return `import os\nfrom anthropic import Anthropic\n\nclient = Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])\nmsg = client.messages.create(\n    model="claude-sonnet-4-5",\n    max_tokens=2048,\n    system=${JSON.stringify(sysMsg)},\n    messages=[{"role": "user", "content": ${JSON.stringify(userMsg)}}],\n)\nprint(msg.content[0].text)`;
+    }
+    if (provider === "gemini") {
+      return `import os\nfrom google import genai\nfrom google.genai import types\n\nclient = genai.Client(api_key=os.environ["GEMINI_API_KEY"])\nresp = client.models.generate_content(\n    model="gemini-2.5-flash",\n    contents=${JSON.stringify(userMsg)},\n    config=types.GenerateContentConfig(system_instruction=${JSON.stringify(sysMsg)}),\n)\nprint(resp.text)`;
+    }
+    return `import os\nfrom openai import OpenAI\n\nclient = OpenAI(api_key=os.environ["OPENAI_API_KEY"])\nresp = client.chat.completions.create(\n    model="gpt-4.1",\n    messages=[\n        {"role": "system", "content": ${JSON.stringify(sysMsg)}},\n        {"role": "user", "content": ${JSON.stringify(userMsg)}},\n    ],\n)\nprint(resp.choices[0].message.content)`;
+  }
+
+  if (lang === "ts") {
+    if (provider === "anthropic") {
+      return `const res = await fetch("https://api.anthropic.com/v1/messages", {\n  method: "POST",\n  headers: {\n    "x-api-key": process.env.ANTHROPIC_API_KEY ?? "",\n    "anthropic-version": "2023-06-01",\n    "content-type": "application/json",\n  },\n  body: JSON.stringify({\n    model: "claude-sonnet-4-5",\n    max_tokens: 2048,\n    system: ${JSON.stringify(sysMsg)},\n    messages: [{ role: "user", content: ${JSON.stringify(userMsg)} }],\n  }),\n});\nconsole.log(await res.json());`;
+    }
+    if (provider === "gemini") {
+      return `const res = await fetch(\n  \`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=\${process.env.GEMINI_API_KEY ?? ""}\`,\n  {\n    method: "POST",\n    headers: { "Content-Type": "application/json" },\n    body: JSON.stringify({\n      system_instruction: { parts: [{ text: ${JSON.stringify(sysMsg)} }] },\n      contents: [{ role: "user", parts: [{ text: ${JSON.stringify(userMsg)} }] }],\n    }),\n  }\n);\nconsole.log(await res.json());`;
+    }
+    return `const res = await fetch("https://api.openai.com/v1/chat/completions", {\n  method: "POST",\n  headers: {\n    Authorization: \`Bearer \${process.env.OPENAI_API_KEY ?? ""}\`,\n    "Content-Type": "application/json",\n  },\n  body: JSON.stringify({\n    model: "gpt-4.1",\n    messages: [\n      { role: "system", content: ${JSON.stringify(sysMsg)} },\n      { role: "user", content: ${JSON.stringify(userMsg)} },\n    ],\n  }),\n});\nconsole.log(await res.json());`;
+  }
+
+  // Default: curl
+  if (provider === "anthropic") {
+    const body = JSON.stringify({ model: "claude-sonnet-4-5", max_tokens: 2048, system: sysMsg, messages: [{ role: "user", content: userMsg }] }, null, 2);
+    return `curl https://api.anthropic.com/v1/messages \\\n  -H "x-api-key: $ANTHROPIC_API_KEY" \\\n  -H "anthropic-version: 2023-06-01" \\\n  -H "content-type: application/json" \\\n  -d '${body.replace(/'/g, "'\\''")}'`;
+  }
+  if (provider === "gemini") {
+    const body = JSON.stringify({ system_instruction: { parts: [{ text: sysMsg }] }, contents: [{ role: "user", parts: [{ text: userMsg }] }] }, null, 2);
+    return `curl "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=$GEMINI_API_KEY" \\\n  -H "Content-Type: application/json" \\\n  -d '${body.replace(/'/g, "'\\''")}'`;
+  }
+  const body = JSON.stringify({ model: "gpt-4.1", messages: [{ role: "system", content: sysMsg }, { role: "user", content: userMsg }] }, null, 2);
+  return `curl https://api.openai.com/v1/chat/completions \\\n  -H "Authorization: Bearer $OPENAI_API_KEY" \\\n  -H "Content-Type: application/json" \\\n  -d '${body.replace(/'/g, "'\\''")}'`;
+}
+
 function main() {
   const [, , cmd, ...rest] = process.argv;
   if (!cmd || cmd === "--help" || cmd === "-h") {
@@ -254,12 +352,8 @@ function main() {
       .filter((c) => (!dom || c.domain_id === dom))
       .filter((c) => {
         if (!q) return true;
-        return (
-          c.command.toLowerCase().includes(q) ||
-          c.name.en.toLowerCase().includes(q) ||
-          c.description.en.toLowerCase().includes(q) ||
-          (c.platforms || []).some((p) => p.toLowerCase().includes(q))
-        );
+        const hay = `${c.command} ${c.name.en} ${c.description.en} ${(c.platforms || []).join(" ")} ${(c.synonyms || []).join(" ")}`;
+        return fuzzyMatchCli(q, hay);
       })
       .slice(0, limit);
     if (flags.json) {
@@ -326,6 +420,17 @@ function main() {
       console.log(`Extracted: ${res.extracted.join(", ") || "none"} | Suggested upgrades: ${res.upgrades.join(", ")}`);
       console.log("\n--- Upgraded Prompt ---\n" + res.compiled);
     }
+    return;
+  }
+
+  if (cmd === "snippet") {
+    const provider = String(flags.provider || "openai").toLowerCase();
+    const lang = String(flags.lang || "curl").toLowerCase();
+    const subject = String(flags.subject || "");
+    const byCmd = new Map(db.commands.map((c) => [c.command.toLowerCase(), c]));
+    const selected = pos.map((t) => byCmd.get(t.toLowerCase())).filter(Boolean);
+    const compiled = compileTarget("llm", subject, selected);
+    console.log(generateSnippetCli(provider, lang, compiled));
     return;
   }
 

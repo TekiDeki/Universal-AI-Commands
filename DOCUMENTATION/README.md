@@ -1,9 +1,9 @@
-# UNIVERSAL AI COMMANDS - Master Catalog v1.6.0
+# UNIVERSAL AI COMMANDS - Master Catalog v1.7.0
 
 **Enciclopedie universală de domenii, categorii, subcategorii, tehnici și comenzi AI**  
 *Univerzalna enciklopedija AI komandi (Srpski ekavica - latinica i ćirilica) · The Complete AI Prompt & Command Encyclopedia*
 
-- **Versiune:** `1.6.0`
+- **Versiune:** `1.7.0`
 - **Data auditării:** `2026-11-30`
 - **Domenii acoperite:** `30` (01–27 Domenii AI, 28 Control Universal, 29 Parametri & Modificatori, 30 Platforme Reale Verificate)
 - **Categorii:** `139`

@@ -1,7 +1,7 @@
 {
   "name": "universal-ai-commands",
-  "version": "1.6.0",
-  "description": "Zero-dependency CLI & offline prompt studio for 1,034 standardized AI commands across 30 domains and 76 verified native platform flags.",
+  "version": "1.7.0",
+  "description": "Zero-dependency CLI & offline prompt studio for 1,034 AI commands across 30 domains, 76 verified native flags, Prompt Optimizer, Live Linter, Fuzzy Search, SDK/MCP Code Export (cURL/Python/TS/MCP) & 8 AI Config formats.",
   "type": "module",
   "license": "Apache-2.0",
   "homepage": "https://tekideki.github.io/Universal-AI-Commands/",

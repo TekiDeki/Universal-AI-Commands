@@ -88,7 +88,7 @@ const wbSandbox = {
   atob: (s) => Buffer.from(s, "base64").toString("binary"),
 };
 vm.runInNewContext(
-  `${wbCode}\nthis.WB = { detectConflicts, suggestSynergies, compilePrompt, buildAiConfig, encodeBuildHash, decodeBuildHash, BUILTIN_WORKFLOWS, interpolateTemplate, encodeWorkflowHash, decodeWorkflowHash, BUILTIN_PROFILES, estimateTokensAndLimits, computeWordDiff, buildTeamPack, validateAndMergePack, encodePackHash, decodePackHash, BUILTIN_WORKSPACES, lintPrompt, analyzeAndOptimizePrompt, generateApiCurl };`,
+  `${wbCode}\nthis.WB = { detectConflicts, suggestSynergies, compilePrompt, buildAiConfig, encodeBuildHash, decodeBuildHash, BUILTIN_WORKFLOWS, interpolateTemplate, encodeWorkflowHash, decodeWorkflowHash, BUILTIN_PROFILES, estimateTokensAndLimits, computeWordDiff, buildTeamPack, validateAndMergePack, encodePackHash, decodePackHash, BUILTIN_WORKSPACES, lintPrompt, analyzeAndOptimizePrompt, generateApiCurl, generateApiSnippet, fuzzyTokenMatch };`,
   wbSandbox
 );
 const WB = wbSandbox.WB;
@@ -300,7 +300,7 @@ const curlGemini = WB.generateApiCurl("gemini", "Hello world", "Be concise.");
 assert.match(curlGemini, /generativelanguage\.googleapis\.com/);
 
 const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, "package.json"), "utf8"));
-assert.equal(pkg.version, "1.6.0");
+assert.equal(pkg.version, "1.7.0");
 assert.equal(pkg.bin.uac, "./scripts/uac.mjs");
 
 const cliLint = execFileSync(
@@ -318,6 +318,53 @@ const cliOpt = execFileSync(
 assert.match(cliOpt, /Detected target: llm/);
 assert.match(cliOpt, /Upgraded Prompt/);
 
+// 11. Unit-test v1.7 SDK/MCP Code Exporter, Fuzzy Search, GEMINI.md/.windsurfrules & CLI snippet/fuzzy
+const pyOpenai = WB.generateApiSnippet("openai", "python", "Check code", "Be strict.");
+assert.match(pyOpenai, /from openai import OpenAI/);
+const pyClaude = WB.generateApiSnippet("anthropic", "python", "Check code", "Be strict.");
+assert.match(pyClaude, /from anthropic import Anthropic/);
+const pyGemini = WB.generateApiSnippet("gemini", "python", "Check code", "Be strict.");
+assert.match(pyGemini, /from google import genai/);
+const tsOpenai = WB.generateApiSnippet("openai", "ts", "Check code", "Be strict.");
+assert.match(tsOpenai, /process\.env\.OPENAI_API_KEY/);
+const tsGemini = WB.generateApiSnippet("gemini", "ts", "Check code", "Be strict.");
+assert.match(tsGemini, /process\.env\.GEMINI_API_KEY/);
+const mcpJson = JSON.parse(WB.generateApiSnippet("openai", "mcp", "Check code", "Be strict."));
+assert.equal(mcpJson.jsonrpc, "2.0");
+assert.equal(mcpJson.method, "prompts/get");
+
+assert.equal(WB.fuzzyTokenMatch("midjurney", "Midjourney v6 native flag --ar"), true, "Fuzzy search should match 1-char deletion");
+assert.equal(WB.fuzzyTokenMatch("securtiy", "/securityreview OWASP security audit"), true, "Fuzzy search should match 1-char transposition");
+assert.equal(WB.fuzzyTokenMatch("zzzzzzzz", "/securityreview OWASP security audit"), false);
+
+const gemCfg = WB.buildAiConfig("gemini", [byCmd("/noassumptions"), byCmd("/unittest")]);
+assert.equal(gemCfg.filename, "GEMINI.md");
+assert.match(gemCfg.content, /# GEMINI\.md/);
+const wsCfg = WB.buildAiConfig("windsurf", [byCmd("/noassumptions")]);
+assert.equal(wsCfg.filename, ".windsurfrules");
+assert.match(wsCfg.content, /# \.windsurfrules/);
+
+const cliSnip = execFileSync(
+  process.execPath,
+  [path.join(ROOT, "scripts", "uac.mjs"), "snippet", "--provider", "anthropic", "--lang", "python", "--subject", "Review PR", "/securityreview"],
+  { encoding: "utf8" }
+);
+assert.match(cliSnip, /from anthropic import Anthropic/);
+
+const cliGem = execFileSync(
+  process.execPath,
+  [path.join(ROOT, "scripts", "uac.mjs"), "export-config", "--format", "gemini", "/unittest"],
+  { encoding: "utf8" }
+);
+assert.match(cliGem, /# GEMINI\.md/);
+
+const cliFuzzy = execFileSync(
+  process.execPath,
+  [path.join(ROOT, "scripts", "uac.mjs"), "search", "midjurney", "--domain", "30", "--limit", "5"],
+  { encoding: "utf8" }
+);
+assert.match(cliFuzzy, /--ar|Midjourney/i);
+
 console.log(
-  `CORE TEST PASSED: ${DATA.commands.length} hydrated commands, ${DATA.domains.length} domains, ${categories.size} categories, ${jsIds.length} DOM IDs, ${WB.BUILTIN_WORKFLOWS.length} workflows, ${WB.BUILTIN_PROFILES.length} profiles, Optimizer + Linter + Workspaces + cURL + CLI verified.`
+  `CORE TEST PASSED: ${DATA.commands.length} hydrated commands, ${DATA.domains.length} domains, ${categories.size} categories, ${jsIds.length} DOM IDs, ${WB.BUILTIN_WORKFLOWS.length} workflows, ${WB.BUILTIN_PROFILES.length} profiles, v1.7 SDK/MCP + Fuzzy + History + 8 AI Configs + CLI verified.`
 );

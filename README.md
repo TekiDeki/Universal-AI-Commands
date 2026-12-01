@@ -1,8 +1,8 @@
-# Universal AI Commands (`v1.6.0`)
+# Universal AI Commands (`v1.7.0`)
 
 A self-contained single-file web application, zero-dependency CLI (`npx`/Node.js 18+), and structured JSON database cataloging **1,034 unique, standardized AI commands** across **30 domains** and **139 categories**, strictly separated from **76 verified real native platform commands and parameters** (Domain 30). Runs offline in a single HTML file with zero external dependencies, zero tracking, and four built-in languages (`EN`, `RO`, `SR` Ekavica Latin, `SR` Ekavica Cyrillic).
 
-- **Current version**: `v1.6.0`
+- **Current version**: `v1.7.0`
 - **Live app**: https://tekideki.github.io/Universal-AI-Commands/
 - **Releases & offline downloads**: https://github.com/TekiDeki/Universal-AI-Commands/releases
 - **Part of**: https://freehtml.dev/
@@ -17,10 +17,11 @@ A self-contained single-file web application, zero-dependency CLI (`npx`/Node.js
 - **Conflict Detector & Synergy Engine**: Live detection of contradictory commands (`/brief` vs `/detailed`, `/formal` vs `/casual`, `/photorealistic` vs `/pixelart`, conflicting aspect ratios, modality mixes) with 1-click Keep A / Keep B resolution, plus conflict-free synergy recommendations.
 - **Executable AI Config Exporter & 12 System Prompt Profiles (`Profiles & Studio`)**: Choose from 12 curated role personas (Senior Staff Engineer, AppSec Auditor, Root-Cause Debugger, Conversion Copywriter, Technical SEO, Academic Reviewer, Data Strategy Analyst, Cinematic Director, UI/UX Architect, Suno/Udio Producer, Technical Localizer, Curriculum Tutor) and export directly to **`AGENTS.md`**, **`CLAUDE.md`**, **`.cursorrules`**, **`.github/copilot-instructions.md`**, **ChatGPT Custom Instructions** (with live 1,500-char meter), or **API System Prompt JSON**.
 - **Prompt Diff A/B & Token/Platform Limit Estimator**: Capture compiled prompts from Prompt Builder into Variant A / Variant B, inspect highlighted word-by-word diffs (`+added / -removed` + token delta), monitor real-time token estimates and platform limits (ChatGPT 1,500 chars, Suno 200 chars, Midjourney 60-word optimal window), and store local comparison snapshots.
-- **Prompt Optimizer (Reverse-Engineer & Upgrade)**: Paste any existing prompt (ChatGPT, Claude, Midjourney, Stable Diffusion, Suno, or scratch) in **Profiles & Studio -> Prompt Optimizer** to auto-detect the target platform, extract matching catalog commands, see **Before -> After** quality scores, and upgrade directly into Prompt Builder in one click.
-- **Live Prompt Quality Linter & Scorer (`0-100` + 1-Click Auto-Fix)** & **1-Click API `cURL` Export**: Evaluates your active Builder prompt across 6 criteria with instant Grade `A-D` and 1-click `+ /command` fixes, plus 1-click **Copy cURL** for **OpenAI**, **Anthropic**, and **Gemini** APIs.
-- **Project Workspaces Switcher** & **Keyboard Shortcuts (`?`)**: Switch between built-in presets (`Default Scratchpad`, `Dev & Security Audit`, `Creative Visual & Video`) or save unlimited custom workspaces locally, and press `?` anytime for the full keyboard shortcuts cheatsheet.
-- **Zero-Dependency Terminal CLI (`scripts/uac.mjs` + `package.json` `uac` bin)**: Search, inspect, compile, **lint**, **optimize**, and export `AGENTS.md`, `CLAUDE.md`, `.cursorrules`, or `copilot-instructions.md` straight from your terminal (`node scripts/uac.mjs ...` or `npx github:TekiDeki/Universal-AI-Commands ...`) with zero external dependencies.
+- **Multi-Language SDK & MCP Code Export (`cURL`, `Python`, `TypeScript`, `MCP JSON`)**: Copy ready-to-run API requests for **OpenAI**, **Anthropic**, or **Gemini** in **cURL**, **Python SDK**, **TypeScript/Node `fetch`**, or **MCP Prompt Resource JSON** directly from Prompt Builder or the CLI (`uac snippet`).
+- **8 Executable AI Config Formats (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.windsurfrules`, `.cursorrules`, `copilot-instructions.md`, ChatGPT, API JSON)** & **12 System Profiles**: Export curated command packs for every major coding agent and IDE in one click.
+- **Local Prompt History & Snapshots** + **Fuzzy Typo-Tolerant Search** + **Print / Save-as-PDF Cheatsheet**: Save up to 30 local prompt snapshots in Builder (with instant Restore/Copy), find commands even with typos (`midjurney`, `securtiy`, `refctor`) in Catalog, `Ctrl+K`, and CLI, and print/save filtered command sheets to PDF offline.
+- **Prompt Optimizer (Reverse-Engineer & Upgrade)** & **Live Prompt Quality Linter (`0-100` + 1-Click Auto-Fix)**: Paste any raw prompt to detect target platform, compare Before -> After scores, apply 1-click fixes, and load into Prompt Builder.
+- **Project Workspaces Switcher**, **Keyboard Shortcuts (`?`)**, **Zero-Dep CLI (`scripts/uac.mjs` + `uac` bin)** & **Automated Release CI** (`.github/workflows/release.yml`).
 - **Team Packs & Workspace Backup (`.uac.json` & `#pack=...`)**: Bundle custom commands, custom workflows, custom workspaces, favorites, and saved snapshots into a portable `.uac.json` file (or zero-server `#pack=...` shareable URL) with smart non-destructive merge and automatic duplicate skipping.
 - **Zero-Server Shareable Links & `Ctrl+K` Command Palette**: Share any command (`#cmd=...`), complete Prompt Builder recipe (`#build=...`), populated workflow (`#wf=...`), or Team Pack (`#pack=...`) via URL hash, and jump anywhere instantly with `Ctrl+K` / `Cmd+K` (`Enter` copies, `Shift+Enter` adds to Builder).
 - **Built-in Utilities**: Instant search with `/` hotkey, multi-faceted filters (domain, category, subcategory, compatibility class, platform, difficulty), side-by-side comparison matrix, favorites, personal history, custom command creator, live Part VI duplicate/rule validator, dark/light themes, print stylesheet, and one-click export (`JSON`, `CSV`, `Markdown`, `Print/PDF`).
@@ -77,12 +78,16 @@ node scripts/uac.mjs lint --target llm --subject "Audit OAuth refresh flow for r
 # Reverse-engineer & upgrade any raw prompt automatically
 node scripts/uac.mjs optimize "Fix my Node.js auth bug where refresh token fails on parallel requests"
 
-# Generate AGENTS.md, CLAUDE.md, .cursorrules, or copilot-instructions.md
-node scripts/uac.mjs export-config --format agents --out AGENTS.md /cleanarchitecture /noassumptions /unittest /diff
+# Generate ready-to-run API code snippets (cURL, Python SDK, TypeScript, or MCP JSON)
+node scripts/uac.mjs snippet --provider openai --lang python --subject "Audit JWT refresh flow" /securityreview /noassumptions
+
+# Generate AGENTS.md, CLAUDE.md, GEMINI.md, .windsurfrules, .cursorrules, or copilot-instructions.md
+node scripts/uac.mjs export-config --format gemini --out GEMINI.md /cleanarchitecture /noassumptions /unittest /diff
 ```
 
 ## Release History
 
+- **`v1.7.0`**: Added **Multi-Language SDK & MCP Code Export** (`cURL`, `Python`, `TypeScript`, `MCP JSON`) for OpenAI/Anthropic/Gemini in Builder & CLI (`uac snippet`), **Local Prompt History & Snapshots** (`uac_prompt_hist`, Restore/Copy/Delete), **Fuzzy Typo-Tolerant Search** across Catalog, `Ctrl+K` & CLI, **`GEMINI.md` & `.windsurfrules`** (8 AI Config formats total), **Print / Save-as-PDF Cheatsheet**, and **Automated GitHub Release Workflow** (`.github/workflows/release.yml`).
 - **`v1.6.0`**: Added **Prompt Optimizer (Reverse-Engineer & Upgrade)** in Profiles & Studio (auto-detects Midjourney/SD/Suno/Video/LLM, extracts commands, shows Before -> After quality score, 1-click Load into Builder), **1-Click API `cURL` Export** (OpenAI, Anthropic, Gemini) in Prompt Builder, **`?` Keyboard Shortcuts Cheatsheet**, **`lint` & `optimize` CLI commands**, and zero-dependency **`package.json` (`bin: uac`)** for `npx` usage.
 - **`v1.5.0`**: Added **Live Prompt Quality Linter & Scorer** (`0-100`, Grade `A-D`, 6 criteria with 1-click `+ /command` auto-fixes in Prompt Builder), **Project Workspaces Switcher** (3 built-in + unlimited custom workspaces persisted locally and bundled in `.uac.json`), **Zero-Dependency Terminal CLI** (`scripts/uac.mjs` for `search`, `show`, `compile`, `export-config`, `stats`), and official **GitHub Releases** with attached offline assets.
 - **`v1.4.0`**: Added **Profiles & Studio** (`#view-studio`) with **12 System Prompt Profiles** (1-click export to `AGENTS.md`, `CLAUDE.md`, `.cursorrules`, `.github/copilot-instructions.md`, ChatGPT Custom Instructions, and API JSON), **Prompt Diff A/B Comparator & Token/Platform Limit Estimator** (live word-level LCS diff, ChatGPT/Suno/Midjourney limit indicators, local snapshots, live token badge in Builder), and **Team Packs & Workspace Backup** (`.uac.json` export/import + `#pack=...` URL sharing with smart duplicate-safe merge).
