@@ -1,7 +1,7 @@
-# Changelog & Raport Audit - v1.0 → v1.2.0
+# Changelog & Raport Audit - v1.0 → v1.3.0
 
 **Data auditării:** `2026-11-30`  
-**Rezultat validare automată:** `1012` comenzi unice · `0` duplicate · `0` abateri de la Partea VI.
+**Rezultat validare automată:** `1034` comenzi unice · `0` duplicate · `0` abateri de la Partea VI.
 
 | Tip | Original (v1.0) | Actualizat (v1.1) | Domeniu | Regulă | Explicație (RO) |
 |-----|-----------------|-------------------|---------|--------|-----------------|
@@ -26,4 +26,5 @@
 | `duplicate` | `/automation (05.6 & 15.1)` | `/devopsautomation (05.6) + /automation (15.1)` | 05 / 15 | Regulile 7 & 9 (Diferențiere prin scop) | Păstrat /automation în 15.1 (Automatizare AI); în 05.6 (DevOps) diferențiat ca /devopsautomation. |
 | `duplicate` | `/orchestration (04.2 & 15.2)` | `/musicorchestration (04.2) + /agentorchestration (15.2)` | 04 / 15 | Regulile 7 & 9 (Eliminare ambiguitate) | Eliminată ambiguitatea dintre orchestrația muzicală (/musicorchestration) și orchestrarea agenților AI (/agentorchestration); /orchestration păstrat ca sinonim. |
 | `duplicate` | `/markdown & /json (27.3 & 28.3)` | `/markdown, /json (27.3) + /markdownoutput, /jsonoutput (28.3)` | 27 / 28 | Regulile 7 & 9 (Aliniere cu /htmloutput) | Păstrate /markdown și /json ca formate de conversie documente (27.3); aliniate în 28.3 ca /markdownoutput și /jsonoutput (identic cu /htmloutput). |
-| `addition` | `- (lipsește în schița v1.0)` | `Domeniul 30 – 30-PLATFORM-SPECIFIC (54 comenzi reale verificate)` | 30 | Regula 10 & Secțiunea 33 (Separare strictă) | Adăugat Domeniul 30 cu sintaxă reală verificată (Midjourney, Stable Diffusion, ChatGPT, Claude/Claude Code, Cursor, GitHub Copilot, Suno/Udio, Runway/Kling, Perplexity), separat strict de comenzile descriptive. |
+| `addition` | `- (lipsește în schița v1.0)` | `Domeniul 30 - 30-PLATFORM-SPECIFIC (54 comenzi reale verificate)` | 30 | Regula 10 & Secțiunea 33 (Separare strictă) | Adăugat Domeniul 30 cu sintaxă reală verificată (Midjourney, Stable Diffusion, ChatGPT, Claude/Claude Code, Cursor, GitHub Copilot, Suno/Udio, Runway/Kling, Perplexity), separat strict de comenzile descriptive. |
+| `addition` | `Domeniul 30 (54 comenzi în v1.1.0)` | `Domeniul 30 extins la 76 comenzi reale verificate (+22 CLI/IDE, API & FLUX/MJ v7 în v1.3.0)` | 30 | Extindere verificată v1.3.0 (30.9 / 30.10 / 30.11) | Adăugate 22 de comenzi și parametri nativi verificați pentru Claude Code (/model, /mcp, /memory, /cost, /plan, /diff), Aider (/add, /architect), Cursor (.cursorrules, @web), API-uri OpenAI/Anthropic/Gemini (response_format:json_schema, reasoning_effort, thinking.budget_tokens, cache_control:ephemeral, system_instruction, google_search, tool_choice, seed) și Midjourney v7 / FLUX (--iw, --oref, guidance, controlnet_strength). |

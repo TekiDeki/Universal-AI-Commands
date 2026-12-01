@@ -1,6 +1,6 @@
-# MASTER CATALOG – UNIVERSAL AI COMMANDS (v1.2.0)
+# MASTER CATALOG – UNIVERSAL AI COMMANDS (v1.3.0)
 
-> Enciclopedie universală auditată: **30 domenii**, **136 categorii**, **1012 comenzi unice** (RO / SR-Latn / SR-Cyrl / EN).  
+> Enciclopedie universală auditată: **30 domenii**, **139 categorii**, **1034 comenzi unice** (RO / SR-Latn / SR-Cyrl / EN).  
 > Data verificării: `2026-11-30` · Comenzile descriptive (01–29) sunt separate strict de sintaxa nativă verificată a platformelor (Domeniul 30).
 
 
@@ -1693,7 +1693,7 @@
 | `PRM-PDV-010` | `/tested` | Cu teste automate · Sa automatskim testovima · Tested | `CUSTOM ALIAS` | `/python /tested accompany every module with passing pytest assertions for edge cases` |
 | `PRM-PDV-011` | `/testcoverage` | Acoperire extinsă cu teste · Visoka pokrivenost testovima · High Test Coverage | `CUSTOM ALIAS` | `/unittest /testcoverage cover normal paths, empty inputs, malformed data, and boundary conditions` |
 
-## 30. Comenzi reale specifice platformelor / Stvarne komande specifične za platforme / Стварне команде специфичне за платформе / Verified Platform-Specific Commands (54)
+## 30. Comenzi reale specifice platformelor / Stvarne komande specifične za platforme / Стварне команде специфичне за платформе / Verified Platform-Specific Commands (76)
 
 > **⚠ Atenție:** Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.
 
@@ -1791,3 +1791,40 @@
 | `PLT-PPL-001` | `focus:academic` | Perplexity Academic Focus · Perplexity Academic režim · Perplexity Academic Focus | `PLATFORM COMMAND` | `focus:academic peer-reviewed meta-analyses on spaced repetition retention intervals` |
 | `PLT-PPL-002` | `site:domain.com` | Operator site:domain.com · Operator site:domain.com · site: Search Operator | `PLATFORM COMMAND` | `site:docs.anthropic.com prompt caching best practices` |
 | `PLT-PPL-003` | `filetype:pdf` | Operator filetype:pdf · Operator filetype:pdf · filetype: Search Operator | `PLATFORM COMMAND` | `filetype:pdf EU AI Act official regulatory summary` |
+
+### 30.9. Claude Code, Aider & Cursor (Comenzi CLI/IDE native) (Claude Code, Aider & Cursor (Native CLI/IDE Commands))
+
+| ID | Comandă | Denumire (RO / SR / EN) | Clasă | Exemplu |
+|----|---------|-------------------------|-------|---------|
+| `PLT-CLI-001` | `/model` | Claude Code /model · Claude Code /model · Claude Code /model | `PLATFORM COMMAND` | `/model claude-sonnet-4-6` |
+| `PLT-CLI-002` | `/mcp` | Claude Code /mcp · Claude Code /mcp · Claude Code /mcp | `PLATFORM COMMAND` | `/mcp` |
+| `PLT-CLI-003` | `/memory` | Claude Code /memory · Claude Code /memory · Claude Code /memory | `PLATFORM COMMAND` | `/memory` |
+| `PLT-CLI-004` | `/cost` | Claude Code /cost · Claude Code /cost · Claude Code /cost | `PLATFORM COMMAND` | `/cost` |
+| `PLT-CLI-005` | `/plan` | Claude Code /plan · Claude Code /plan · Claude Code /plan | `PLATFORM COMMAND` | `/plan Refactor authentication middleware to support key rotation` |
+| `PLT-CLI-006` | `/diff` | CLI /diff · CLI /diff · CLI /diff | `PLATFORM COMMAND` | `/diff` |
+| `PLT-CLI-007` | `/add` | Aider /add · Aider /add · Aider /add | `PLATFORM COMMAND` | `/add src/auth.ts tests/auth.test.ts` |
+| `PLT-CLI-008` | `/architect` | Aider /architect · Aider /architect · Aider /architect | `PLATFORM COMMAND` | `/architect Design zero-downtime schema migration for orders table` |
+| `PLT-CLI-009` | `.cursorrules` | Cursor .cursorrules · Cursor .cursorrules · Cursor .cursorrules | `PLATFORM COMMAND` | `.cursorrules: Always write TypeScript strict mode and colocate unit tests` |
+| `PLT-CLI-010` | `@web` | Cursor @web · Cursor @web · Cursor @web | `PLATFORM COMMAND` | `@web latest PostgreSQL 17 JSON_TABLE syntax examples` |
+
+### 30.10. Parametri Nativi API (OpenAI, Anthropic & Gemini) (Native LLM API Parameters (OpenAI, Anthropic & Gemini))
+
+| ID | Comandă | Denumire (RO / SR / EN) | Clasă | Exemplu |
+|----|---------|-------------------------|-------|---------|
+| `PLT-API-001` | `response_format:json_schema` | Structured Outputs (json_schema) · Strukturisani izlaz (json_schema) · Structured Outputs (json_schema) | `MODEL PARAMETER` | `response_format: { type: 'json_schema', json_schema: { name: 'audit', strict: true, schema: {...} } }` |
+| `PLT-API-002` | `reasoning_effort` | OpenAI reasoning_effort · OpenAI reasoning_effort · OpenAI reasoning_effort | `MODEL PARAMETER` | `reasoning_effort: 'high'` |
+| `PLT-API-003` | `thinking.budget_tokens` | Claude thinking.budget_tokens · Claude thinking.budget_tokens · Claude thinking.budget_tokens | `MODEL PARAMETER` | `thinking: { type: 'enabled', budget_tokens: 8000 }` |
+| `PLT-API-004` | `cache_control:ephemeral` | Anthropic Prompt Caching · Anthropic Prompt Caching · Anthropic Prompt Caching | `MODEL PARAMETER` | `cache_control: { type: 'ephemeral' }` |
+| `PLT-API-005` | `system_instruction` | Gemini system_instruction · Gemini system_instruction · Gemini system_instruction | `MODEL PARAMETER` | `system_instruction: 'Respond strictly in valid JSON without markdown fences.'` |
+| `PLT-API-006` | `google_search` | Gemini Google Search Grounding · Gemini Google Search uzemljenje · Gemini Google Search Grounding | `PLATFORM COMMAND` | `tools: [{ google_search: {} }]` |
+| `PLT-API-007` | `tool_choice` | API tool_choice · API tool_choice · API tool_choice | `MODEL PARAMETER` | `tool_choice: 'required'` |
+| `PLT-API-008` | `seed` | API Determinism seed · API deterministički seed · API Reproducibility seed | `MODEL PARAMETER` | `seed: 42` |
+
+### 30.11. Parametri Avansați Midjourney v7, FLUX & ComfyUI (Advanced Midjourney v7, FLUX & ComfyUI Parameters)
+
+| ID | Comandă | Denumire (RO / SR / EN) | Clasă | Exemplu |
+|----|---------|-------------------------|-------|---------|
+| `PLT-VIS-001` | `--iw` | Midjourney Image Weight (--iw) · Midjourney težina slike (--iw) · Midjourney Image Weight (--iw) | `MODEL PARAMETER` | `https://example.com/sketch.png cyberpunk bookstore interior --iw 1.5 --ar 16:9` |
+| `PLT-VIS-002` | `--oref` | Midjourney Omni-Reference (--oref) · Midjourney Omni-Reference (--oref) · Midjourney Omni-Reference (--oref) | `MODEL PARAMETER` | `barista pouring latte art --oref https://example.com/character.png --ow 200` |
+| `PLT-VIS-003` | `guidance` | FLUX Distilled Guidance · FLUX destilovano vođenje (guidance) · FLUX Guidance Scale | `MODEL PARAMETER` | `guidance: 3.5, steps: 28, resolution: 1344x768` |
+| `PLT-VIS-004` | `controlnet_strength` | ControlNet Conditioning Strength · Jačina ControlNet uslovljavanja · ControlNet Strength | `MODEL PARAMETER` | `controlnet: canny_edge, controlnet_strength: 0.75, start_percent: 0.0, end_percent: 0.85` |

@@ -79,11 +79,11 @@ def main() -> None:
     # Validate JSON database counts
     db = json.loads((ROOT / "DATABASE/commands.json").read_text(encoding="utf-8"))
     cmds = db.get("commands", [])
-    check(len(cmds) == 1012, f"Expected 1012 commands, got {len(cmds)}")
+    check(len(cmds) == 1034, f"Expected 1034 commands, got {len(cmds)}")
     ids = [c["id"] for c in cmds]
     check(len(ids) == len(set(ids)), "Duplicate command IDs found")
     d30 = [c for c in cmds if c["domain_id"] == "30"]
-    check(len(d30) == 54, f"Expected 54 Domain 30 commands, got {len(d30)}")
+    check(len(d30) == 76, f"Expected 76 Domain 30 commands, got {len(d30)}")
     check(all(c["verified"] is True for c in d30), "All Domain 30 entries must have verified=True")
 
     if ERRORS:

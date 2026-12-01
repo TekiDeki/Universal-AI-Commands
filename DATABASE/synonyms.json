@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "total_entries": 982,
+  "version": "1.3.0",
+  "total_entries": 991,
   "synonyms": {
     "/photorealistic": {
       "id": "IMG-PHO-001",
@@ -6970,6 +6970,70 @@
       "domain_id": "30",
       "synonyms": [
         "/pdfsummary"
+      ]
+    },
+    "/add": {
+      "id": "PLT-CLI-007",
+      "domain_id": "30",
+      "synonyms": [
+        "@files"
+      ]
+    },
+    "@web": {
+      "id": "PLT-CLI-010",
+      "domain_id": "30",
+      "synonyms": [
+        "/research"
+      ]
+    },
+    "response_format:json_schema": {
+      "id": "PLT-API-001",
+      "domain_id": "30",
+      "synonyms": [
+        "/jsonoutput"
+      ]
+    },
+    "reasoning_effort": {
+      "id": "PLT-API-002",
+      "domain_id": "30",
+      "synonyms": [
+        "/deepdive"
+      ]
+    },
+    "thinking.budget_tokens": {
+      "id": "PLT-API-003",
+      "domain_id": "30",
+      "synonyms": [
+        "/deepdive"
+      ]
+    },
+    "system_instruction": {
+      "id": "PLT-API-005",
+      "domain_id": "30",
+      "synonyms": [
+        "/followinstructions"
+      ]
+    },
+    "google_search": {
+      "id": "PLT-API-006",
+      "domain_id": "30",
+      "synonyms": [
+        "/citesources",
+        "/factcheck"
+      ]
+    },
+    "seed": {
+      "id": "PLT-API-008",
+      "domain_id": "30",
+      "synonyms": [
+        "--seed"
+      ]
+    },
+    "--oref": {
+      "id": "PLT-VIS-002",
+      "domain_id": "30",
+      "synonyms": [
+        "/consistentcharacter"
       ]
     }
   }

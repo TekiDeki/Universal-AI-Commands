@@ -75,10 +75,10 @@ def build_html(payload: dict) -> str:
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Universal encyclopedia of 1,012 standardized AI commands across 30 domains, plus verified native syntax for Midjourney, Stable Diffusion, ChatGPT, Claude, Cursor, Suno and Runway. Four languages, zero tracking.">
+<meta name="description" content="Universal workbench of 1,034 standardized AI commands across 30 domains, 76 verified native platform commands, multi-platform Prompt Compiler, Workflow Chains, and AI Config exporter. Four languages, zero tracking.">
 <meta name="theme-color" content="#f6f7fb">
-<meta property="og:title" content="Universal AI Commands - The Complete AI Prompt & Command Encyclopedia">
-<meta property="og:description" content="1,012 unique AI commands across 30 domains with Prompt Builder, comparison matrix, duplicate validator and 4 languages (EN, RO, SR Latin, SR Cyrillic).">
+<meta property="og:title" content="Universal AI Commands - The Complete AI Prompt & Command Workbench">
+<meta property="og:description" content="1,034 unique AI commands across 30 domains with Multi-Platform Compiler, Workflow Chains, Conflict Detector, AI Config Exporter and 4 languages (EN, RO, SR Latin, SR Cyrillic).">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://tekideki.github.io/Universal-AI-Commands/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -87,7 +87,7 @@ def build_html(payload: dict) -> str:
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="https://tekideki.github.io/Universal-AI-Commands/">
 <title>Universal AI Commands - Master Catalog v{payload["meta"]["version"]}</title>
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebApplication","name":"Universal AI Commands","description":"Universal encyclopedia of 1,012 standardized AI commands across 30 domains with verified native platform syntax, Prompt Builder and 4 languages.","url":"https://tekideki.github.io/Universal-AI-Commands/","applicationCategory":"DeveloperApplication","operatingSystem":"Any","inLanguage":["en","ro","sr-Latn","sr-Cyrl"],"offers":{{"@type":"Offer","price":"0","priceCurrency":"USD"}}}}</script>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebApplication","name":"Universal AI Commands","description":"Universal workbench of 1,034 standardized AI commands across 30 domains with 76 verified native platform commands, Multi-Platform Compiler, Workflow Chains and 4 languages.","url":"https://tekideki.github.io/Universal-AI-Commands/","applicationCategory":"DeveloperApplication","operatingSystem":"Any","inLanguage":["en","ro","sr-Latn","sr-Cyrl"],"offers":{{"@type":"Offer","price":"0","priceCurrency":"USD"}}}}</script>
 <style>
 :root {{
   --bg: #f6f7fb;
@@ -588,6 +588,45 @@ code.inline {{
 }}
 .char-meter.over {{ background: var(--rose-soft); color: var(--rose-text); }}
 
+/* v1.3 Workflow Chains */
+.wf-layout {{
+  display: grid; grid-template-columns: 310px 1fr; gap: 18px; align-items: start;
+}}
+@media (max-width: 920px) {{ .wf-layout {{ grid-template-columns: 1fr; }} }}
+.wf-list {{ display: flex; flex-direction: column; gap: 6px; }}
+.wf-item {{
+  text-align: left; width: 100%; padding: 10px 12px; border-radius: 10px;
+  border: 1px solid var(--border); background: var(--surface); color: var(--text);
+  cursor: pointer; transition: all 0.15s;
+}}
+.wf-item:hover {{ border-color: var(--accent); }}
+.wf-item.active {{ border-color: var(--accent); background: var(--accent-soft); }}
+.wf-item-title {{ font-weight: 700; font-size: 13px; margin-bottom: 3px; }}
+.wf-item-sub {{ font-size: 11.5px; color: var(--text-muted); display: flex; justify-content: space-between; gap: 8px; }}
+.wf-vars-grid {{
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px; margin: 14px 0 18px; padding: 14px; border-radius: 10px;
+  background: var(--surface-2); border: 1px solid var(--border);
+}}
+.wf-step-card {{
+  border: 1px solid var(--border); border-radius: 12px; padding: 14px;
+  background: var(--surface); margin-bottom: 12px;
+}}
+.wf-step-head {{
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  flex-wrap: wrap; margin-bottom: 8px;
+}}
+.wf-step-num {{
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 24px; height: 24px; border-radius: 50%; background: var(--accent);
+  color: #fff; font-size: 12px; font-weight: 800; margin-right: 6px;
+}}
+.wf-step-prompt {{
+  white-space: pre-wrap; font-family: var(--font-mono); font-size: 12.5px;
+  line-height: 1.55; padding: 10px 12px; border-radius: 8px;
+  background: var(--surface-2); border: 1px solid var(--border); margin: 8px 0 0;
+}}
+
 .hidden {{ display: none !important; }}
 
 /* Print / PDF Export Stylesheet */
@@ -642,6 +681,10 @@ code.inline {{
     <button class="navtab" data-view="builder">
       <span id="tab-builder">Prompt Builder</span>
       <span class="nav-badge" id="badge-builder">0</span>
+    </button>
+    <button class="navtab" data-view="workflows">
+      <span id="tab-workflows">Workflow Chains</span>
+      <span class="nav-badge" id="badge-workflows">14</span>
     </button>
     <button class="navtab" data-view="platforms">
       <span id="tab-platforms">Verified Platforms</span>
@@ -754,6 +797,33 @@ code.inline {{
       </div>
       <div id="pb-compiled-note" style="font-size:12px;color:var(--text-muted);margin-bottom:6px;"></div>
       <textarea id="pb-out-compiled" class="prompt-output" style="min-height:150px;" readonly></textarea>
+    </div>
+  </div>
+</div>
+
+<!-- VIEW 2B: WORKFLOW CHAINS (v1.3) -->
+<div class="layout hidden" id="view-workflows" style="grid-template-columns:1fr;max-width:1320px;">
+  <div class="panel">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:14px;">
+      <div>
+        <h2 id="wf-title" style="margin-bottom:4px;">Multi-Step AI Workflow Chains</h2>
+        <p id="wf-desc" style="margin:0;color:var(--text-muted);font-size:13.5px;">Fill the template variables once and populate every step automatically. Copy step-by-step, send any step straight to the Multi-Platform Compiler, or create your own custom chain.</p>
+      </div>
+      <button class="btn btn-primary btn-sm" id="btn-new-wf">+ <span id="wf-new-lbl">New Workflow</span></button>
+    </div>
+
+    <div class="compiler-tabs" id="wf-cat-tabs" style="margin-bottom:14px;">
+      <button class="compiler-tab active" data-wfcat="all">All</button>
+      <button class="compiler-tab" data-wfcat="dev">Dev &amp; Security</button>
+      <button class="compiler-tab" data-wfcat="creative">Creative &amp; Media</button>
+      <button class="compiler-tab" data-wfcat="business">Business &amp; Marketing</button>
+      <button class="compiler-tab" data-wfcat="research">Research &amp; Learning</button>
+      <button class="compiler-tab" data-wfcat="compliance">Legal &amp; Wellness</button>
+    </div>
+
+    <div class="wf-layout">
+      <div class="wf-list" id="wf-list"></div>
+      <div id="wf-detail"></div>
     </div>
   </div>
 </div>
@@ -1002,13 +1072,53 @@ code.inline {{
   </div>
 </div>
 
+<!-- CUSTOM WORKFLOW MODAL -->
+<div class="modal-backdrop" id="wf-modal">
+  <div class="modal" style="max-width:680px;">
+    <div class="modal-header">
+      <strong id="wfm-title">Create Custom Workflow Chain</strong>
+      <button class="btn btn-sm btn-ghost" data-close="wf-modal">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-grid">
+        <div class="form-field full">
+          <label for="wfm-name" id="wfm-name-lbl">Workflow Title *</label>
+          <input id="wfm-name" placeholder="Ex: SaaS Release Notes &amp; Launch Thread">
+        </div>
+        <div class="form-field">
+          <label for="wfm-cat" id="wfm-cat-lbl">Category</label>
+          <select id="wfm-cat">
+            <option value="dev">Dev &amp; Security</option>
+            <option value="creative">Creative &amp; Media</option>
+            <option value="business">Business &amp; Marketing</option>
+            <option value="research">Research &amp; Learning</option>
+            <option value="compliance">Legal &amp; Wellness</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="wfm-vars" id="wfm-vars-lbl">Variables (comma-separated)</label>
+          <input id="wfm-vars" placeholder="product, audience, goal">
+        </div>
+        <div class="form-field full">
+          <label for="wfm-steps" id="wfm-steps-lbl">Steps (one per line: Step Title | /cmd1 /cmd2 | Prompt using {{variable}})</label>
+          <textarea id="wfm-steps" rows="6" placeholder="1. Analyze | /analyze /noassumptions | Analyze {{product}} for {{audience}} focused on {{goal}}.&#10;2. Draft | /persuasive /bulletpoints | Write crisp launch bullets for {{product}} targeting {{audience}}."></textarea>
+        </div>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn" data-close="wf-modal">Cancel</button>
+      <button class="btn btn-primary" id="wfm-save">Save Workflow</button>
+    </div>
+  </div>
+</div>
+
 <footer class="site-footer">
   <div>
     <span id="ui-support">The tool is free.</span>
     <a class="support-btn" id="ui-support-btn" href="https://paypal.me/TekiDeki" target="_blank" rel="noopener noreferrer">❤️ Support the work</a>
   </div>
   <div>
-    Apache-2.0 · 1,012 Commands · 30 Domains · <span id="ui-footer-local">No uploads · Offline PWA</span>
+    Apache-2.0 · 1,034 Commands · 30 Domains · <span id="ui-footer-local">No uploads · Offline PWA</span>
   </div>
 </footer>
 
@@ -1085,9 +1195,14 @@ code.inline {{
       synergyHead: "Sinergii recomandate:", shareCopied: "Link partajabil copiat în clipboard!",
       acTitle: "Export Config AI Executabil", acDesc: "Transformă comenzile selectate în aliasuri /command reale pentru Claude Code, Cursor, ChatGPT Custom Instructions sau API JSON.",
       acSrc: "Sursă:", acFmt: "Format:", acDownload: "Descarcă fișier",
-      palPlaceholder: "Caută rapid printre 1.012 comenzi... (ex: /35mmfilm, --ar, /unittest)",
+      palPlaceholder: "Caută rapid printre 1.034 comenzi... (ex: /35mmfilm, --ar, /model)",
       palNav: "Navigare", palCopy: "Copiază comanda", palAdd: "Adaugă în Builder", palClose: "Închide",
       shareLinkBtn: "Link",
+      tabWorkflows: "Fluxuri Multi-Pas", wfTitle: "Fluxuri AI Multi-Pas (Workflow Chains)",
+      wfDesc: "Completează variabilele o singură dată și populează automat toți pașii. Copiază pe rând, trimite orice pas în Compilatorul Multi-Platformă sau salvează propriile fluxuri.",
+      wfNew: "Flux nou", wfCopyAll: "Copiază tot fluxul (MD)", wfShare: "Partajează flux",
+      wfCopyStep: "Copiază pas", wfToBuilder: "Trimite în Builder", wfVarsTitle: "Variabile flux ({{...}})",
+      wfDelete: "Șterge flux", wfSaved: "Flux salvat local!", wfmTitle: "Creează flux multi-pas personalizat",
       pbTitle: "Generator Prompt Combinat (Prompt Builder)",
       pbDesc: "Combină comenzi descriptive, controale universale (D28), parametri (D29) și sintaxă reală de platformă (D30). Obții atât forma compactă cu /, cât și versiunea extinsă universală în limbaj natural.",
       pbAdd: "Adaugă", pbClear: "Golește", pbSubject: "Subiectul / Tema promptului tău",
@@ -1160,9 +1275,14 @@ code.inline {{
       synergyHead: "Preporučene sinergije:", shareCopied: "Deljivi link je kopiran!",
       acTitle: "Izvoz izvršne AI konfiguracije", acDesc: "Pretvorite komande iz kataloga u stvarne /command aliase za Claude Code, Cursor, ChatGPT Custom Instructions ili API JSON.",
       acSrc: "Izvor:", acFmt: "Format:", acDownload: "Preuzmi fajl",
-      palPlaceholder: "Brza pretraga 1.012 komandi... (npr. /35mmfilm, --ar, /unittest)",
+      palPlaceholder: "Brza pretraga 1.034 komandi... (npr. /35mmfilm, --ar, /model)",
       palNav: "Navigacija", palCopy: "Kopiraj komandu", palAdd: "Dodaj u Builder", palClose: "Zatvori",
       shareLinkBtn: "Link",
+      tabWorkflows: "Tokovi rada", wfTitle: "Višekoračni AI tokovi rada (Workflow Chains)",
+      wfDesc: "Popunite promenljive jednom i svi koraci se automatski popunjavaju. Kopirajte korak po korak, pošaljite u kompajler ili sačuvajte sopstvene tokove.",
+      wfNew: "Novi tok", wfCopyAll: "Kopiraj ceo tok (MD)", wfShare: "Podeli tok",
+      wfCopyStep: "Kopiraj korak", wfToBuilder: "Pošalji u Builder", wfVarsTitle: "Promenljive toka ({{...}})",
+      wfDelete: "Obriši tok", wfSaved: "Tok je sačuvan lokalno!", wfmTitle: "Napravi prilagođeni tok rada",
       pbTitle: "Generator kombinovanog prompta (Prompt Builder)",
       pbDesc: "Spoji opisne komande, univerzalne kontrole (D28), parametre (D29) i stvarnu sintaksu platformi (D30). Dobijaš i sažet oblik sa / i prošireni univerzalni prompt na prirodnom jeziku.",
       pbAdd: "Dodaj", pbClear: "Očisti", pbSubject: "Tema / Predmet tvog prompta",
@@ -1235,9 +1355,14 @@ code.inline {{
       synergyHead: "Препоручене синергије:", shareCopied: "Дељиви линк је копиран!",
       acTitle: "Извоз извршне AI конфигурације", acDesc: "Претворите команде из каталога у стварне /command алиасе за Claude Code, Cursor, ChatGPT Custom Instructions или API JSON.",
       acSrc: "Извор:", acFmt: "Формат:", acDownload: "Преузми фајл",
-      palPlaceholder: "Брза претрага 1.012 команди... (нпр. /35mmfilm, --ar, /unittest)",
+      palPlaceholder: "Брза претрага 1.034 команди... (нпр. /35mmfilm, --ar, /model)",
       palNav: "Навигација", palCopy: "Копирај команду", palAdd: "Додај у Builder", palClose: "Затвори",
       shareLinkBtn: "Линк",
+      tabWorkflows: "Токови рада", wfTitle: "Вишекорачни AI токови рада (Workflow Chains)",
+      wfDesc: "Попуните променљиве једном и сви кораци се аутоматски попуњавају. Копирајте корак по корак, пошаљите у компајлер или сачувајте сопствене токове.",
+      wfNew: "Нови ток", wfCopyAll: "Копирај цео ток (MD)", wfShare: "Подели ток",
+      wfCopyStep: "Копирај корак", wfToBuilder: "Пошаљи у Builder", wfVarsTitle: "Променљиве тока ({{...}})",
+      wfDelete: "Обриши ток", wfSaved: "Ток је сачуван локално!", wfmTitle: "Направи прилагођени ток рада",
       pbTitle: "Генератор комбинованог промпта (Prompt Builder)",
       pbDesc: "Споји описне команде, универзалне контроле (D28), параметре (D29) и стварну синтаксу платформи (D30). Добијаш и сажет облик са / и проширени универзални промпт на природном језику.",
       pbAdd: "Додај", pbClear: "Очисти", pbSubject: "Тема / Предмет твог промпта",
@@ -1310,9 +1435,14 @@ code.inline {{
       synergyHead: "Recommended synergies:", shareCopied: "Shareable link copied to clipboard!",
       acTitle: "Executable AI Config Exporter", acDesc: "Turn catalog commands into real executable /command aliases for Claude Code, Cursor, ChatGPT Custom Instructions, or API system prompts.",
       acSrc: "Source:", acFmt: "Target:", acDownload: "Download File",
-      palPlaceholder: "Search 1,012 commands... (e.g. /35mmfilm, --ar, /unittest)",
+      palPlaceholder: "Search 1,034 commands... (e.g. /35mmfilm, --ar, /model)",
       palNav: "Navigate", palCopy: "Copy command", palAdd: "Add to Builder", palClose: "Close",
       shareLinkBtn: "Share",
+      tabWorkflows: "Workflow Chains", wfTitle: "Multi-Step AI Workflow Chains",
+      wfDesc: "Fill the template variables once and populate every step automatically. Copy step-by-step, send any step straight to the Multi-Platform Compiler, or save your own custom chains.",
+      wfNew: "New Workflow", wfCopyAll: "Copy Full Chain (MD)", wfShare: "Share Workflow",
+      wfCopyStep: "Copy Step", wfToBuilder: "Send to Builder", wfVarsTitle: "Workflow Variables ({{...}})",
+      wfDelete: "Delete Workflow", wfSaved: "Workflow saved locally!", wfmTitle: "Create Custom Workflow Chain",
       pbTitle: "Combined Prompt Generator (Prompt Builder)",
       pbDesc: "Combine descriptive commands, universal controls (D28), modifiers (D29), and real platform syntax (D30). Produces both compact slash syntax and expanded natural-language prompts.",
       pbAdd: "Add", pbClear: "Clear", pbSubject: "Your Prompt Subject / Topic",
@@ -1384,6 +1514,10 @@ code.inline {{
     compilerTarget: store.get("uac_target", "midjourney"),
     paletteIndex: 0,
     paletteResults: [],
+    wfCategory: "all",
+    wfActiveId: "wf-bugfix",
+    wfVarValues: {{}},
+    customWorkflows: store.get("uac_workflows", []),
   }};
 
   const $ = id => document.getElementById(id);
@@ -1491,6 +1625,11 @@ code.inline {{
     $("pal-copy").textContent = t.palCopy;
     $("pal-add").textContent = t.palAdd;
     $("pal-close").textContent = t.palClose;
+    $("tab-workflows").textContent = t.tabWorkflows;
+    $("wf-title").textContent = t.wfTitle;
+    $("wf-desc").textContent = t.wfDesc;
+    $("wf-new-lbl").textContent = t.wfNew;
+    $("wfm-title").textContent = t.wfmTitle;
   }}
 
   function getFiltered() {{
@@ -1620,6 +1759,7 @@ code.inline {{
     `;
     $("badge-total").textContent = cmds.length;
     $("badge-builder").textContent = state.builderIds.length;
+    $("badge-workflows").textContent = BUILTIN_WORKFLOWS.length + state.customWorkflows.length;
     $("badge-platforms").textContent = DATA.platforms.length;
     $("badge-changelog").textContent = DATA.changelog.length;
     $("fav-count").textContent = state.favorites.size;
@@ -2038,6 +2178,241 @@ code.inline {{
     return null;
   }}
 
+  // === v1.3 WORKFLOW CHAINS (14 curated real workflows with {{{{variables}}}}) ===
+  const BUILTIN_WORKFLOWS = [
+    {{
+      id: "wf-bugfix", cat: "dev", domain: "05",
+      title: "Bug Root-Cause -> Patch -> Unit Tests -> PR Checklist",
+      summary: "Systematic 4-step debugging flow without guessing root causes.",
+      vars: [
+        {{ key: "stack", label: "Stack / Language", def: "Node.js + TypeScript" }},
+        {{ key: "symptom", label: "Observed Bug Symptom", def: "Refresh token race condition causes 401 on concurrent API calls" }}
+      ],
+      steps: [
+        {{ title: "1. Root-Cause Analysis", cmds: ["/debug", "/noassumptions", "/stepbystep"], tpl: "Analyze this {{{{stack}}}} bug: {{{{symptom}}}}. List the top 3 concrete hypotheses and exact reproduction checks before proposing any code change." }},
+        {{ title: "2. Minimal Safe Patch", cmds: ["/refactor", "/cleanarchitecture", "/diff"], tpl: "Implement the minimal root-cause fix in {{{{stack}}}} for: {{{{symptom}}}}. Keep existing public interfaces intact and show a clean diff." }},
+        {{ title: "3. Regression Unit Tests", cmds: ["/unittest", "/tested", "/checklist"], tpl: "Write deterministic unit tests in {{{{stack}}}} that fail before the fix and pass after fixing: {{{{symptom}}}}. Cover edge cases and concurrency." }},
+        {{ title: "4. Pull Request Review Checklist", cmds: ["/review", "/securityreview", "/brief"], tpl: "Produce a crisp PR description and reviewer verification checklist for the {{{{stack}}}} fix addressing: {{{{symptom}}}}." }}
+      ]
+    }},
+    {{
+      id: "wf-feature-arch", cat: "dev", domain: "05",
+      title: "Architecture Plan -> Implementation -> Review -> Docs",
+      summary: "Design first with read-only planning before writing production code.",
+      vars: [
+        {{ key: "feature", label: "Feature Name", def: "Offline-first CSV import with schema validation" }},
+        {{ key: "constraints", label: "Key Constraints", def: "Zero external dependencies, <50ms for 10,000 rows" }}
+      ],
+      steps: [
+        {{ title: "1. Architecture & Plan", cmds: ["/plan", "/cleanarchitecture", "/noassumptions"], tpl: "Design the architecture for {{{{feature}}}} under constraints: {{{{constraints}}}}. Define module boundaries, data flow, and failure modes." }},
+        {{ title: "2. Core Implementation", cmds: ["/stepbystep", "/documentedcode", "/securecoding"], tpl: "Implement {{{{feature}}}} step by step honoring: {{{{constraints}}}}. Handle malformed inputs explicitly." }},
+        {{ title: "3. Code & Diff Audit", cmds: ["/review", "/identifyerrors", "/optimize"], tpl: "Review the implementation of {{{{feature}}}} for performance bottlenecks, edge cases, and maintainability against: {{{{constraints}}}}." }},
+        {{ title: "4. Technical Documentation", cmds: ["/markdownoutput", "/useexamples", "/brief"], tpl: "Write concise developer documentation with usage examples and edge-case notes for {{{{feature}}}}." }}
+      ]
+    }},
+    {{
+      id: "wf-security-audit", cat: "dev", domain: "16",
+      title: "Threat Model -> Vulnerability Audit -> Hardening",
+      summary: "Structured AppSec review for APIs, auth flows, and client-side tools.",
+      vars: [
+        {{ key: "system", label: "Target System", def: "Public webhook ingestion API with HMAC signatures" }},
+        {{ key: "assets", label: "Sensitive Assets", def: "Webhook secrets, customer billing events, rate limits" }}
+      ],
+      steps: [
+        {{ title: "1. STRIDE Threat Model", cmds: ["/threatmodeling", "/structuredreport", "/noassumptions"], tpl: "Build a STRIDE threat model for {{{{system}}}} protecting: {{{{assets}}}}. Rank threats by exploitability and impact." }},
+        {{ title: "2. Vulnerability Assessment", cmds: ["/vulnerabilityassessment", "/securityaudit", "/table"], tpl: "Audit {{{{system}}}} against OWASP Top 10 and abuse vectors targeting {{{{assets}}}}. Output a severity-ranked findings table." }},
+        {{ title: "3. Hardening & Verification", cmds: ["/securecoding", "/inputvalidation", "/checklist"], tpl: "Provide concrete hardening fixes, CSP/auth headers, and an executable verification checklist for {{{{system}}}}." }}
+      ]
+    }},
+    {{
+      id: "wf-product-launch", cat: "business", domain: "13",
+      title: "ICP -> Positioning -> Landing Copy -> A/B & SEO",
+      summary: "End-to-end launch messaging pipeline without generic marketing fluff.",
+      vars: [
+        {{ key: "product", label: "Product / Tool", def: "Universal AI Commands (offline single-file AI prompt workbench)" }},
+        {{ key: "audience", label: "Target Audience", def: "Developers, prompt engineers, and indie creators" }}
+      ],
+      steps: [
+        {{ title: "1. ICP & Pain Points", cmds: ["/analyze", "/bulletpoints", "/noinventedfacts"], tpl: "Map the top 5 daily frustrations of {{{{audience}}}} that {{{{product}}}} directly solves, using concrete observable workflows." }},
+        {{ title: "2. Landing Page Copy", cmds: ["/copywriting", "/landingpage", "/persuasive"], tpl: "Write hero headline, subheadline, 3 benefit blocks, and clear CTA for {{{{product}}}} aimed at {{{{audience}}}}." }},
+        {{ title: "3. A/B Headline & CTA Variants", cmds: ["/abtesting", "/comparison", "/table"], tpl: "Generate 4 distinct hero + CTA test variants for {{{{product}}}} targeting {{{{audience}}}}, with hypothesis and primary metric for each." }},
+        {{ title: "4. On-Page SEO & Metadata", cmds: ["/onpageseo", "/metadescription", "/keywordresearch"], tpl: "Produce search intent keywords, title tag (<60 chars), meta description (<155 chars), and FAQ schema topics for {{{{product}}}}." }}
+      ]
+    }},
+    {{
+      id: "wf-video-pipeline", cat: "creative", domain: "02",
+      title: "Concept -> Shot List -> Midjourney Keyframes -> Runway Motion",
+      summary: "Complete cross-platform AI video production chain.",
+      vars: [
+        {{ key: "story", label: "Video Concept", def: "A watchmaker restoring a brass pocket watch in a sunlit workshop" }},
+        {{ key: "mood", label: "Visual Mood", def: "Warm 35mm analog film, shallow depth of field, golden hour" }}
+      ],
+      steps: [
+        {{ title: "1. Director Shot List", cmds: ["/cinematicvideo", "/table", "/24fps"], tpl: "Break this concept into a 5-shot sequence (5s each): {{{{story}}}}. Visual mood: {{{{mood}}}}. Include framing, camera move, and audio cue." }},
+        {{ title: "2. Keyframe Prompts (Midjourney)", cmds: ["/photorealistic", "/35mmfilm", "/16:9", "--ar", "--raw"], tpl: "Write 5 consistent Midjourney v6+ keyframe prompts for {{{{story}}}} in style: {{{{mood}}}}. Lock lighting and color palette across shots." }},
+        {{ title: "3. Camera & Motion (Runway/Kling)", cmds: ["camera_control", "first_frame_lock", "/smoothmotion", "/5seconds"], tpl: "Convert the 5 keyframes of {{{{story}}}} into Runway/Kling motion prompts with exact pan/dolly speed and subject continuity." }},
+        {{ title: "4. Voiceover Script", cmds: ["/voiceover", "/brief", "/professional"], tpl: "Write a calm 25-second narration script paced for {{{{story}}}} with natural pauses matching the 5 shots." }}
+      ]
+    }},
+    {{
+      id: "wf-data-analysis", cat: "business", domain: "10",
+      title: "Data Cleaning -> Analysis -> Executive Findings -> JSON Spec",
+      summary: "Turn raw messy datasets into verified executive insights.",
+      vars: [
+        {{ key: "dataset", label: "Dataset Description", def: "12 months of SaaS subscription churn, MRR, and support tickets" }},
+        {{ key: "question", label: "Core Business Question", def: "Which onboarding behaviors predict 90-day retention?" }}
+      ],
+      steps: [
+        {{ title: "1. Data Quality & Cleaning Plan", cmds: ["/datacleaning", "/identifyerrors", "/checklist"], tpl: "List the exact validation, deduplication, missing-value, and outlier checks needed before analyzing: {{{{dataset}}}}." }},
+        {{ title: "2. Analytical Exploration", cmds: ["/analyze", "/stepbystep", "/noassumptions"], tpl: "Design cohort queries, statistical tests, and confounding checks to answer: {{{{question}}}} using {{{{dataset}}}}." }},
+        {{ title: "3. Executive Summary & Actions", cmds: ["/executivesummary", "/table", "/prioritize"], tpl: "Summarize findings and top 3 prioritized product actions for {{{{question}}}} based on {{{{dataset}}}}." }}
+      ]
+    }},
+    {{
+      id: "wf-academic-research", cat: "research", domain: "11",
+      title: "Search Strategy -> Evidence Matrix -> Critical Gaps",
+      summary: "Citation-first literature synthesis without fabricated references.",
+      vars: [
+        {{ key: "topic", label: "Research Topic", def: "Retrieval-augmented generation hallucination benchmarks (2024-2026)" }},
+        {{ key: "scope", label: "Inclusion Criteria", def: "Peer-reviewed papers or official technical reports with open benchmarks" }}
+      ],
+      steps: [
+        {{ title: "1. Targeted Academic Search", cmds: ["focus:academic", "filetype:pdf", "/citesources"], tpl: "Design exact search queries and database filters for {{{{topic}}}} matching criteria: {{{{scope}}}}." }},
+        {{ title: "2. Evidence Comparison Matrix", cmds: ["/literaturereview", "/table", "/noinventedfacts"], tpl: "Structure a comparison matrix (Method, Dataset, Metric, Main Finding, Limitation) for {{{{topic}}}} strictly under {{{{scope}}}}." }},
+        {{ title: "3. Fact-Check & Research Gaps", cmds: ["/factcheck", "/critique", "/structuredreport"], tpl: "Audit claims for methodological bias, sample limits, and unanswered research gaps in {{{{topic}}}}." }}
+      ]
+    }},
+    {{
+      id: "wf-uiux-sprint", cat: "creative", domain: "07",
+      title: "User Flow -> Component Spec -> Accessibility & Mobile Audit",
+      summary: "Ship crisp, accessible interfaces with zero bloat.",
+      vars: [
+        {{ key: "screen", label: "Feature / Screen", def: "Multi-filter command explorer with keyboard command palette" }},
+        {{ key: "device", label: "Primary Constraints", def: "Mobile-first 360px up to 1440px, WCAG AA contrast, keyboard only" }}
+      ],
+      steps: [
+        {{ title: "1. Information Architecture & Flow", cmds: ["/minimalui", "/mobilefirst", "/stepbystep"], tpl: "Map the user journey, empty states, and error states for {{{{screen}}}} with constraints: {{{{device}}}}." }},
+        {{ title: "2. Component & Interaction Spec", cmds: ["/structuredreport", "/table", "/crossbrowser"], tpl: "Define states (default, hover, focus-visible, loading, disabled) and keyboard shortcuts for {{{{screen}}}}." }},
+        {{ title: "3. Accessibility QA Checklist", cmds: ["/checklist", "/verify", "/identifyerrors"], tpl: "Audit {{{{screen}}}} for ARIA roles, focus traps, touch targets (>=44px), and contrast under {{{{device}}}}." }}
+      ]
+    }},
+    {{
+      id: "wf-legal-contract", cat: "compliance", domain: "20",
+      warning: "legal",
+      title: "Clause Extraction -> Risk Matrix -> Clarification Questions",
+      summary: "Structured preliminary contract review (informational only, not legal advice).",
+      vars: [
+        {{ key: "doc_type", label: "Agreement Type", def: "B2B SaaS Master Services Agreement + Data Processing Addendum" }},
+        {{ key: "role", label: "Your Party Role", def: "Small software vendor (data processor)" }}
+      ],
+      steps: [
+        {{ title: "1. Key Clause Extraction", cmds: ["/contractsummary", "/clauseanalysis", "/noassumptions"], tpl: "Extract liability caps, IP ownership, termination notice, SLA penalties, and GDPR obligations from this {{{{doc_type}}}} from the perspective of {{{{role}}}}." }},
+        {{ title: "2. Risk & Compliance Matrix", cmds: ["/contractreview", "/compliancecheck", "/table"], tpl: "Flag high/medium/low commercial and compliance risks in the {{{{doc_type}}}} for {{{{role}}}}, noting exact clause text." }},
+        {{ title: "3. Counsel Clarification Questions", cmds: ["/bulletpoints", "/prioritize", "/professional"], tpl: "Draft prioritized redline discussion points and questions to review with qualified legal counsel regarding the {{{{doc_type}}}}." }}
+      ]
+    }},
+    {{
+      id: "wf-wellness-plan", cat: "compliance", domain: "22",
+      warning: "health",
+      title: "Weekly Routine -> Meal Prep -> Recovery & Mobility",
+      summary: "Personal wellness organization workflow (informational only, not medical advice).",
+      vars: [
+        {{ key: "goal", label: "Personal Wellness Goal", def: "Consistent 3x/week strength routine and simple home-cooked lunches" }},
+        {{ key: "schedule", label: "Weekly Schedule", def: "Desk job Mon-Fri 09:00-17:30, 45 minutes available per session" }}
+      ],
+      steps: [
+        {{ title: "1. Realistic Training Schedule", cmds: ["/workoutplanning", "/wellnessplanning", "/beginner"], tpl: "Organize a realistic weekly movement schedule for: {{{{goal}}}} fitting: {{{{schedule}}}}." }},
+        {{ title: "2. Practical Meal & Grocery Plan", cmds: ["/mealplanning", "/groceryplanning", "/table"], tpl: "Build a 5-day batch-friendly meal and grocery list supporting {{{{goal}}}} with minimal weekday prep." }},
+        {{ title: "3. Sleep & Recovery Habits", cmds: ["/sleepeducation", "/checklist", "/brief"], tpl: "Create a concise evening wind-down and desk-mobility checklist aligned with {{{{schedule}}}}." }}
+      ]
+    }},
+    {{
+      id: "wf-exec-decision", cat: "business", domain: "12",
+      title: "Decision Context -> Options Tradeoffs -> Recommendation",
+      summary: "One-page executive decision memo built for fast alignment.",
+      vars: [
+        {{ key: "decision", label: "Decision Topic", def: "Build self-hosted search vs. adopt managed search API" }},
+        {{ key: "criteria", label: "Success Criteria", def: "Monthly cost <$100, p95 latency <80ms, zero vendor lock-in" }}
+      ],
+      steps: [
+        {{ title: "1. Options & Tradeoff Matrix", cmds: ["/comparison", "/evaluate", "/table"], tpl: "Compare 3 realistic options for: {{{{decision}}}} scored against criteria: {{{{criteria}}}}." }},
+        {{ title: "2. Stress-Test & Risks", cmds: ["/critique", "/noassumptions", "/bulletpoints"], tpl: "Identify hidden maintenance costs, failure modes, and reversibility risks for each option in: {{{{decision}}}}." }},
+        {{ title: "3. One-Page Executive Memo", cmds: ["/executivesummary", "/prioritize", "/professional"], tpl: "Write a 1-page recommendation memo with clear decision, rationale, and 30-day rollout milestones for {{{{decision}}}}." }}
+      ]
+    }},
+    {{
+      id: "wf-music-track", cat: "creative", domain: "04",
+      title: "Sonic Palette -> Lyric Blueprint -> Suno/Udio Structure",
+      summary: "Craft cohesive AI tracks with verified structural metatags.",
+      vars: [
+        {{ key: "genre", label: "Genre & Tempo", def: "Warm indie synthwave, 108 BPM, analog Juno pads, crisp snare" }},
+        {{ key: "theme", label: "Track Theme", def: "Late-night coastal highway drive after summer rain" }}
+      ],
+      steps: [
+        {{ title: "1. Style Tags & Arrangement", cmds: ["/cinematicmusic", "/creative", "/brief"], tpl: "Define concise Suno/Udio style tags (max 180 chars), instrumentation, and vocal texture for {{{{genre}}}} about {{{{theme}}}}." }},
+        {{ title: "2. Structured Song Blueprint", cmds: ["[Verse]", "[Chorus]", "[Bridge]", "[Outro]"], tpl: "Write a complete song using [Intro], [Verse 1], [Chorus], [Verse 2], [Bridge], and [Outro] metatags for {{{{genre}}}} on theme: {{{{theme}}}}." }},
+        {{ title: "3. Instrumental Companion Version", cmds: ["[Instrumental]", "[Outro]"], tpl: "Adapt the arrangement of {{{{theme}}}} ({{{{genre}}}}) into a clean instrumental stem structure with dynamic lift and smooth fade." }}
+      ]
+    }},
+    {{
+      id: "wf-study-loop", cat: "research", domain: "14",
+      title: "Concept Map -> Plain Explanation -> Active Recall Quiz",
+      summary: "Evidence-based study loop to master any complex subject.",
+      vars: [
+        {{ key: "subject", label: "Topic to Master", def: "Public-key cryptography (Ed25519 signatures and TLS handshakes)" }},
+        {{ key: "level", label: "Current Level", def: "Intermediate developer without formal math background" }}
+      ],
+      steps: [
+        {{ title: "1. Learning Map & Prerequisites", cmds: ["/curriculumdesign", "/learningobjectives", "/stepbystep"], tpl: "Create a 5-concept dependency map for {{{{subject}}}} tailored to: {{{{level}}}}." }},
+        {{ title: "2. Intuition & Concrete Examples", cmds: ["/simplify", "/useexamples", "/educationalcontent"], tpl: "Explain each core idea of {{{{subject}}}} clearly with everyday analogies and minimal jargon for {{{{level}}}}." }},
+        {{ title: "3. Active Recall Quiz + Key", cmds: ["/quiz", "/multiplechoice", "/answerkey"], tpl: "Generate 8 diagnostic questions (mix of conceptual and scenario-based) with detailed answer key for {{{{subject}}}}." }}
+      ]
+    }},
+    {{
+      id: "wf-localization", cat: "research", domain: "18",
+      title: "Source Audit -> Idiomatic Localization -> QA Glossary",
+      summary: "Natural multi-language adaptation preserving technical tokens.",
+      vars: [
+        {{ key: "source_text", label: "UI / Copy Snippet", def: "Offline-first AI workbench - export CLAUDE.md or .cursorrules in one click." }},
+        {{ key: "target_langs", label: "Target Languages", def: "Romanian and Serbian (Ekavica Latin + Cyrillic)" }}
+      ],
+      steps: [
+        {{ title: "1. Terminology & Token Freeze", cmds: ["/translation", "/preserveformat", "/table"], tpl: "Identify brand names, code tokens, and UI terms that must remain untranslated in: {{{{source_text}}}} before translating into {{{{target_langs}}}}." }},
+        {{ title: "2. Idiomatic Localization", cmds: ["/localization", "/nativefluency", "/romanian", "/serbian"], tpl: "Translate {{{{source_text}}}} naturally into {{{{target_langs}}}}, preserving every frozen technical token and keeping UI strings compact." }},
+        {{ title: "3. Proofreading & Consistency QA", cmds: ["/proofreading", "/consistencycheck", "/verify"], tpl: "Check diacritics, Ekavica consistency, grammar, and character length fit for the localized versions of: {{{{source_text}}}}." }}
+      ]
+    }}
+  ];
+
+  function interpolateTemplate(tpl, varValues) {{
+    return String(tpl || "").replace(/\\{{\\{{(\\w+)\\}}\\}}/g, (_, k) => {{
+      const v = varValues && varValues[k];
+      return (v !== undefined && String(v).trim() !== "") ? String(v) : ("{{" + k + "}}");
+    }});
+  }}
+
+  function encodeWorkflowHash(wfId, varValues) {{
+    const payload = JSON.stringify({{ w: wfId, v: varValues || {{}} }});
+    const bytes = new TextEncoder().encode(payload);
+    let bin = "";
+    bytes.forEach(b => bin += String.fromCharCode(b));
+    return "#wf=" + btoa(bin).replace(/\\+/g, "-").replace(/\\//g, "_").replace(/=+$/, "");
+  }}
+
+  function decodeWorkflowHash(hash) {{
+    if (!hash || !hash.startsWith("#wf=")) return null;
+    try {{
+      let b64 = hash.slice(4).replace(/-/g, "+").replace(/_/g, "/");
+      while (b64.length % 4) b64 += "=";
+      const bin = atob(b64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      const parsed = JSON.parse(new TextDecoder().decode(bytes));
+      if (parsed && typeof parsed.w === "string") return parsed;
+    }} catch (e) {{}}
+    return null;
+  }}
+
   function renderBuilder() {{
     const cmds = allCommands();
     const t = T();
@@ -2182,6 +2557,144 @@ code.inline {{
     setTimeout(() => $("palette-input").focus(), 20);
   }}
 
+  function allWorkflows() {{
+    return BUILTIN_WORKFLOWS.concat(state.customWorkflows);
+  }}
+
+  function getWorkflowVars(wf) {{
+    const saved = state.wfVarValues[wf.id] || {{}};
+    const out = {{}};
+    (wf.vars || []).forEach(v => {{
+      out[v.key] = (saved[v.key] !== undefined) ? saved[v.key] : (v.def || "");
+    }});
+    return out;
+  }}
+
+  function formatWorkflowStep(step, vals) {{
+    const prefix = (step.cmds || []).length ? step.cmds.join(" ") + "\\n" : "";
+    return prefix + interpolateTemplate(step.tpl, vals);
+  }}
+
+  function renderWorkflowStepsOnly(wf) {{
+    const t = T();
+    const vals = getWorkflowVars(wf);
+    const stepsEl = $("wf-steps-container");
+    if (!stepsEl) return;
+    stepsEl.innerHTML = wf.steps.map((st, idx) => {{
+      const fullPrompt = formatWorkflowStep(st, vals);
+      const pills = (st.cmds || []).map(tok =>
+        `<button class="synergy-chip" data-wf-cmd="${{esc(tok)}}" style="font-size:11.5px;padding:2px 8px;">${{esc(tok)}}</button>`
+      ).join(" ");
+      return `
+        <div class="wf-step-card">
+          <div class="wf-step-head">
+            <div><span class="wf-step-num">${{idx + 1}}</span><strong>${{esc(st.title)}}</strong></div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <button class="btn btn-sm btn-primary" data-wf-copy="${{idx}}">${{esc(t.wfCopyStep)}}</button>
+              <button class="btn btn-sm" data-wf-send="${{idx}}">${{esc(t.wfToBuilder)}}</button>
+            </div>
+          </div>
+          <div style="display:flex;gap:5px;flex-wrap:wrap;margin-bottom:6px;">${{pills}}</div>
+          <pre class="wf-step-prompt">${{esc(fullPrompt)}}</pre>
+        </div>`;
+    }}).join("");
+  }}
+
+  function renderWorkflows() {{
+    const t = T();
+    const all = allWorkflows();
+    document.querySelectorAll("#wf-cat-tabs .compiler-tab").forEach(b => {{
+      b.classList.toggle("active", b.dataset.wfcat === state.wfCategory);
+    }});
+    const filtered = state.wfCategory === "all" ? all : all.filter(w => w.cat === state.wfCategory);
+    if (!filtered.some(w => w.id === state.wfActiveId) && filtered.length) {{
+      state.wfActiveId = filtered[0].id;
+    }}
+    $("wf-list").innerHTML = filtered.map(w => `
+      <button class="wf-item ${{w.id === state.wfActiveId ? 'active' : ''}}" data-wf-id="${{esc(w.id)}}">
+        <div class="wf-item-title">${{esc(w.title)}}</div>
+        <div class="wf-item-sub"><span>${{esc(w.cat.toUpperCase())}} · ${{w.steps.length}} steps</span>${{w.custom ? '<span>★ Custom</span>' : ''}}</div>
+      </button>`).join("");
+
+    const wf = all.find(w => w.id === state.wfActiveId) || filtered[0];
+    if (!wf) {{
+      $("wf-detail").innerHTML = "";
+      return;
+    }}
+    const vals = getWorkflowVars(wf);
+    let warnHtml = "";
+    if (wf.warning === "legal") {{
+      const d20 = DATA.domains.find(d => d.num === "20");
+      if (d20 && d20.domain_warning) warnHtml = `<div class="warn-banner" style="margin-bottom:12px;">⚠ ${{esc(L(d20.domain_warning))}}</div>`;
+    }} else if (wf.warning === "health") {{
+      const d22 = DATA.domains.find(d => d.num === "22");
+      if (d22 && d22.domain_warning) warnHtml = `<div class="warn-banner" style="margin-bottom:12px;">⚠ ${{esc(L(d22.domain_warning))}}</div>`;
+    }}
+
+    const varsHtml = (wf.vars || []).length ? `
+      <div class="wf-vars-grid">
+        ${{wf.vars.map(v => `
+          <div class="form-field">
+            <label>${{esc(v.label)}} <code class="inline">{{{{${{esc(v.key)}}}}}}</code></label>
+            <input type="text" data-wf-var="${{esc(v.key)}}" value="${{esc(vals[v.key] || '')}}" placeholder="${{esc(v.def || '')}}">
+          </div>`).join("")}}
+      </div>` : "";
+
+    $("wf-detail").innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
+        <div>
+          <h3 style="margin:0 0 4px;">${{esc(wf.title)}}</h3>
+          <p style="margin:0;color:var(--text-muted);font-size:13px;">${{esc(wf.summary || '')}}</p>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button class="btn btn-sm btn-primary" id="wf-copy-chain">${{esc(t.wfCopyAll)}}</button>
+          <button class="btn btn-sm" id="wf-share-chain">🔗 ${{esc(t.wfShare)}}</button>
+          ${{wf.custom ? `<button class="btn btn-sm" id="wf-del-chain" style="color:var(--rose);">${{esc(t.wfDelete)}}</button>` : ''}}
+        </div>
+      </div>
+      ${{warnHtml}}
+      ${{varsHtml}}
+      <div id="wf-steps-container"></div>
+    `;
+    renderWorkflowStepsOnly(wf);
+  }}
+
+  function saveCustomWorkflow() {{
+    const name = $("wfm-name").value.trim();
+    const cat = $("wfm-cat").value;
+    const rawVars = $("wfm-vars").value.split(",").map(s => s.trim().replace(/[^a-zA-Z0-9_]/g, "")).filter(Boolean);
+    const rawLines = $("wfm-steps").value.split(/\\r?\\n/).map(s => s.trim()).filter(Boolean);
+    if (!name || !rawLines.length) {{ showToast("Title and at least 1 step are required"); return; }}
+    const steps = rawLines.map((line, i) => {{
+      const parts = line.split("|").map(s => s.trim());
+      if (parts.length >= 3) {{
+        return {{ title: parts[0], cmds: parts[1].split(/\\s+/).filter(Boolean), tpl: parts.slice(2).join(" | ") }};
+      }}
+      if (parts.length === 2) {{
+        return {{ title: parts[0], cmds: [], tpl: parts[1] }};
+      }}
+      return {{ title: `Step ${{i + 1}}`, cmds: [], tpl: line }};
+    }});
+    const wf = {{
+      id: "wf-custom-" + Date.now(),
+      cat,
+      custom: true,
+      title: name,
+      summary: "Custom local workflow chain",
+      vars: rawVars.map(k => ({{ key: k, label: k, def: "" }})),
+      steps
+    }};
+    state.customWorkflows.push(wf);
+    store.set("uac_workflows", state.customWorkflows);
+    state.wfCategory = "all";
+    state.wfActiveId = wf.id;
+    $("wfm-name").value = ""; $("wfm-vars").value = ""; $("wfm-steps").value = "";
+    closeModal("wf-modal");
+    renderStats();
+    renderWorkflows();
+    showToast(T().wfSaved);
+  }}
+
   function handleHashRoute() {{
     const h = location.hash || "";
     if (h.startsWith("#cmd=")) {{
@@ -2202,6 +2715,17 @@ code.inline {{
         store.set("uac_target", state.compilerTarget);
         renderStats();
         switchView("builder");
+      }}
+    }} else if (h.startsWith("#wf=")) {{
+      const data = decodeWorkflowHash(h);
+      if (data) {{
+        const wf = allWorkflows().find(w => w.id === data.w);
+        if (wf) {{
+          state.wfCategory = "all";
+          state.wfActiveId = wf.id;
+          if (data.v && typeof data.v === "object") state.wfVarValues[wf.id] = data.v;
+          switchView("workflows");
+        }}
       }}
     }}
   }}
@@ -2403,10 +2927,11 @@ code.inline {{
   function switchView(v) {{
     state.view = v;
     document.querySelectorAll(".navtab").forEach(b => b.classList.toggle("active", b.dataset.view === v));
-    ["catalog","builder","platforms","changelog","standard"].forEach(k => {{
+    ["catalog","builder","workflows","platforms","changelog","standard"].forEach(k => {{
       $("view-" + k).classList.toggle("hidden", k !== v);
     }});
     if (v === "builder") renderBuilder();
+    if (v === "workflows") renderWorkflows();
     if (v === "platforms") renderPlatforms();
     if (v === "changelog") renderChangelog();
   }}
@@ -2419,6 +2944,7 @@ code.inline {{
     renderCatalog();
     updateCompareBar();
     if (state.view === "builder") renderBuilder();
+    if (state.view === "workflows") renderWorkflows();
     if (state.view === "platforms") renderPlatforms();
     if (state.view === "changelog") renderChangelog();
   }}
@@ -2591,6 +3117,82 @@ code.inline {{
 
   // Command Palette (Ctrl+K / Cmd+K)
   $("btn-palette").addEventListener("click", openPalette);
+
+  // Workflow Chains interactions (v1.3)
+  $("btn-new-wf").addEventListener("click", () => openModal("wf-modal"));
+  $("wfm-save").addEventListener("click", saveCustomWorkflow);
+  $("wf-cat-tabs").addEventListener("click", e => {{
+    const tab = e.target.closest("[data-wfcat]");
+    if (!tab) return;
+    state.wfCategory = tab.dataset.wfcat;
+    renderWorkflows();
+  }});
+  $("wf-list").addEventListener("click", e => {{
+    const item = e.target.closest("[data-wf-id]");
+    if (!item) return;
+    state.wfActiveId = item.dataset.wfId;
+    renderWorkflows();
+  }});
+  $("wf-detail").addEventListener("input", e => {{
+    const inp = e.target.closest("[data-wf-var]");
+    if (!inp) return;
+    const wf = allWorkflows().find(w => w.id === state.wfActiveId);
+    if (!wf) return;
+    if (!state.wfVarValues[wf.id]) state.wfVarValues[wf.id] = getWorkflowVars(wf);
+    state.wfVarValues[wf.id][inp.dataset.wfVar] = inp.value;
+    renderWorkflowStepsOnly(wf);
+  }});
+  $("wf-detail").addEventListener("click", e => {{
+    const wf = allWorkflows().find(w => w.id === state.wfActiveId);
+    if (!wf) return;
+    const vals = getWorkflowVars(wf);
+    if (e.target.closest("#wf-copy-chain")) {{
+      const md = `# ${{wf.title}}\\n\\n` + wf.steps.map((st, i) => `## Step ${{i + 1}}: ${{st.title}}\\n\\n${{formatWorkflowStep(st, vals)}}`).join("\\n\\n---\\n\\n");
+      copyText(md);
+      return;
+    }}
+    if (e.target.closest("#wf-share-chain")) {{
+      const hash = encodeWorkflowHash(wf.id, vals);
+      const url = location.href.split("#")[0] + hash;
+      try {{ history.replaceState(null, "", hash); }} catch(err) {{}}
+      copyText(url);
+      showToast(T().shareCopied);
+      return;
+    }}
+    if (e.target.closest("#wf-del-chain")) {{
+      state.customWorkflows = state.customWorkflows.filter(w => w.id !== wf.id);
+      store.set("uac_workflows", state.customWorkflows);
+      state.wfActiveId = BUILTIN_WORKFLOWS[0].id;
+      renderStats();
+      renderWorkflows();
+      return;
+    }}
+    const cpBtn = e.target.closest("[data-wf-copy]");
+    if (cpBtn) {{
+      const st = wf.steps[Number(cpBtn.dataset.wfCopy)];
+      if (st) copyText(formatWorkflowStep(st, vals));
+      return;
+    }}
+    const sendBtn = e.target.closest("[data-wf-send]");
+    if (sendBtn) {{
+      const st = wf.steps[Number(sendBtn.dataset.wfSend)];
+      if (!st) return;
+      const byCmd = new Map(allCommands().map(c => [c.command.toLowerCase(), c.id]));
+      const ids = (st.cmds || []).map(tok => byCmd.get(tok.toLowerCase())).filter(Boolean);
+      state.builderIds = ids;
+      store.set("uac_builder", state.builderIds);
+      $("pb-subject").value = interpolateTemplate(st.tpl, vals);
+      renderStats();
+      switchView("builder");
+      return;
+    }}
+    const cmdPill = e.target.closest("[data-wf-cmd]");
+    if (cmdPill) {{
+      const tok = cmdPill.dataset.wfCmd.toLowerCase();
+      const found = allCommands().find(c => c.command.toLowerCase() === tok);
+      if (found) openDetail(found.id);
+    }}
+  }});
   $("palette-input").addEventListener("input", () => {{ state.paletteIndex = 0; renderPalette(); }});
   $("palette-input").addEventListener("keydown", e => {{
     if (e.key === "ArrowDown") {{

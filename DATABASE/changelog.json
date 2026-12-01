@@ -1,6 +1,6 @@
 {
   "from_version": "1.0.0",
-  "to_version": "1.2.0",
+  "to_version": "1.3.0",
   "audited_date": "2026-11-30",
   "changes": [
     {
@@ -279,7 +279,7 @@
     {
       "type": "addition",
       "original": "- (lipsește în schița v1.0)",
-      "updated": "Domeniul 30 – 30-PLATFORM-SPECIFIC (54 comenzi reale verificate)",
+      "updated": "Domeniul 30 - 30-PLATFORM-SPECIFIC (54 comenzi reale verificate)",
       "domain": "30",
       "rule": "Regula 10 & Secțiunea 33 (Separare strictă)",
       "reason": {
@@ -287,6 +287,19 @@
         "sr-Latn": "Dodat Domen 30 sa proverenom stvarnom sintaksom (Midjourney, Stable Diffusion, ChatGPT, Claude/Claude Code, Cursor, GitHub Copilot, Suno/Udio, Runway/Kling, Perplexity), strogo odvojen od opisnih komandi.",
         "sr-Cyrl": "Додат Домен 30 са провереном стварном синтаксом (Midjourney, Stable Diffusion, ChatGPT, Claude/Claude Code, Cursor, GitHub Copilot, Suno/Udio, Runway/Kling, Perplexity), строго одвојен од описних команди.",
         "en": "Added Domain 30 containing verified real native syntax (Midjourney, Stable Diffusion, ChatGPT, Claude/Claude Code, Cursor, GitHub Copilot, Suno/Udio, Runway/Kling, Perplexity), strictly separated from descriptive commands."
+      }
+    },
+    {
+      "type": "addition",
+      "original": "Domeniul 30 (54 comenzi în v1.1.0)",
+      "updated": "Domeniul 30 extins la 76 comenzi reale verificate (+22 CLI/IDE, API & FLUX/MJ v7 în v1.3.0)",
+      "domain": "30",
+      "rule": "Extindere verificată v1.3.0 (30.9 / 30.10 / 30.11)",
+      "reason": {
+        "ro": "Adăugate 22 de comenzi și parametri nativi verificați pentru Claude Code (/model, /mcp, /memory, /cost, /plan, /diff), Aider (/add, /architect), Cursor (.cursorrules, @web), API-uri OpenAI/Anthropic/Gemini (response_format:json_schema, reasoning_effort, thinking.budget_tokens, cache_control:ephemeral, system_instruction, google_search, tool_choice, seed) și Midjourney v7 / FLUX (--iw, --oref, guidance, controlnet_strength).",
+        "sr-Latn": "Dodate 22 proverene izvorne komande i parametri za Claude Code (/model, /mcp, /memory, /cost, /plan, /diff), Aider (/add, /architect), Cursor (.cursorrules, @web), OpenAI/Anthropic/Gemini API (response_format:json_schema, reasoning_effort, thinking.budget_tokens, cache_control:ephemeral, system_instruction, google_search, tool_choice, seed) i Midjourney v7 / FLUX (--iw, --oref, guidance, controlnet_strength).",
+        "sr-Cyrl": "Додате 22 проверене изворне команде и параметри за Claude Code (/model, /mcp, /memory, /cost, /plan, /diff), Аидер (/add, /architect), Cursor (.цурсоррулес, @web), OpenAI/Anthropic/Gemini API (response_format:json_schema, reasoning_effort, тхинкинг.budget_tokens, cache_control:епхемерал, system_instruction, google_search, tool_choice, сеед) и Midjourney в7 / ФЛУX (--iw, --oref, гуиданце, controlnet_strength).",
+        "en": "Added 22 verified native commands and API parameters for Claude Code (/model, /mcp, /memory, /cost, /plan, /diff), Aider (/add, /architect), Cursor (.cursorrules, @web), OpenAI/Anthropic/Gemini APIs (response_format:json_schema, reasoning_effort, thinking.budget_tokens, cache_control:ephemeral, system_instruction, google_search, tool_choice, seed), and Midjourney v7 / FLUX (--iw, --oref, guidance, controlnet_strength)."
       }
     }
   ]

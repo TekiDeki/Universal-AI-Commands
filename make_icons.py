@@ -64,7 +64,7 @@ def make_icon(size: int, maskable: bool = False) -> Image.Image:
     tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
     odraw.text(((size - tw) / 2, size * 0.41 - th / 2), main_text, fill=(255, 255, 255, 255), font=f_main)
 
-    sub_text = "1012 CMD"
+    sub_text = "1034 CMD"
     sbbox = odraw.textbbox((0, 0), sub_text, font=f_sub)
     sw = sbbox[2] - sbbox[0]
     odraw.text(((size - sw) / 2, size * 0.69), sub_text, fill=(238, 242, 255, 230), font=f_sub)
@@ -102,9 +102,9 @@ def make_og() -> Image.Image:
     f_foot = load_font(21, bold=False, mono=True)
 
     draw.text((256, 110), "Universal AI Commands", fill=(255, 255, 255, 255), font=f_title)
-    draw.text((256, 184), "Master Catalog v1.2.0 - AI Prompt & Command Workbench", fill=(203, 213, 225, 255), font=f_sub)
+    draw.text((256, 184), "Master Catalog v1.3.0 - AI Prompt & Workflow Workbench", fill=(203, 213, 225, 255), font=f_sub)
 
-    pills = ["1,012 Commands", "30 Domains", "16 Platforms", "EN / RO / SR / CYR", "Zero Dependencies"]
+    pills = ["1,034 Commands", "76 Native Flags", "14 Workflows", "EN / RO / SR / CYR", "Zero Dependencies"]
     px = 100
     py = 294
     for label in pills:

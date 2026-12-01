@@ -45,17 +45,17 @@ vm.runInNewContext(`${hydrateCode}\nthis.OUT = DATA;`, sandbox);
 const DATA = sandbox.OUT;
 assert.equal(DATA.domains.length, 30, "Expected 30 domains");
 assert.equal(DATA.platforms.length, 16, "Expected 16 platforms");
-assert.equal(DATA.commands.length, 1012, "Expected 1012 hydrated commands");
+assert.equal(DATA.commands.length, 1034, "Expected 1034 hydrated commands");
 
 const categories = new Set(DATA.commands.map((c) => c.category_id));
-assert.equal(categories.size, 136, "Expected 136 unique categories");
+assert.equal(categories.size, 139, "Expected 139 unique categories");
 
 const uniqueCommands = new Set(DATA.commands.map((c) => c.command.toLowerCase()));
-assert.equal(uniqueCommands.size, 1012, "Expected 1012 unique command strings");
+assert.equal(uniqueCommands.size, 1034, "Expected 1034 unique command strings");
 
 // Verify Domain 30 strict separation
 const d30 = DATA.commands.filter((c) => c.domain_id === "30");
-assert.equal(d30.length, 54, "Expected 54 Domain 30 commands");
+assert.equal(d30.length, 76, "Expected 76 Domain 30 commands");
 for (const c of d30) {
   assert.equal(c.verified, true);
 }
@@ -87,7 +87,7 @@ const wbSandbox = {
   atob: (s) => Buffer.from(s, "base64").toString("binary"),
 };
 vm.runInNewContext(
-  `${wbCode}\nthis.WB = { detectConflicts, suggestSynergies, compilePrompt, buildAiConfig, encodeBuildHash, decodeBuildHash };`,
+  `${wbCode}\nthis.WB = { detectConflicts, suggestSynergies, compilePrompt, buildAiConfig, encodeBuildHash, decodeBuildHash, BUILTIN_WORKFLOWS, interpolateTemplate, encodeWorkflowHash, decodeWorkflowHash };`,
   wbSandbox
 );
 const WB = wbSandbox.WB;
@@ -161,6 +161,33 @@ assert.equal(
   JSON.stringify({ i: [byCmd("/photorealistic").id, byCmd("/16:9").id], s: "neon coffee shop", t: "midjourney" })
 );
 
+// 7. Unit-test v1.3 Workflow Chains & Domain 30 Expansion
+assert.equal(WB.BUILTIN_WORKFLOWS.length, 14, "Expected 14 curated built-in workflows");
+for (const wf of WB.BUILTIN_WORKFLOWS) {
+  assert.ok(wf.steps.length >= 3, `Workflow ${wf.id} must have >=3 steps`);
+  for (const st of wf.steps) {
+    for (const tok of st.cmds) {
+      assert.ok(
+        uniqueCommands.has(tok.toLowerCase()),
+        `Workflow ${wf.id} step "${st.title}" references unknown command "${tok}"`
+      );
+    }
+  }
+}
+assert.equal(
+  WB.interpolateTemplate("Fix {{symptom}} in {{stack}}", { stack: "Rust", symptom: "race condition" }),
+  "Fix race condition in Rust"
+);
+const wfHash = WB.encodeWorkflowHash("wf-bugfix", { stack: "Go", symptom: "nil pointer" });
+assert.equal(
+  JSON.stringify(WB.decodeWorkflowHash(wfHash)),
+  JSON.stringify({ w: "wf-bugfix", v: { stack: "Go", symptom: "nil pointer" } })
+);
+for (const nativeTok of ["/model", "/mcp", "/plan", "/architect", ".cursorrules", "response_format:json_schema", "reasoning_effort", "thinking.budget_tokens", "cache_control:ephemeral", "system_instruction", "google_search", "--oref", "guidance"]) {
+  const entry = byCmd(nativeTok);
+  assert.ok(entry && entry.domain_id === "30" && entry.verified === true, `Expected verified Domain 30 entry: ${nativeTok}`);
+}
+
 console.log(
-  `CORE TEST PASSED: ${DATA.commands.length} hydrated commands, ${DATA.domains.length} domains, ${categories.size} categories, ${jsIds.length} DOM IDs + v1.2 Workbench Engine verified.`
+  `CORE TEST PASSED: ${DATA.commands.length} hydrated commands, ${DATA.domains.length} domains, ${categories.size} categories, ${jsIds.length} DOM IDs, ${WB.BUILTIN_WORKFLOWS.length} workflows + v1.2/v1.3 Engines verified.`
 );

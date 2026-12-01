@@ -28,7 +28,7 @@
       "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
     }
   },
-  "count": 54,
+  "count": 76,
   "commands": [
     {
       "id": "PLT-MDJ-001",
@@ -4076,6 +4076,1673 @@
         "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
       },
       "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CLI-001",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.9",
+      "category": {
+        "ro": "Claude Code, Aider & Cursor (Comenzi CLI/IDE native)",
+        "sr-Latn": "Claude Code, Aider i Cursor (Izvorne CLI/IDE komande)",
+        "sr-Cyrl": "Claude Code, Аидер и Cursor (Изворне CLI/IDE команде)",
+        "en": "Claude Code, Aider & Cursor (Native CLI/IDE Commands)"
+      },
+      "subcategory": {
+        "ro": "Comandă sesiune",
+        "sr-Latn": "Komanda sesije",
+        "sr-Cyrl": "Команда сесије",
+        "en": "Session Command"
+      },
+      "specialization": {
+        "ro": "Claude Code /model",
+        "sr-Latn": "Claude Code /model",
+        "sr-Cyrl": "Claude Code /model",
+        "en": "Claude Code /model"
+      },
+      "command": "/model",
+      "name": {
+        "ro": "Claude Code /model",
+        "sr-Latn": "Claude Code /model",
+        "sr-Cyrl": "Claude Code /model",
+        "en": "Claude Code /model"
+      },
+      "description": {
+        "ro": "Comută modelul activ Claude în mijlocul unei sesiuni Claude Code fără a pierde contextul.",
+        "sr-Latn": "Menja aktivni Claude model usred Claude Code sesije bez gubitka konteksta.",
+        "sr-Cyrl": "Мења активни Claude модел усред Claude Code сесије без губитка контекста.",
+        "en": "Switches the active Claude model mid-session in Claude Code without losing conversation context."
+      },
+      "purpose": {
+        "ro": "Controlează direct contextul, costul, planificarea și revizuirea codului în fluxuri reale de dezvoltare (comandă sesiune).",
+        "sr-Latn": "Direktno kontroliše kontekst, trošak, planiranje i pregled koda u realnim razvojnim tokovima («Komanda sesije»).",
+        "sr-Cyrl": "Директно контролише контекст, трошак, планирање и преглед кода у реалним развојним токовима («Команда сесије»).",
+        "en": "Directly controls context, token budget, planning mode, and code diffs in real engineering workflows (session command)."
+      },
+      "example": "/model claude-sonnet-4-6",
+      "parameters": [
+        "/cost",
+        "/compact"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Claude"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CLI-002",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.9",
+      "category": {
+        "ro": "Claude Code, Aider & Cursor (Comenzi CLI/IDE native)",
+        "sr-Latn": "Claude Code, Aider i Cursor (Izvorne CLI/IDE komande)",
+        "sr-Cyrl": "Claude Code, Аидер и Cursor (Изворне CLI/IDE команде)",
+        "en": "Claude Code, Aider & Cursor (Native CLI/IDE Commands)"
+      },
+      "subcategory": {
+        "ro": "Integrare unelte",
+        "sr-Latn": "Integracija alata",
+        "sr-Cyrl": "Интеграција алата",
+        "en": "Tool Integration"
+      },
+      "specialization": {
+        "ro": "Claude Code /mcp",
+        "sr-Latn": "Claude Code /mcp",
+        "sr-Cyrl": "Claude Code /mcp",
+        "en": "Claude Code /mcp"
+      },
+      "command": "/mcp",
+      "name": {
+        "ro": "Claude Code /mcp",
+        "sr-Latn": "Claude Code /mcp",
+        "sr-Cyrl": "Claude Code /mcp",
+        "en": "Claude Code /mcp"
+      },
+      "description": {
+        "ro": "Afișează și gestionează serverele Model Context Protocol (MCP) conectate la Claude Code.",
+        "sr-Latn": "Prikazuje i upravlja Model Context Protocol (MCP) serverima povezanim sa Claude Code.",
+        "sr-Cyrl": "Приказује и управља Модел Цонтеxт Протоцол (МЦП) серверима повезаним са Claude Code.",
+        "en": "Inspects and manages connected Model Context Protocol (MCP) servers and OAuth status in Claude Code."
+      },
+      "purpose": {
+        "ro": "Controlează direct contextul, costul, planificarea și revizuirea codului în fluxuri reale de dezvoltare (integrare unelte).",
+        "sr-Latn": "Direktno kontroliše kontekst, trošak, planiranje i pregled koda u realnim razvojnim tokovima («Integracija alata»).",
+        "sr-Cyrl": "Директно контролише контекст, трошак, планирање и преглед кода у реалним развојним токовима («Интеграција алата»).",
+        "en": "Directly controls context, token budget, planning mode, and code diffs in real engineering workflows (tool integration)."
+      },
+      "example": "/mcp",
+      "parameters": [
+        "/init"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Claude"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CLI-003",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.9",
+      "category": {
+        "ro": "Claude Code, Aider & Cursor (Comenzi CLI/IDE native)",
+        "sr-Latn": "Claude Code, Aider i Cursor (Izvorne CLI/IDE komande)",
+        "sr-Cyrl": "Claude Code, Аидер и Cursor (Изворне CLI/IDE команде)",
+        "en": "Claude Code, Aider & Cursor (Native CLI/IDE Commands)"
+      },
+      "subcategory": {
+        "ro": "Memorie proiect",
+        "sr-Latn": "Memorija projekta",
+        "sr-Cyrl": "Меморија пројекта",
+        "en": "Project Memory"
+      },
+      "specialization": {
+        "ro": "Claude Code /memory",
+        "sr-Latn": "Claude Code /memory",
+        "sr-Cyrl": "Claude Code /memory",
+        "en": "Claude Code /memory"
+      },
+      "command": "/memory",
+      "name": {
+        "ro": "Claude Code /memory",
+        "sr-Latn": "Claude Code /memory",
+        "sr-Cyrl": "Claude Code /memory",
+        "en": "Claude Code /memory"
+      },
+      "description": {
+        "ro": "Deschide și editează fișierele persistente CLAUDE.md încărcate automat în fiecare sesiune.",
+        "sr-Latn": "Otvara i uređuje trajne CLAUDE.md datoteke koje se automatski učitavaju u svakoj sesiji.",
+        "sr-Cyrl": "Отвара и уређује трајне ЦЛАУДЕ.мд датотеке које се аутоматски учитавају у свакој сесији.",
+        "en": "Opens and edits persistent CLAUDE.md instruction files loaded automatically across Claude Code sessions."
+      },
+      "purpose": {
+        "ro": "Controlează direct contextul, costul, planificarea și revizuirea codului în fluxuri reale de dezvoltare (memorie proiect).",
+        "sr-Latn": "Direktno kontroliše kontekst, trošak, planiranje i pregled koda u realnim razvojnim tokovima («Memorija projekta»).",
+        "sr-Cyrl": "Директно контролише контекст, трошак, планирање и преглед кода у реалним развојним токовима («Меморија пројекта»).",
+        "en": "Directly controls context, token budget, planning mode, and code diffs in real engineering workflows (project memory)."
+      },
+      "example": "/memory",
+      "parameters": [
+        "/init"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Claude"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CLI-004",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.9",
+      "category": {
+        "ro": "Claude Code, Aider & Cursor (Comenzi CLI/IDE native)",
+        "sr-Latn": "Claude Code, Aider i Cursor (Izvorne CLI/IDE komande)",
+        "sr-Cyrl": "Claude Code, Аидер и Cursor (Изворне CLI/IDE команде)",
+        "en": "Claude Code, Aider & Cursor (Native CLI/IDE Commands)"
+      },
+      "subcategory": {
+        "ro": "Monitorizare cost",
+        "sr-Latn": "Praćenje troškova",
+        "sr-Cyrl": "Праћење трошкова",
+        "en": "Cost Telemetry"
+      },
+      "specialization": {
+        "ro": "Claude Code /cost",
+        "sr-Latn": "Claude Code /cost",
+        "sr-Cyrl": "Claude Code /cost",
+        "en": "Claude Code /cost"
+      },
+      "command": "/cost",
+      "name": {
+        "ro": "Claude Code /cost",
+        "sr-Latn": "Claude Code /cost",
+        "sr-Cyrl": "Claude Code /cost",
+        "en": "Claude Code /cost"
+      },
+      "description": {
+        "ro": "Raportează consumul exact de tokeni, durata și costul estimat al sesiunii curente Claude Code.",
+        "sr-Latn": "Prikazuje tačnu potrošnju tokena, trajanje i procenjeni trošak trenutne Claude Code sesije.",
+        "sr-Cyrl": "Приказује тачну потрошњу токена, трајање и процењени трошак тренутне Claude Code сесије.",
+        "en": "Reports exact token consumption, cache hits, duration, and estimated spend for the active Claude Code session."
+      },
+      "purpose": {
+        "ro": "Controlează direct contextul, costul, planificarea și revizuirea codului în fluxuri reale de dezvoltare (monitorizare cost).",
+        "sr-Latn": "Direktno kontroliše kontekst, trošak, planiranje i pregled koda u realnim razvojnim tokovima («Praćenje troškova»).",
+        "sr-Cyrl": "Директно контролише контекст, трошак, планирање и преглед кода у реалним развојним токовима («Праћење трошкова»).",
+        "en": "Directly controls context, token budget, planning mode, and code diffs in real engineering workflows (cost telemetry)."
+      },
+      "example": "/cost",
+      "parameters": [
+        "/compact"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Claude"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CLI-005",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.9",
+      "category": {
+        "ro": "Claude Code, Aider & Cursor (Comenzi CLI/IDE native)",
+        "sr-Latn": "Claude Code, Aider i Cursor (Izvorne CLI/IDE komande)",
+        "sr-Cyrl": "Claude Code, Аидер и Cursor (Изворне CLI/IDE команде)",
+        "en": "Claude Code, Aider & Cursor (Native CLI/IDE Commands)"
+      },
+      "subcategory": {
+        "ro": "Mod planificare",
+        "sr-Latn": "Režim planiranja",
+        "sr-Cyrl": "Режим планирања",
+        "en": "Planning Mode"
+      },
+      "specialization": {
+        "ro": "Claude Code /plan",
+        "sr-Latn": "Claude Code /plan",
+        "sr-Cyrl": "Claude Code /plan",
+        "en": "Claude Code /plan"
+      },
+      "command": "/plan",
+      "name": {
+        "ro": "Claude Code /plan",
+        "sr-Latn": "Claude Code /plan",
+        "sr-Cyrl": "Claude Code /plan",
+        "en": "Claude Code /plan"
+      },
+      "description": {
+        "ro": "Activează modul read-only de planificare arhitecturală înainte de a modifica fișiere pe disc.",
+        "sr-Latn": "Aktivira režim arhitektonskog planiranja bez izmena datoteka pre odobrenja plana.",
+        "sr-Cyrl": "Активира режим архитектонског планирања без измена датотека пре одобрења плана.",
+        "en": "Enters read-only architectural planning mode to inspect code and propose a plan before editing files."
+      },
+      "purpose": {
+        "ro": "Controlează direct contextul, costul, planificarea și revizuirea codului în fluxuri reale de dezvoltare (mod planificare).",
+        "sr-Latn": "Direktno kontroliše kontekst, trošak, planiranje i pregled koda u realnim razvojnim tokovima («Režim planiranja»).",
+        "sr-Cyrl": "Директно контролише контекст, трошак, планирање и преглед кода у реалним развојним токовима («Режим планирања»).",
+        "en": "Directly controls context, token budget, planning mode, and code diffs in real engineering workflows (planning mode)."
+      },
+      "example": "/plan Refactor authentication middleware to support key rotation",
+      "parameters": [
+        "/review",
+        "/diff"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Claude"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CLI-006",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.9",
+      "category": {
+        "ro": "Claude Code, Aider & Cursor (Comenzi CLI/IDE native)",
+        "sr-Latn": "Claude Code, Aider i Cursor (Izvorne CLI/IDE komande)",
+        "sr-Cyrl": "Claude Code, Аидер и Cursor (Изворне CLI/IDE команде)",
+        "en": "Claude Code, Aider & Cursor (Native CLI/IDE Commands)"
+      },
+      "subcategory": {
+        "ro": "Revizuire schimbări",
+        "sr-Latn": "Pregled izmena",
+        "sr-Cyrl": "Преглед измена",
+        "en": "Diff Inspection"
+      },
+      "specialization": {
+        "ro": "CLI /diff",
+        "sr-Latn": "CLI /diff",
+        "sr-Cyrl": "CLI /diff",
+        "en": "CLI /diff"
+      },
+      "command": "/diff",
+      "name": {
+        "ro": "CLI /diff",
+        "sr-Latn": "CLI /diff",
+        "sr-Cyrl": "CLI /diff",
+        "en": "CLI /diff"
+      },
+      "description": {
+        "ro": "Afișează modificările Git curente generate de agent pentru verificare înainte de commit.",
+        "sr-Latn": "Prikazuje trenutne Git izmene koje je generisao agent radi provere pre commit-a.",
+        "sr-Cyrl": "Приказује тренутне Гит измене које је генерисао агент ради провере пре цоммит-а.",
+        "en": "Displays uncommitted Git diffs produced during the session for rapid inspection before committing."
+      },
+      "purpose": {
+        "ro": "Controlează direct contextul, costul, planificarea și revizuirea codului în fluxuri reale de dezvoltare (revizuire schimbări).",
+        "sr-Latn": "Direktno kontroliše kontekst, trošak, planiranje i pregled koda u realnim razvojnim tokovima («Pregled izmena»).",
+        "sr-Cyrl": "Директно контролише контекст, трошак, планирање и преглед кода у реалним развојним токовима («Преглед измена»).",
+        "en": "Directly controls context, token budget, planning mode, and code diffs in real engineering workflows (diff inspection)."
+      },
+      "example": "/diff",
+      "parameters": [
+        "/review"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Claude",
+        "Cursor"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CLI-007",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.9",
+      "category": {
+        "ro": "Claude Code, Aider & Cursor (Comenzi CLI/IDE native)",
+        "sr-Latn": "Claude Code, Aider i Cursor (Izvorne CLI/IDE komande)",
+        "sr-Cyrl": "Claude Code, Аидер и Cursor (Изворне CLI/IDE команде)",
+        "en": "Claude Code, Aider & Cursor (Native CLI/IDE Commands)"
+      },
+      "subcategory": {
+        "ro": "Context fișiere",
+        "sr-Latn": "Kontekst datoteka",
+        "sr-Cyrl": "Контекст датотека",
+        "en": "File Context"
+      },
+      "specialization": {
+        "ro": "Aider /add",
+        "sr-Latn": "Aider /add",
+        "sr-Cyrl": "Аидер /add",
+        "en": "Aider /add"
+      },
+      "command": "/add",
+      "name": {
+        "ro": "Aider /add",
+        "sr-Latn": "Aider /add",
+        "sr-Cyrl": "Аидер /add",
+        "en": "Aider /add"
+      },
+      "description": {
+        "ro": "Adaugă explicit fișiere sursă în contextul de editare al sesiunii Aider.",
+        "sr-Latn": "Eksplicitno dodaje izvorne datoteke u kontekst za uređivanje u Aider sesiji.",
+        "sr-Cyrl": "Експлицитно додаје изворне датотеке у контекст за уређивање у Аидер сесији.",
+        "en": "Explicitly adds specified source files into the active editable context in Aider CLI sessions."
+      },
+      "purpose": {
+        "ro": "Controlează direct contextul, costul, planificarea și revizuirea codului în fluxuri reale de dezvoltare (context fișiere).",
+        "sr-Latn": "Direktno kontroliše kontekst, trošak, planiranje i pregled koda u realnim razvojnim tokovima («Kontekst datoteka»).",
+        "sr-Cyrl": "Директно контролише контекст, трошак, планирање и преглед кода у реалним развојним токовима («Контекст датотека»).",
+        "en": "Directly controls context, token budget, planning mode, and code diffs in real engineering workflows (file context)."
+      },
+      "example": "/add src/auth.ts tests/auth.test.ts",
+      "parameters": [
+        "/diff",
+        "/architect"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Cursor",
+        "Claude"
+      ],
+      "synonyms": [
+        "@files"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CLI-008",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.9",
+      "category": {
+        "ro": "Claude Code, Aider & Cursor (Comenzi CLI/IDE native)",
+        "sr-Latn": "Claude Code, Aider i Cursor (Izvorne CLI/IDE komande)",
+        "sr-Cyrl": "Claude Code, Аидер и Cursor (Изворне CLI/IDE команде)",
+        "en": "Claude Code, Aider & Cursor (Native CLI/IDE Commands)"
+      },
+      "subcategory": {
+        "ro": "Mod dublu-model",
+        "sr-Latn": "Režim dva modela",
+        "sr-Cyrl": "Режим два модела",
+        "en": "Dual-Model Mode"
+      },
+      "specialization": {
+        "ro": "Aider /architect",
+        "sr-Latn": "Aider /architect",
+        "sr-Cyrl": "Аидер /architect",
+        "en": "Aider /architect"
+      },
+      "command": "/architect",
+      "name": {
+        "ro": "Aider /architect",
+        "sr-Latn": "Aider /architect",
+        "sr-Cyrl": "Аидер /architect",
+        "en": "Aider /architect"
+      },
+      "description": {
+        "ro": "Separă raționamentul de arhitectură (model de reasoning) de aplicarea editărilor de cod.",
+        "sr-Latn": "Razdvaja arhitektonsko rezonovanje (reasoning model) od primene izmena u kodu.",
+        "sr-Cyrl": "Раздваја архитектонско резоновање (реасонинг модел) од примене измена у коду.",
+        "en": "Separates high-level architectural reasoning from code-edit application using a paired architect/editor flow."
+      },
+      "purpose": {
+        "ro": "Controlează direct contextul, costul, planificarea și revizuirea codului în fluxuri reale de dezvoltare (mod dublu-model).",
+        "sr-Latn": "Direktno kontroliše kontekst, trošak, planiranje i pregled koda u realnim razvojnim tokovima («Režim dva modela»).",
+        "sr-Cyrl": "Директно контролише контекст, трошак, планирање и преглед кода у реалним развојним токовима («Режим два модела»).",
+        "en": "Directly controls context, token budget, planning mode, and code diffs in real engineering workflows (Dual-Model mode)."
+      },
+      "example": "/architect Design zero-downtime schema migration for orders table",
+      "parameters": [
+        "/add",
+        "/diff"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Claude",
+        "ChatGPT"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CLI-009",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.9",
+      "category": {
+        "ro": "Claude Code, Aider & Cursor (Comenzi CLI/IDE native)",
+        "sr-Latn": "Claude Code, Aider i Cursor (Izvorne CLI/IDE komande)",
+        "sr-Cyrl": "Claude Code, Аидер и Cursor (Изворне CLI/IDE команде)",
+        "en": "Claude Code, Aider & Cursor (Native CLI/IDE Commands)"
+      },
+      "subcategory": {
+        "ro": "Reguli proiect",
+        "sr-Latn": "Pravila projekta",
+        "sr-Cyrl": "Правила пројекта",
+        "en": "Project Rules"
+      },
+      "specialization": {
+        "ro": "Cursor .cursorrules",
+        "sr-Latn": "Cursor .cursorrules",
+        "sr-Cyrl": "Cursor .цурсоррулес",
+        "en": "Cursor .cursorrules"
+      },
+      "command": ".cursorrules",
+      "name": {
+        "ro": "Cursor .cursorrules",
+        "sr-Latn": "Cursor .cursorrules",
+        "sr-Cyrl": "Cursor .цурсоррулес",
+        "en": "Cursor .cursorrules"
+      },
+      "description": {
+        "ro": "Fișier de reguli persistente la rădăcina proiectului citit automat de Cursor în Chat și Composer.",
+        "sr-Latn": "Datoteka trajnih pravila u korenu projekta koju Cursor automatski čita u Chat i Composer režimu.",
+        "sr-Cyrl": "Датотека трајних правила у корену пројекта коју Cursor аутоматски чита у Цхат и Цомпосер режиму.",
+        "en": "Repository-root rules file read automatically by Cursor to enforce stack, style, and command conventions."
+      },
+      "purpose": {
+        "ro": "Controlează direct contextul, costul, planificarea și revizuirea codului în fluxuri reale de dezvoltare (reguli proiect).",
+        "sr-Latn": "Direktno kontroliše kontekst, trošak, planiranje i pregled koda u realnim razvojnim tokovima («Pravila projekta»).",
+        "sr-Cyrl": "Директно контролише контекст, трошак, планирање и преглед кода у реалним развојним токовима («Правила пројекта»).",
+        "en": "Directly controls context, token budget, planning mode, and code diffs in real engineering workflows (project rules)."
+      },
+      "example": ".cursorrules: Always write TypeScript strict mode and colocate unit tests",
+      "parameters": [
+        "@codebase",
+        "@docs"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Cursor"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CLI-010",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.9",
+      "category": {
+        "ro": "Claude Code, Aider & Cursor (Comenzi CLI/IDE native)",
+        "sr-Latn": "Claude Code, Aider i Cursor (Izvorne CLI/IDE komande)",
+        "sr-Cyrl": "Claude Code, Аидер и Cursor (Изворне CLI/IDE команде)",
+        "en": "Claude Code, Aider & Cursor (Native CLI/IDE Commands)"
+      },
+      "subcategory": {
+        "ro": "Căutare web live",
+        "sr-Latn": "Veb pretraga uživo",
+        "sr-Cyrl": "Веб претрага уживо",
+        "en": "Live Web Context"
+      },
+      "specialization": {
+        "ro": "Cursor @web",
+        "sr-Latn": "Cursor @web",
+        "sr-Cyrl": "Cursor @web",
+        "en": "Cursor @web"
+      },
+      "command": "@web",
+      "name": {
+        "ro": "Cursor @web",
+        "sr-Latn": "Cursor @web",
+        "sr-Cyrl": "Cursor @web",
+        "en": "Cursor @web"
+      },
+      "description": {
+        "ro": "Declanșează o căutare web în timp real în Cursor pentru documentație și API-uri recente.",
+        "sr-Latn": "Pokreće veb pretragu u realnom vremenu u Cursor-u za najnoviju dokumentaciju i API promene.",
+        "sr-Cyrl": "Покреће веб претрагу у реалном времену у Cursor-у за најновију документацију и API промене.",
+        "en": "Triggers live web search inside Cursor to pull up-to-date framework docs and release notes into context."
+      },
+      "purpose": {
+        "ro": "Controlează direct contextul, costul, planificarea și revizuirea codului în fluxuri reale de dezvoltare (căutare web live).",
+        "sr-Latn": "Direktno kontroliše kontekst, trošak, planiranje i pregled koda u realnim razvojnim tokovima («Veb pretraga uživo»).",
+        "sr-Cyrl": "Директно контролише контекст, трошак, планирање и преглед кода у реалним развојним токовима («Веб претрага уживо»).",
+        "en": "Directly controls context, token budget, planning mode, and code diffs in real engineering workflows (live web context)."
+      },
+      "example": "@web latest PostgreSQL 17 JSON_TABLE syntax examples",
+      "parameters": [
+        "@docs"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Cursor"
+      ],
+      "synonyms": [
+        "/research"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-API-001",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.10",
+      "category": {
+        "ro": "Parametri Nativi API (OpenAI, Anthropic & Gemini)",
+        "sr-Latn": "Izvorni API parametri (OpenAI, Anthropic i Gemini)",
+        "sr-Cyrl": "Изворни API параметри (OpenAI, Anthropic и Gemini)",
+        "en": "Native LLM API Parameters (OpenAI, Anthropic & Gemini)"
+      },
+      "subcategory": {
+        "ro": "Constrângere schemă",
+        "sr-Latn": "Ograničenje šeme",
+        "sr-Cyrl": "Ограничење шеме",
+        "en": "Schema Enforcement"
+      },
+      "specialization": {
+        "ro": "Structured Outputs (json_schema)",
+        "sr-Latn": "Strukturisani izlaz (json_schema)",
+        "sr-Cyrl": "Структурисани излаз (json_schema)",
+        "en": "Structured Outputs (json_schema)"
+      },
+      "command": "response_format:json_schema",
+      "name": {
+        "ro": "Structured Outputs (json_schema)",
+        "sr-Latn": "Strukturisani izlaz (json_schema)",
+        "sr-Cyrl": "Структурисани излаз (json_schema)",
+        "en": "Structured Outputs (json_schema)"
+      },
+      "description": {
+        "ro": "Impune conformitate strictă cu o schemă JSON definită prin decodare constrânsă la nivel de token.",
+        "sr-Latn": "Nameće strogu usklađenost sa JSON šemom putem ograničenog dekodiranja na nivou tokena.",
+        "sr-Cyrl": "Намеће строгу усклађеност са JSON шемом путем ограниченог декодирања на нивоу токена.",
+        "en": "Enforces strict adherence to a caller-supplied JSON Schema via constrained decoding."
+      },
+      "purpose": {
+        "ro": "Oferă control programatic exact asupra formatului, costului, latenței și raționamentului (constrângere schemă).",
+        "sr-Latn": "Pruža preciznu programsku kontrolu nad formatom, troškom, latencijom i rezonovanjem («Ograničenje šeme»).",
+        "sr-Cyrl": "Пружа прецизну програмску контролу над форматом, трошком, латенцијом и резоновањем («Ограничење шеме»).",
+        "en": "Provides exact programmatic control over schema validity, cost, latency, and reasoning depth (schema enforcement)."
+      },
+      "example": "response_format: { type: 'json_schema', json_schema: { name: 'audit', strict: true, schema: {...} } }",
+      "parameters": [
+        "temperature",
+        "seed"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/jsonoutput"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-API-002",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.10",
+      "category": {
+        "ro": "Parametri Nativi API (OpenAI, Anthropic & Gemini)",
+        "sr-Latn": "Izvorni API parametri (OpenAI, Anthropic i Gemini)",
+        "sr-Cyrl": "Изворни API параметри (OpenAI, Anthropic и Gemini)",
+        "en": "Native LLM API Parameters (OpenAI, Anthropic & Gemini)"
+      },
+      "subcategory": {
+        "ro": "Buget raționament",
+        "sr-Latn": "Budžet rezonovanja",
+        "sr-Cyrl": "Буџет резоновања",
+        "en": "Reasoning Budget"
+      },
+      "specialization": {
+        "ro": "OpenAI reasoning_effort",
+        "sr-Latn": "OpenAI reasoning_effort",
+        "sr-Cyrl": "OpenAI reasoning_effort",
+        "en": "OpenAI reasoning_effort"
+      },
+      "command": "reasoning_effort",
+      "name": {
+        "ro": "OpenAI reasoning_effort",
+        "sr-Latn": "OpenAI reasoning_effort",
+        "sr-Cyrl": "OpenAI reasoning_effort",
+        "en": "OpenAI reasoning_effort"
+      },
+      "description": {
+        "ro": "Controlează adâncimea raționamentului intern (low, medium, high) pentru modelele OpenAI de tip reasoning.",
+        "sr-Latn": "Kontroliše dubinu internog rezonovanja (low, medium, high) kod OpenAI reasoning modela.",
+        "sr-Cyrl": "Контролише дубину интерног резоновања (лоw, медиум, хигх) код OpenAI реасонинг модела.",
+        "en": "Controls internal reasoning token depth (low, medium, high) on OpenAI reasoning-capable models."
+      },
+      "purpose": {
+        "ro": "Oferă control programatic exact asupra formatului, costului, latenței și raționamentului (buget raționament).",
+        "sr-Latn": "Pruža preciznu programsku kontrolu nad formatom, troškom, latencijom i rezonovanjem («Budžet rezonovanja»).",
+        "sr-Cyrl": "Пружа прецизну програмску контролу над форматом, трошком, латенцијом и резоновањем («Буџет резоновања»).",
+        "en": "Provides exact programmatic control over schema validity, cost, latency, and reasoning depth (reasoning budget)."
+      },
+      "example": "reasoning_effort: 'high'",
+      "parameters": [
+        "max_tokens"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/deepdive"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-API-003",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.10",
+      "category": {
+        "ro": "Parametri Nativi API (OpenAI, Anthropic & Gemini)",
+        "sr-Latn": "Izvorni API parametri (OpenAI, Anthropic i Gemini)",
+        "sr-Cyrl": "Изворни API параметри (OpenAI, Anthropic и Gemini)",
+        "en": "Native LLM API Parameters (OpenAI, Anthropic & Gemini)"
+      },
+      "subcategory": {
+        "ro": "Buget gândire",
+        "sr-Latn": "Budžet razmišljanja",
+        "sr-Cyrl": "Буџет размишљања",
+        "en": "Thinking Budget"
+      },
+      "specialization": {
+        "ro": "Claude thinking.budget_tokens",
+        "sr-Latn": "Claude thinking.budget_tokens",
+        "sr-Cyrl": "Claude тхинкинг.budget_tokens",
+        "en": "Claude thinking.budget_tokens"
+      },
+      "command": "thinking.budget_tokens",
+      "name": {
+        "ro": "Claude thinking.budget_tokens",
+        "sr-Latn": "Claude thinking.budget_tokens",
+        "sr-Cyrl": "Claude тхинкинг.budget_tokens",
+        "en": "Claude thinking.budget_tokens"
+      },
+      "description": {
+        "ro": "Stabilește bugetul maxim de tokeni dedicat raționamentului extins în Anthropic Messages API.",
+        "sr-Latn": "Određuje maksimalni budžet tokena posvećen proširenom razmišljanju u Anthropic Messages API-ju.",
+        "sr-Cyrl": "Одређује максимални буџет токена посвећен проширеном размишљању у Anthropic Мессагес API-ју.",
+        "en": "Sets the explicit maximum token budget allocated to extended thinking in the Anthropic Messages API."
+      },
+      "purpose": {
+        "ro": "Oferă control programatic exact asupra formatului, costului, latenței și raționamentului (buget gândire).",
+        "sr-Latn": "Pruža preciznu programsku kontrolu nad formatom, troškom, latencijom i rezonovanjem («Budžet razmišljanja»).",
+        "sr-Cyrl": "Пружа прецизну програмску контролу над форматом, трошком, латенцијом и резоновањем («Буџет размишљања»).",
+        "en": "Provides exact programmatic control over schema validity, cost, latency, and reasoning depth (thinking budget)."
+      },
+      "example": "thinking: { type: 'enabled', budget_tokens: 8000 }",
+      "parameters": [
+        "extended_thinking",
+        "max_tokens"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "Claude"
+      ],
+      "synonyms": [
+        "/deepdive"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-API-004",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.10",
+      "category": {
+        "ro": "Parametri Nativi API (OpenAI, Anthropic & Gemini)",
+        "sr-Latn": "Izvorni API parametri (OpenAI, Anthropic i Gemini)",
+        "sr-Cyrl": "Изворни API параметри (OpenAI, Anthropic и Gemini)",
+        "en": "Native LLM API Parameters (OpenAI, Anthropic & Gemini)"
+      },
+      "subcategory": {
+        "ro": "Optimizare cost/latență",
+        "sr-Latn": "Optimizacija troška i latencije",
+        "sr-Cyrl": "Оптимизација трошка и латенције",
+        "en": "Prompt Caching"
+      },
+      "specialization": {
+        "ro": "Anthropic Prompt Caching",
+        "sr-Latn": "Anthropic Prompt Caching",
+        "sr-Cyrl": "Anthropic Prompt Цацхинг",
+        "en": "Anthropic Prompt Caching"
+      },
+      "command": "cache_control:ephemeral",
+      "name": {
+        "ro": "Anthropic Prompt Caching",
+        "sr-Latn": "Anthropic Prompt Caching",
+        "sr-Cyrl": "Anthropic Prompt Цацхинг",
+        "en": "Anthropic Prompt Caching"
+      },
+      "description": {
+        "ro": "Marchează blocuri mari de context (documentație, cod, reguli) pentru cache rapid și reducerea costului.",
+        "sr-Latn": "Označava velike blokove konteksta (dokumentacija, kod, pravila) za keširanje i niže troškove.",
+        "sr-Cyrl": "Означава велике блокове контекста (документација, код, правила) за кеширање и ниже трошкове.",
+        "en": "Marks large reusable prompt prefixes for server-side caching to cut latency and input token cost."
+      },
+      "purpose": {
+        "ro": "Oferă control programatic exact asupra formatului, costului, latenței și raționamentului (optimizare cost/latență).",
+        "sr-Latn": "Pruža preciznu programsku kontrolu nad formatom, troškom, latencijom i rezonovanjem («Optimizacija troška i latencije»).",
+        "sr-Cyrl": "Пружа прецизну програмску контролу над форматом, трошком, латенцијом и резоновањем («Оптимизација трошка и латенције»).",
+        "en": "Provides exact programmatic control over schema validity, cost, latency, and reasoning depth (prompt caching)."
+      },
+      "example": "cache_control: { type: 'ephemeral' }",
+      "parameters": [
+        "max_tokens"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "Claude"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-API-005",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.10",
+      "category": {
+        "ro": "Parametri Nativi API (OpenAI, Anthropic & Gemini)",
+        "sr-Latn": "Izvorni API parametri (OpenAI, Anthropic i Gemini)",
+        "sr-Cyrl": "Изворни API параметри (OpenAI, Anthropic и Gemini)",
+        "en": "Native LLM API Parameters (OpenAI, Anthropic & Gemini)"
+      },
+      "subcategory": {
+        "ro": "Instrucțiune sistem",
+        "sr-Latn": "Sistemska instrukcija",
+        "sr-Cyrl": "Системска инструкција",
+        "en": "System Instruction"
+      },
+      "specialization": {
+        "ro": "Gemini system_instruction",
+        "sr-Latn": "Gemini system_instruction",
+        "sr-Cyrl": "Gemini system_instruction",
+        "en": "Gemini system_instruction"
+      },
+      "command": "system_instruction",
+      "name": {
+        "ro": "Gemini system_instruction",
+        "sr-Latn": "Gemini system_instruction",
+        "sr-Cyrl": "Gemini system_instruction",
+        "en": "Gemini system_instruction"
+      },
+      "description": {
+        "ro": "Parametrul oficial Gemini API pentru definirea rolului, tonului și regulilor globale ale modelului.",
+        "sr-Latn": "Zvanični Gemini API parametar za definisanje uloge, tona i globalnih pravila modela.",
+        "sr-Cyrl": "Званични Gemini API параметар за дефинисање улоге, тона и глобалних правила модела.",
+        "en": "Official Google Gemini API parameter separating persistent system directives from user turns."
+      },
+      "purpose": {
+        "ro": "Oferă control programatic exact asupra formatului, costului, latenței și raționamentului (instrucțiune sistem).",
+        "sr-Latn": "Pruža preciznu programsku kontrolu nad formatom, troškom, latencijom i rezonovanjem («Sistemska instrukcija»).",
+        "sr-Cyrl": "Пружа прецизну програмску контролу над форматом, трошком, латенцијом и резоновањем («Системска инструкција»).",
+        "en": "Provides exact programmatic control over schema validity, cost, latency, and reasoning depth (system instruction)."
+      },
+      "example": "system_instruction: 'Respond strictly in valid JSON without markdown fences.'",
+      "parameters": [
+        "temperature"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "Gemini"
+      ],
+      "synonyms": [
+        "/followinstructions"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-API-006",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.10",
+      "category": {
+        "ro": "Parametri Nativi API (OpenAI, Anthropic & Gemini)",
+        "sr-Latn": "Izvorni API parametri (OpenAI, Anthropic i Gemini)",
+        "sr-Cyrl": "Изворни API параметри (OpenAI, Anthropic и Gemini)",
+        "en": "Native LLM API Parameters (OpenAI, Anthropic & Gemini)"
+      },
+      "subcategory": {
+        "ro": "Ancorare web",
+        "sr-Latn": "Veb uzemljenje",
+        "sr-Cyrl": "Веб уземљење",
+        "en": "Search Grounding"
+      },
+      "specialization": {
+        "ro": "Gemini Google Search Grounding",
+        "sr-Latn": "Gemini Google Search uzemljenje",
+        "sr-Cyrl": "Gemini Google Сеарцх уземљење",
+        "en": "Gemini Google Search Grounding"
+      },
+      "command": "google_search",
+      "name": {
+        "ro": "Gemini Google Search Grounding",
+        "sr-Latn": "Gemini Google Search uzemljenje",
+        "sr-Cyrl": "Gemini Google Сеарцх уземљење",
+        "en": "Gemini Google Search Grounding"
+      },
+      "description": {
+        "ro": "Activează ancorarea răspunsurilor Gemini în rezultate Google Search live cu surse citabile.",
+        "sr-Latn": "Aktivira uzemljenje Gemini odgovora u rezultatima Google pretrage uživo sa izvorima.",
+        "sr-Cyrl": "Активира уземљење Gemini одговора у резултатима Google претраге уживо са изворима.",
+        "en": "Enables live Google Search grounding in the Gemini API to verify current facts with citations."
+      },
+      "purpose": {
+        "ro": "Oferă control programatic exact asupra formatului, costului, latenței și raționamentului (ancorare web).",
+        "sr-Latn": "Pruža preciznu programsku kontrolu nad formatom, troškom, latencijom i rezonovanjem («Veb uzemljenje»).",
+        "sr-Cyrl": "Пружа прецизну програмску контролу над форматом, трошком, латенцијом и резоновањем («Веб уземљење»).",
+        "en": "Provides exact programmatic control over schema validity, cost, latency, and reasoning depth (search grounding)."
+      },
+      "example": "tools: [{ google_search: {} }]",
+      "parameters": [
+        "system_instruction"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Gemini"
+      ],
+      "synonyms": [
+        "/citesources",
+        "/factcheck"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-API-007",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.10",
+      "category": {
+        "ro": "Parametri Nativi API (OpenAI, Anthropic & Gemini)",
+        "sr-Latn": "Izvorni API parametri (OpenAI, Anthropic i Gemini)",
+        "sr-Cyrl": "Изворни API параметри (OpenAI, Anthropic и Gemini)",
+        "en": "Native LLM API Parameters (OpenAI, Anthropic & Gemini)"
+      },
+      "subcategory": {
+        "ro": "Orchestrare unelte",
+        "sr-Latn": "Orkestracija alata",
+        "sr-Cyrl": "Оркестрација алата",
+        "en": "Tool Routing"
+      },
+      "specialization": {
+        "ro": "API tool_choice",
+        "sr-Latn": "API tool_choice",
+        "sr-Cyrl": "API tool_choice",
+        "en": "API tool_choice"
+      },
+      "command": "tool_choice",
+      "name": {
+        "ro": "API tool_choice",
+        "sr-Latn": "API tool_choice",
+        "sr-Cyrl": "API tool_choice",
+        "en": "API tool_choice"
+      },
+      "description": {
+        "ro": "Forțează modelul să aleagă automat, să apeleze obligatoriu o unealtă sau o funcție anume.",
+        "sr-Latn": "Primorava model da automatski izabere, obavezno pozove alat ili tačno određenu funkciju.",
+        "sr-Cyrl": "Приморава модел да аутоматски изабере, обавезно позове алат или тачно одређену функцију.",
+        "en": "Directs function-calling behavior: auto, none, required, or forcing a specific tool by name."
+      },
+      "purpose": {
+        "ro": "Oferă control programatic exact asupra formatului, costului, latenței și raționamentului (orchestrare unelte).",
+        "sr-Latn": "Pruža preciznu programsku kontrolu nad formatom, troškom, latencijom i rezonovanjem («Orkestracija alata»).",
+        "sr-Cyrl": "Пружа прецизну програмску контролу над форматом, трошком, латенцијом и резоновањем («Оркестрација алата»).",
+        "en": "Provides exact programmatic control over schema validity, cost, latency, and reasoning depth (tool routing)."
+      },
+      "example": "tool_choice: 'required'",
+      "parameters": [
+        "response_format:json_schema"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-API-008",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.10",
+      "category": {
+        "ro": "Parametri Nativi API (OpenAI, Anthropic & Gemini)",
+        "sr-Latn": "Izvorni API parametri (OpenAI, Anthropic i Gemini)",
+        "sr-Cyrl": "Изворни API параметри (OpenAI, Anthropic и Gemini)",
+        "en": "Native LLM API Parameters (OpenAI, Anthropic & Gemini)"
+      },
+      "subcategory": {
+        "ro": "Reproductibilitate",
+        "sr-Latn": "Reproduktivnost",
+        "sr-Cyrl": "Репродуктивност",
+        "en": "Reproducibility"
+      },
+      "specialization": {
+        "ro": "API Determinism seed",
+        "sr-Latn": "API deterministički seed",
+        "sr-Cyrl": "API детерминистички сеед",
+        "en": "API Reproducibility seed"
+      },
+      "command": "seed",
+      "name": {
+        "ro": "API Determinism seed",
+        "sr-Latn": "API deterministički seed",
+        "sr-Cyrl": "API детерминистички сеед",
+        "en": "API Reproducibility seed"
+      },
+      "description": {
+        "ro": "Îmbunătățește reproductibilitatea răspunsurilor în teste automate și evaluări de regresie.",
+        "sr-Latn": "Poboljšava reproduktivnost izlaza u automatizovanim testovima i regresionim evaluacijama.",
+        "sr-Cyrl": "Побољшава репродуктивност излаза у аутоматизованим тестовима и регресионим евалуацијама.",
+        "en": "Provides best-effort deterministic sampling across repeated API runs for evaluation and testing."
+      },
+      "purpose": {
+        "ro": "Oferă control programatic exact asupra formatului, costului, latenței și raționamentului (reproductibilitate).",
+        "sr-Latn": "Pruža preciznu programsku kontrolu nad formatom, troškom, latencijom i rezonovanjem («Reproduktivnost»).",
+        "sr-Cyrl": "Пружа прецизну програмску контролу над форматом, трошком, латенцијом и резоновањем («Репродуктивност»).",
+        "en": "Provides exact programmatic control over schema validity, cost, latency, and reasoning depth (reproducibility)."
+      },
+      "example": "seed: 42",
+      "parameters": [
+        "temperature"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "ChatGPT",
+        "Gemini"
+      ],
+      "synonyms": [
+        "--seed"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-VIS-001",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.11",
+      "category": {
+        "ro": "Parametri Avansați Midjourney v7, FLUX & ComfyUI",
+        "sr-Latn": "Napredni parametri Midjourney v7, FLUX i ComfyUI",
+        "sr-Cyrl": "Напредни параметри Midjourney в7, ФЛУX и ComfyUI",
+        "en": "Advanced Midjourney v7, FLUX & ComfyUI Parameters"
+      },
+      "subcategory": {
+        "ro": "Pondere imagine",
+        "sr-Latn": "Težina slike",
+        "sr-Cyrl": "Тежина слике",
+        "en": "Image Weight"
+      },
+      "specialization": {
+        "ro": "Midjourney Image Weight (--iw)",
+        "sr-Latn": "Midjourney težina slike (--iw)",
+        "sr-Cyrl": "Midjourney тежина слике (--iw)",
+        "en": "Midjourney Image Weight (--iw)"
+      },
+      "command": "--iw",
+      "name": {
+        "ro": "Midjourney Image Weight (--iw)",
+        "sr-Latn": "Midjourney težina slike (--iw)",
+        "sr-Cyrl": "Midjourney тежина слике (--iw)",
+        "en": "Midjourney Image Weight (--iw)"
+      },
+      "description": {
+        "ro": "Reglează ponderea imaginii de referință față de textul promptului (0 până la 3 în Midjourney v6+).",
+        "sr-Latn": "Podešava težinu referentne slike u odnosu na tekst prompta (0 do 3 u Midjourney v6+).",
+        "sr-Cyrl": "Подешава тежину референтне слике у односу на текст промпта (0 до 3 у Midjourney в6+).",
+        "en": "Controls how strongly an image URL reference influences generation relative to text (0 to 3 in v6+)."
+      },
+      "purpose": {
+        "ro": "Calibrează ponderea imaginilor de referință, ghidajul FLUX și condiționarea structurală ControlNet (pondere imagine).",
+        "sr-Latn": "Kalibriše težinu referentnih slika, FLUX vođenje i ControlNet strukturno uslovljavanje («Težina slike»).",
+        "sr-Cyrl": "Калибрише тежину референтних слика, ФЛУX вођење и ЦонтролНет структурно условљавање («Тежина слике»).",
+        "en": "Calibrates reference image weight, FLUX guidance adherence, and ControlNet structural conditioning (image weight)."
+      },
+      "example": "https://example.com/sketch.png cyberpunk bookstore interior --iw 1.5 --ar 16:9",
+      "parameters": [
+        "--ar",
+        "--sref"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "Midjourney"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-VIS-002",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.11",
+      "category": {
+        "ro": "Parametri Avansați Midjourney v7, FLUX & ComfyUI",
+        "sr-Latn": "Napredni parametri Midjourney v7, FLUX i ComfyUI",
+        "sr-Cyrl": "Напредни параметри Midjourney в7, ФЛУX и ComfyUI",
+        "en": "Advanced Midjourney v7, FLUX & ComfyUI Parameters"
+      },
+      "subcategory": {
+        "ro": "Referință obiect/personaj",
+        "sr-Latn": "Referenca objekta/lika",
+        "sr-Cyrl": "Референца објекта/лика",
+        "en": "Omni Reference"
+      },
+      "specialization": {
+        "ro": "Midjourney Omni-Reference (--oref)",
+        "sr-Latn": "Midjourney Omni-Reference (--oref)",
+        "sr-Cyrl": "Midjourney Омни-Референце (--oref)",
+        "en": "Midjourney Omni-Reference (--oref)"
+      },
+      "command": "--oref",
+      "name": {
+        "ro": "Midjourney Omni-Reference (--oref)",
+        "sr-Latn": "Midjourney Omni-Reference (--oref)",
+        "sr-Cyrl": "Midjourney Омни-Референце (--oref)",
+        "en": "Midjourney Omni-Reference (--oref)"
+      },
+      "description": {
+        "ro": "Transferă consecvent un personaj, obiect sau produs într-o scenă nouă (Midjourney v7).",
+        "sr-Latn": "Dosledno prenosi lik, objekat ili proizvod u novu scenu (Midjourney v7).",
+        "sr-Cyrl": "Доследно преноси лик, објекат или производ у нову сцену (Midjourney в7).",
+        "en": "Transfers a specific character, object, or product consistently into new scenes in Midjourney v7."
+      },
+      "purpose": {
+        "ro": "Calibrează ponderea imaginilor de referință, ghidajul FLUX și condiționarea structurală ControlNet (referință obiect/personaj).",
+        "sr-Latn": "Kalibriše težinu referentnih slika, FLUX vođenje i ControlNet strukturno uslovljavanje («Referenca objekta/lika»).",
+        "sr-Cyrl": "Калибрише тежину референтних слика, ФЛУX вођење и ЦонтролНет структурно условљавање («Референца објекта/лика»).",
+        "en": "Calibrates reference image weight, FLUX guidance adherence, and ControlNet structural conditioning (omni reference)."
+      },
+      "example": "barista pouring latte art --oref https://example.com/character.png --ow 200",
+      "parameters": [
+        "--cref",
+        "--sref"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "Midjourney"
+      ],
+      "synonyms": [
+        "/consistentcharacter"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-VIS-003",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.11",
+      "category": {
+        "ro": "Parametri Avansați Midjourney v7, FLUX & ComfyUI",
+        "sr-Latn": "Napredni parametri Midjourney v7, FLUX i ComfyUI",
+        "sr-Cyrl": "Напредни параметри Midjourney в7, ФЛУX и ComfyUI",
+        "en": "Advanced Midjourney v7, FLUX & ComfyUI Parameters"
+      },
+      "subcategory": {
+        "ro": "Aderență prompt",
+        "sr-Latn": "Praćenje prompta",
+        "sr-Cyrl": "Праћење промпта",
+        "en": "Prompt Adherence"
+      },
+      "specialization": {
+        "ro": "FLUX Distilled Guidance",
+        "sr-Latn": "FLUX destilovano vođenje (guidance)",
+        "sr-Cyrl": "ФЛУX дестиловано вођење (гуиданце)",
+        "en": "FLUX Guidance Scale"
+      },
+      "command": "guidance",
+      "name": {
+        "ro": "FLUX Distilled Guidance",
+        "sr-Latn": "FLUX destilovano vođenje (guidance)",
+        "sr-Cyrl": "ФЛУX дестиловано вођење (гуиданце)",
+        "en": "FLUX Guidance Scale"
+      },
+      "description": {
+        "ro": "Parametrul de ghidaj dedicat modelelor FLUX.1-dev (uzual 2.0-4.5) în ComfyUI și Diffusers.",
+        "sr-Latn": "Namenski parametar vođenja za FLUX.1-dev modele (obično 2.0-4.5) u ComfyUI i Diffusers okruženju.",
+        "sr-Cyrl": "Наменски параметар вођења за ФЛУX.1-дев моделе (обично 2.0-4.5) у ComfyUI и Диффусерс окружењу.",
+        "en": "Dedicated distilled guidance scale for FLUX.1 models (typically 2.0-4.5) in ComfyUI and Diffusers."
+      },
+      "purpose": {
+        "ro": "Calibrează ponderea imaginilor de referință, ghidajul FLUX și condiționarea structurală ControlNet (aderență prompt).",
+        "sr-Latn": "Kalibriše težinu referentnih slika, FLUX vođenje i ControlNet strukturno uslovljavanje («Praćenje prompta»).",
+        "sr-Cyrl": "Калибрише тежину референтних слика, ФЛУX вођење и ЦонтролНет структурно условљавање («Праћење промпта»).",
+        "en": "Calibrates reference image weight, FLUX guidance adherence, and ControlNet structural conditioning (prompt adherence)."
+      },
+      "example": "guidance: 3.5, steps: 28, resolution: 1344x768",
+      "parameters": [
+        "steps",
+        "cfg_scale"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "Flux",
+        "Stable Diffusion"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-VIS-004",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.11",
+      "category": {
+        "ro": "Parametri Avansați Midjourney v7, FLUX & ComfyUI",
+        "sr-Latn": "Napredni parametri Midjourney v7, FLUX i ComfyUI",
+        "sr-Cyrl": "Напредни параметри Midjourney в7, ФЛУX и ComfyUI",
+        "en": "Advanced Midjourney v7, FLUX & ComfyUI Parameters"
+      },
+      "subcategory": {
+        "ro": "Control structural",
+        "sr-Latn": "Strukturna kontrola",
+        "sr-Cyrl": "Структурна контрола",
+        "en": "Structural Conditioning"
+      },
+      "specialization": {
+        "ro": "ControlNet Conditioning Strength",
+        "sr-Latn": "Jačina ControlNet uslovljavanja",
+        "sr-Cyrl": "Јачина ЦонтролНет условљавања",
+        "en": "ControlNet Strength"
+      },
+      "command": "controlnet_strength",
+      "name": {
+        "ro": "ControlNet Conditioning Strength",
+        "sr-Latn": "Jačina ControlNet uslovljavanja",
+        "sr-Cyrl": "Јачина ЦонтролНет условљавања",
+        "en": "ControlNet Strength"
+      },
+      "description": {
+        "ro": "Stabilește cât de strict urmează generarea o hartă structurală (Canny, Depth, OpenPose).",
+        "sr-Latn": "Određuje koliko strogo generisanje prati strukturnu mapu (Canny, Depth, OpenPose).",
+        "sr-Cyrl": "Одређује колико строго генерисање прати структурну мапу (Цаннy, Дептх, ОпенПосе).",
+        "en": "Controls how tightly image generation adheres to a structural guide map such as Canny, Depth, or OpenPose."
+      },
+      "purpose": {
+        "ro": "Calibrează ponderea imaginilor de referință, ghidajul FLUX și condiționarea structurală ControlNet (control structural).",
+        "sr-Latn": "Kalibriše težinu referentnih slika, FLUX vođenje i ControlNet strukturno uslovljavanje («Strukturna kontrola»).",
+        "sr-Cyrl": "Калибрише тежину референтних слика, ФЛУX вођење и ЦонтролНет структурно условљавање («Структурна контрола»).",
+        "en": "Calibrates reference image weight, FLUX guidance adherence, and ControlNet structural conditioning (structural conditioning)."
+      },
+      "example": "controlnet: canny_edge, controlnet_strength: 0.75, start_percent: 0.0, end_percent: 0.85",
+      "parameters": [
+        "cfg_scale",
+        "denoise"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "Stable Diffusion",
+        "Flux"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "advanced",
       "verified": true,
       "verified_date": "2026-11-30"
     }
