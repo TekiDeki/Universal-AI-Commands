@@ -1,7 +1,7 @@
 {
   "name": "Universal AI Commands",
   "short_name": "AI Commands",
-  "description": "Universal workbench of 1,034 standardized AI commands across 30 domains with 76 verified native platform commands, Multi-Platform Compiler, Workflow Chains, and 4 languages.",
+  "description": "Universal workbench of 1,034 standardized AI commands across 30 domains with 76 verified native flags, Multi-Platform Compiler, 14 Workflow Chains, 12 System Profiles (AGENTS.md, CLAUDE.md, .cursorrules, Copilot), Prompt Diff A/B & Team Packs.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

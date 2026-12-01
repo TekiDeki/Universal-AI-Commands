@@ -87,7 +87,7 @@ const wbSandbox = {
   atob: (s) => Buffer.from(s, "base64").toString("binary"),
 };
 vm.runInNewContext(
-  `${wbCode}\nthis.WB = { detectConflicts, suggestSynergies, compilePrompt, buildAiConfig, encodeBuildHash, decodeBuildHash, BUILTIN_WORKFLOWS, interpolateTemplate, encodeWorkflowHash, decodeWorkflowHash };`,
+  `${wbCode}\nthis.WB = { detectConflicts, suggestSynergies, compilePrompt, buildAiConfig, encodeBuildHash, decodeBuildHash, BUILTIN_WORKFLOWS, interpolateTemplate, encodeWorkflowHash, decodeWorkflowHash, BUILTIN_PROFILES, estimateTokensAndLimits, computeWordDiff, buildTeamPack, validateAndMergePack, encodePackHash, decodePackHash };`,
   wbSandbox
 );
 const WB = wbSandbox.WB;
@@ -188,6 +188,58 @@ for (const nativeTok of ["/model", "/mcp", "/plan", "/architect", ".cursorrules"
   assert.ok(entry && entry.domain_id === "30" && entry.verified === true, `Expected verified Domain 30 entry: ${nativeTok}`);
 }
 
+// 8. Unit-test v1.4 Studio Engine (12 System Profiles, AGENTS.md/Copilot, Token Estimator, Word Diff A/B, Team Packs)
+assert.equal(WB.BUILTIN_PROFILES.length, 12, "Expected 12 curated system profiles");
+for (const prof of WB.BUILTIN_PROFILES) {
+  assert.ok(prof.cmds.length >= 4, `Profile ${prof.id} must define >=4 commands`);
+  for (const tok of prof.cmds) {
+    assert.ok(uniqueCommands.has(tok.toLowerCase()), `Profile ${prof.id} references unknown command "${tok}"`);
+  }
+}
+const staffProf = WB.BUILTIN_PROFILES[0];
+const cfgAgents = WB.buildAiConfig("agents", [byCmd("/cleanarchitecture"), byCmd("/unittest")], staffProf);
+assert.equal(cfgAgents.filename, "AGENTS.md");
+assert.match(cfgAgents.content, /Senior Staff Software Engineer/);
+assert.match(cfgAgents.content, /`\/cleanarchitecture`/);
+
+const cfgCopilot = WB.buildAiConfig("copilot", [byCmd("/securityreview")], staffProf);
+assert.equal(cfgCopilot.filename, "copilot-instructions.md");
+assert.match(cfgCopilot.content, /GitHub Copilot Repository Instructions/);
+
+const est = WB.estimateTokensAndLimits("photorealistic 35mm film street photography in rain --ar 16:9");
+assert.ok(est.tokens > 0 && est.words === 9 && est.limits.chatgpt.status === "ok" && est.limits.suno.status === "ok");
+
+const diffRes = WB.computeWordDiff("Build fast web app", "Build fast offline PWA app");
+assert.equal(diffRes.removed, 1);
+assert.equal(diffRes.added, 2);
+
+const samplePack = WB.buildTeamPack(
+  [{ id: "CUST-1", command: "/customtestcmd" }],
+  [{ id: "wf-team-1", title: "Team Flow", steps: [{ title: "S1", cmds: ["/verify"], tpl: "Check {{x}}" }] }],
+  [byCmd("/unittest").id],
+  [{ id: "snap-1", label: "S1", text: "Hello" }]
+);
+const packHash = WB.encodePackHash(samplePack);
+const packDec = WB.decodePackHash(packHash);
+assert.equal(packDec.schema, "uac-pack-v1");
+assert.equal(packDec.customCommands.length, 1);
+
+const merge1 = WB.validateAndMergePack(samplePack, { customWorkflows: [], favorites: [], snapshots: [] });
+assert.equal(merge1.ok, true);
+assert.equal(merge1.addedCommands.length, 1);
+assert.equal(merge1.addedWorkflows.length, 1);
+assert.equal(merge1.addedFavorites.length, 1);
+assert.equal(merge1.addedSnapshots.length, 1);
+// Re-merging identical workflow/fav/snap skips duplicates
+const merge2 = WB.validateAndMergePack(samplePack, {
+  customWorkflows: merge1.addedWorkflows,
+  favorites: merge1.addedFavorites,
+  snapshots: merge1.addedSnapshots,
+});
+assert.equal(merge2.addedWorkflows.length, 0);
+assert.equal(merge2.addedFavorites.length, 0);
+assert.equal(merge2.addedSnapshots.length, 0);
+
 console.log(
-  `CORE TEST PASSED: ${DATA.commands.length} hydrated commands, ${DATA.domains.length} domains, ${categories.size} categories, ${jsIds.length} DOM IDs, ${WB.BUILTIN_WORKFLOWS.length} workflows + v1.2/v1.3 Engines verified.`
+  `CORE TEST PASSED: ${DATA.commands.length} hydrated commands, ${DATA.domains.length} domains, ${categories.size} categories, ${jsIds.length} DOM IDs, ${WB.BUILTIN_WORKFLOWS.length} workflows, ${WB.BUILTIN_PROFILES.length} profiles + v1.2/v1.3/v1.4 Engines verified.`
 );

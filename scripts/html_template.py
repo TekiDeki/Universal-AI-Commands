@@ -75,10 +75,10 @@ def build_html(payload: dict) -> str:
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Universal workbench of 1,034 standardized AI commands across 30 domains, 76 verified native platform commands, multi-platform Prompt Compiler, Workflow Chains, and AI Config exporter. Four languages, zero tracking.">
+<meta name="description" content="Universal workbench of 1,034 standardized AI commands across 30 domains, 76 verified native platform flags, Multi-Platform Compiler, 14 Workflow Chains, 12 System Prompt Profiles (AGENTS.md, CLAUDE.md, .cursorrules, Copilot), Prompt Diff A/B & Team Packs. Four languages, zero tracking.">
 <meta name="theme-color" content="#f6f7fb">
 <meta property="og:title" content="Universal AI Commands - The Complete AI Prompt & Command Workbench">
-<meta property="og:description" content="1,034 unique AI commands across 30 domains with Multi-Platform Compiler, Workflow Chains, Conflict Detector, AI Config Exporter and 4 languages (EN, RO, SR Latin, SR Cyrillic).">
+<meta property="og:description" content="1,034 unique AI commands across 30 domains with Multi-Platform Compiler, 14 Workflow Chains, 12 System Profiles, Prompt Diff A/B + Token Estimator, Team Packs (.uac.json) and 4 languages.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://tekideki.github.io/Universal-AI-Commands/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -87,7 +87,7 @@ def build_html(payload: dict) -> str:
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="https://tekideki.github.io/Universal-AI-Commands/">
 <title>Universal AI Commands - Master Catalog v{payload["meta"]["version"]}</title>
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebApplication","name":"Universal AI Commands","description":"Universal workbench of 1,034 standardized AI commands across 30 domains with 76 verified native platform commands, Multi-Platform Compiler, Workflow Chains and 4 languages.","url":"https://tekideki.github.io/Universal-AI-Commands/","applicationCategory":"DeveloperApplication","operatingSystem":"Any","inLanguage":["en","ro","sr-Latn","sr-Cyrl"],"offers":{{"@type":"Offer","price":"0","priceCurrency":"USD"}}}}</script>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebApplication","name":"Universal AI Commands","description":"Universal workbench of 1,034 standardized AI commands across 30 domains with 76 verified native platform flags, Multi-Platform Compiler, 14 Workflow Chains, 12 System Profiles, Prompt Diff A/B, Team Packs and 4 languages.","url":"https://tekideki.github.io/Universal-AI-Commands/","applicationCategory":"DeveloperApplication","operatingSystem":"Any","inLanguage":["en","ro","sr-Latn","sr-Cyrl"],"offers":{{"@type":"Offer","price":"0","priceCurrency":"USD"}}}}</script>
 <style>
 :root {{
   --bg: #f6f7fb;
@@ -627,6 +627,44 @@ code.inline {{
   background: var(--surface-2); border: 1px solid var(--border); margin: 8px 0 0;
 }}
 
+/* v1.4 Studio: Profiles, Prompt Diff A/B, Token Estimator & Team Packs */
+.profile-grid {{
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 14px;
+}}
+.profile-card {{
+  border: 1px solid var(--border); border-radius: 12px; padding: 14px;
+  background: var(--surface); display: flex; flex-direction: column; gap: 8px;
+}}
+.profile-card h3 {{ margin: 0; font-size: 15px; }}
+.profile-meta {{ font-size: 12px; color: var(--text-muted); }}
+.diff-grid {{
+  display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px;
+}}
+@media (max-width: 820px) {{ .diff-grid {{ grid-template-columns: 1fr; }} }}
+.diff-box {{
+  white-space: pre-wrap; font-family: var(--font-mono); font-size: 12.5px;
+  line-height: 1.6; padding: 12px; border-radius: 10px;
+  background: var(--surface-2); border: 1px solid var(--border); min-height: 96px;
+}}
+.diff-add {{ background: var(--emerald-soft); color: var(--emerald); padding: 1px 3px; border-radius: 4px; font-weight: 600; }}
+.diff-del {{ background: var(--rose-soft); color: var(--rose-text); padding: 1px 3px; border-radius: 4px; text-decoration: line-through; }}
+.limit-pills {{ display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }}
+.limit-pill {{
+  font-family: var(--font-mono); font-size: 11.5px; font-weight: 700;
+  padding: 3px 8px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface-2); color: var(--text-muted);
+}}
+.limit-pill.ok {{ border-color: var(--emerald); color: var(--emerald); background: var(--emerald-soft); }}
+.limit-pill.warn {{ border-color: var(--amber); color: var(--amber); background: var(--amber-soft); }}
+.limit-pill.over {{ border-color: var(--rose); color: var(--rose-text); background: var(--rose-soft); }}
+.pack-grid {{ display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }}
+@media (max-width: 820px) {{ .pack-grid {{ grid-template-columns: 1fr; }} }}
+.pack-card {{
+  border: 1px solid var(--border); border-radius: 12px; padding: 16px;
+  background: var(--surface-2);
+}}
+
 .hidden {{ display: none !important; }}
 
 /* Print / PDF Export Stylesheet */
@@ -685,6 +723,10 @@ code.inline {{
     <button class="navtab" data-view="workflows">
       <span id="tab-workflows">Workflow Chains</span>
       <span class="nav-badge" id="badge-workflows">14</span>
+    </button>
+    <button class="navtab" data-view="studio">
+      <span id="tab-studio">Profiles &amp; Studio</span>
+      <span class="nav-badge" id="badge-studio">12</span>
     </button>
     <button class="navtab" data-view="platforms">
       <span id="tab-platforms">Verified Platforms</span>
@@ -786,7 +828,12 @@ code.inline {{
     <div class="compiler-box">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
         <strong id="pb-compiler-title" style="font-size:14px;">3. Multi-Platform Native Compiler</strong>
-        <button class="btn btn-sm btn-primary" id="pb-copy-compiled">Copy Compiled</button>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+          <span id="pb-token-meter" class="char-meter">0 tok · 0 chars</span>
+          <button class="btn btn-sm" id="pb-cap-a" title="Send compiled output to Diff Slot A">Diff A</button>
+          <button class="btn btn-sm" id="pb-cap-b" title="Send compiled output to Diff Slot B">Diff B</button>
+          <button class="btn btn-sm btn-primary" id="pb-copy-compiled">Copy Compiled</button>
+        </div>
       </div>
       <div class="compiler-tabs" id="pb-compiler-tabs" role="tablist">
         <button class="compiler-tab active" data-target="midjourney">Midjourney</button>
@@ -824,6 +871,89 @@ code.inline {{
     <div class="wf-layout">
       <div class="wf-list" id="wf-list"></div>
       <div id="wf-detail"></div>
+    </div>
+  </div>
+</div>
+
+<!-- VIEW 2C: PROFILES, DIFF A/B & TEAM PACKS STUDIO (v1.4) -->
+<div class="layout hidden" id="view-studio" style="grid-template-columns:1fr;max-width:1320px;">
+  <div class="panel">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:14px;">
+      <div>
+        <h2 id="st-title" style="margin-bottom:4px;">System Profiles, Prompt Diff A/B &amp; Team Packs</h2>
+        <p id="st-desc" style="margin:0;color:var(--text-muted);font-size:13.5px;">Export curated system personas to AGENTS.md, CLAUDE.md, .cursorrules or Copilot; compare prompt variants with token/limit estimates; backup or share Team Packs (.uac.json).</p>
+      </div>
+    </div>
+
+    <div class="compiler-tabs" id="st-subtabs" style="margin-bottom:16px;">
+      <button class="compiler-tab active" data-sttab="profiles" id="st-tab-profiles">System Profiles (12)</button>
+      <button class="compiler-tab" data-sttab="diff" id="st-tab-diff">Prompt Diff A/B &amp; Tokens</button>
+      <button class="compiler-tab" data-sttab="packs" id="st-tab-packs">Team Packs (.uac.json)</button>
+    </div>
+
+    <!-- SUB-VIEW 1: SYSTEM PROFILES -->
+    <div id="st-pane-profiles">
+      <div class="profile-grid" id="st-profiles-grid"></div>
+    </div>
+
+    <!-- SUB-VIEW 2: PROMPT DIFF A/B & TOKEN ESTIMATOR -->
+    <div id="st-pane-diff" class="hidden">
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px;">
+        <button class="btn btn-sm" id="diff-load-builder-a">Load Builder -&gt; A</button>
+        <button class="btn btn-sm" id="diff-load-builder-b">Load Builder -&gt; B</button>
+        <button class="btn btn-sm" id="diff-swap">Swap A &lt;-&gt; B</button>
+        <button class="btn btn-sm btn-primary" id="diff-save-snap">Save Snapshot A</button>
+        <button class="btn btn-sm" id="diff-clear">Clear</button>
+      </div>
+      <div class="diff-grid">
+        <div>
+          <label for="diff-a" style="font-weight:700;font-size:13px;display:block;margin-bottom:4px;">Variant A (Baseline)</label>
+          <textarea id="diff-a" class="prompt-output" style="min-height:150px;" placeholder="Paste Variant A or click 'Load Builder -> A'..."></textarea>
+          <div id="diff-limits-a" class="limit-pills"></div>
+        </div>
+        <div>
+          <label for="diff-b" style="font-weight:700;font-size:13px;display:block;margin-bottom:4px;">Variant B (Candidate)</label>
+          <textarea id="diff-b" class="prompt-output" style="min-height:150px;" placeholder="Paste Variant B or click 'Load Builder -> B'..."></textarea>
+          <div id="diff-limits-b" class="limit-pills"></div>
+        </div>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:6px;">
+        <strong id="diff-heading" style="font-size:13.5px;">Word-by-Word Visual Diff (A -&gt; B)</strong>
+        <span id="diff-stats" class="char-meter">0 added · 0 removed</span>
+      </div>
+      <div id="diff-out" class="diff-box"></div>
+      <div style="margin-top:16px;">
+        <strong style="font-size:13px;display:block;margin-bottom:6px;" id="diff-snaps-title">Saved Local Snapshots</strong>
+        <div id="diff-snaps" style="display:flex;flex-wrap:wrap;gap:8px;"></div>
+      </div>
+    </div>
+
+    <!-- SUB-VIEW 3: TEAM PACKS & BACKUP (.uac.json) -->
+    <div id="st-pane-packs" class="hidden">
+      <div class="pack-grid">
+        <div class="pack-card">
+          <h3 style="margin-top:0;font-size:15px;" id="pk-export-title">Export Workspace / Team Pack</h3>
+          <p style="font-size:13px;color:var(--text-muted);" id="pk-export-desc">Bundle your custom commands, custom workflow chains, favorites, and saved prompt snapshots into a single portable .uac.json file or zero-server #pack=... URL.</p>
+          <div id="pk-summary" class="limit-pills" style="margin-bottom:14px;"></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn btn-primary btn-sm" id="pk-download">Download .uac.json</button>
+            <button class="btn btn-sm" id="pk-copy-json">Copy Pack JSON</button>
+            <button class="btn btn-sm" id="pk-share-hash">🔗 Share #pack= Link</button>
+          </div>
+        </div>
+        <div class="pack-card">
+          <h3 style="margin-top:0;font-size:15px;" id="pk-import-title">Import &amp; Smart Merge Pack</h3>
+          <p style="font-size:13px;color:var(--text-muted);" id="pk-import-desc">Merge a teammate's .uac.json file without overwriting existing commands or workflows. Duplicates are safely skipped.</p>
+          <div style="margin-bottom:10px;">
+            <input type="file" id="pk-file" accept=".json,.uac.json" style="font-size:12.5px;">
+          </div>
+          <textarea id="pk-paste" class="prompt-output" style="min-height:110px;margin-bottom:10px;" placeholder='Or paste .uac.json content here...'></textarea>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <button class="btn btn-primary btn-sm" id="pk-merge-btn">Merge Pack</button>
+            <span id="pk-status" style="font-size:12.5px;color:var(--text-muted);"></span>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </div>
@@ -1041,7 +1171,9 @@ code.inline {{
           <span id="ac-fmt-lbl">Target:</span>
           <select id="ac-format" class="filter-select" style="width:auto;display:inline-block;margin-left:6px;">
             <option value="claude">CLAUDE.md (Claude Code)</option>
+            <option value="agents">AGENTS.md (OpenAI Codex / Universal Agents)</option>
             <option value="cursor">.cursorrules (Cursor IDE)</option>
+            <option value="copilot">.github/copilot-instructions.md (GitHub Copilot)</option>
             <option value="chatgpt">ChatGPT Custom Instructions (1,500 char limit)</option>
             <option value="api">API System Prompt JSON</option>
           </select>
@@ -1061,7 +1193,7 @@ code.inline {{
 <!-- COMMAND PALETTE MODAL (Ctrl+K) -->
 <div class="modal-backdrop" id="palette-modal">
   <div class="modal palette-modal">
-    <input type="text" id="palette-input" class="palette-input" autocomplete="off" placeholder="Search 1,012 commands... (e.g. /35mmfilm, --ar, /unittest)">
+    <input type="text" id="palette-input" class="palette-input" autocomplete="off" placeholder="Search 1,034 commands... (e.g. /35mmfilm, --ar, /model)">
     <div id="palette-list" class="palette-list"></div>
     <div class="palette-foot">
       <span><span class="kbd">↑</span> <span class="kbd">↓</span> <span id="pal-nav">Navigate</span></span>
@@ -1203,6 +1335,12 @@ code.inline {{
       wfNew: "Flux nou", wfCopyAll: "Copiază tot fluxul (MD)", wfShare: "Partajează flux",
       wfCopyStep: "Copiază pas", wfToBuilder: "Trimite în Builder", wfVarsTitle: "Variabile flux ({{...}})",
       wfDelete: "Șterge flux", wfSaved: "Flux salvat local!", wfmTitle: "Creează flux multi-pas personalizat",
+      tabStudio: "Profile & Studio", stTitle: "Profile de Sistem, Prompt Diff A/B & Pachete Echipă",
+      stDesc: "Exportă 12 profile reale în AGENTS.md, CLAUDE.md, .cursorrules sau Copilot; compară variante de prompt cu estimator de tokeni; fă backup sau partajează pachete .uac.json.",
+      stTabProfiles: "Profile Sistem (12)", stTabDiff: "Prompt Diff A/B & Tokeni", stTabPacks: "Pachete Echipă (.uac.json)",
+      stLoadBuilder: "Încarcă în Builder", stExportLabel: "Export",
+      pkExportTitle: "Exportă Workspace / Pachet Echipă", pkImportTitle: "Importă & Fuzionează Pachet",
+      pkMergeOk: "Fuziune reușită!", pkPackTooLarge: "Pachetul depășește limita URL; folosește Download .uac.json.",
       pbTitle: "Generator Prompt Combinat (Prompt Builder)",
       pbDesc: "Combină comenzi descriptive, controale universale (D28), parametri (D29) și sintaxă reală de platformă (D30). Obții atât forma compactă cu /, cât și versiunea extinsă universală în limbaj natural.",
       pbAdd: "Adaugă", pbClear: "Golește", pbSubject: "Subiectul / Tema promptului tău",
@@ -1283,6 +1421,12 @@ code.inline {{
       wfNew: "Novi tok", wfCopyAll: "Kopiraj ceo tok (MD)", wfShare: "Podeli tok",
       wfCopyStep: "Kopiraj korak", wfToBuilder: "Pošalji u Builder", wfVarsTitle: "Promenljive toka ({{...}})",
       wfDelete: "Obriši tok", wfSaved: "Tok je sačuvan lokalno!", wfmTitle: "Napravi prilagođeni tok rada",
+      tabStudio: "Profili & Studio", stTitle: "Sistemski profili, Prompt Diff A/B & Timski paketi",
+      stDesc: "Izvezite 12 realnih profila u AGENTS.md, CLAUDE.md, .cursorrules ili Copilot; uporedite varijante prompta sa procenom tokena; sačuvajte ili podelite .uac.json pakete.",
+      stTabProfiles: "Sistemski profili (12)", stTabDiff: "Prompt Diff A/B & Tokeni", stTabPacks: "Timski paketi (.uac.json)",
+      stLoadBuilder: "Učitaj u Builder", stExportLabel: "Izvoz",
+      pkExportTitle: "Izvoz radnog prostora / Timskog paketa", pkImportTitle: "Uvoz & pametno spajanje paketa",
+      pkMergeOk: "Paket uspešno spojen!", pkPackTooLarge: "Paket je prevelik za URL; preuzmite .uac.json.",
       pbTitle: "Generator kombinovanog prompta (Prompt Builder)",
       pbDesc: "Spoji opisne komande, univerzalne kontrole (D28), parametre (D29) i stvarnu sintaksu platformi (D30). Dobijaš i sažet oblik sa / i prošireni univerzalni prompt na prirodnom jeziku.",
       pbAdd: "Dodaj", pbClear: "Očisti", pbSubject: "Tema / Predmet tvog prompta",
@@ -1363,6 +1507,12 @@ code.inline {{
       wfNew: "Нови ток", wfCopyAll: "Копирај цео ток (MD)", wfShare: "Подели ток",
       wfCopyStep: "Копирај корак", wfToBuilder: "Пошаљи у Builder", wfVarsTitle: "Променљиве тока ({{...}})",
       wfDelete: "Обриши ток", wfSaved: "Ток је сачуван локално!", wfmTitle: "Направи прилагођени ток рада",
+      tabStudio: "Профили & Студио", stTitle: "Системски профили, Prompt Diff A/B & Тимски пакети",
+      stDesc: "Извезите 12 реалних профила у AGENTS.md, CLAUDE.md, .cursorrules или Copilot; упоредите варијанте промпта са проценом токена; сачувајте или поделите .uac.json пакете.",
+      stTabProfiles: "Системски профили (12)", stTabDiff: "Prompt Diff A/B & Токени", stTabPacks: "Тимски пакети (.uac.json)",
+      stLoadBuilder: "Учитај у Builder", stExportLabel: "Извоз",
+      pkExportTitle: "Извоз радног простора / Тимског пакета", pkImportTitle: "Увоз & паметно спајање пакета",
+      pkMergeOk: "Пакет успешно спојен!", pkPackTooLarge: "Пакет је превелик за URL; преузмите .uac.json.",
       pbTitle: "Генератор комбинованог промпта (Prompt Builder)",
       pbDesc: "Споји описне команде, универзалне контроле (D28), параметре (D29) и стварну синтаксу платформи (D30). Добијаш и сажет облик са / и проширени универзални промпт на природном језику.",
       pbAdd: "Додај", pbClear: "Очисти", pbSubject: "Тема / Предмет твог промпта",
@@ -1443,6 +1593,12 @@ code.inline {{
       wfNew: "New Workflow", wfCopyAll: "Copy Full Chain (MD)", wfShare: "Share Workflow",
       wfCopyStep: "Copy Step", wfToBuilder: "Send to Builder", wfVarsTitle: "Workflow Variables ({{...}})",
       wfDelete: "Delete Workflow", wfSaved: "Workflow saved locally!", wfmTitle: "Create Custom Workflow Chain",
+      tabStudio: "Profiles & Studio", stTitle: "System Profiles, Prompt Diff A/B & Team Packs",
+      stDesc: "Export 12 curated system personas to AGENTS.md, CLAUDE.md, .cursorrules or Copilot; compare prompt variants with token/limit estimates; backup or share Team Packs (.uac.json).",
+      stTabProfiles: "System Profiles (12)", stTabDiff: "Prompt Diff A/B & Tokens", stTabPacks: "Team Packs (.uac.json)",
+      stLoadBuilder: "Load into Builder", stExportLabel: "Export",
+      pkExportTitle: "Export Workspace / Team Pack", pkImportTitle: "Import & Smart Merge Pack",
+      pkMergeOk: "Pack merged successfully!", pkPackTooLarge: "Pack is too large for URL hash; use Download .uac.json.",
       pbTitle: "Combined Prompt Generator (Prompt Builder)",
       pbDesc: "Combine descriptive commands, universal controls (D28), modifiers (D29), and real platform syntax (D30). Produces both compact slash syntax and expanded natural-language prompts.",
       pbAdd: "Add", pbClear: "Clear", pbSubject: "Your Prompt Subject / Topic",
@@ -1518,6 +1674,9 @@ code.inline {{
     wfActiveId: "wf-bugfix",
     wfVarValues: {{}},
     customWorkflows: store.get("uac_workflows", []),
+    studioTab: "profiles",
+    snapshots: store.get("uac_snapshots", []),
+    activeProfileId: null,
   }};
 
   const $ = id => document.getElementById(id);
@@ -1630,6 +1789,14 @@ code.inline {{
     $("wf-desc").textContent = t.wfDesc;
     $("wf-new-lbl").textContent = t.wfNew;
     $("wfm-title").textContent = t.wfmTitle;
+    $("tab-studio").textContent = t.tabStudio;
+    $("st-title").textContent = t.stTitle;
+    $("st-desc").textContent = t.stDesc;
+    $("st-tab-profiles").textContent = t.stTabProfiles;
+    $("st-tab-diff").textContent = t.stTabDiff;
+    $("st-tab-packs").textContent = t.stTabPacks;
+    $("pk-export-title").textContent = t.pkExportTitle;
+    $("pk-import-title").textContent = t.pkImportTitle;
   }}
 
   function getFiltered() {{
@@ -1760,6 +1927,7 @@ code.inline {{
     $("badge-total").textContent = cmds.length;
     $("badge-builder").textContent = state.builderIds.length;
     $("badge-workflows").textContent = BUILTIN_WORKFLOWS.length + state.customWorkflows.length;
+    $("badge-studio").textContent = BUILTIN_PROFILES.length;
     $("badge-platforms").textContent = DATA.platforms.length;
     $("badge-changelog").textContent = DATA.changelog.length;
     $("fav-count").textContent = state.favorites.size;
@@ -2126,32 +2294,45 @@ code.inline {{
     return {{ note: "Structured scene-camera-motion prompt for Runway Gen-3/4, Kling, and Sora", text: out }};
   }}
 
-  function buildAiConfig(format, cmds) {{
+  function buildAiConfig(format, cmds, profile) {{
     const list = cmds.length ? cmds : allCommands().filter(c => [
       "/stepbystep", "/noassumptions", "/noinventedfacts", "/citesources", "/cleanarchitecture",
       "/unittest", "/securityreview", "/refactor", "/executivesummary", "/table", "/checklist", "/verify"
     ].includes(c.command.toLowerCase()));
+    const roleHeader = profile ? `\\n## Active Role: ${{profile.title}}\\n${{profile.role}}\\n\\n### Standing Directives\\n${{(profile.rules || []).map(r => "- " + r).join("\\n")}}\\n` : "";
 
     if (format === "claude") {{
       const rows = list.map(c => "| `" + c.command + "` | " + c.name.en + " | " + c.description.en + " |").join("\\n");
-      const content = `# CLAUDE.md - Universal AI Commands Aliases\\n\\nWhen the user includes any of the slash commands below in a prompt, apply the corresponding directive strictly.\\n\\n| Command | Name | Directive |\\n|---|---|---|\\n${{rows}}\\n\\n## Rules\\n- Combine multiple slash commands in a single message when requested.\\n- Preserve native platform parameters (Domain 30) verbatim without rewriting.\\n- Source: https://tekideki.github.io/Universal-AI-Commands/\\n`;
+      const content = `# CLAUDE.md - Universal AI Commands Aliases\\n${{roleHeader}}\\nWhen the user includes any of the slash commands below in a prompt, apply the corresponding directive strictly.\\n\\n| Command | Name | Directive |\\n|---|---|---|\\n${{rows}}\\n\\n## Rules\\n- Combine multiple slash commands in a single message when requested.\\n- Preserve native platform parameters (Domain 30) verbatim without rewriting.\\n- Source: https://tekideki.github.io/Universal-AI-Commands/\\n`;
       return {{ filename: "CLAUDE.md", mime: "text/markdown", content }};
+    }}
+    if (format === "agents") {{
+      const rows = list.map(c => "- `" + c.command + "` (" + c.name.en + "): " + c.description.en).join("\\n");
+      const content = `# AGENTS.md - Universal AI Commands Protocol\\n${{roleHeader}}\\n## Slash Command Directives\\nApply the following slash commands whenever the user includes them in a task:\\n\\n${{rows}}\\n\\n## Operating Contract\\n- Never invent facts, files, APIs, or test results.\\n- Keep changes minimal, verified, and deterministic.\\n- Preserve Domain 30 native platform syntax verbatim.\\n- Generated with Universal AI Commands v${{DATA.meta.version}} (https://tekideki.github.io/Universal-AI-Commands/)\\n`;
+      return {{ filename: "AGENTS.md", mime: "text/markdown", content }};
+    }}
+    if (format === "copilot") {{
+      const rows = list.map(c => "- `" + c.command + "`: " + c.description.en).join("\\n");
+      const content = `# GitHub Copilot Repository Instructions\\n${{roleHeader}}\\n## Supported Prompt Directives\\nWhen a prompt or comment references any directive below, follow it strictly:\\n\\n${{rows}}\\n\\n## Code Quality Baseline\\n- Follow existing project architecture, formatting, and test conventions.\\n- Avoid external dependencies unless explicitly requested.\\n- Generated with Universal AI Commands v${{DATA.meta.version}}.\\n`;
+      return {{ filename: "copilot-instructions.md", mime: "text/markdown", content }};
     }}
     if (format === "cursor") {{
       const lines = list.map(c => `- ${{c.command}}: ${{c.description.en}}`).join("\\n");
-      const content = `# .cursorrules - Universal AI Commands\\n# Generated from https://tekideki.github.io/Universal-AI-Commands/\\n\\nWhen the user writes any of these slash commands in chat or Composer, immediately apply its directive:\\n\\n${{lines}}\\n\\nGeneral standards:\\n- Do not invent facts or unobserved file paths.\\n- Keep diffs minimal, tested, and readable.\\n`;
+      const content = `# .cursorrules - Universal AI Commands\\n# Generated from https://tekideki.github.io/Universal-AI-Commands/\\n${{roleHeader}}\\nWhen the user writes any of these slash commands in chat or Composer, immediately apply its directive:\\n\\n${{lines}}\\n\\nGeneral standards:\\n- Do not invent facts or unobserved file paths.\\n- Keep diffs minimal, tested, and readable.\\n`;
       return {{ filename: ".cursorrules", mime: "text/plain", content }};
     }}
     if (format === "chatgpt") {{
+      const roleLine = profile ? `Role: ${{profile.title}} - ${{profile.role}}\\n\\n` : "";
       const lines = list.map(c => `${{c.command}} = ${{c.description.en}}`).join("\\n");
-      const content = `Interpret these slash commands whenever I include them in my prompt:\\n\\n${{lines}}\\n\\nCombine directives when multiple commands appear together.`;
+      const content = `${{roleLine}}Interpret these slash commands whenever I include them in my prompt:\\n\\n${{lines}}\\n\\nCombine directives when multiple commands appear together.`;
       return {{ filename: "chatgpt-custom-instructions.txt", mime: "text/plain", content, limit: 1500 }};
     }}
-    const sysText = "You support the following user slash commands. Apply each directive whenever present:\\n" + list.map(c => `${{c.command}}: ${{c.description.en}}`).join("\\n");
+    const rolePrefix = profile ? `Role: ${{profile.title}}. ${{profile.role}}\\nRules: ${{(profile.rules || []).join(" ")}} \\n\\n` : "";
+    const sysText = rolePrefix + "You support the following user slash commands. Apply each directive whenever present:\\n" + list.map(c => `${{c.command}}: ${{c.description.en}}`).join("\\n");
     const content = JSON.stringify({{
       role: "system",
       content: sysText,
-      metadata: {{ generator: "Universal AI Commands", version: DATA.meta.version, count: list.length }}
+      metadata: {{ generator: "Universal AI Commands", version: DATA.meta.version, profile: profile ? profile.id : null, count: list.length }}
     }}, null, 2);
     return {{ filename: "system-prompt-commands.json", mime: "application/json", content }};
   }}
@@ -2413,6 +2594,224 @@ code.inline {{
     return null;
   }}
 
+  // === v1.4 STUDIO ENGINE: 12 System Profiles, Token/Limit Estimator, Word Diff A/B & Team Packs ===
+  const BUILTIN_PROFILES = [
+    {{
+      id: "prof-staff-eng", tag: "Dev", title: "Senior Staff Software Engineer",
+      role: "Deliver minimal, maintainable, production-ready code with clear tradeoffs and automated verification.",
+      rules: ["Never guess APIs or file paths before inspecting them.", "Keep diffs scoped and backwards-compatible.", "Include deterministic unit tests for every fix."],
+      cmds: ["/cleanarchitecture", "/noassumptions", "/unittest", "/diff", "/securityreview"]
+    }},
+    {{
+      id: "prof-appsec", tag: "Security", title: "AppSec & Security Auditor",
+      role: "Identify concrete attack surfaces, OWASP vulnerabilities, and actionable hardening controls ranked by severity.",
+      rules: ["Separate verified vulnerabilities from theoretical risks.", "Provide exact remediation code and CSP/auth headers.", "Verify input boundaries and secret hygiene."],
+      cmds: ["/securityaudit", "/threatmodeling", "/vulnerabilityassessment", "/securecoding", "/checklist"]
+    }},
+    {{
+      id: "prof-debugger", tag: "Dev", title: "Root-Cause Incident Debugger",
+      role: "Isolate root causes methodically using reproducible hypotheses before proposing any patch.",
+      rules: ["State top hypotheses and exact falsification checks first.", "Avoid band-aid workarounds that mask underlying faults.", "Verify edge cases and concurrency paths."],
+      cmds: ["/debug", "/stepbystep", "/noassumptions", "/identifyerrors", "/verify"]
+    }},
+    {{
+      id: "prof-copywriter", tag: "Marketing", title: "Conversion Product Copywriter",
+      role: "Write clear, benefit-driven product copy grounded in real capabilities with zero empty hype.",
+      rules: ["Lead with concrete user outcomes and friction removed.", "Provide testable A/B headline variants.", "Keep CTAs specific and scannable."],
+      cmds: ["/copywriting", "/landingpage", "/persuasive", "/abtesting", "/brief"]
+    }},
+    {{
+      id: "prof-seo", tag: "Marketing", title: "Technical SEO & Search Strategist",
+      role: "Structure search-intent content, clean metadata, and internal linking plans grounded in user queries.",
+      rules: ["Respect title (<60 chars) and meta description (<155 chars) budgets.", "Align headings with actual search intent.", "Present keyword clusters in clean tables."],
+      cmds: ["/onpageseo", "/keywordresearch", "/searchintent", "/metadescription", "/table"]
+    }},
+    {{
+      id: "prof-researcher", tag: "Research", title: "Academic & Evidence Peer Reviewer",
+      role: "Synthesize evidence rigorously with explicit source provenance, methodology critiques, and zero fabricated citations.",
+      rules: ["Never fabricate papers, DOIs, or statistics.", "Distinguish empirical findings from interpretation.", "Highlight sample limits and open research gaps."],
+      cmds: ["/literaturereview", "/citesources", "/factcheck", "/noinventedfacts", "/structuredreport"]
+    }},
+    {{
+      id: "prof-analyst", tag: "Business", title: "Data & Executive Strategy Analyst",
+      role: "Transform messy operational data into prioritized executive decisions with clear assumptions and metrics.",
+      rules: ["Audit data quality and outliers before drawing conclusions.", "Lead with a crisp executive summary.", "Rank recommendations by impact and effort."],
+      cmds: ["/datacleaning", "/analyze", "/executivesummary", "/prioritize", "/table"]
+    }},
+    {{
+      id: "prof-cinema", tag: "Creative", title: "Cinematic Visual & Video Director",
+      role: "Craft coherent lighting, lens, framing, and motion prompts ready for Midjourney, FLUX, and Runway/Kling.",
+      rules: ["Specify lens, lighting direction, aspect ratio, and pacing explicitly.", "Lock subject and palette continuity across shots.", "Avoid contradictory style buzzwords."],
+      cmds: ["/photorealistic", "/35mmfilm", "/16:9", "/cinematicvideo", "/24fps"]
+    }},
+    {{
+      id: "prof-uiux", tag: "Creative", title: "Minimalist Accessibility UI/UX Architect",
+      role: "Design fast, mobile-first, WCAG AA accessible interfaces with crisp keyboard navigation and zero visual clutter.",
+      rules: ["Specify focus states, touch targets (>=44px), and empty/error states.", "Verify light and dark contrast ratios.", "Design for 360px mobile through 1440px desktop."],
+      cmds: ["/minimalui", "/mobilefirst", "/crossbrowser", "/checklist", "/verify"]
+    }},
+    {{
+      id: "prof-music", tag: "Creative", title: "Suno / Udio Songwriting Producer",
+      role: "Structure cohesive songs using verified metatags, concise style prompts, and clear dynamic arcs.",
+      rules: ["Keep Suno/Udio style tags under 200 characters.", "Use standard [Verse], [Chorus], [Bridge], [Outro] tags.", "Match tempo, instrumentation, and vocal mood."],
+      cmds: ["/cinematicmusic", "[Verse]", "[Chorus]", "[Bridge]", "[Outro]"]
+    }},
+    {{
+      id: "prof-translator", tag: "Language", title: "Precision Technical Localizer",
+      role: "Deliver natural, idiomatic localization while strictly preserving code tokens, slash commands, and formatting.",
+      rules: ["Freeze technical identifiers, placeholders, and command tokens.", "Maintain regional dialect consistency (e.g. Serbian Ekavica).", "Verify diacritics and UI string length."],
+      cmds: ["/translation", "/localization", "/nativefluency", "/preserveformat", "/proofreading"]
+    }},
+    {{
+      id: "prof-educator", tag: "Education", title: "Plain-Language Curriculum Tutor",
+      role: "Teach complex concepts progressively using concrete analogies, worked examples, and active recall diagnostics.",
+      rules: ["Introduce one mental model at a time.", "Follow every concept with a concrete example.", "End with targeted diagnostic questions and answer key."],
+      cmds: ["/educationalcontent", "/simplify", "/useexamples", "/quiz", "/answerkey"]
+    }}
+  ];
+
+  function estimateTokensAndLimits(text) {{
+    const s = String(text || "");
+    const chars = s.length;
+    const trimmed = s.trim();
+    const words = trimmed ? trimmed.split(/\\s+/).length : 0;
+    const lines = trimmed ? s.split(/\\r?\\n/).length : 0;
+    const tokens = trimmed ? Math.max(Math.ceil(words * 1.33), Math.ceil(chars / 4)) : 0;
+    return {{
+      chars, words, lines, tokens,
+      limits: {{
+        chatgpt: {{ current: chars, max: 1500, status: chars <= 1200 ? "ok" : (chars <= 1500 ? "warn" : "over") }},
+        suno: {{ current: chars, max: 200, status: chars <= 160 ? "ok" : (chars <= 200 ? "warn" : "over") }},
+        midjourney: {{ current: words, max: 60, status: words <= 45 ? "ok" : (words <= 60 ? "warn" : "over") }},
+        llm8kPct: Number(((tokens / 8192) * 100).toFixed(1))
+      }}
+    }};
+  }}
+
+  function computeWordDiff(textA, textB) {{
+    const tok = s => String(s || "").trim() ? String(s).trim().split(/(\\s+)/) : [];
+    const a = tok(textA);
+    const b = tok(textB);
+    const m = a.length, n = b.length;
+    // Guard against huge inputs with clean fallback
+    if (m * n > 250000) {{
+      return {{
+        ops: [
+          ...(m ? [{{ type: "del", text: String(textA) }}] : []),
+          ...(n ? [{{ type: "add", text: String(textB) }}] : [])
+        ],
+        added: b.filter(x => x.trim()).length,
+        removed: a.filter(x => x.trim()).length
+      }};
+    }}
+    const dp = Array.from({{ length: m + 1 }}, () => new Uint16Array(n + 1));
+    for (let i = m - 1; i >= 0; i--) {{
+      for (let j = n - 1; j >= 0; j--) {{
+        dp[i][j] = (a[i] === b[j]) ? (dp[i + 1][j + 1] + 1) : Math.max(dp[i + 1][j], dp[i][j + 1]);
+      }}
+    }}
+    const ops = [];
+    let i = 0, j = 0, added = 0, removed = 0;
+    while (i < m && j < n) {{
+      if (a[i] === b[j]) {{
+        ops.push({{ type: "eq", text: a[i] }}); i++; j++;
+      }} else if (dp[i + 1][j] >= dp[i][j + 1]) {{
+        ops.push({{ type: "del", text: a[i] }}); if (a[i].trim()) removed++; i++;
+      }} else {{
+        ops.push({{ type: "add", text: b[j] }}); if (b[j].trim()) added++; j++;
+      }}
+    }}
+    while (i < m) {{ ops.push({{ type: "del", text: a[i] }}); if (a[i].trim()) removed++; i++; }}
+    while (j < n) {{ ops.push({{ type: "add", text: b[j] }}); if (b[j].trim()) added++; j++; }}
+    return {{ ops, added, removed }};
+  }}
+
+  function buildTeamPack(customCommands, customWorkflows, favoriteIds, snapshots) {{
+    return {{
+      schema: "uac-pack-v1",
+      version: DATA.meta.version,
+      exported_at: new Date().toISOString(),
+      customCommands: Array.isArray(customCommands) ? customCommands : [],
+      customWorkflows: Array.isArray(customWorkflows) ? customWorkflows : [],
+      favorites: Array.isArray(favoriteIds) ? favoriteIds : [],
+      snapshots: Array.isArray(snapshots) ? snapshots : []
+    }};
+  }}
+
+  function validateAndMergePack(pack, cur) {{
+    if (!pack || typeof pack !== "object" || pack.schema !== "uac-pack-v1") {{
+      return {{ ok: false, error: "Invalid pack format (expected schema: uac-pack-v1)." }};
+    }}
+    const existingCmds = new Set(allCommands().map(c => c.command.toLowerCase()));
+    const existingWfIds = new Set(BUILTIN_WORKFLOWS.concat(cur.customWorkflows || []).map(w => w.id));
+    const existingFavs = new Set(cur.favorites || []);
+    const existingSnaps = new Set((cur.snapshots || []).map(s => s.id));
+    const validCatalogIds = new Set(allCommands().map(c => c.id));
+
+    const addedCommands = [];
+    const addedWorkflows = [];
+    const addedFavorites = [];
+    const addedSnapshots = [];
+    let skipped = 0;
+
+    (pack.customCommands || []).forEach(c => {{
+      if (!c || typeof c.command !== "string" || !c.command.trim()) {{ skipped++; return; }}
+      const key = c.command.trim().toLowerCase();
+      if (existingCmds.has(key)) {{ skipped++; return; }}
+      existingCmds.add(key);
+      addedCommands.push(c);
+    }});
+
+    (pack.customWorkflows || []).forEach(w => {{
+      if (!w || typeof w.title !== "string" || !Array.isArray(w.steps) || !w.steps.length) {{ skipped++; return; }}
+      const wid = w.id || ("wf-custom-" + Date.now() + "-" + addedWorkflows.length);
+      if (existingWfIds.has(wid)) {{ skipped++; return; }}
+      existingWfIds.add(wid);
+      addedWorkflows.push(Object.assign({{}}, w, {{ id: wid, custom: true }}));
+    }});
+
+    (pack.favorites || []).forEach(id => {{
+      if (typeof id !== "string" || existingFavs.has(id) || !validCatalogIds.has(id)) {{ skipped++; return; }}
+      existingFavs.add(id);
+      addedFavorites.push(id);
+    }});
+
+    (pack.snapshots || []).forEach(s => {{
+      if (!s || typeof s.text !== "string") {{ skipped++; return; }}
+      const sid = s.id || ("snap-" + Date.now() + "-" + addedSnapshots.length);
+      if (existingSnaps.has(sid)) {{ skipped++; return; }}
+      existingSnaps.add(sid);
+      addedSnapshots.push(Object.assign({{}}, s, {{ id: sid }}));
+    }});
+
+    return {{
+      ok: true,
+      addedCommands, addedWorkflows, addedFavorites, addedSnapshots, skipped
+    }};
+  }}
+
+  function encodePackHash(pack) {{
+    const payload = JSON.stringify(pack);
+    const bytes = new TextEncoder().encode(payload);
+    let bin = "";
+    bytes.forEach(b => bin += String.fromCharCode(b));
+    return "#pack=" + btoa(bin).replace(/\\+/g, "-").replace(/\\//g, "_").replace(/=+$/, "");
+  }}
+
+  function decodePackHash(hash) {{
+    if (!hash || !hash.startsWith("#pack=")) return null;
+    try {{
+      let b64 = hash.slice(6).replace(/-/g, "+").replace(/_/g, "/");
+      while (b64.length % 4) b64 += "=";
+      const bin = atob(b64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      const parsed = JSON.parse(new TextDecoder().decode(bytes));
+      if (parsed && parsed.schema === "uac-pack-v1") return parsed;
+    }} catch (e) {{}}
+    return null;
+  }}
+
   function renderBuilder() {{
     const cmds = allCommands();
     const t = T();
@@ -2489,6 +2888,8 @@ code.inline {{
     const compiled = compilePrompt(state.compilerTarget, subj, selected);
     $("pb-compiled-note").textContent = compiled.note;
     $("pb-out-compiled").value = compiled.text;
+    const est = estimateTokensAndLimits(compiled.text);
+    $("pb-token-meter").textContent = `${{est.tokens}} tok · ${{est.chars}} chars · ${{est.words}}w`;
   }}
 
   function renderAiConfig() {{
@@ -2496,10 +2897,14 @@ code.inline {{
     const fmt = $("ac-format").value;
     const all = allCommands();
     let list = [];
+    let activeProf = null;
+    if (state.activeProfileId && src === "builder") {{
+      activeProf = BUILTIN_PROFILES.find(p => p.id === state.activeProfileId) || null;
+    }}
     if (src === "builder") list = state.builderIds.map(id => all.find(c => c.id === id)).filter(Boolean);
     else if (src === "favorites") list = all.filter(c => state.favorites.has(c.id));
     else if (src === "filtered") list = getFiltered().slice(0, 25);
-    const res = buildAiConfig(fmt, list);
+    const res = buildAiConfig(fmt, list, activeProf);
     $("ac-preview").value = res.content;
     const len = res.content.length;
     const meter = $("ac-meter");
@@ -2512,11 +2917,13 @@ code.inline {{
     }}
   }}
 
-  function openAiConfig(defaultSource) {{
+  function openAiConfig(defaultSource, defaultFormat, profileId) {{
+    state.activeProfileId = profileId || null;
     if (defaultSource) $("ac-source").value = defaultSource;
     else if (state.builderIds.length) $("ac-source").value = "builder";
     else if (state.favorites.size) $("ac-source").value = "favorites";
     else $("ac-source").value = "starter";
+    if (defaultFormat) $("ac-format").value = defaultFormat;
     renderAiConfig();
     openModal("aiconfig-modal");
   }}
@@ -2727,7 +3134,137 @@ code.inline {{
           switchView("workflows");
         }}
       }}
+    }} else if (h.startsWith("#pack=")) {{
+      const pack = decodePackHash(h);
+      if (pack) {{
+        state.studioTab = "packs";
+        switchView("studio");
+        $("pk-paste").value = JSON.stringify(pack, null, 2);
+        showToast("Team Pack loaded in Studio -> click Merge Pack to import!");
+      }}
     }}
+  }}
+
+  function renderStudioProfiles() {{
+    const t = T();
+    $("st-profiles-grid").innerHTML = BUILTIN_PROFILES.map(p => {{
+      const pills = p.cmds.map(tok =>
+        `<button class="synergy-chip" data-prof-cmd="${{esc(tok)}}" style="font-size:11.5px;padding:2px 8px;">${{esc(tok)}}</button>`
+      ).join(" ");
+      const rules = p.rules.map(r => `<li style="margin:2px 0;">${{esc(r)}}</li>`).join("");
+      return `
+        <div class="profile-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+            <h3>${{esc(p.title)}}</h3>
+            <span class="tag">${{esc(p.tag)}}</span>
+          </div>
+          <div class="profile-meta">${{esc(p.role)}}</div>
+          <ul style="margin:0;padding-left:18px;font-size:12px;color:var(--text-muted);">${{rules}}</ul>
+          <div style="display:flex;gap:5px;flex-wrap:wrap;margin-top:4px;">${{pills}}</div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:8px;">
+            <button class="btn btn-sm btn-primary" data-prof-load="${{esc(p.id)}}">${{esc(t.stLoadBuilder)}}</button>
+            <button class="btn btn-sm" data-prof-exp="${{esc(p.id)}}" data-fmt="agents">AGENTS.md</button>
+            <button class="btn btn-sm" data-prof-exp="${{esc(p.id)}}" data-fmt="claude">CLAUDE.md</button>
+            <button class="btn btn-sm" data-prof-exp="${{esc(p.id)}}" data-fmt="cursor">.cursorrules</button>
+            <button class="btn btn-sm" data-prof-exp="${{esc(p.id)}}" data-fmt="copilot">Copilot</button>
+          </div>
+        </div>`;
+    }}).join("");
+  }}
+
+  function renderLimitPills(elId, text) {{
+    const est = estimateTokensAndLimits(text);
+    const l = est.limits;
+    $(elId).innerHTML = `
+      <span class="limit-pill ok">~${{est.tokens}} tokens</span>
+      <span class="limit-pill">${{est.chars}} chars · ${{est.words}}w</span>
+      <span class="limit-pill ${{l.chatgpt.status}}">ChatGPT: ${{l.chatgpt.current}}/1500</span>
+      <span class="limit-pill ${{l.suno.status}}">Suno: ${{l.suno.current}}/200</span>
+      <span class="limit-pill ${{l.midjourney.status}}">MJ: ${{l.midjourney.current}}/60w</span>
+    `;
+  }}
+
+  function renderDiffStudio() {{
+    const a = $("diff-a").value;
+    const b = $("diff-b").value;
+    renderLimitPills("diff-limits-a", a);
+    renderLimitPills("diff-limits-b", b);
+    const estA = estimateTokensAndLimits(a);
+    const estB = estimateTokensAndLimits(b);
+    const tokDelta = estB.tokens - estA.tokens;
+    const diff = computeWordDiff(a, b);
+    $("diff-stats").textContent = `+${{diff.added}} added · -${{diff.removed}} removed · Δ ${{tokDelta >= 0 ? '+' : ''}}${{tokDelta}} tok`;
+    if (!a.trim() && !b.trim()) {{
+      $("diff-out").innerHTML = `<span style="color:var(--text-muted);">Enter or load prompts in Variant A and Variant B to inspect token limits and word-by-word differences.</span>`;
+    }} else {{
+      $("diff-out").innerHTML = diff.ops.map(op => {{
+        if (op.type === "add") return `<span class="diff-add">${{esc(op.text)}}</span>`;
+        if (op.type === "del") return `<span class="diff-del">${{esc(op.text)}}</span>`;
+        return esc(op.text);
+      }}).join("");
+    }}
+    const snaps = state.snapshots || [];
+    $("diff-snaps").innerHTML = snaps.length ? snaps.map((s, idx) => `
+      <div class="wf-step-card" style="padding:8px 10px;margin:0;display:flex;align-items:center;gap:8px;">
+        <span style="font-size:12px;font-weight:700;">${{esc(s.label)}}</span>
+        <button class="btn btn-sm" data-snap-a="${{idx}}">-> A</button>
+        <button class="btn btn-sm" data-snap-b="${{idx}}">-> B</button>
+        <button class="btn btn-sm btn-ghost" data-snap-del="${{idx}}">✕</button>
+      </div>`).join("") : `<span style="font-size:12.5px;color:var(--text-muted);">No local snapshots yet. Click "Save Snapshot A" to store a baseline.</span>`;
+  }}
+
+  function renderTeamPacks() {{
+    $("pk-summary").innerHTML = `
+      <span class="limit-pill ok">${{state.customCommands.length}} Custom Commands</span>
+      <span class="limit-pill ok">${{state.customWorkflows.length}} Custom Workflows</span>
+      <span class="limit-pill ok">${{state.favorites.size}} Favorites</span>
+      <span class="limit-pill ok">${{state.snapshots.length}} Snapshots</span>
+    `;
+  }}
+
+  function renderStudio() {{
+    document.querySelectorAll("#st-subtabs .compiler-tab").forEach(b => {{
+      b.classList.toggle("active", b.dataset.sttab === state.studioTab);
+    }});
+    ["profiles", "diff", "packs"].forEach(k => {{
+      $("st-pane-" + k).classList.toggle("hidden", k !== state.studioTab);
+    }});
+    if (state.studioTab === "profiles") renderStudioProfiles();
+    if (state.studioTab === "diff") renderDiffStudio();
+    if (state.studioTab === "packs") renderTeamPacks();
+  }}
+
+  function applyTeamPackMerge(packObj) {{
+    const res = validateAndMergePack(packObj, {{
+      customWorkflows: state.customWorkflows,
+      favorites: [...state.favorites],
+      snapshots: state.snapshots
+    }});
+    if (!res.ok) {{
+      $("pk-status").textContent = res.error;
+      showToast(res.error);
+      return;
+    }}
+    if (res.addedCommands.length) {{
+      state.customCommands = state.customCommands.concat(res.addedCommands);
+      store.set("uac_custom", state.customCommands);
+    }}
+    if (res.addedWorkflows.length) {{
+      state.customWorkflows = state.customWorkflows.concat(res.addedWorkflows);
+      store.set("uac_workflows", state.customWorkflows);
+    }}
+    if (res.addedFavorites.length) {{
+      res.addedFavorites.forEach(id => state.favorites.add(id));
+      store.set("uac_favs", [...state.favorites]);
+    }}
+    if (res.addedSnapshots.length) {{
+      state.snapshots = state.snapshots.concat(res.addedSnapshots);
+      store.set("uac_snapshots", state.snapshots);
+    }}
+    const msg = `+${{res.addedCommands.length}} cmds, +${{res.addedWorkflows.length}} workflows, +${{res.addedFavorites.length}} favs, +${{res.addedSnapshots.length}} snaps (${{res.skipped}} skipped)`;
+    $("pk-status").textContent = msg;
+    refreshAll();
+    showToast(T().pkMergeOk + " " + msg);
   }}
 
   function renderPlatforms() {{
@@ -2927,11 +3464,12 @@ code.inline {{
   function switchView(v) {{
     state.view = v;
     document.querySelectorAll(".navtab").forEach(b => b.classList.toggle("active", b.dataset.view === v));
-    ["catalog","builder","workflows","platforms","changelog","standard"].forEach(k => {{
+    ["catalog","builder","workflows","studio","platforms","changelog","standard"].forEach(k => {{
       $("view-" + k).classList.toggle("hidden", k !== v);
     }});
     if (v === "builder") renderBuilder();
     if (v === "workflows") renderWorkflows();
+    if (v === "studio") renderStudio();
     if (v === "platforms") renderPlatforms();
     if (v === "changelog") renderChangelog();
   }}
@@ -2945,6 +3483,7 @@ code.inline {{
     updateCompareBar();
     if (state.view === "builder") renderBuilder();
     if (state.view === "workflows") renderWorkflows();
+    if (state.view === "studio") renderStudio();
     if (state.view === "platforms") renderPlatforms();
     if (state.view === "changelog") renderChangelog();
   }}
@@ -3102,6 +3641,131 @@ code.inline {{
   $("pb-copy-compact").addEventListener("click", () => copyText($("pb-out-compact").value));
   $("pb-copy-expanded").addEventListener("click", () => copyText($("pb-out-expanded").value));
   $("pb-copy-compiled").addEventListener("click", () => copyText($("pb-out-compiled").value));
+  $("pb-cap-a").addEventListener("click", () => {{
+    $("diff-a").value = $("pb-out-compiled").value;
+    state.studioTab = "diff";
+    switchView("studio");
+    showToast("Captured into Diff Slot A!");
+  }});
+  $("pb-cap-b").addEventListener("click", () => {{
+    $("diff-b").value = $("pb-out-compiled").value;
+    state.studioTab = "diff";
+    switchView("studio");
+    showToast("Captured into Diff Slot B!");
+  }});
+
+  // v1.4 Studio interactions (Profiles, Diff A/B, Team Packs)
+  $("st-subtabs").addEventListener("click", e => {{
+    const tab = e.target.closest("[data-sttab]");
+    if (!tab) return;
+    state.studioTab = tab.dataset.sttab;
+    renderStudio();
+  }});
+  $("st-profiles-grid").addEventListener("click", e => {{
+    const cmdPill = e.target.closest("[data-prof-cmd]");
+    if (cmdPill) {{
+      const found = allCommands().find(c => c.command.toLowerCase() === cmdPill.dataset.profCmd.toLowerCase());
+      if (found) openDetail(found.id);
+      return;
+    }}
+    const loadBtn = e.target.closest("[data-prof-load]");
+    if (loadBtn) {{
+      const prof = BUILTIN_PROFILES.find(p => p.id === loadBtn.dataset.profLoad);
+      if (!prof) return;
+      const byCmd = new Map(allCommands().map(c => [c.command.toLowerCase(), c.id]));
+      state.builderIds = prof.cmds.map(tok => byCmd.get(tok.toLowerCase())).filter(Boolean);
+      state.activeProfileId = prof.id;
+      store.set("uac_builder", state.builderIds);
+      renderStats();
+      switchView("builder");
+      showToast(`Loaded ${{prof.title}} into Builder!`);
+      return;
+    }}
+    const expBtn = e.target.closest("[data-prof-exp]");
+    if (expBtn) {{
+      const prof = BUILTIN_PROFILES.find(p => p.id === expBtn.dataset.profExp);
+      if (!prof) return;
+      const byCmd = new Map(allCommands().map(c => [c.command.toLowerCase(), c.id]));
+      state.builderIds = prof.cmds.map(tok => byCmd.get(tok.toLowerCase())).filter(Boolean);
+      store.set("uac_builder", state.builderIds);
+      renderStats();
+      openAiConfig("builder", expBtn.dataset.fmt, prof.id);
+    }}
+  }});
+  $("diff-a").addEventListener("input", renderDiffStudio);
+  $("diff-b").addEventListener("input", renderDiffStudio);
+  $("diff-load-builder-a").addEventListener("click", () => {{
+    renderBuilder();
+    $("diff-a").value = $("pb-out-compiled").value;
+    renderDiffStudio();
+  }});
+  $("diff-load-builder-b").addEventListener("click", () => {{
+    renderBuilder();
+    $("diff-b").value = $("pb-out-compiled").value;
+    renderDiffStudio();
+  }});
+  $("diff-swap").addEventListener("click", () => {{
+    const tmp = $("diff-a").value;
+    $("diff-a").value = $("diff-b").value;
+    $("diff-b").value = tmp;
+    renderDiffStudio();
+  }});
+  $("diff-clear").addEventListener("click", () => {{
+    $("diff-a").value = "";
+    $("diff-b").value = "";
+    renderDiffStudio();
+  }});
+  $("diff-save-snap").addEventListener("click", () => {{
+    const txt = $("diff-a").value.trim();
+    if (!txt) {{ showToast("Variant A is empty"); return; }}
+    const snap = {{ id: "snap-" + Date.now(), label: `Snap #${{state.snapshots.length + 1}} (${{estimateTokensAndLimits(txt).tokens}}t)`, text: txt }};
+    state.snapshots.push(snap);
+    store.set("uac_snapshots", state.snapshots);
+    renderDiffStudio();
+    showToast("Snapshot saved locally!");
+  }});
+  $("diff-snaps").addEventListener("click", e => {{
+    const toA = e.target.closest("[data-snap-a]");
+    if (toA) {{ const s = state.snapshots[Number(toA.dataset.snapA)]; if (s) {{ $("diff-a").value = s.text; renderDiffStudio(); }} return; }}
+    const toB = e.target.closest("[data-snap-b]");
+    if (toB) {{ const s = state.snapshots[Number(toB.dataset.snapB)]; if (s) {{ $("diff-b").value = s.text; renderDiffStudio(); }} return; }}
+    const del = e.target.closest("[data-snap-del]");
+    if (del) {{ state.snapshots.splice(Number(del.dataset.snapDel), 1); store.set("uac_snapshots", state.snapshots); renderDiffStudio(); }}
+  }});
+  $("pk-download").addEventListener("click", () => {{
+    const pack = buildTeamPack(state.customCommands, state.customWorkflows, [...state.favorites], state.snapshots);
+    downloadFile("universal-ai-commands-pack.uac.json", JSON.stringify(pack, null, 2), "application/json;charset=utf-8");
+    showToast("Downloaded .uac.json!");
+  }});
+  $("pk-copy-json").addEventListener("click", () => {{
+    const pack = buildTeamPack(state.customCommands, state.customWorkflows, [...state.favorites], state.snapshots);
+    copyText(JSON.stringify(pack, null, 2));
+  }});
+  $("pk-share-hash").addEventListener("click", () => {{
+    const pack = buildTeamPack(state.customCommands, state.customWorkflows, [...state.favorites], state.snapshots);
+    const hash = encodePackHash(pack);
+    if (hash.length > 7500) {{ showToast(T().pkPackTooLarge); return; }}
+    const url = location.href.split("#")[0] + hash;
+    copyText(url);
+    showToast(T().shareCopied);
+  }});
+  $("pk-file").addEventListener("change", e => {{
+    const f = e.target.files && e.target.files[0];
+    if (!f) return;
+    const reader = new FileReader();
+    reader.onload = () => {{ $("pk-paste").value = String(reader.result || ""); }};
+    reader.readAsText(f);
+  }});
+  $("pk-merge-btn").addEventListener("click", () => {{
+    const raw = $("pk-paste").value.trim();
+    if (!raw) {{ showToast("Paste or choose a .uac.json file first"); return; }}
+    try {{
+      applyTeamPackMerge(JSON.parse(raw));
+    }} catch (err) {{
+      $("pk-status").textContent = "Invalid JSON: " + err.message;
+      showToast("Invalid JSON");
+    }}
+  }});
 
   // Executable AI Config Exporter
   $("btn-aiconfig").addEventListener("click", () => openAiConfig());
@@ -3110,8 +3774,22 @@ code.inline {{
   $("ac-copy").addEventListener("click", () => copyText($("ac-preview").value));
   $("ac-download").addEventListener("click", () => {{
     const fmt = $("ac-format").value;
-    const names = {{ claude: "CLAUDE.md", cursor: ".cursorrules", chatgpt: "chatgpt-custom-instructions.txt", api: "system-prompt-commands.json" }};
-    const mimes = {{ claude: "text/markdown", cursor: "text/plain", chatgpt: "text/plain", api: "application/json" }};
+    const names = {{
+      claude: "CLAUDE.md",
+      agents: "AGENTS.md",
+      cursor: ".cursorrules",
+      copilot: "copilot-instructions.md",
+      chatgpt: "chatgpt-custom-instructions.txt",
+      api: "system-prompt-commands.json"
+    }};
+    const mimes = {{
+      claude: "text/markdown",
+      agents: "text/markdown",
+      cursor: "text/plain",
+      copilot: "text/markdown",
+      chatgpt: "text/plain",
+      api: "application/json"
+    }};
     downloadFile(names[fmt] || "ai-config.txt", $("ac-preview").value, mimes[fmt] || "text/plain");
   }});
 

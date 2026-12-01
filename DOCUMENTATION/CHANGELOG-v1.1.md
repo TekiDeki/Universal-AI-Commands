@@ -1,4 +1,4 @@
-# Changelog & Raport Audit - v1.0 → v1.3.0
+# Changelog & Raport Audit - v1.0 → v1.4.0
 
 **Data auditării:** `2026-11-30`  
 **Rezultat validare automată:** `1034` comenzi unice · `0` duplicate · `0` abateri de la Partea VI.

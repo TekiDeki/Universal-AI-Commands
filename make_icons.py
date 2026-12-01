@@ -102,9 +102,9 @@ def make_og() -> Image.Image:
     f_foot = load_font(21, bold=False, mono=True)
 
     draw.text((256, 110), "Universal AI Commands", fill=(255, 255, 255, 255), font=f_title)
-    draw.text((256, 184), "Master Catalog v1.3.0 - AI Prompt & Workflow Workbench", fill=(203, 213, 225, 255), font=f_sub)
+    draw.text((256, 184), "Master Catalog v1.4.0 - AI Prompt, Workflow & Profile Studio", fill=(203, 213, 225, 255), font=f_sub)
 
-    pills = ["1,034 Commands", "76 Native Flags", "14 Workflows", "EN / RO / SR / CYR", "Zero Dependencies"]
+    pills = ["1,034 Commands", "76 Native Flags", "14 Workflows", "12 System Profiles", "Diff A/B + .uac.json"]
     px = 100
     py = 294
     for label in pills:
