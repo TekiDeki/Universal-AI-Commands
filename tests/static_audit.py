@@ -63,10 +63,18 @@ def main() -> None:
         "scripts/uac-mcp.mjs",
         "package.json",
         "extension/manifest.json",
+        "extension/manifest.firefox.json",
         "extension/popup.html",
         "extension/popup.js",
         "extension/content.js",
         "extension/commands-mini.json",
+        "extension/icons/icon-16.png",
+        "extension/icons/icon-32.png",
+        "extension/icons/icon-48.png",
+        "extension/icons/icon-128.png",
+        "privacy.html",
+        "PRIVACY.md",
+        "scripts/build_store_assets.py",
         "userscript/universal-ai-commands.user.js",
         "userscript/bookmarklet.js",
         "userscript/bookmarklet.txt",
@@ -84,11 +92,23 @@ def main() -> None:
     check(bm_txt.startswith("javascript:"), "bookmarklet.txt must start with javascript:")
     check('id="btn-install-free"' in html and 'id="bm-drag-link"' in html, "Missing Install ($0) modal in index.html")
 
+    # Verify Firefox AMO & Edge Add-ons extension compliance
+    for mf_rel, expect_gecko in [("extension/manifest.json", False), ("extension/manifest.firefox.json", True)]:
+        mf = json.loads((ROOT / mf_rel).read_text(encoding="utf-8"))
+        check(len(mf.get("description", "")) <= 132, f"{mf_rel} description exceeds 132 chars")
+        check(("browser_specific_settings" in mf) == expect_gecko, f"{mf_rel} gecko setting mismatch")
+    for js_rel in ["extension/popup.js", "extension/content.js"]:
+        js_txt = (ROOT / js_rel).read_text(encoding="utf-8")
+        check("innerHTML" not in js_txt and "eval(" not in js_txt, f"Unsafe DOM/eval found in {js_rel}")
+
     # Zero U+2014 em-dash check on repo docs and HTML
     for p in [
         ROOT / "README.md",
         ROOT / "index.html",
         ROOT / "manifest.json",
+        ROOT / "privacy.html",
+        ROOT / "PRIVACY.md",
+        ROOT / "extension/README.md",
         ROOT / "userscript/README.md",
         ROOT / "DOCUMENTATION/README.md",
         ROOT / "DOCUMENTATION/NAMING-STANDARD.md",

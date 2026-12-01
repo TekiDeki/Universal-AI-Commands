@@ -3,7 +3,8 @@
   "name": "Universal AI Commands (Offline)",
   "short_name": "UAC",
   "version": "2.0.0",
-  "description": "1,060 standardized AI commands & 102 verified native flags. Press Alt+K inside ChatGPT, Claude, Gemini, Perplexity, Suno or Midjourney to search & insert offline.",
+  "description": "1,060 offline AI commands & 102 native flags. Press Alt+K in ChatGPT, Claude, Gemini, Perplexity, Suno & Midjourney to insert.",
+  "homepage_url": "https://tekideki.github.io/Universal-AI-Commands/",
   "permissions": [
     "activeTab",
     "clipboardWrite"
@@ -12,11 +13,17 @@
     "default_title": "Universal AI Commands (Alt+K)",
     "default_popup": "popup.html",
     "default_icon": {
-      "128": "icon-192.png"
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
     }
   },
   "icons": {
-    "128": "icon-192.png"
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
   },
   "content_scripts": [
     {
@@ -26,8 +33,12 @@
         "https://claude.ai/*",
         "https://gemini.google.com/*",
         "https://www.perplexity.ai/*",
+        "https://perplexity.ai/*",
         "https://suno.com/*",
-        "https://www.midjourney.com/*"
+        "https://www.midjourney.com/*",
+        "https://chat.deepseek.com/*",
+        "https://grok.com/*",
+        "https://copilot.microsoft.com/*"
       ],
       "js": ["content.js"],
       "run_at": "document_idle"
@@ -42,8 +53,12 @@
         "https://claude.ai/*",
         "https://gemini.google.com/*",
         "https://www.perplexity.ai/*",
+        "https://perplexity.ai/*",
         "https://suno.com/*",
-        "https://www.midjourney.com/*"
+        "https://www.midjourney.com/*",
+        "https://chat.deepseek.com/*",
+        "https://grok.com/*",
+        "https://copilot.microsoft.com/*"
       ]
     }
   ]

@@ -1,3 +1,4 @@
+const api = typeof browser !== "undefined" ? browser : chrome;
 let ITEMS = [];
 
 function editDistMax1(a, b) {
@@ -26,57 +27,93 @@ function fuzzyMatch(q, hay) {
   });
 }
 
-function esc(str) {
-  return String(str || "").replace(/[&<>"']/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[m]));
-}
+let currentHits = [];
 
 function render() {
   const q = document.getElementById("q").value;
-  const hits = ITEMS.filter((it) => fuzzyMatch(q, `${it.c} ${it.n} ${it.s} ${(it.p || []).join(" ")}`)).slice(0, 25);
+  currentHits = ITEMS.filter((it) => fuzzyMatch(q, `${it.c} ${it.n} ${it.s} ${(it.p || []).join(" ")}`)).slice(0, 25);
   const el = document.getElementById("list");
-  if (!hits.length) {
-    el.innerHTML = `<div style="text-align:center;color:#94a3b8;padding:20px;font-size:12px;">No matching commands</div>`;
+  el.replaceChildren();
+
+  if (!currentHits.length) {
+    const empty = document.createElement("div");
+    empty.style.cssText = "text-align:center;color:#94a3b8;padding:20px;font-size:12px;";
+    empty.textContent = "No matching commands";
+    el.appendChild(empty);
     return;
   }
-  el.innerHTML = hits.map((it, idx) => `
-    <div class="item">
-      <div style="min-width:0;">
-        <div><code>${esc(it.c)}</code> <span style="font-size:11.5px;color:#cbd5e1;">${esc(it.n)}</span></div>
-        <div class="desc">${esc(it.s)}</div>
-      </div>
-      <div class="btns">
-        <button class="primary" data-ins="${idx}">Insert</button>
-        <button data-cp="${idx}">Copy</button>
-      </div>
-    </div>`).join("");
 
-  el.onclick = async (e) => {
-    const cp = e.target.closest("[data-cp]");
-    const ins = e.target.closest("[data-ins]");
-    const item = cp ? hits[Number(cp.dataset.cp)] : ins ? hits[Number(ins.dataset.ins)] : null;
-    if (!item) return;
-    if (cp) {
-      await navigator.clipboard.writeText(item.c);
-      cp.textContent = "Copied";
-      setTimeout(() => { cp.textContent = "Copy"; }, 900);
-      return;
-    }
-    if (ins && typeof chrome !== "undefined" && chrome.tabs) {
-      const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
-      if (tab && tab.id) {
-        chrome.tabs.sendMessage(tab.id, { type: "UAC_INSERT", text: item.c }, () => {
-          if (chrome.runtime.lastError) {
-            navigator.clipboard.writeText(item.c);
-          }
-        });
-      }
-      ins.textContent = "Sent";
-      setTimeout(() => { ins.textContent = "Insert"; }, 900);
-    }
-  };
+  currentHits.forEach((it, idx) => {
+    const row = document.createElement("div");
+    row.className = "item";
+
+    const info = document.createElement("div");
+    info.style.minWidth = "0";
+    const head = document.createElement("div");
+    const code = document.createElement("code");
+    code.textContent = it.c || "";
+    const space = document.createTextNode(" ");
+    const name = document.createElement("span");
+    name.style.cssText = "font-size:11.5px;color:#cbd5e1;";
+    name.textContent = it.n || "";
+    head.append(code, space, name);
+
+    const desc = document.createElement("div");
+    desc.className = "desc";
+    desc.textContent = it.s || "";
+    info.append(head, desc);
+
+    const btns = document.createElement("div");
+    btns.className = "btns";
+    const insBtn = document.createElement("button");
+    insBtn.className = "primary";
+    insBtn.dataset.ins = String(idx);
+    insBtn.textContent = "Insert";
+    const cpBtn = document.createElement("button");
+    cpBtn.dataset.cp = String(idx);
+    cpBtn.textContent = "Copy";
+    btns.append(insBtn, cpBtn);
+
+    row.append(info, btns);
+    el.appendChild(row);
+  });
 }
 
-fetch(chrome.runtime.getURL("commands-mini.json"))
+document.getElementById("list").addEventListener("click", async (e) => {
+  const cp = e.target.closest("[data-cp]");
+  const ins = e.target.closest("[data-ins]");
+  const item = cp ? currentHits[Number(cp.dataset.cp)] : ins ? currentHits[Number(ins.dataset.ins)] : null;
+  if (!item) return;
+
+  if (cp) {
+    await navigator.clipboard.writeText(item.c);
+    cp.textContent = "Copied";
+    setTimeout(() => { cp.textContent = "Copy"; }, 900);
+    return;
+  }
+
+  if (ins && api && api.tabs) {
+    try {
+      const tabs = await api.tabs.query({ active: true, currentWindow: true });
+      const tab = tabs && tabs[0];
+      if (tab && tab.id) {
+        api.tabs.sendMessage(tab.id, { type: "UAC_INSERT", text: item.c }, () => {
+          if (api.runtime && api.runtime.lastError) {
+            navigator.clipboard.writeText(item.c).catch(() => {});
+          }
+        });
+      } else {
+        navigator.clipboard.writeText(item.c).catch(() => {});
+      }
+    } catch {
+      navigator.clipboard.writeText(item.c).catch(() => {});
+    }
+    ins.textContent = "Sent";
+    setTimeout(() => { ins.textContent = "Insert"; }, 900);
+  }
+});
+
+fetch(api.runtime.getURL("commands-mini.json"))
   .then((r) => r.json())
   .then((data) => {
     ITEMS = data.items || [];
