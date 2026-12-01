@@ -31,24 +31,31 @@ jobs:
           python3 tests/static_audit.py
           node tests/core-test.cjs
 
-      - name: Package full offline release archive
+      - name: Package full offline release archive and browser extension zip
         env:
           TAG: ${{ github.ref_name }}
         run: |
           python3 - <<'PY'
           import os, zipfile
           tag = os.environ["TAG"]
-          zip_name = f"Universal-AI-Commands-{tag}-full.zip"
-          with zipfile.ZipFile(zip_name, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
+          full_zip = f"Universal-AI-Commands-{tag}-full.zip"
+          ext_zip = f"Universal-AI-Commands-{tag}-extension.zip"
+          with zipfile.ZipFile(full_zip, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
               for dirpath, dirnames, filenames in os.walk("."):
-                  dirnames[:] = [d for d in dirnames if d not in (".git", "__pycache__")]
+                  dirnames[:] = [d for d in dirnames if d not in (".git", "__pycache__", "node_modules")]
                   for fn in sorted(filenames):
-                      if fn == zip_name:
+                      if fn in (full_zip, ext_zip):
                           continue
                       full = os.path.join(dirpath, fn)
                       rel = os.path.relpath(full, ".")
                       zf.write(full, os.path.join(f"Universal-AI-Commands-{tag}", rel))
-          print("PACKAGED:", zip_name, os.path.getsize(zip_name))
+          with zipfile.ZipFile(ext_zip, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
+              for dirpath, _, filenames in os.walk("extension"):
+                  for fn in sorted(filenames):
+                      full = os.path.join(dirpath, fn)
+                      rel = os.path.relpath(full, "extension")
+                      zf.write(full, rel)
+          print("PACKAGED:", full_zip, os.path.getsize(full_zip), ext_zip, os.path.getsize(ext_zip))
           PY
 
       - name: Create or update GitHub Release with offline assets
@@ -56,11 +63,12 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAG: ${{ github.ref_name }}
         run: |
-          ZIP_FILE="Universal-AI-Commands-${TAG}-full.zip"
+          FULL_ZIP="Universal-AI-Commands-${TAG}-full.zip"
+          EXT_ZIP="Universal-AI-Commands-${TAG}-extension.zip"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" index.html DATABASE/commands.json "$ZIP_FILE" --clobber
+            gh release upload "$TAG" index.html DATABASE/commands.json "$FULL_ZIP" "$EXT_ZIP" --clobber
           else
-            gh release create "$TAG" index.html DATABASE/commands.json "$ZIP_FILE" \
+            gh release create "$TAG" index.html DATABASE/commands.json "$FULL_ZIP" "$EXT_ZIP" \
               --title "Universal AI Commands ${TAG}" \
               --generate-notes
           fi

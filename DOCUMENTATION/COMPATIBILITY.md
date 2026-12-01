@@ -1,4 +1,4 @@
-# Ghid de Compatibilitate - UNIVERSAL AI COMMANDS v1.7.0
+# Ghid de Compatibilitate - UNIVERSAL AI COMMANDS v2.0.0
 
 O regulă fundamentală a acestui catalog este **să nu amestecăm niciodată comenzile descriptive create de noi cu sintaxa nativă reală a platformelor AI**.
 
@@ -9,8 +9,8 @@ O regulă fundamentală a acestui catalog este **să nu amestecăm niciodată co
 | `UNIVERSAL PROMPT` | 829 | Expresie descriptivă universală utilizabilă în prompturi generale (se extinde în limbaj natural). |
 | `CUSTOM ALIAS` | 105 | Modificator sau control universal definit de catalog (Domeniile 28–29). |
 | `WORKFLOW ACTION` | 24 | Acțiune de automatizare, tool-calling sau agent AI (Domeniul 15). |
-| `PLATFORM COMMAND` | 43 | Comandă slash, mențiune sau meta-etichetă **reală, verificată** (Domeniul 30). |
-| `MODEL PARAMETER` | 33 | Parametru tehnic **real, verificat** recunoscut de model/API (Domeniul 30). |
+| `PLATFORM COMMAND` | 61 | Comandă slash, mențiune sau meta-etichetă **reală, verificată** (Domeniul 30). |
+| `MODEL PARAMETER` | 41 | Parametru tehnic **real, verificat** recunoscut de model/API (Domeniul 30). |
 
 ## Platforme AI Verificate (Domeniul 30)
 

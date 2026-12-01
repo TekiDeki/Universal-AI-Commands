@@ -1,5 +1,5 @@
 {
-  "version": "1.7.0",
+  "version": "2.0.0",
   "verified_date": "2026-11-30",
   "languages": [
     "ro",
@@ -7,7 +7,7 @@
     "sr-Cyrl",
     "en"
   ],
-  "total_commands": 1034,
+  "total_commands": 1060,
   "commands": [
     {
       "id": "IMG-PHO-001",
@@ -81898,6 +81898,2007 @@
         "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
       },
       "difficulty": "advanced",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CDX-001",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.12",
+      "category": {
+        "ro": "OpenAI Codex CLI & Google Gemini CLI (2026)",
+        "sr-Latn": "OpenAI Codex CLI i Google Gemini CLI (2026)",
+        "sr-Cyrl": "OpenAI Цодеx CLI и Google Gemini CLI (2026)",
+        "en": "OpenAI Codex CLI & Google Gemini CLI (2026)"
+      },
+      "subcategory": {
+        "ro": "Autonomie sandbox",
+        "sr-Latn": "Sandbox autonomija",
+        "sr-Cyrl": "Сандбоx аутономија",
+        "en": "Sandboxed Autonomy"
+      },
+      "specialization": {
+        "ro": "Codex CLI --full-auto",
+        "sr-Latn": "Codex CLI --full-auto",
+        "sr-Cyrl": "Цодеx CLI --full-auto",
+        "en": "Codex CLI --full-auto"
+      },
+      "command": "--full-auto",
+      "name": {
+        "ro": "Codex CLI --full-auto",
+        "sr-Latn": "Codex CLI --full-auto",
+        "sr-Cyrl": "Цодеx CLI --full-auto",
+        "en": "Codex CLI --full-auto"
+      },
+      "description": {
+        "ro": "Permite Codex CLI să editeze fișiere și să ruleze comenzi în sandbox-ul workspace-ului fără aprobare la fiecare pas.",
+        "sr-Latn": "Omogućava Codex CLI da menja fajlove i pokreće komande u sandboxu bez potvrde za svaki korak.",
+        "sr-Cyrl": "Омогућава Цодеx CLI да мења фајлове и покреће команде у сандбоxу без потврде за сваки корак.",
+        "en": "Allows OpenAI Codex CLI to edit files and run workspace-sandboxed commands with automatic approval."
+      },
+      "purpose": {
+        "ro": "Controlează autonomia, sandbox-ul, contextul de proiect și sesiunile locale în Codex CLI și Gemini CLI (autonomie sandbox).",
+        "sr-Latn": "Kontroliše autonomiju, sandbox, kontekst projekta i lokalne sesije u Codex CLI i Gemini CLI («Sandbox autonomija»).",
+        "sr-Cyrl": "Контролише аутономију, сандбоx, контекст пројекта и локалне сесије у Цодеx CLI и Gemini CLI («Сандбоx аутономија»).",
+        "en": "Controls autonomy, sandboxing, project context, and local session state in Codex CLI and Gemini CLI (sandboxed autonomy)."
+      },
+      "example": "codex --full-auto 'Fix failing unit tests in tests/auth.test.ts'",
+      "parameters": [
+        "--sandbox"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "OpenAI Codex CLI",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/unittest"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CDX-002",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.12",
+      "category": {
+        "ro": "OpenAI Codex CLI & Google Gemini CLI (2026)",
+        "sr-Latn": "OpenAI Codex CLI i Google Gemini CLI (2026)",
+        "sr-Cyrl": "OpenAI Цодеx CLI и Google Gemini CLI (2026)",
+        "en": "OpenAI Codex CLI & Google Gemini CLI (2026)"
+      },
+      "subcategory": {
+        "ro": "Politică aprobare",
+        "sr-Latn": "Politika odobrenja",
+        "sr-Cyrl": "Политика одобрења",
+        "en": "Approval Policy"
+      },
+      "specialization": {
+        "ro": "Codex CLI --approval-mode",
+        "sr-Latn": "Codex CLI --approval-mode",
+        "sr-Cyrl": "Цодеx CLI --approval-mode",
+        "en": "Codex CLI --approval-mode"
+      },
+      "command": "--approval-mode",
+      "name": {
+        "ro": "Codex CLI --approval-mode",
+        "sr-Latn": "Codex CLI --approval-mode",
+        "sr-Cyrl": "Цодеx CLI --approval-mode",
+        "en": "Codex CLI --approval-mode"
+      },
+      "description": {
+        "ro": "Configurează nivelul de aprobare manuală pentru editări și execuții shell în Codex CLI (suggest / auto-edit / full-auto).",
+        "sr-Latn": "Podešava nivo ručnog odobrenja za izmene i shell izvršavanja u Codex CLI (suggest / auto-edit / full-auto).",
+        "sr-Cyrl": "Подешава ниво ручног одобрења за измене и схелл извршавања у Цодеx CLI (суггест / ауто-едит / фулл-ауто).",
+        "en": "Configures confirmation policy for file edits and shell execution in OpenAI Codex CLI."
+      },
+      "purpose": {
+        "ro": "Controlează autonomia, sandbox-ul, contextul de proiect și sesiunile locale în Codex CLI și Gemini CLI (politică aprobare).",
+        "sr-Latn": "Kontroliše autonomiju, sandbox, kontekst projekta i lokalne sesije u Codex CLI i Gemini CLI («Politika odobrenja»).",
+        "sr-Cyrl": "Контролише аутономију, сандбоx, контекст пројекта и локалне сесије у Цодеx CLI и Gemini CLI («Политика одобрења»).",
+        "en": "Controls autonomy, sandboxing, project context, and local session state in Codex CLI and Gemini CLI (approval policy)."
+      },
+      "example": "codex --approval-mode suggest 'Refactor database connection pool'",
+      "parameters": [
+        "--full-auto",
+        "--sandbox"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "OpenAI Codex CLI",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/securityreview"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CDX-003",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.12",
+      "category": {
+        "ro": "OpenAI Codex CLI & Google Gemini CLI (2026)",
+        "sr-Latn": "OpenAI Codex CLI i Google Gemini CLI (2026)",
+        "sr-Cyrl": "OpenAI Цодеx CLI и Google Gemini CLI (2026)",
+        "en": "OpenAI Codex CLI & Google Gemini CLI (2026)"
+      },
+      "subcategory": {
+        "ro": "Izolare execuție",
+        "sr-Latn": "Izolacija izvršavanja",
+        "sr-Cyrl": "Изолација извршавања",
+        "en": "Execution Sandbox"
+      },
+      "specialization": {
+        "ro": "Codex CLI --sandbox",
+        "sr-Latn": "Codex CLI --sandbox",
+        "sr-Cyrl": "Цодеx CLI --sandbox",
+        "en": "Codex CLI --sandbox"
+      },
+      "command": "--sandbox",
+      "name": {
+        "ro": "Codex CLI --sandbox",
+        "sr-Latn": "Codex CLI --sandbox",
+        "sr-Cyrl": "Цодеx CLI --sandbox",
+        "en": "Codex CLI --sandbox"
+      },
+      "description": {
+        "ro": "Impune modul de izolare filesystem/rețea în Codex CLI (read-only, workspace-write, danger-full-access).",
+        "sr-Latn": "Nameće režim izolacije fajl-sistema/mreže u Codex CLI (read-only, workspace-write).",
+        "sr-Cyrl": "Намеће режим изолације фајл-система/мреже у Цодеx CLI (реад-онлy, wоркспаце-wрите).",
+        "en": "Enforces filesystem and network sandbox mode in Codex CLI (read-only or workspace-write)."
+      },
+      "purpose": {
+        "ro": "Controlează autonomia, sandbox-ul, contextul de proiect și sesiunile locale în Codex CLI și Gemini CLI (izolare execuție).",
+        "sr-Latn": "Kontroliše autonomiju, sandbox, kontekst projekta i lokalne sesije u Codex CLI i Gemini CLI («Izolacija izvršavanja»).",
+        "sr-Cyrl": "Контролише аутономију, сандбоx, контекст пројекта и локалне сесије у Цодеx CLI и Gemini CLI («Изолација извршавања»).",
+        "en": "Controls autonomy, sandboxing, project context, and local session state in Codex CLI and Gemini CLI (execution sandbox)."
+      },
+      "example": "codex --sandbox read-only 'Audit authentication middleware for OWASP Top 10'",
+      "parameters": [
+        "--full-auto"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "OpenAI Codex CLI",
+        "ChatGPT"
+      ],
+      "synonyms": [
+        "/securityreview"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CDX-004",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.12",
+      "category": {
+        "ro": "OpenAI Codex CLI & Google Gemini CLI (2026)",
+        "sr-Latn": "OpenAI Codex CLI i Google Gemini CLI (2026)",
+        "sr-Cyrl": "OpenAI Цодеx CLI и Google Gemini CLI (2026)",
+        "en": "OpenAI Codex CLI & Google Gemini CLI (2026)"
+      },
+      "subcategory": {
+        "ro": "Fișier instrucțiuni",
+        "sr-Latn": "Fajl sa uputstvima",
+        "sr-Cyrl": "Фајл са упутствима",
+        "en": "Agent Context File"
+      },
+      "specialization": {
+        "ro": "AGENTS.md Project Instructions",
+        "sr-Latn": "AGENTS.md uputstva projekta",
+        "sr-Cyrl": "АГЕНТС.мд упутства пројекта",
+        "en": "AGENTS.md Project Instructions"
+      },
+      "command": "AGENTS.md",
+      "name": {
+        "ro": "AGENTS.md Project Instructions",
+        "sr-Latn": "AGENTS.md uputstva projekta",
+        "sr-Cyrl": "АГЕНТС.мд упутства пројекта",
+        "en": "AGENTS.md Project Instructions"
+      },
+      "description": {
+        "ro": "Standard deschis citit automat de Codex CLI și agenți AI la rădăcina repository-ului pentru reguli de proiect.",
+        "sr-Latn": "Otvoreni standard koji Codex CLI i AI agenti automatski čitaju u korenu repozitorijuma za pravila projekta.",
+        "sr-Cyrl": "Отворени стандард који Цодеx CLI и AI агенти аутоматски читају у корену репозиторијума за правила пројекта.",
+        "en": "Open standard repository instructions file automatically read by Codex CLI and multi-agent coding tools."
+      },
+      "purpose": {
+        "ro": "Controlează autonomia, sandbox-ul, contextul de proiect și sesiunile locale în Codex CLI și Gemini CLI (fișier instrucțiuni).",
+        "sr-Latn": "Kontroliše autonomiju, sandbox, kontekst projekta i lokalne sesije u Codex CLI i Gemini CLI («Fajl sa uputstvima»).",
+        "sr-Cyrl": "Контролише аутономију, сандбоx, контекст пројекта и локалне сесије у Цодеx CLI и Gemini CLI («Фајл са упутствима»).",
+        "en": "Controls autonomy, sandboxing, project context, and local session state in Codex CLI and Gemini CLI (agent context file)."
+      },
+      "example": "# AGENTS.md\nRun npm test before committing. Keep zero external dependencies.",
+      "parameters": [
+        ".cursorrules",
+        "GEMINI.md"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "OpenAI Codex CLI",
+        "Cursor",
+        "GitHub Copilot",
+        "Claude Code"
+      ],
+      "synonyms": [
+        "/cleanarchitecture"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CDX-005",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.12",
+      "category": {
+        "ro": "OpenAI Codex CLI & Google Gemini CLI (2026)",
+        "sr-Latn": "OpenAI Codex CLI i Google Gemini CLI (2026)",
+        "sr-Cyrl": "OpenAI Цодеx CLI и Google Gemini CLI (2026)",
+        "en": "OpenAI Codex CLI & Google Gemini CLI (2026)"
+      },
+      "subcategory": {
+        "ro": "Context Gemini CLI",
+        "sr-Latn": "Gemini CLI kontekst",
+        "sr-Cyrl": "Gemini CLI контекст",
+        "en": "Gemini Context File"
+      },
+      "specialization": {
+        "ro": "GEMINI.md Context File",
+        "sr-Latn": "GEMINI.md fajl konteksta",
+        "sr-Cyrl": "ГЕМИНИ.мд фајл контекста",
+        "en": "GEMINI.md Context File"
+      },
+      "command": "GEMINI.md",
+      "name": {
+        "ro": "GEMINI.md Context File",
+        "sr-Latn": "GEMINI.md fajl konteksta",
+        "sr-Cyrl": "ГЕМИНИ.мд фајл контекста",
+        "en": "GEMINI.md Context File"
+      },
+      "description": {
+        "ro": "Fișier de context persistent încărcat automat de Google Gemini CLI la pornirea unei sesiuni în proiect.",
+        "sr-Latn": "Trajni fajl konteksta koji Google Gemini CLI automatski učitava pri pokretanju sesije u projektu.",
+        "sr-Cyrl": "Трајни фајл контекста који Google Gemini CLI аутоматски учитава при покретању сесије у пројекту.",
+        "en": "Persistent hierarchical project context file automatically loaded by Google Gemini CLI."
+      },
+      "purpose": {
+        "ro": "Controlează autonomia, sandbox-ul, contextul de proiect și sesiunile locale în Codex CLI și Gemini CLI (context gemini CLI).",
+        "sr-Latn": "Kontroliše autonomiju, sandbox, kontekst projekta i lokalne sesije u Codex CLI i Gemini CLI («Gemini CLI kontekst»).",
+        "sr-Cyrl": "Контролише аутономију, сандбоx, контекст пројекта и локалне сесије у Цодеx CLI и Gemini CLI («Gemini CLI контекст»).",
+        "en": "Controls autonomy, sandboxing, project context, and local session state in Codex CLI and Gemini CLI (gemini context file)."
+      },
+      "example": "# GEMINI.md\nUse TypeScript strict mode and preserve existing public APIs.",
+      "parameters": [
+        "AGENTS.md",
+        "/memory"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Gemini CLI",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/cleanarchitecture"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CDX-006",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.12",
+      "category": {
+        "ro": "OpenAI Codex CLI & Google Gemini CLI (2026)",
+        "sr-Latn": "OpenAI Codex CLI i Google Gemini CLI (2026)",
+        "sr-Cyrl": "OpenAI Цодеx CLI и Google Gemini CLI (2026)",
+        "en": "OpenAI Codex CLI & Google Gemini CLI (2026)"
+      },
+      "subcategory": {
+        "ro": "Metrici sesiune",
+        "sr-Latn": "Metrika sesije",
+        "sr-Cyrl": "Метрика сесије",
+        "en": "Session Metrics"
+      },
+      "specialization": {
+        "ro": "Gemini CLI /stats",
+        "sr-Latn": "Gemini CLI /stats",
+        "sr-Cyrl": "Gemini CLI /stats",
+        "en": "Gemini CLI /stats"
+      },
+      "command": "/stats",
+      "name": {
+        "ro": "Gemini CLI /stats",
+        "sr-Latn": "Gemini CLI /stats",
+        "sr-Cyrl": "Gemini CLI /stats",
+        "en": "Gemini CLI /stats"
+      },
+      "description": {
+        "ro": "Afișează utilizarea curentă de tokeni, rata de cache și durata sesiunii în Google Gemini CLI.",
+        "sr-Latn": "Prikazuje trenutnu potrošnju tokena, keš pogodak i trajanje sesije u Google Gemini CLI.",
+        "sr-Cyrl": "Приказује тренутну потрошњу токена, кеш погодак и трајање сесије у Google Gemini CLI.",
+        "en": "Displays live session token usage, context window fill, and cache metrics in Google Gemini CLI."
+      },
+      "purpose": {
+        "ro": "Controlează autonomia, sandbox-ul, contextul de proiect și sesiunile locale în Codex CLI și Gemini CLI (metrici sesiune).",
+        "sr-Latn": "Kontroliše autonomiju, sandbox, kontekst projekta i lokalne sesije u Codex CLI i Gemini CLI («Metrika sesije»).",
+        "sr-Cyrl": "Контролише аутономију, сандбоx, контекст пројекта и локалне сесије у Цодеx CLI и Gemini CLI («Метрика сесије»).",
+        "en": "Controls autonomy, sandboxing, project context, and local session state in Codex CLI and Gemini CLI (session metrics)."
+      },
+      "example": "/stats",
+      "parameters": [
+        "/cost",
+        "/compress"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Gemini CLI",
+        "Gemini"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CDX-007",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.12",
+      "category": {
+        "ro": "OpenAI Codex CLI & Google Gemini CLI (2026)",
+        "sr-Latn": "OpenAI Codex CLI i Google Gemini CLI (2026)",
+        "sr-Cyrl": "OpenAI Цодеx CLI и Google Gemini CLI (2026)",
+        "en": "OpenAI Codex CLI & Google Gemini CLI (2026)"
+      },
+      "subcategory": {
+        "ro": "Compactare context",
+        "sr-Latn": "Kompresija konteksta",
+        "sr-Cyrl": "Компресија контекста",
+        "en": "Context Compaction"
+      },
+      "specialization": {
+        "ro": "Gemini CLI /compress",
+        "sr-Latn": "Gemini CLI /compress",
+        "sr-Cyrl": "Gemini CLI /compress",
+        "en": "Gemini CLI /compress"
+      },
+      "command": "/compress",
+      "name": {
+        "ro": "Gemini CLI /compress",
+        "sr-Latn": "Gemini CLI /compress",
+        "sr-Cyrl": "Gemini CLI /compress",
+        "en": "Gemini CLI /compress"
+      },
+      "description": {
+        "ro": "Rezumă și compactează istoricul conversației din Gemini CLI pentru a elibera fereastra de context.",
+        "sr-Latn": "Sažima i komprimuje istoriju razgovora u Gemini CLI radi oslobađanja kontekstnog prozora.",
+        "sr-Cyrl": "Сажима и компримује историју разговора у Gemini CLI ради ослобађања контекстног прозора.",
+        "en": "Summarizes and compresses chat history in Google Gemini CLI to reclaim context window budget."
+      },
+      "purpose": {
+        "ro": "Controlează autonomia, sandbox-ul, contextul de proiect și sesiunile locale în Codex CLI și Gemini CLI (compactare context).",
+        "sr-Latn": "Kontroliše autonomiju, sandbox, kontekst projekta i lokalne sesije u Codex CLI i Gemini CLI («Kompresija konteksta»).",
+        "sr-Cyrl": "Контролише аутономију, сандбоx, контекст пројекта и локалне сесије у Цодеx CLI и Gemini CLI («Компресија контекста»).",
+        "en": "Controls autonomy, sandboxing, project context, and local session state in Codex CLI and Gemini CLI (context compaction)."
+      },
+      "example": "/compress",
+      "parameters": [
+        "/stats",
+        "/memory"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Gemini CLI",
+        "Gemini"
+      ],
+      "synonyms": [
+        "/compact"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CDX-008",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.12",
+      "category": {
+        "ro": "OpenAI Codex CLI & Google Gemini CLI (2026)",
+        "sr-Latn": "OpenAI Codex CLI i Google Gemini CLI (2026)",
+        "sr-Cyrl": "OpenAI Цодеx CLI и Google Gemini CLI (2026)",
+        "en": "OpenAI Codex CLI & Google Gemini CLI (2026)"
+      },
+      "subcategory": {
+        "ro": "Revenire checkpoint",
+        "sr-Latn": "Vraćanje kontrolne tačke",
+        "sr-Cyrl": "Враћање контролне тачке",
+        "en": "Checkpoint Restore"
+      },
+      "specialization": {
+        "ro": "Gemini CLI /restore",
+        "sr-Latn": "Gemini CLI /restore",
+        "sr-Cyrl": "Gemini CLI /restore",
+        "en": "Gemini CLI /restore"
+      },
+      "command": "/restore",
+      "name": {
+        "ro": "Gemini CLI /restore",
+        "sr-Latn": "Gemini CLI /restore",
+        "sr-Cyrl": "Gemini CLI /restore",
+        "en": "Gemini CLI /restore"
+      },
+      "description": {
+        "ro": "Restaurează fișierele proiectului la un checkpoint anterior salvat înaintea unei editări AI în Gemini CLI.",
+        "sr-Latn": "Vraća fajlove projekta na prethodnu kontrolnu tačku sačuvanu pre AI izmene u Gemini CLI.",
+        "sr-Cyrl": "Враћа фајлове пројекта на претходну контролну тачку сачувану пре AI измене у Gemini CLI.",
+        "en": "Restores project files back to a saved checkpoint prior to a tool edit in Google Gemini CLI."
+      },
+      "purpose": {
+        "ro": "Controlează autonomia, sandbox-ul, contextul de proiect și sesiunile locale în Codex CLI și Gemini CLI (revenire checkpoint).",
+        "sr-Latn": "Kontroliše autonomiju, sandbox, kontekst projekta i lokalne sesije u Codex CLI i Gemini CLI («Vraćanje kontrolne tačke»).",
+        "sr-Cyrl": "Контролише аутономију, сандбоx, контекст пројекта и локалне сесије у Цодеx CLI и Gemini CLI («Враћање контролне тачке»).",
+        "en": "Controls autonomy, sandboxing, project context, and local session state in Codex CLI and Gemini CLI (checkpoint restore)."
+      },
+      "example": "/restore checkpoint-2026-01",
+      "parameters": [
+        "/compress"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Gemini CLI",
+        "Gemini"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CDX-009",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.12",
+      "category": {
+        "ro": "OpenAI Codex CLI & Google Gemini CLI (2026)",
+        "sr-Latn": "OpenAI Codex CLI i Google Gemini CLI (2026)",
+        "sr-Cyrl": "OpenAI Цодеx CLI и Google Gemini CLI (2026)",
+        "en": "OpenAI Codex CLI & Google Gemini CLI (2026)"
+      },
+      "subcategory": {
+        "ro": "Inspectare unelte",
+        "sr-Latn": "Pregled alata",
+        "sr-Cyrl": "Преглед алата",
+        "en": "Tool Inspection"
+      },
+      "specialization": {
+        "ro": "Gemini CLI /tools",
+        "sr-Latn": "Gemini CLI /tools",
+        "sr-Cyrl": "Gemini CLI /tools",
+        "en": "Gemini CLI /tools"
+      },
+      "command": "/tools",
+      "name": {
+        "ro": "Gemini CLI /tools",
+        "sr-Latn": "Gemini CLI /tools",
+        "sr-Cyrl": "Gemini CLI /tools",
+        "en": "Gemini CLI /tools"
+      },
+      "description": {
+        "ro": "Listează toate uneltele built-in și MCP disponibile în sesiunea curentă Gemini CLI.",
+        "sr-Latn": "Prikazuje sve ugrađene i MCP alate dostupne u trenutnoj Gemini CLI sesiji.",
+        "sr-Cyrl": "Приказује све уграђене и МЦП алате доступне у тренутној Gemini CLI сесији.",
+        "en": "Lists all built-in and MCP tools currently registered and available in Google Gemini CLI."
+      },
+      "purpose": {
+        "ro": "Controlează autonomia, sandbox-ul, contextul de proiect și sesiunile locale în Codex CLI și Gemini CLI (inspectare unelte).",
+        "sr-Latn": "Kontroliše autonomiju, sandbox, kontekst projekta i lokalne sesije u Codex CLI i Gemini CLI («Pregled alata»).",
+        "sr-Cyrl": "Контролише аутономију, сандбоx, контекст пројекта и локалне сесије у Цодеx CLI и Gemini CLI («Преглед алата»).",
+        "en": "Controls autonomy, sandboxing, project context, and local session state in Codex CLI and Gemini CLI (tool inspection)."
+      },
+      "example": "/tools",
+      "parameters": [
+        "/mcp"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Gemini CLI",
+        "Gemini"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-CDX-010",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.12",
+      "category": {
+        "ro": "OpenAI Codex CLI & Google Gemini CLI (2026)",
+        "sr-Latn": "OpenAI Codex CLI i Google Gemini CLI (2026)",
+        "sr-Cyrl": "OpenAI Цодеx CLI и Google Gemini CLI (2026)",
+        "en": "OpenAI Codex CLI & Google Gemini CLI (2026)"
+      },
+      "subcategory": {
+        "ro": "Salvare sesiune",
+        "sr-Latn": "Čuvanje sesije",
+        "sr-Cyrl": "Чување сесије",
+        "en": "Session Management"
+      },
+      "specialization": {
+        "ro": "Gemini CLI /chat",
+        "sr-Latn": "Gemini CLI /chat",
+        "sr-Cyrl": "Gemini CLI /chat",
+        "en": "Gemini CLI /chat"
+      },
+      "command": "/chat",
+      "name": {
+        "ro": "Gemini CLI /chat",
+        "sr-Latn": "Gemini CLI /chat",
+        "sr-Cyrl": "Gemini CLI /chat",
+        "en": "Gemini CLI /chat"
+      },
+      "description": {
+        "ro": "Salvează, listează sau reia conversații etichetate din terminal în Google Gemini CLI.",
+        "sr-Latn": "Čuva, prikazuje ili nastavlja označene sesije iz terminala u Google Gemini CLI.",
+        "sr-Cyrl": "Чува, приказује или наставља означене сесије из терминала у Google Gemini CLI.",
+        "en": "Saves, lists, and resumes named terminal conversation checkpoints in Google Gemini CLI."
+      },
+      "purpose": {
+        "ro": "Controlează autonomia, sandbox-ul, contextul de proiect și sesiunile locale în Codex CLI și Gemini CLI (salvare sesiune).",
+        "sr-Latn": "Kontroliše autonomiju, sandbox, kontekst projekta i lokalne sesije u Codex CLI i Gemini CLI («Čuvanje sesije»).",
+        "sr-Cyrl": "Контролише аутономију, сандбоx, контекст пројекта и локалне сесије у Цодеx CLI и Gemini CLI («Чување сесије»).",
+        "en": "Controls autonomy, sandboxing, project context, and local session state in Codex CLI and Gemini CLI (session management)."
+      },
+      "example": "/chat save feature-auth",
+      "parameters": [
+        "/restore"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Gemini CLI",
+        "Gemini"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-WSC-001",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.13",
+      "category": {
+        "ro": "Claude Code, Windsurf Cascade & Cline / Roo Code",
+        "sr-Latn": "Claude Code, Windsurf Cascade i Cline / Roo Code",
+        "sr-Cyrl": "Claude Code, Wиндсурф Цасцаде и Цлине / Роо Цоде",
+        "en": "Claude Code, Windsurf Cascade & Cline / Roo Code"
+      },
+      "subcategory": {
+        "ro": "Sub-agenți specializați",
+        "sr-Latn": "Specijalizovani pod-agenti",
+        "sr-Cyrl": "Специјализовани под-агенти",
+        "en": "Sub-Agent Manager"
+      },
+      "specialization": {
+        "ro": "Claude Code /agents",
+        "sr-Latn": "Claude Code /agents",
+        "sr-Cyrl": "Claude Code /agents",
+        "en": "Claude Code /agents"
+      },
+      "command": "/agents",
+      "name": {
+        "ro": "Claude Code /agents",
+        "sr-Latn": "Claude Code /agents",
+        "sr-Cyrl": "Claude Code /agents",
+        "en": "Claude Code /agents"
+      },
+      "description": {
+        "ro": "Creează, inspectează și gestionează sub-agenți specializați definiți local în Claude Code.",
+        "sr-Latn": "Kreira, pregleda i upravlja specijalizovanim pod-agentima definisanim lokalno u Claude Code.",
+        "sr-Cyrl": "Креира, прегледа и управља специјализованим под-агентима дефинисаним локално у Claude Code.",
+        "en": "Creates, inspects, and manages specialized local sub-agents inside Claude Code."
+      },
+      "purpose": {
+        "ro": "Extinde sub-agenții, permisiunile, integrarea IDE și regulile persistente în Claude Code, Windsurf și Cline (sub-agenți specializați).",
+        "sr-Latn": "Proširuje pod-agente, dozvole, IDE integraciju i trajna pravila u Claude Code, Windsurf i Cline («Specijalizovani pod-agenti»).",
+        "sr-Cyrl": "Проширује под-агенте, дозволе, IDE интеграцију и трајна правила у Claude Code, Wиндсурф и Цлине («Специјализовани под-агенти»).",
+        "en": "Manages sub-agents, permissions, IDE hooks, and persistent rules in Claude Code, Windsurf, and Cline (Sub-Agent manager)."
+      },
+      "example": "/agents",
+      "parameters": [
+        "/mcp",
+        "/permissions"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Claude Code",
+        "Claude"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-WSC-002",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.13",
+      "category": {
+        "ro": "Claude Code, Windsurf Cascade & Cline / Roo Code",
+        "sr-Latn": "Claude Code, Windsurf Cascade i Cline / Roo Code",
+        "sr-Cyrl": "Claude Code, Wиндсурф Цасцаде и Цлине / Роо Цоде",
+        "en": "Claude Code, Windsurf Cascade & Cline / Roo Code"
+      },
+      "subcategory": {
+        "ro": "Permisiuni unelte",
+        "sr-Latn": "Dozvole alata",
+        "sr-Cyrl": "Дозволе алата",
+        "en": "Tool Permissions"
+      },
+      "specialization": {
+        "ro": "Claude Code /permissions",
+        "sr-Latn": "Claude Code /permissions",
+        "sr-Cyrl": "Claude Code /permissions",
+        "en": "Claude Code /permissions"
+      },
+      "command": "/permissions",
+      "name": {
+        "ro": "Claude Code /permissions",
+        "sr-Latn": "Claude Code /permissions",
+        "sr-Cyrl": "Claude Code /permissions",
+        "en": "Claude Code /permissions"
+      },
+      "description": {
+        "ro": "Configurează regulile allow/deny pentru comenzi bash, citire/scriere fișiere și servere MCP în Claude Code.",
+        "sr-Latn": "Podešava allow/deny pravila za bash komande, fajlove i MCP servere u Claude Code.",
+        "sr-Cyrl": "Подешава аллоw/денy правила за басх команде, фајлове и МЦП сервере у Claude Code.",
+        "en": "Configures allow and deny rules for shell commands, file writes, and MCP servers in Claude Code."
+      },
+      "purpose": {
+        "ro": "Extinde sub-agenții, permisiunile, integrarea IDE și regulile persistente în Claude Code, Windsurf și Cline (permisiuni unelte).",
+        "sr-Latn": "Proširuje pod-agente, dozvole, IDE integraciju i trajna pravila u Claude Code, Windsurf i Cline («Dozvole alata»).",
+        "sr-Cyrl": "Проширује под-агенте, дозволе, IDE интеграцију и трајна правила у Claude Code, Wиндсурф и Цлине («Дозволе алата»).",
+        "en": "Manages sub-agents, permissions, IDE hooks, and persistent rules in Claude Code, Windsurf, and Cline (tool permissions)."
+      },
+      "example": "/permissions",
+      "parameters": [
+        "/agents",
+        "/mcp"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Claude Code",
+        "Claude"
+      ],
+      "synonyms": [
+        "/securityreview"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-WSC-003",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.13",
+      "category": {
+        "ro": "Claude Code, Windsurf Cascade & Cline / Roo Code",
+        "sr-Latn": "Claude Code, Windsurf Cascade i Cline / Roo Code",
+        "sr-Cyrl": "Claude Code, Wиндсурф Цасцаде и Цлине / Роо Цоде",
+        "en": "Claude Code, Windsurf Cascade & Cline / Roo Code"
+      },
+      "subcategory": {
+        "ro": "Conectare IDE",
+        "sr-Latn": "Povezivanje sa IDE",
+        "sr-Cyrl": "Повезивање са IDE",
+        "en": "IDE Integration"
+      },
+      "specialization": {
+        "ro": "Claude Code /ide",
+        "sr-Latn": "Claude Code /ide",
+        "sr-Cyrl": "Claude Code /ide",
+        "en": "Claude Code /ide"
+      },
+      "command": "/ide",
+      "name": {
+        "ro": "Claude Code /ide",
+        "sr-Latn": "Claude Code /ide",
+        "sr-Cyrl": "Claude Code /ide",
+        "en": "Claude Code /ide"
+      },
+      "description": {
+        "ro": "Conectează sesiunea de terminal Claude Code la editorul VS Code / JetBrains pentru diff și diagnostice live.",
+        "sr-Latn": "Povezuje terminalsku Claude Code sesiju sa VS Code / JetBrains editorom za diff i dijagnostiku uživo.",
+        "sr-Cyrl": "Повезује терминалску Claude Code сесију са ВС Цоде / ЈетБраинс едитором за дифф и дијагностику уживо.",
+        "en": "Connects the Claude Code terminal session to VS Code or JetBrains for live diffs and diagnostics."
+      },
+      "purpose": {
+        "ro": "Extinde sub-agenții, permisiunile, integrarea IDE și regulile persistente în Claude Code, Windsurf și Cline (conectare IDE).",
+        "sr-Latn": "Proširuje pod-agente, dozvole, IDE integraciju i trajna pravila u Claude Code, Windsurf i Cline («Povezivanje sa IDE»).",
+        "sr-Cyrl": "Проширује под-агенте, дозволе, IDE интеграцију и трајна правила у Claude Code, Wиндсурф и Цлине («Повезивање са IDE»).",
+        "en": "Manages sub-agents, permissions, IDE hooks, and persistent rules in Claude Code, Windsurf, and Cline (IDE integration)."
+      },
+      "example": "/ide",
+      "parameters": [
+        "/vim"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Claude Code",
+        "Claude"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-WSC-004",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.13",
+      "category": {
+        "ro": "Claude Code, Windsurf Cascade & Cline / Roo Code",
+        "sr-Latn": "Claude Code, Windsurf Cascade i Cline / Roo Code",
+        "sr-Cyrl": "Claude Code, Wиндсурф Цасцаде и Цлине / Роо Цоде",
+        "en": "Claude Code, Windsurf Cascade & Cline / Roo Code"
+      },
+      "subcategory": {
+        "ro": "Mod editare Vim",
+        "sr-Latn": "Vim režim uređivanja",
+        "sr-Cyrl": "Вим режим уређивања",
+        "en": "Vim Keybindings"
+      },
+      "specialization": {
+        "ro": "Claude Code /vim",
+        "sr-Latn": "Claude Code /vim",
+        "sr-Cyrl": "Claude Code /vim",
+        "en": "Claude Code /vim"
+      },
+      "command": "/vim",
+      "name": {
+        "ro": "Claude Code /vim",
+        "sr-Latn": "Claude Code /vim",
+        "sr-Cyrl": "Claude Code /vim",
+        "en": "Claude Code /vim"
+      },
+      "description": {
+        "ro": "Activează sau dezactivează comenzile de navigare și editare stil Vim în promptul Claude Code.",
+        "sr-Latn": "Uključuje ili isključuje Vim prečice za navigaciju i uređivanje u Claude Code unosu.",
+        "sr-Cyrl": "Укључује или искључује Вим пречице за навигацију и уређивање у Claude Code уносу.",
+        "en": "Toggles Vim modal editing keybindings inside the Claude Code interactive prompt."
+      },
+      "purpose": {
+        "ro": "Extinde sub-agenții, permisiunile, integrarea IDE și regulile persistente în Claude Code, Windsurf și Cline (mod editare vim).",
+        "sr-Latn": "Proširuje pod-agente, dozvole, IDE integraciju i trajna pravila u Claude Code, Windsurf i Cline («Vim režim uređivanja»).",
+        "sr-Cyrl": "Проширује под-агенте, дозволе, IDE интеграцију и трајна правила у Claude Code, Wиндсурф и Цлине («Вим режим уређивања»).",
+        "en": "Manages sub-agents, permissions, IDE hooks, and persistent rules in Claude Code, Windsurf, and Cline (vim keybindings)."
+      },
+      "example": "/vim",
+      "parameters": [
+        "/ide"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Claude Code",
+        "Claude"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-WSC-005",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.13",
+      "category": {
+        "ro": "Claude Code, Windsurf Cascade & Cline / Roo Code",
+        "sr-Latn": "Claude Code, Windsurf Cascade i Cline / Roo Code",
+        "sr-Cyrl": "Claude Code, Wиндсурф Цасцаде и Цлине / Роо Цоде",
+        "en": "Claude Code, Windsurf Cascade & Cline / Roo Code"
+      },
+      "subcategory": {
+        "ro": "Mod non-interactiv",
+        "sr-Latn": "Neinteraktivni režim",
+        "sr-Cyrl": "Неинтерактивни режим",
+        "en": "Headless Print Mode"
+      },
+      "specialization": {
+        "ro": "Claude Code --print (-p)",
+        "sr-Latn": "Claude Code --print (-p)",
+        "sr-Cyrl": "Claude Code --print (-п)",
+        "en": "Claude Code --print (-p)"
+      },
+      "command": "--print",
+      "name": {
+        "ro": "Claude Code --print (-p)",
+        "sr-Latn": "Claude Code --print (-p)",
+        "sr-Cyrl": "Claude Code --print (-п)",
+        "en": "Claude Code --print (-p)"
+      },
+      "description": {
+        "ro": "Rulează Claude Code în mod headless/CI, tipărind răspunsul direct pe stdout fără sesiune interactivă.",
+        "sr-Latn": "Pokreće Claude Code u headless/CI režimu, ispisujući odgovor direktno na stdout bez interaktivne sesije.",
+        "sr-Cyrl": "Покреће Claude Code у хеадлесс/ЦИ режиму, исписујући одговор директно на стдоут без интерактивне сесије.",
+        "en": "Runs Claude Code non-interactively for scripts and CI pipelines, printing the response to stdout."
+      },
+      "purpose": {
+        "ro": "Extinde sub-agenții, permisiunile, integrarea IDE și regulile persistente în Claude Code, Windsurf și Cline (mod non-interactiv).",
+        "sr-Latn": "Proširuje pod-agente, dozvole, IDE integraciju i trajna pravila u Claude Code, Windsurf i Cline («Neinteraktivni režim»).",
+        "sr-Cyrl": "Проширује под-агенте, дозволе, IDE интеграцију и трајна правила у Claude Code, Wиндсурф и Цлине («Неинтерактивни режим»).",
+        "en": "Manages sub-agents, permissions, IDE hooks, and persistent rules in Claude Code, Windsurf, and Cline (headless print mode)."
+      },
+      "example": "claude --print --output-format json 'Summarize failing CI logs'",
+      "parameters": [
+        "/cost",
+        "/model"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "Claude Code",
+        "Claude"
+      ],
+      "synonyms": [
+        "/jsonoutput"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-WSC-006",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.13",
+      "category": {
+        "ro": "Claude Code, Windsurf Cascade & Cline / Roo Code",
+        "sr-Latn": "Claude Code, Windsurf Cascade i Cline / Roo Code",
+        "sr-Cyrl": "Claude Code, Wиндсурф Цасцаде и Цлине / Роо Цоде",
+        "en": "Claude Code, Windsurf Cascade & Cline / Roo Code"
+      },
+      "subcategory": {
+        "ro": "Reguli Windsurf",
+        "sr-Latn": "Windsurf pravila",
+        "sr-Cyrl": "Wиндсурф правила",
+        "en": "Windsurf Project Rules"
+      },
+      "specialization": {
+        "ro": "Windsurf .windsurfrules",
+        "sr-Latn": "Windsurf .windsurfrules",
+        "sr-Cyrl": "Wиндсурф .wиндсурфрулес",
+        "en": "Windsurf .windsurfrules"
+      },
+      "command": ".windsurfrules",
+      "name": {
+        "ro": "Windsurf .windsurfrules",
+        "sr-Latn": "Windsurf .windsurfrules",
+        "sr-Cyrl": "Wиндсурф .wиндсурфрулес",
+        "en": "Windsurf .windsurfrules"
+      },
+      "description": {
+        "ro": "Fișier de reguli de proiect citit automat de Windsurf Cascade pentru stil de cod și constrângeri.",
+        "sr-Latn": "Fajl pravila projekta koji Windsurf Cascade automatski čita za stil koda i ograničenja.",
+        "sr-Cyrl": "Фајл правила пројекта који Wиндсурф Цасцаде аутоматски чита за стил кода и ограничења.",
+        "en": "Workspace rules file automatically loaded by Windsurf Cascade to enforce coding standards."
+      },
+      "purpose": {
+        "ro": "Extinde sub-agenții, permisiunile, integrarea IDE și regulile persistente în Claude Code, Windsurf și Cline (reguli windsurf).",
+        "sr-Latn": "Proširuje pod-agente, dozvole, IDE integraciju i trajna pravila u Claude Code, Windsurf i Cline («Windsurf pravila»).",
+        "sr-Cyrl": "Проширује под-агенте, дозволе, IDE интеграцију и трајна правила у Claude Code, Wиндсурф и Цлине («Wиндсурф правила»).",
+        "en": "Manages sub-agents, permissions, IDE hooks, and persistent rules in Claude Code, Windsurf, and Cline (windsurf project rules)."
+      },
+      "example": "# .windsurfrules\nPrefer pure functions, strict types, and unit tests for every module.",
+      "parameters": [
+        ".cursorrules",
+        "AGENTS.md"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Windsurf"
+      ],
+      "synonyms": [
+        "/cleanarchitecture"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-WSC-007",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.13",
+      "category": {
+        "ro": "Claude Code, Windsurf Cascade & Cline / Roo Code",
+        "sr-Latn": "Claude Code, Windsurf Cascade i Cline / Roo Code",
+        "sr-Cyrl": "Claude Code, Wиндсурф Цасцаде и Цлине / Роо Цоде",
+        "en": "Claude Code, Windsurf Cascade & Cline / Roo Code"
+      },
+      "subcategory": {
+        "ro": "Reguli Cline/Roo",
+        "sr-Latn": "Cline/Roo pravila",
+        "sr-Cyrl": "Цлине/Роо правила",
+        "en": "Cline Project Rules"
+      },
+      "specialization": {
+        "ro": "Cline / Roo .clinerules",
+        "sr-Latn": "Cline / Roo .clinerules",
+        "sr-Cyrl": "Цлине / Роо .цлинерулес",
+        "en": "Cline / Roo .clinerules"
+      },
+      "command": ".clinerules",
+      "name": {
+        "ro": "Cline / Roo .clinerules",
+        "sr-Latn": "Cline / Roo .clinerules",
+        "sr-Cyrl": "Цлине / Роо .цлинерулес",
+        "en": "Cline / Roo .clinerules"
+      },
+      "description": {
+        "ro": "Fișier sau director de reguli de proiect citit automat de Cline și Roo Code în VS Code.",
+        "sr-Latn": "Fajl ili direktorijum pravila projekta koji Cline i Roo Code automatski učitavaju u VS Code.",
+        "sr-Cyrl": "Фајл или директоријум правила пројекта који Цлине и Роо Цоде аутоматски учитавају у ВС Цоде.",
+        "en": "Project rules file or directory automatically loaded by Cline and Roo Code inside VS Code."
+      },
+      "purpose": {
+        "ro": "Extinde sub-agenții, permisiunile, integrarea IDE și regulile persistente în Claude Code, Windsurf și Cline (reguli Cline/Roo).",
+        "sr-Latn": "Proširuje pod-agente, dozvole, IDE integraciju i trajna pravila u Claude Code, Windsurf i Cline («Cline/Roo pravila»).",
+        "sr-Cyrl": "Проширује под-агенте, дозволе, IDE интеграцију и трајна правила у Claude Code, Wиндсурф и Цлине («Цлине/Роо правила»).",
+        "en": "Manages sub-agents, permissions, IDE hooks, and persistent rules in Claude Code, Windsurf, and Cline (cline project rules)."
+      },
+      "example": "# .clinerules\nNever commit secrets. Always run static audit before finishing.",
+      "parameters": [
+        ".cursorrules",
+        ".windsurfrules"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Cline",
+        "Roo Code"
+      ],
+      "synonyms": [
+        "/noassumptions"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-WSC-008",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.13",
+      "category": {
+        "ro": "Claude Code, Windsurf Cascade & Cline / Roo Code",
+        "sr-Latn": "Claude Code, Windsurf Cascade i Cline / Roo Code",
+        "sr-Cyrl": "Claude Code, Wиндсурф Цасцаде и Цлине / Роо Цоде",
+        "en": "Claude Code, Windsurf Cascade & Cline / Roo Code"
+      },
+      "subcategory": {
+        "ro": "Context terminal",
+        "sr-Latn": "Kontekst terminala",
+        "sr-Cyrl": "Контекст терминала",
+        "en": "Terminal Context"
+      },
+      "specialization": {
+        "ro": "IDE @terminal Context Mention",
+        "sr-Latn": "IDE @terminal kontekst",
+        "sr-Cyrl": "IDE @terminal контекст",
+        "en": "IDE @terminal Context Mention"
+      },
+      "command": "@terminal",
+      "name": {
+        "ro": "IDE @terminal Context Mention",
+        "sr-Latn": "IDE @terminal kontekst",
+        "sr-Cyrl": "IDE @terminal контекст",
+        "en": "IDE @terminal Context Mention"
+      },
+      "description": {
+        "ro": "Atașează automat output-ul recent din terminalul integrat ca referință în promptul agentului IDE.",
+        "sr-Latn": "Automatski prilaže nedavni izlaz integrisanog terminala kao referencu u promptu IDE agenta.",
+        "sr-Cyrl": "Аутоматски прилаже недавни излаз интегрисаног терминала као референцу у промпту IDE агента.",
+        "en": "Attaches recent integrated terminal output directly as context in Cursor, Windsurf, and Cline."
+      },
+      "purpose": {
+        "ro": "Extinde sub-agenții, permisiunile, integrarea IDE și regulile persistente în Claude Code, Windsurf și Cline (context terminal).",
+        "sr-Latn": "Proširuje pod-agente, dozvole, IDE integraciju i trajna pravila u Claude Code, Windsurf i Cline («Kontekst terminala»).",
+        "sr-Cyrl": "Проширује под-агенте, дозволе, IDE интеграцију и трајна правила у Claude Code, Wиндсурф и Цлине («Контекст терминала»).",
+        "en": "Manages sub-agents, permissions, IDE hooks, and persistent rules in Claude Code, Windsurf, and Cline (terminal context)."
+      },
+      "example": "@terminal Explain the root cause of the stack trace above and propose a minimal fix",
+      "parameters": [
+        "@web"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Cursor",
+        "Windsurf",
+        "Cline"
+      ],
+      "synonyms": [
+        "/debugging"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-WSC-009",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.13",
+      "category": {
+        "ro": "Claude Code, Windsurf Cascade & Cline / Roo Code",
+        "sr-Latn": "Claude Code, Windsurf Cascade i Cline / Roo Code",
+        "sr-Cyrl": "Claude Code, Wиндсурф Цасцаде и Цлине / Роо Цоде",
+        "en": "Claude Code, Windsurf Cascade & Cline / Roo Code"
+      },
+      "subcategory": {
+        "ro": "Sarcină nouă cu rezumat",
+        "sr-Latn": "Novi zadatak sa sažetkom",
+        "sr-Cyrl": "Нови задатак са сажетком",
+        "en": "Task Handoff"
+      },
+      "specialization": {
+        "ro": "Cline /newtask",
+        "sr-Latn": "Cline /newtask",
+        "sr-Cyrl": "Цлине /newtask",
+        "en": "Cline /newtask"
+      },
+      "command": "/newtask",
+      "name": {
+        "ro": "Cline /newtask",
+        "sr-Latn": "Cline /newtask",
+        "sr-Cyrl": "Цлине /newtask",
+        "en": "Cline /newtask"
+      },
+      "description": {
+        "ro": "Închide sesiunea încărcată și pornește un task nou în Cline cu un rezumat structurat al progresului.",
+        "sr-Latn": "Zatvara preopterećenu sesiju i pokreće novi zadatak u Cline sa strukturisanim sažetkom napretka.",
+        "sr-Cyrl": "Затвара преоптерећену сесију и покреће нови задатак у Цлине са структурисаним сажетком напретка.",
+        "en": "Starts a fresh task in Cline while carrying forward a structured handoff summary of current progress."
+      },
+      "purpose": {
+        "ro": "Extinde sub-agenții, permisiunile, integrarea IDE și regulile persistente în Claude Code, Windsurf și Cline (sarcină nouă cu rezumat).",
+        "sr-Latn": "Proširuje pod-agente, dozvole, IDE integraciju i trajna pravila u Claude Code, Windsurf i Cline («Novi zadatak sa sažetkom»).",
+        "sr-Cyrl": "Проширује под-агенте, дозволе, IDE интеграцију и трајна правила у Claude Code, Wиндсурф и Цлине («Нови задатак са сажетком»).",
+        "en": "Manages sub-agents, permissions, IDE hooks, and persistent rules in Claude Code, Windsurf, and Cline (task handoff)."
+      },
+      "example": "/newtask",
+      "parameters": [
+        "/smol",
+        "/compact"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Cline",
+        "Roo Code"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-WSC-010",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.13",
+      "category": {
+        "ro": "Claude Code, Windsurf Cascade & Cline / Roo Code",
+        "sr-Latn": "Claude Code, Windsurf Cascade i Cline / Roo Code",
+        "sr-Cyrl": "Claude Code, Wиндсурф Цасцаде и Цлине / Роо Цоде",
+        "en": "Claude Code, Windsurf Cascade & Cline / Roo Code"
+      },
+      "subcategory": {
+        "ro": "Compresie context",
+        "sr-Latn": "Sažimanje konteksta",
+        "sr-Cyrl": "Сажимање контекста",
+        "en": "Context Condense"
+      },
+      "specialization": {
+        "ro": "Cline /smol Context Compact",
+        "sr-Latn": "Cline /smol sažimanje",
+        "sr-Cyrl": "Цлине /smol сажимање",
+        "en": "Cline /smol Context Compact"
+      },
+      "command": "/smol",
+      "name": {
+        "ro": "Cline /smol Context Compact",
+        "sr-Latn": "Cline /smol sažimanje",
+        "sr-Cyrl": "Цлине /smol сажимање",
+        "en": "Cline /smol Context Compact"
+      },
+      "description": {
+        "ro": "Condensează conversația curentă în Cline pentru a reduce consumul de tokeni fără a pierde starea lucrului.",
+        "sr-Latn": "Sažima trenutni razgovor u Cline radi smanjenja potrošnje tokena bez gubitka radnog stanja.",
+        "sr-Cyrl": "Сажима тренутни разговор у Цлине ради смањења потрошње токена без губитка радног стања.",
+        "en": "Condenses active Cline conversation history to cut token usage while preserving working context."
+      },
+      "purpose": {
+        "ro": "Extinde sub-agenții, permisiunile, integrarea IDE și regulile persistente în Claude Code, Windsurf și Cline (compresie context).",
+        "sr-Latn": "Proširuje pod-agente, dozvole, IDE integraciju i trajna pravila u Claude Code, Windsurf i Cline («Sažimanje konteksta»).",
+        "sr-Cyrl": "Проширује под-агенте, дозволе, IDE интеграцију и трајна правила у Claude Code, Wиндсурф и Цлине («Сажимање контекста»).",
+        "en": "Manages sub-agents, permissions, IDE hooks, and persistent rules in Claude Code, Windsurf, and Cline (context condense)."
+      },
+      "example": "/smol",
+      "parameters": [
+        "/newtask",
+        "/compress"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Cline",
+        "Roo Code"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-MJV-001",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.14",
+      "category": {
+        "ro": "Midjourney v7 & Parametri Nativi AI Video (Veo / Sora / Kling / Runway)",
+        "sr-Latn": "Midjourney v7 i izvorni AI video parametri (Veo / Sora / Kling / Runway)",
+        "sr-Cyrl": "Midjourney в7 и изворни AI видео параметри (Вео / Sora / Kling / Runway)",
+        "en": "Midjourney v7 & Native AI Video Parameters (Veo / Sora / Kling / Runway)"
+      },
+      "subcategory": {
+        "ro": "Pondere omni-referință",
+        "sr-Latn": "Težina omni-reference",
+        "sr-Cyrl": "Тежина омни-референце",
+        "en": "Omni Weight"
+      },
+      "specialization": {
+        "ro": "Midjourney Omni Weight (--ow)",
+        "sr-Latn": "Midjourney omni težina (--ow)",
+        "sr-Cyrl": "Midjourney омни тежина (--ow)",
+        "en": "Midjourney Omni Weight (--ow)"
+      },
+      "command": "--ow",
+      "name": {
+        "ro": "Midjourney Omni Weight (--ow)",
+        "sr-Latn": "Midjourney omni težina (--ow)",
+        "sr-Cyrl": "Midjourney омни тежина (--ow)",
+        "en": "Midjourney Omni Weight (--ow)"
+      },
+      "description": {
+        "ro": "Reglează fidelitatea față de imaginea --oref în Midjourney v7 (valori 1-1000, implicit 100).",
+        "sr-Latn": "Podešava vernost prema --oref slici u Midjourney v7 (vrednosti 1-1000, podrazumevano 100).",
+        "sr-Cyrl": "Подешава верност према --oref слици у Midjourney в7 (вредности 1-1000, подразумевано 100).",
+        "en": "Adjusts adherence strength to an --oref reference image in Midjourney v7 (1 to 1000, default 100)."
+      },
+      "purpose": {
+        "ro": "Calibrează greutatea omni-referinței, estetica experimentală, mișcarea camerei și durata clipurilor video (pondere omni-referință).",
+        "sr-Latn": "Kalibriše težinu omni-reference, eksperimentalnu estetiku, pokret kamere i trajanje video klipova («Težina omni-reference»).",
+        "sr-Cyrl": "Калибрише тежину омни-референце, експерименталну естетику, покрет камере и трајање видео клипова («Тежина омни-референце»).",
+        "en": "Controls omni-reference weight, experimental aesthetics, camera trajectory, and video clip duration (omni weight)."
+      },
+      "example": "ceramic teapot on cedar table --oref https://example.com/pot.png --ow 300 --ar 16:9",
+      "parameters": [
+        "--oref",
+        "--ar"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "Midjourney"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-MJV-002",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.14",
+      "category": {
+        "ro": "Midjourney v7 & Parametri Nativi AI Video (Veo / Sora / Kling / Runway)",
+        "sr-Latn": "Midjourney v7 i izvorni AI video parametri (Veo / Sora / Kling / Runway)",
+        "sr-Cyrl": "Midjourney в7 и изворни AI видео параметри (Вео / Sora / Kling / Runway)",
+        "en": "Midjourney v7 & Native AI Video Parameters (Veo / Sora / Kling / Runway)"
+      },
+      "subcategory": {
+        "ro": "Intensitate estetică",
+        "sr-Latn": "Estetski intenzitet",
+        "sr-Cyrl": "Естетски интензитет",
+        "en": "Aesthetic Intensity"
+      },
+      "specialization": {
+        "ro": "Midjourney Experimental Aesthetics (--exp)",
+        "sr-Latn": "Midjourney eksperimentalna estetika (--exp)",
+        "sr-Cyrl": "Midjourney експериментална естетика (--exp)",
+        "en": "Midjourney Experimental Aesthetics (--exp)"
+      },
+      "command": "--exp",
+      "name": {
+        "ro": "Midjourney Experimental Aesthetics (--exp)",
+        "sr-Latn": "Midjourney eksperimentalna estetika (--exp)",
+        "sr-Cyrl": "Midjourney експериментална естетика (--exp)",
+        "en": "Midjourney Experimental Aesthetics (--exp)"
+      },
+      "description": {
+        "ro": "Amplifică detaliul, contrastul și dramatismul compoziției în Midjourney v7 (0-100).",
+        "sr-Latn": "Pojačava detalje, kontrast i dramatiku kompozicije u Midjourney v7 (0-100).",
+        "sr-Cyrl": "Појачава детаље, контраст и драматику композиције у Midjourney в7 (0-100).",
+        "en": "Increases visual detail, dynamic contrast, and compositional drama in Midjourney v7 (0 to 100)."
+      },
+      "purpose": {
+        "ro": "Calibrează greutatea omni-referinței, estetica experimentală, mișcarea camerei și durata clipurilor video (intensitate estetică).",
+        "sr-Latn": "Kalibriše težinu omni-reference, eksperimentalnu estetiku, pokret kamere i trajanje video klipova («Estetski intenzitet»).",
+        "sr-Cyrl": "Калибрише тежину омни-референце, експерименталну естетику, покрет камере и трајање видео клипова («Естетски интензитет»).",
+        "en": "Controls omni-reference weight, experimental aesthetics, camera trajectory, and video clip duration (aesthetic intensity)."
+      },
+      "example": "brutalist coastal library at dawn --exp 35 --ar 16:9",
+      "parameters": [
+        "--stylize",
+        "--weird"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "Midjourney"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-MJV-003",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.14",
+      "category": {
+        "ro": "Midjourney v7 & Parametri Nativi AI Video (Veo / Sora / Kling / Runway)",
+        "sr-Latn": "Midjourney v7 i izvorni AI video parametri (Veo / Sora / Kling / Runway)",
+        "sr-Cyrl": "Midjourney в7 и изворни AI видео параметри (Вео / Sora / Kling / Runway)",
+        "en": "Midjourney v7 & Native AI Video Parameters (Veo / Sora / Kling / Runway)"
+      },
+      "subcategory": {
+        "ro": "Iterație rapidă",
+        "sr-Latn": "Brza iteracija",
+        "sr-Cyrl": "Брза итерација",
+        "en": "Rapid Prototyping"
+      },
+      "specialization": {
+        "ro": "Midjourney Fast Draft Mode (--draft)",
+        "sr-Latn": "Midjourney brzi nacrt (--draft)",
+        "sr-Cyrl": "Midjourney брзи нацрт (--draft)",
+        "en": "Midjourney Fast Draft Mode (--draft)"
+      },
+      "command": "--draft",
+      "name": {
+        "ro": "Midjourney Fast Draft Mode (--draft)",
+        "sr-Latn": "Midjourney brzi nacrt (--draft)",
+        "sr-Cyrl": "Midjourney брзи нацрт (--draft)",
+        "en": "Midjourney Fast Draft Mode (--draft)"
+      },
+      "description": {
+        "ro": "Generează schițe mult mai rapid și la cost redus de GPU în Midjourney v7 pentru explorare inițială.",
+        "sr-Latn": "Generiše nacrte znatno brže i uz nižu cenu GPU vremena u Midjourney v7 za početno istraživanje.",
+        "sr-Cyrl": "Генерише нацрте знатно брже и уз нижу цену ГПУ времена у Midjourney в7 за почетно истраживање.",
+        "en": "Generates rapid low-cost draft previews in Midjourney v7 for fast visual concept iteration."
+      },
+      "purpose": {
+        "ro": "Calibrează greutatea omni-referinței, estetica experimentală, mișcarea camerei și durata clipurilor video (iterație rapidă).",
+        "sr-Latn": "Kalibriše težinu omni-reference, eksperimentalnu estetiku, pokret kamere i trajanje video klipova («Brza iteracija»).",
+        "sr-Cyrl": "Калибрише тежину омни-референце, експерименталну естетику, покрет камере и трајање видео клипова («Брза итерација»).",
+        "en": "Controls omni-reference weight, experimental aesthetics, camera trajectory, and video clip duration (rapid prototyping)."
+      },
+      "example": "minimalist electric bicycle concept in studio lighting --draft --ar 16:9",
+      "parameters": [
+        "--ar",
+        "--raw"
+      ],
+      "compatibility_class": "PLATFORM COMMAND",
+      "compatibility_note": {
+        "ro": "Comandă nativă verificată în documentația oficială a platformei indicate.",
+        "sr-Latn": "Izvorna komanda proverena u zvaničnoj dokumentaciji navedene platforme.",
+        "sr-Cyrl": "Изворна команда проверена у званичној документацији наведене платформе.",
+        "en": "Native platform command verified against official platform documentation."
+      },
+      "platforms": [
+        "Midjourney"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-MJV-004",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.14",
+      "category": {
+        "ro": "Midjourney v7 & Parametri Nativi AI Video (Veo / Sora / Kling / Runway)",
+        "sr-Latn": "Midjourney v7 i izvorni AI video parametri (Veo / Sora / Kling / Runway)",
+        "sr-Cyrl": "Midjourney в7 и изворни AI видео параметри (Вео / Sora / Kling / Runway)",
+        "en": "Midjourney v7 & Native AI Video Parameters (Veo / Sora / Kling / Runway)"
+      },
+      "subcategory": {
+        "ro": "Traiectorie cameră",
+        "sr-Latn": "Putanja kamere",
+        "sr-Cyrl": "Путања камере",
+        "en": "Camera Trajectory"
+      },
+      "specialization": {
+        "ro": "Video API camera_motion",
+        "sr-Latn": "Video API camera_motion",
+        "sr-Cyrl": "Видео API camera_motion",
+        "en": "Video API camera_motion"
+      },
+      "command": "camera_motion",
+      "name": {
+        "ro": "Video API camera_motion",
+        "sr-Latn": "Video API camera_motion",
+        "sr-Cyrl": "Видео API camera_motion",
+        "en": "Video API camera_motion"
+      },
+      "description": {
+        "ro": "Parametru structurat din API-urile video generative pentru pan, tilt, dolly sau orbit controlat.",
+        "sr-Latn": "Strukturisani parametar u generativnim video API-jima za kontrolisani pan, tilt, dolly ili orbit.",
+        "sr-Cyrl": "Структурисани параметар у генеративним видео API-јима за контролисани пан, тилт, доллy или орбит.",
+        "en": "Structured video API parameter specifying controlled camera pan, tilt, dolly, or orbit trajectories."
+      },
+      "purpose": {
+        "ro": "Calibrează greutatea omni-referinței, estetica experimentală, mișcarea camerei și durata clipurilor video (traiectorie cameră).",
+        "sr-Latn": "Kalibriše težinu omni-reference, eksperimentalnu estetiku, pokret kamere i trajanje video klipova («Putanja kamere»).",
+        "sr-Cyrl": "Калибрише тежину омни-референце, експерименталну естетику, покрет камере и трајање видео клипова («Путања камере»).",
+        "en": "Controls omni-reference weight, experimental aesthetics, camera trajectory, and video clip duration (camera trajectory)."
+      },
+      "example": "camera_motion: { type: 'dolly_in', speed: 0.4 }",
+      "parameters": [
+        "duration_seconds",
+        "aspect_ratio"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "Runway",
+        "Kling",
+        "Veo",
+        "Sora"
+      ],
+      "synonyms": [
+        "/dollyin"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "intermediate",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-MJV-005",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.14",
+      "category": {
+        "ro": "Midjourney v7 & Parametri Nativi AI Video (Veo / Sora / Kling / Runway)",
+        "sr-Latn": "Midjourney v7 i izvorni AI video parametri (Veo / Sora / Kling / Runway)",
+        "sr-Cyrl": "Midjourney в7 и изворни AI видео параметри (Вео / Sora / Kling / Runway)",
+        "en": "Midjourney v7 & Native AI Video Parameters (Veo / Sora / Kling / Runway)"
+      },
+      "subcategory": {
+        "ro": "Durată clip",
+        "sr-Latn": "Trajanje klipa",
+        "sr-Cyrl": "Трајање клипа",
+        "en": "Clip Duration"
+      },
+      "specialization": {
+        "ro": "Video API duration_seconds",
+        "sr-Latn": "Video API duration_seconds",
+        "sr-Cyrl": "Видео API duration_seconds",
+        "en": "Video API duration_seconds"
+      },
+      "command": "duration_seconds",
+      "name": {
+        "ro": "Video API duration_seconds",
+        "sr-Latn": "Video API duration_seconds",
+        "sr-Cyrl": "Видео API duration_seconds",
+        "en": "Video API duration_seconds"
+      },
+      "description": {
+        "ro": "Definește lungimea exactă a clipului generat în secunde (uzual 4, 5, 8 sau 10 secunde în funcție de model).",
+        "sr-Latn": "Određuje tačnu dužinu generisanog video klipa u sekundama (obično 4, 5, 8 ili 10 sekundi).",
+        "sr-Cyrl": "Одређује тачну дужину генерисаног видео клипа у секундама (обично 4, 5, 8 или 10 секунди).",
+        "en": "Sets the exact generated video clip length in seconds (commonly 4, 5, 8, or 10 seconds per model)."
+      },
+      "purpose": {
+        "ro": "Calibrează greutatea omni-referinței, estetica experimentală, mișcarea camerei și durata clipurilor video (durată clip).",
+        "sr-Latn": "Kalibriše težinu omni-reference, eksperimentalnu estetiku, pokret kamere i trajanje video klipova («Trajanje klipa»).",
+        "sr-Cyrl": "Калибрише тежину омни-референце, експерименталну естетику, покрет камере и трајање видео клипова («Трајање клипа»).",
+        "en": "Controls omni-reference weight, experimental aesthetics, camera trajectory, and video clip duration (clip duration)."
+      },
+      "example": "duration_seconds: 8, aspect_ratio: '16:9'",
+      "parameters": [
+        "aspect_ratio",
+        "camera_motion"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "Veo",
+        "Sora",
+        "Runway",
+        "Kling"
+      ],
+      "synonyms": [],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
+      "verified": true,
+      "verified_date": "2026-11-30"
+    },
+    {
+      "id": "PLT-MJV-006",
+      "domain_id": "30",
+      "domain_code": "PLT",
+      "domain": {
+        "ro": "Comenzi reale specifice platformelor",
+        "sr-Latn": "Stvarne komande specifične za platforme",
+        "sr-Cyrl": "Стварне команде специфичне за платформе",
+        "en": "Verified Platform-Specific Commands"
+      },
+      "domain_group": "platform",
+      "category_id": "30.14",
+      "category": {
+        "ro": "Midjourney v7 & Parametri Nativi AI Video (Veo / Sora / Kling / Runway)",
+        "sr-Latn": "Midjourney v7 i izvorni AI video parametri (Veo / Sora / Kling / Runway)",
+        "sr-Cyrl": "Midjourney в7 и изворни AI видео параметри (Вео / Sora / Kling / Runway)",
+        "en": "Midjourney v7 & Native AI Video Parameters (Veo / Sora / Kling / Runway)"
+      },
+      "subcategory": {
+        "ro": "Raport de aspect",
+        "sr-Latn": "Odnos stranica",
+        "sr-Cyrl": "Однос страница",
+        "en": "Aspect Ratio"
+      },
+      "specialization": {
+        "ro": "Multimodal API aspect_ratio",
+        "sr-Latn": "Multimodalni API aspect_ratio",
+        "sr-Cyrl": "Мултимодални API aspect_ratio",
+        "en": "Multimodal API aspect_ratio"
+      },
+      "command": "aspect_ratio",
+      "name": {
+        "ro": "Multimodal API aspect_ratio",
+        "sr-Latn": "Multimodalni API aspect_ratio",
+        "sr-Cyrl": "Мултимодални API aspect_ratio",
+        "en": "Multimodal API aspect_ratio"
+      },
+      "description": {
+        "ro": "Parametrul standard de raport imagine/video în API-urile Veo, Sora, Runway, Kling și Imagen/FLUX.",
+        "sr-Latn": "Standardni parametar odnosa stranica u Veo, Sora, Runway, Kling i Imagen/FLUX API-jima.",
+        "sr-Cyrl": "Стандардни параметар односа страница у Вео, Sora, Runway, Kling и Имаген/ФЛУX API-јима.",
+        "en": "Standard frame geometry parameter (16:9, 9:16, 1:1, 4:5) across Veo, Sora, Runway, Kling, and FLUX APIs."
+      },
+      "purpose": {
+        "ro": "Calibrează greutatea omni-referinței, estetica experimentală, mișcarea camerei și durata clipurilor video (raport de aspect).",
+        "sr-Latn": "Kalibriše težinu omni-reference, eksperimentalnu estetiku, pokret kamere i trajanje video klipova («Odnos stranica»).",
+        "sr-Cyrl": "Калибрише тежину омни-референце, експерименталну естетику, покрет камере и трајање видео клипова («Однос страница»).",
+        "en": "Controls omni-reference weight, experimental aesthetics, camera trajectory, and video clip duration (aspect ratio)."
+      },
+      "example": "aspect_ratio: '16:9', duration_seconds: 5",
+      "parameters": [
+        "duration_seconds",
+        "--ar"
+      ],
+      "compatibility_class": "MODEL PARAMETER",
+      "compatibility_note": {
+        "ro": "Parametru tehnic recunoscut oficial de modelul sau platforma indicată.",
+        "sr-Latn": "Tehnički parametar koji zvanično prepoznaje navedeni model ili platforma.",
+        "sr-Cyrl": "Технички параметар који званично препознаје наведени модел или платформа.",
+        "en": "Official technical parameter natively recognized by the specified model or platform."
+      },
+      "platforms": [
+        "Veo",
+        "Sora",
+        "Runway",
+        "Kling",
+        "Flux"
+      ],
+      "synonyms": [
+        "/16:9",
+        "/9:16"
+      ],
+      "restrictions": {
+        "ro": "Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.",
+        "sr-Latn": "Stvarna sintaksa platforme - strogo odvojena od opisnih komandi. Proverite zvaničnu dokumentaciju za aktuelnu verziju platforme.",
+        "sr-Cyrl": "Стварна синтакса платформе - строго одвојена од описних команди. Проверите званичну документацију за актуелну верзију платформе.",
+        "en": "Real native platform syntax - strictly separated from descriptive commands. Check official platform documentation for version changes."
+      },
+      "difficulty": "beginner",
       "verified": true,
       "verified_date": "2026-11-30"
     }

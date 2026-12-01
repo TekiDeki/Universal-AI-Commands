@@ -1,7 +1,7 @@
 {
   "name": "Universal AI Commands",
   "short_name": "AI Commands",
-  "description": "Universal AI prompt studio & zero-dep CLI: 1,034 commands across 30 domains, 76 verified native flags, Prompt Optimizer, Live Linter (0-100), Fuzzy Search, Prompt History, SDK/MCP Code Export (cURL/Python/TS/MCP), 8 AI Config formats, 14 Workflows & 12 Profiles.",
+  "description": "Universal AI Commands v2.0.0: 1,060 commands across 30 domains, 102 verified native flags, native MCP Server, offline MV3 Browser Extension, live {{variables}}, 5-Target Matrix, Optimizer, Linter (0-100), Fuzzy Search, SDK/MCP Export & 8 AI Configs.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

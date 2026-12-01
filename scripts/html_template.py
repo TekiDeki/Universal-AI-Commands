@@ -75,10 +75,10 @@ def build_html(payload: dict) -> str:
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Universal AI prompt studio & zero-dep CLI: 1,034 commands across 30 domains, 76 verified native flags, Prompt Optimizer, Live Linter (0-100), Fuzzy Search, Prompt History, 5 Compilers + SDK/MCP Code Export (cURL/Python/TS/MCP), 8 AI Configs & 14 Workflows.">
+<meta name="description" content="Universal AI Commands v2.0.0: 1,060 standardized AI commands across 30 domains, 102 verified native flags, native MCP Server, offline MV3 Browser Extension, Prompt Builder v2 (live {{variables}} & 5-Target Matrix), Optimizer, Linter (0-100), Fuzzy Search, SDK/MCP Export, 8 AI Configs & zero-dep CLI.">
 <meta name="theme-color" content="#f6f7fb">
-<meta property="og:title" content="Universal AI Commands - The Complete AI Prompt & Command Studio">
-<meta property="og:description" content="1,034 unique AI commands across 30 domains with Prompt Optimizer, Live Linter (0-100), Fuzzy Search, Prompt History, Workspaces, SDK/MCP Code Export (cURL/Python/TS/MCP), 8 AI Config formats (AGENTS.md, CLAUDE.md, GEMINI.md, .windsurfrules, .cursorrules, Copilot) & zero-dep CLI.">
+<meta property="og:title" content="Universal AI Commands v2.0 - Offline AI Prompt Studio, MCP Server & Extension">
+<meta property="og:description" content="1,060 unique AI commands across 30 domains (102 verified native flags) with native MCP server, offline browser extension, live {{variables}}, 5-Target Matrix, Optimizer, Linter (0-100), Fuzzy Search, SDK/MCP Code Export & 8 AI Configs.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://tekideki.github.io/Universal-AI-Commands/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -87,7 +87,7 @@ def build_html(payload: dict) -> str:
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="https://tekideki.github.io/Universal-AI-Commands/">
 <title>Universal AI Commands - Master Catalog v{payload["meta"]["version"]}</title>
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebApplication","name":"Universal AI Commands","description":"Universal workbench of 1,034 standardized AI commands across 30 domains with 76 verified native platform flags, Multi-Platform Compiler, 14 Workflow Chains, 12 System Profiles, Prompt Diff A/B, Team Packs and 4 languages.","url":"https://tekideki.github.io/Universal-AI-Commands/","applicationCategory":"DeveloperApplication","operatingSystem":"Any","inLanguage":["en","ro","sr-Latn","sr-Cyrl"],"offers":{{"@type":"Offer","price":"0","priceCurrency":"USD"}}}}</script>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebApplication","name":"Universal AI Commands","description":"Universal AI prompt studio v2.0 of 1,060 standardized AI commands across 30 domains with 102 verified native platform flags, native MCP server, offline MV3 browser extension, live variables, 5-Target Matrix, 14 Workflow Chains, 12 System Profiles, Prompt Diff A/B, Team Packs and 4 languages.","url":"https://tekideki.github.io/Universal-AI-Commands/","applicationCategory":"DeveloperApplication","operatingSystem":"Any","inLanguage":["en","ro","sr-Latn","sr-Cyrl"],"offers":{{"@type":"Offer","price":"0","priceCurrency":"USD"}}}}</script>
 <style>
 :root {{
   --bg: #f6f7fb;
@@ -692,12 +692,20 @@ code.inline {{
 
 /* Print / PDF Export Stylesheet */
 @media print {{
-  .topbar, .navtabs, .sidebar, .toolbar, .floating-bar, .card-actions, .pagination, .toast, .modal-backdrop, .site-footer {{ display: none !important; }}
+  .topbar, .navtabs, .sidebar, .toolbar, .qs-bar, .floating-bar, .card-actions, .pagination, .toast, .modal-backdrop, .site-footer {{ display: none !important; }}
   .layout {{ display: block; padding: 0; }}
   .cards-grid {{ display: block; }}
   .card {{ break-inside: avoid; margin-bottom: 10px; box-shadow: none; border: 1px solid #bbb; }}
   body {{ background: #fff; color: #000; }}
 }}
+.qs-bar {{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; padding:10px 12px; margin-bottom:12px; border:1px solid var(--border); border-radius:var(--radius); background:var(--surface); }}
+.qs-label {{ font-size:12px; font-weight:700; color:var(--text-muted); margin-right:2px; }}
+.pb-vars-box {{ display:grid; grid-template-columns:repeat(auto-fill, minmax(200px, 1fr)); gap:8px; padding:10px 12px; margin-bottom:14px; border:1px dashed var(--accent); border-radius:var(--radius); background:var(--surface-2); }}
+.pb-vars-box label {{ display:flex; flex-direction:column; gap:3px; font-size:11.5px; font-weight:700; color:var(--text-muted); }}
+.pb-vars-box input {{ padding:6px 8px; border-radius:6px; border:1px solid var(--border); background:var(--surface); color:var(--text); font-size:12.5px; }}
+.matrix-grid {{ display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:10px; margin-top:12px; }}
+.matrix-cell {{ border:1px solid var(--border); border-radius:10px; padding:10px; background:var(--surface); display:flex; flex-direction:column; gap:6px; }}
+.matrix-cell textarea {{ width:100%; min-height:110px; font-family:var(--mono); font-size:11.5px; padding:8px; border-radius:6px; border:1px solid var(--border); background:var(--surface-2); color:var(--text); resize:vertical; }}
 </style>
 </head>
 <body>
@@ -804,6 +812,14 @@ code.inline {{
       </div>
     </div>
 
+    <div id="qs-bar" class="qs-bar">
+      <span class="qs-label" id="qs-lbl">Quick-Start by Role:</span>
+      <button class="btn btn-sm" data-qs-role="dev">Developer</button>
+      <button class="btn btn-sm" data-qs-role="design">Designer / Visual</button>
+      <button class="btn btn-sm" data-qs-role="writer">Writer / SEO</button>
+      <button class="btn btn-sm" data-qs-role="security">Security Auditor</button>
+      <button class="btn btn-sm" data-qs-role="media">Music / Video</button>
+    </div>
     <div id="domain-warning" class="warn-banner hidden"></div>
     <div id="cards-grid" class="cards-grid"></div>
     <div id="pagination" class="pagination"></div>
@@ -838,10 +854,11 @@ code.inline {{
     <div id="pb-synergies" class="hidden"></div>
     <div id="pb-linter" class="linter-box"></div>
 
-    <div class="form-field full" style="margin-bottom:14px;">
-      <label for="pb-subject" id="pb-subject-lbl">Subiectul / Tema promptului tău</label>
-      <textarea id="pb-subject" rows="2" placeholder="Ex: vintage mechanical clock resting on an oak drafting table, intricate gears and annotations"></textarea>
+    <div class="form-field full" style="margin-bottom:10px;">
+      <label for="pb-subject" id="pb-subject-lbl">Subiectul / Tema promptului tău (suportă variabile live {{{{variabila}}}})</label>
+      <textarea id="pb-subject" rows="2" placeholder="Ex: Refactor {{{{module}}}} in {{{{stack}}}} for {{{{goal}}}}"></textarea>
     </div>
+    <div id="pb-vars-box" class="pb-vars-box hidden"></div>
 
     <div class="builder-grid">
       <div>
@@ -878,6 +895,7 @@ code.inline {{
             <option value="ts">TypeScript</option>
             <option value="mcp">MCP JSON</option>
           </select>
+          <button class="btn btn-sm" id="pb-matrix-toggle" title="Compare all 5 target platforms side-by-side">5-Target Matrix</button>
           <button class="btn btn-sm" id="pb-copy-curl">Copy Code</button>
           <button class="btn btn-sm btn-primary" id="pb-copy-compiled">Copy Compiled</button>
         </div>
@@ -891,6 +909,7 @@ code.inline {{
       </div>
       <div id="pb-compiled-note" style="font-size:12px;color:var(--text-muted);margin-bottom:6px;"></div>
       <textarea id="pb-out-compiled" class="prompt-output" style="min-height:150px;" readonly></textarea>
+      <div id="pb-matrix-grid" class="matrix-grid hidden"></div>
     </div>
 
     <div class="compiler-box" id="pb-history-box" style="margin-top:14px;">
@@ -1282,7 +1301,7 @@ code.inline {{
 <!-- COMMAND PALETTE MODAL (Ctrl+K) -->
 <div class="modal-backdrop" id="palette-modal">
   <div class="modal palette-modal">
-    <input type="text" id="palette-input" class="palette-input" autocomplete="off" placeholder="Search 1,034 commands... (e.g. /35mmfilm, --ar, /model)">
+    <input type="text" id="palette-input" class="palette-input" autocomplete="off" placeholder="Search 1,060 commands... (e.g. /35mmfilm, --ar, /model)">
     <div id="palette-list" class="palette-list"></div>
     <div class="palette-foot">
       <span><span class="kbd">↑</span> <span class="kbd">↓</span> <span id="pal-nav">Navigate</span></span>
@@ -1304,7 +1323,7 @@ code.inline {{
       <table class="matrix-table">
         <tbody>
           <tr><td><span class="kbd">/</span></td><td>Focus instant catalog search</td></tr>
-          <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">K</span> / <span class="kbd">⌘K</span></td><td>Open Command Palette (1,034 commands)</td></tr>
+          <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">K</span> / <span class="kbd">⌘K</span></td><td>Open Command Palette (1,060 commands)</td></tr>
           <tr><td><span class="kbd">↑</span> / <span class="kbd">↓</span></td><td>Navigate Command Palette results</td></tr>
           <tr><td><span class="kbd">Enter</span></td><td>Copy highlighted command in Palette</td></tr>
           <tr><td><span class="kbd">Shift</span> + <span class="kbd">Enter</span></td><td>Add highlighted command to Prompt Builder</td></tr>
@@ -1365,7 +1384,7 @@ code.inline {{
     <a class="support-btn" id="ui-support-btn" href="https://paypal.me/TekiDeki" target="_blank" rel="noopener noreferrer">❤️ Support the work</a>
   </div>
   <div>
-    Apache-2.0 · 1,034 Commands · 30 Domains · <span id="ui-footer-local">No uploads · Offline PWA</span>
+    Apache-2.0 · 1,060 Commands · 30 Domains · <span id="ui-footer-local">No uploads · Offline PWA</span>
   </div>
 </footer>
 
@@ -1442,7 +1461,7 @@ code.inline {{
       synergyHead: "Sinergii recomandate:", shareCopied: "Link partajabil copiat în clipboard!",
       acTitle: "Export Config AI Executabil", acDesc: "Transformă comenzile selectate în aliasuri /command reale pentru Claude Code, Cursor, ChatGPT Custom Instructions sau API JSON.",
       acSrc: "Sursă:", acFmt: "Format:", acDownload: "Descarcă fișier",
-      palPlaceholder: "Caută rapid printre 1.034 comenzi... (ex: /35mmfilm, --ar, /model)",
+      palPlaceholder: "Caută rapid printre 1.060 comenzi... (ex: /35mmfilm, --ar, /model)",
       palNav: "Navigare", palCopy: "Copiază comanda", palAdd: "Adaugă în Builder", palClose: "Închide",
       shareLinkBtn: "Link",
       tabWorkflows: "Fluxuri Multi-Pas", wfTitle: "Fluxuri AI Multi-Pas (Workflow Chains)",
@@ -1459,6 +1478,7 @@ code.inline {{
       wsLabel: "Workspace:", wsSave: "+ Salvează Workspace", wsDelete: "Șterge", linterTitle: "Prompt Quality Linter",
       stTabOpt: "Optimizator Prompt", kmTitle: "Scurtături Tastatură",
       printSheet: "Tipărește / PDF", pbHistTitle: "4. Istoric Local & Snapshot-uri Prompt", pbSaveSnap: "+ Salvează Snapshot", pbClearHist: "Șterge Istoric", pbEmptyHist: "Niciun snapshot salvat încă. Apasă «+ Salvează Snapshot» pentru a păstra variantele tale.", pbCopyCode: "Copiază Cod",
+      qsLbl: "Start Rapid pe Rol:", matrixBtn: "Matrice 5 Platforme",
       pbTitle: "Generator Prompt Combinat (Prompt Builder)",
       pbDesc: "Combină comenzi descriptive, controale universale (D28), parametri (D29) și sintaxă reală de platformă (D30). Obții atât forma compactă cu /, cât și versiunea extinsă universală în limbaj natural.",
       pbAdd: "Adaugă", pbClear: "Golește", pbSubject: "Subiectul / Tema promptului tău",
@@ -1531,7 +1551,7 @@ code.inline {{
       synergyHead: "Preporučene sinergije:", shareCopied: "Deljivi link je kopiran!",
       acTitle: "Izvoz izvršne AI konfiguracije", acDesc: "Pretvorite komande iz kataloga u stvarne /command aliase za Claude Code, Cursor, ChatGPT Custom Instructions ili API JSON.",
       acSrc: "Izvor:", acFmt: "Format:", acDownload: "Preuzmi fajl",
-      palPlaceholder: "Brza pretraga 1.034 komandi... (npr. /35mmfilm, --ar, /model)",
+      palPlaceholder: "Brza pretraga 1.060 komandi... (npr. /35mmfilm, --ar, /model)",
       palNav: "Navigacija", palCopy: "Kopiraj komandu", palAdd: "Dodaj u Builder", palClose: "Zatvori",
       shareLinkBtn: "Link",
       tabWorkflows: "Tokovi rada", wfTitle: "Višekoračni AI tokovi rada (Workflow Chains)",
@@ -1548,6 +1568,7 @@ code.inline {{
       wsLabel: "Radni prostor:", wsSave: "+ Sačuvaj prostor", wsDelete: "Obriši", linterTitle: "Prompt Quality Linter",
       stTabOpt: "Optimizator prompta", kmTitle: "Prečice na tastaturi",
       printSheet: "Štampaj / PDF", pbHistTitle: "4. Lokalna istorija i snimci prompta", pbSaveSnap: "+ Sačuvaj snimak", pbClearHist: "Obriši istoriju", pbEmptyHist: "Još nema sačuvanih snimaka. Klikni «+ Sačuvaj snimak» da zapamtiš verzije.", pbCopyCode: "Kopiraj kod",
+      qsLbl: "Brzi početak po ulozi:", matrixBtn: "Matrica 5 platformi",
       pbTitle: "Generator kombinovanog prompta (Prompt Builder)",
       pbDesc: "Spoji opisne komande, univerzalne kontrole (D28), parametre (D29) i stvarnu sintaksu platformi (D30). Dobijaš i sažet oblik sa / i prošireni univerzalni prompt na prirodnom jeziku.",
       pbAdd: "Dodaj", pbClear: "Očisti", pbSubject: "Tema / Predmet tvog prompta",
@@ -1620,7 +1641,7 @@ code.inline {{
       synergyHead: "Препоручене синергије:", shareCopied: "Дељиви линк је копиран!",
       acTitle: "Извоз извршне AI конфигурације", acDesc: "Претворите команде из каталога у стварне /command алиасе за Claude Code, Cursor, ChatGPT Custom Instructions или API JSON.",
       acSrc: "Извор:", acFmt: "Формат:", acDownload: "Преузми фајл",
-      palPlaceholder: "Брза претрага 1.034 команди... (нпр. /35mmfilm, --ar, /model)",
+      palPlaceholder: "Брза претрага 1.060 команди... (нпр. /35mmfilm, --ar, /model)",
       palNav: "Навигација", palCopy: "Копирај команду", palAdd: "Додај у Builder", palClose: "Затвори",
       shareLinkBtn: "Линк",
       tabWorkflows: "Токови рада", wfTitle: "Вишекорачни AI токови рада (Workflow Chains)",
@@ -1637,6 +1658,7 @@ code.inline {{
       wsLabel: "Радни простор:", wsSave: "+ Сачувај простор", wsDelete: "Обриши", linterTitle: "Prompt Quality Linter",
       stTabOpt: "Оптимизатор промпта", kmTitle: "Пречице на тастатури",
       printSheet: "Штампај / PDF", pbHistTitle: "4. Локална историја и снимци промпта", pbSaveSnap: "+ Сачувај снимак", pbClearHist: "Обриши историју", pbEmptyHist: "Још нема сачуваних снимака. Кликни «+ Сачувај снимак» да запамтиш верзије.", pbCopyCode: "Копирај код",
+      qsLbl: "Брзи почетак по улози:", matrixBtn: "Матрица 5 платформи",
       pbTitle: "Генератор комбинованог промпта (Prompt Builder)",
       pbDesc: "Споји описне команде, универзалне контроле (D28), параметре (D29) и стварну синтаксу платформи (D30). Добијаш и сажет облик са / и проширени универзални промпт на природном језику.",
       pbAdd: "Додај", pbClear: "Очисти", pbSubject: "Тема / Предмет твог промпта",
@@ -1709,7 +1731,7 @@ code.inline {{
       synergyHead: "Recommended synergies:", shareCopied: "Shareable link copied to clipboard!",
       acTitle: "Executable AI Config Exporter", acDesc: "Turn catalog commands into real executable /command aliases for Claude Code, Cursor, ChatGPT Custom Instructions, or API system prompts.",
       acSrc: "Source:", acFmt: "Target:", acDownload: "Download File",
-      palPlaceholder: "Search 1,034 commands... (e.g. /35mmfilm, --ar, /model)",
+      palPlaceholder: "Search 1,060 commands... (e.g. /35mmfilm, --ar, /model)",
       palNav: "Navigate", palCopy: "Copy command", palAdd: "Add to Builder", palClose: "Close",
       shareLinkBtn: "Share",
       tabWorkflows: "Workflow Chains", wfTitle: "Multi-Step AI Workflow Chains",
@@ -1726,6 +1748,7 @@ code.inline {{
       wsLabel: "Workspace:", wsSave: "+ Save Workspace", wsDelete: "Delete", linterTitle: "Prompt Quality Linter",
       stTabOpt: "Prompt Optimizer", kmTitle: "Keyboard Shortcuts",
       printSheet: "Print / PDF", pbHistTitle: "4. Local Prompt History & Snapshots", pbSaveSnap: "+ Save Snapshot", pbClearHist: "Clear History", pbEmptyHist: "No snapshots saved yet. Click «+ Save Snapshot» to keep prompt versions locally.", pbCopyCode: "Copy Code",
+      qsLbl: "Quick-Start by Role:", matrixBtn: "5-Target Matrix",
       pbTitle: "Combined Prompt Generator (Prompt Builder)",
       pbDesc: "Combine descriptive commands, universal controls (D28), modifiers (D29), and real platform syntax (D30). Produces both compact slash syntax and expanded natural-language prompts.",
       pbAdd: "Add", pbClear: "Clear", pbSubject: "Your Prompt Subject / Topic",
@@ -1793,6 +1816,8 @@ code.inline {{
     customCommands: store.get("uac_custom", []),
     userHistory: store.get("uac_history", []),
     promptHistory: store.get("uac_prompt_hist", []),
+    pbVarValues: {{}},
+    pbShowMatrix: false,
     compareIds: [],
     builderIds: store.get("uac_builder", []),
     compilerTarget: store.get("uac_target", "midjourney"),
@@ -1937,6 +1962,8 @@ code.inline {{
     $("pb-save-hist").textContent = t.pbSaveSnap;
     $("pb-clear-hist").textContent = t.pbClearHist;
     $("pb-copy-curl").textContent = t.pbCopyCode;
+    $("qs-lbl").textContent = t.qsLbl;
+    $("pb-matrix-toggle").textContent = t.matrixBtn;
   }}
 
   function getFiltered() {{
@@ -3216,6 +3243,76 @@ code.inline {{
     }});
   }}
 
+  // === v2.0 LIVE {{VARIABLES}}, 5-TARGET MATRIX & ROLE QUICK-START ===
+  const ROLE_QUICKSTARTS = {{
+    dev: {{
+      target: "llm",
+      cmds: ["/cleanarchitecture", "/noassumptions", "/stepbystep", "/unittest", "/diff"],
+      subject: "Refactor {{{{module}}}} in {{{{stack}}}} to eliminate {{{{issue}}}} without breaking existing API contracts",
+      defaults: {{ module: "auth-middleware", stack: "Node.js TypeScript", issue: "concurrent refresh-token race conditions" }}
+    }},
+    design: {{
+      target: "midjourney",
+      cmds: ["/photorealistic", "/35mmfilm", "/16:9", "/highdetail", "--ar"],
+      subject: "{{{{scene}}}} in {{{{lighting}}}} with {{{{mood}}}} atmosphere",
+      defaults: {{ scene: "Minimalist Nordic architecture pavilion over a calm fjord", lighting: "golden hour volumetric sunlight", mood: "serene editorial" }}
+    }},
+    writer: {{
+      target: "llm",
+      cmds: ["/copywriting", "/persuasive", "/structuredreport", "/table", "/noassumptions"],
+      subject: "Write a high-converting launch page for {{{{product}}}} targeting {{{{audience}}}} highlighting {{{{usp}}}}",
+      defaults: {{ product: "offline AI prompt studio", audience: "senior software engineers", usp: "zero external dependencies and native MCP integration" }}
+    }},
+    security: {{
+      target: "llm",
+      cmds: ["/securityreview", "/threatmodeling", "/noassumptions", "/checklist", "/verify"],
+      subject: "Perform an OWASP Top 10 security audit on {{{{component}}}} deployed on {{{{environment}}}}",
+      defaults: {{ component: "OAuth2 PKCE + JWT session handler", environment: "Cloudflare Workers edge runtime" }}
+    }},
+    media: {{
+      target: "suno",
+      cmds: ["/cinematicmusic", "[Verse]", "[Chorus]", "[Bridge]", "[Outro]"],
+      subject: "{{{{tempo}}}} {{{{genre}}}} track evoking {{{{theme}}}}",
+      defaults: {{ tempo: "110 BPM", genre: "warm analog synthwave", theme: "midnight coastal highway drive under neon skies" }}
+    }}
+  }};
+
+  function extractTemplateVars(text) {{
+    const s = String(text || "");
+    const found = [];
+    const seen = new Set();
+    const rx = new RegExp("\\\\x7b\\\\x7b([a-zA-Z0-9_.-]+)\\\\x7d\\\\x7d", "g");
+    let m;
+    while ((m = rx.exec(s)) !== null) {{
+      if (!seen.has(m[1])) {{ seen.add(m[1]); found.push(m[1]); }}
+    }}
+    return found;
+  }}
+
+  function applyTemplateVars(text, values) {{
+    const map = values || {{}};
+    const rx = new RegExp("\\\\x7b\\\\x7b([a-zA-Z0-9_.-]+)\\\\x7d\\\\x7d", "g");
+    return String(text || "").replace(rx, (full, key) => {{
+      const v = map[key];
+      return (v !== undefined && String(v).trim() !== "") ? String(v) : full;
+    }});
+  }}
+
+  function compileAllTargetsMatrix(subject, selectedCmds) {{
+    const targets = [
+      {{ id: "llm", label: "ChatGPT / Claude / Gemini" }},
+      {{ id: "midjourney", label: "Midjourney v7" }},
+      {{ id: "sd", label: "Stable Diffusion / ComfyUI" }},
+      {{ id: "suno", label: "Suno / Udio" }},
+      {{ id: "video", label: "Runway / Veo / Kling / Sora" }}
+    ];
+    return targets.map(t => ({{
+      id: t.id,
+      label: t.label,
+      text: compilePrompt(t.id, subject, selectedCmds).text
+    }}));
+  }}
+
   function encodePackHash(pack) {{
     const payload = JSON.stringify(pack);
     const bytes = new TextEncoder().encode(payload);
@@ -3288,7 +3385,30 @@ code.inline {{
       sBox.innerHTML = "";
     }}
 
-    const subj = $("pb-subject").value.trim() || "modern sustainable architecture concept";
+    const rawSubj = $("pb-subject").value.trim();
+    const pbVars = extractTemplateVars(rawSubj);
+    const varsBox = $("pb-vars-box");
+    if (pbVars.length) {{
+      const activeVar = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.pbVar : null;
+      const selPos = activeVar && typeof document.activeElement.selectionStart === "number" ? document.activeElement.selectionStart : null;
+      varsBox.classList.remove("hidden");
+      varsBox.innerHTML = pbVars.map(v => `
+        <label>
+          <span>${{esc("{{{{" + v + "}}}}")}}</span>
+          <input type="text" data-pb-var="${{esc(v)}}" value="${{esc(state.pbVarValues[v] || "")}}" placeholder="${{esc("Enter " + v + "...")}}">
+        </label>`).join("");
+      if (activeVar) {{
+        const focused = varsBox.querySelector(`[data-pb-var="${{activeVar}}"]`);
+        if (focused) {{
+          focused.focus();
+          if (selPos !== null) focused.setSelectionRange(selPos, selPos);
+        }}
+      }}
+    }} else {{
+      varsBox.classList.add("hidden");
+      varsBox.innerHTML = "";
+    }}
+    const subj = applyTemplateVars(rawSubj, state.pbVarValues) || "modern sustainable architecture concept";
     const descCmds = selected.filter(c => c.domain_id !== "30");
     const platCmds = selected.filter(c => c.domain_id === "30");
 
@@ -3344,6 +3464,25 @@ code.inline {{
 
     // v1.7 Local Prompt History & Snapshots
     renderPromptHistory();
+
+    // v2.0 5-Target Side-by-Side Matrix
+    const mGrid = $("pb-matrix-grid");
+    $("pb-matrix-toggle").classList.toggle("btn-primary", !!state.pbShowMatrix);
+    if (state.pbShowMatrix) {{
+      const rows = compileAllTargetsMatrix(subj, selected);
+      mGrid.classList.remove("hidden");
+      mGrid.innerHTML = rows.map(r => `
+        <div class="matrix-cell">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <strong style="font-size:12px;">${{esc(r.label)}}</strong>
+            <button class="btn btn-sm" data-matrix-copy="${{esc(r.id)}}">Copy</button>
+          </div>
+          <textarea readonly data-matrix-out="${{esc(r.id)}}">${{esc(r.text)}}</textarea>
+        </div>`).join("");
+    }} else {{
+      mGrid.classList.add("hidden");
+      mGrid.innerHTML = "";
+    }}
   }}
 
   function renderPromptHistory() {{
@@ -4160,6 +4299,40 @@ code.inline {{
   $("btn-print-sheet").addEventListener("click", () => {{
     if (state.view !== "catalog") switchView("catalog");
     setTimeout(() => window.print(), 120);
+  }});
+
+  // v2.0 Role Quick-Start, Live {{vars}} & 5-Target Matrix listeners
+  $("qs-bar").addEventListener("click", e => {{
+    const btn = e.target.closest("[data-qs-role]");
+    if (!btn) return;
+    const preset = ROLE_QUICKSTARTS[btn.dataset.qsRole];
+    if (!preset) return;
+    const byCmdMap = new Map(allCommands().map(c => [c.command.toLowerCase(), c.id]));
+    state.builderIds = preset.cmds.map(t => byCmdMap.get(t.toLowerCase())).filter(Boolean);
+    state.compilerTarget = preset.target;
+    state.pbVarValues = Object.assign({{}}, preset.defaults || {{}});
+    $("pb-subject").value = preset.subject;
+    store.set("uac_builder", state.builderIds);
+    store.set("uac_target", state.compilerTarget);
+    renderStats();
+    switchView("builder");
+    showToast(`Loaded ${{btn.textContent.trim()}} Quick-Start in Builder!`);
+  }});
+  $("pb-vars-box").addEventListener("input", e => {{
+    const inp = e.target.closest("[data-pb-var]");
+    if (!inp) return;
+    state.pbVarValues[inp.dataset.pbVar] = inp.value;
+    renderBuilder();
+  }});
+  $("pb-matrix-toggle").addEventListener("click", () => {{
+    state.pbShowMatrix = !state.pbShowMatrix;
+    renderBuilder();
+  }});
+  $("pb-matrix-grid").addEventListener("click", e => {{
+    const btn = e.target.closest("[data-matrix-copy]");
+    if (!btn) return;
+    const ta = $("pb-matrix-grid").querySelector(`[data-matrix-out="${{btn.dataset.matrixCopy}}"]`);
+    if (ta) copyText(ta.value);
   }});
   $("pb-save-hist").addEventListener("click", () => {{
     const subj = $("pb-subject").value.trim();

@@ -372,6 +372,21 @@ def main() -> None:
     app_in_project = ROOT_DIR / "index.html"
     write_text(app_in_project, html)
 
+    # Sync compact offline dataset for the Manifest V3 Browser Extension
+    ext_dir = ROOT_DIR / "extension"
+    if ext_dir.exists():
+        mini = [
+            {
+                "c": c["command"],
+                "d": c["domain_id"],
+                "n": c["name"]["en"],
+                "s": c["description"]["en"],
+                "p": c.get("platforms", []),
+            }
+            for c in commands
+        ]
+        write_text(ext_dir / "commands-mini.json", json.dumps({"v": CATALOG_VERSION, "items": mini}, ensure_ascii=False, separators=(",", ":")))
+
     size_kb = len(html.encode("utf-8")) / 1024
     print(f"BUILD COMPLETE:")
     print(f"  - Domains: {len(DOMAINS)} | Categories: {len(categories)} | Commands: {len(commands)}")

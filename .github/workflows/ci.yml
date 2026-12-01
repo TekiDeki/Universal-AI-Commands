@@ -16,7 +16,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: Run zero-warning build check
+        run: python3 -W error::SyntaxWarning scripts/build_all.py
       - name: Run static audit
         run: python3 tests/static_audit.py
-      - name: Run core runtime hydration tests
+      - name: Run core runtime, CLI & MCP server tests
         run: node tests/core-test.cjs
+      - name: Install Playwright Chromium for real browser E2E
+        run: npm install --no-save playwright && npx playwright install chromium
+      - name: Run real headless browser E2E test
+        run: node tests/e2e-browser.mjs

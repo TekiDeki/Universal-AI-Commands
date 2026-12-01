@@ -60,7 +60,14 @@ def main() -> None:
         "DATABASE/changelog.json",
         "DOCUMENTATION/MASTER-CATALOG.md",
         "scripts/uac.mjs",
+        "scripts/uac-mcp.mjs",
         "package.json",
+        "extension/manifest.json",
+        "extension/popup.html",
+        "extension/popup.js",
+        "extension/content.js",
+        "extension/commands-mini.json",
+        "tests/e2e-browser.mjs",
         ".github/workflows/release.yml",
     ]:
         check((ROOT / req).exists(), f"Missing required file: {req}")
@@ -84,11 +91,11 @@ def main() -> None:
     cats = json.loads((ROOT / "DATABASE/categories.json").read_text(encoding="utf-8"))
     cmds = db.get("commands", [])
     version = db.get("version", "")
-    check(len(cmds) == 1034, f"Expected 1034 commands, got {len(cmds)}")
+    check(len(cmds) == 1060, f"Expected 1060 commands, got {len(cmds)}")
     ids = [c["id"] for c in cmds]
     check(len(ids) == len(set(ids)), "Duplicate command IDs found")
     d30 = [c for c in cmds if c["domain_id"] == "30"]
-    check(len(d30) == 76, f"Expected 76 Domain 30 commands, got {len(d30)}")
+    check(len(d30) == 102, f"Expected 102 Domain 30 commands, got {len(d30)}")
     check(all(c["verified"] is True for c in d30), "All Domain 30 entries must have verified=True")
 
     # Verify README.md stays strictly synchronized with current release metadata

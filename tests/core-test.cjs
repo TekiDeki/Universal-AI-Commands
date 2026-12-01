@@ -46,17 +46,17 @@ vm.runInNewContext(`${hydrateCode}\nthis.OUT = DATA;`, sandbox);
 const DATA = sandbox.OUT;
 assert.equal(DATA.domains.length, 30, "Expected 30 domains");
 assert.equal(DATA.platforms.length, 16, "Expected 16 platforms");
-assert.equal(DATA.commands.length, 1034, "Expected 1034 hydrated commands");
+assert.equal(DATA.commands.length, 1060, "Expected 1060 hydrated commands");
 
 const categories = new Set(DATA.commands.map((c) => c.category_id));
-assert.equal(categories.size, 139, "Expected 139 unique categories");
+assert.equal(categories.size, 142, "Expected 142 unique categories");
 
 const uniqueCommands = new Set(DATA.commands.map((c) => c.command.toLowerCase()));
-assert.equal(uniqueCommands.size, 1034, "Expected 1034 unique command strings");
+assert.equal(uniqueCommands.size, 1060, "Expected 1060 unique command strings");
 
 // Verify Domain 30 strict separation
 const d30 = DATA.commands.filter((c) => c.domain_id === "30");
-assert.equal(d30.length, 76, "Expected 76 Domain 30 commands");
+assert.equal(d30.length, 102, "Expected 102 Domain 30 commands");
 for (const c of d30) {
   assert.equal(c.verified, true);
 }
@@ -88,7 +88,7 @@ const wbSandbox = {
   atob: (s) => Buffer.from(s, "base64").toString("binary"),
 };
 vm.runInNewContext(
-  `${wbCode}\nthis.WB = { detectConflicts, suggestSynergies, compilePrompt, buildAiConfig, encodeBuildHash, decodeBuildHash, BUILTIN_WORKFLOWS, interpolateTemplate, encodeWorkflowHash, decodeWorkflowHash, BUILTIN_PROFILES, estimateTokensAndLimits, computeWordDiff, buildTeamPack, validateAndMergePack, encodePackHash, decodePackHash, BUILTIN_WORKSPACES, lintPrompt, analyzeAndOptimizePrompt, generateApiCurl, generateApiSnippet, fuzzyTokenMatch };`,
+  `${wbCode}\nthis.WB = { detectConflicts, suggestSynergies, compilePrompt, buildAiConfig, encodeBuildHash, decodeBuildHash, BUILTIN_WORKFLOWS, interpolateTemplate, encodeWorkflowHash, decodeWorkflowHash, BUILTIN_PROFILES, estimateTokensAndLimits, computeWordDiff, buildTeamPack, validateAndMergePack, encodePackHash, decodePackHash, BUILTIN_WORKSPACES, lintPrompt, analyzeAndOptimizePrompt, generateApiCurl, generateApiSnippet, fuzzyTokenMatch, ROLE_QUICKSTARTS, extractTemplateVars, applyTemplateVars, compileAllTargetsMatrix };`,
   wbSandbox
 );
 const WB = wbSandbox.WB;
@@ -267,7 +267,7 @@ assert.equal(mergeWs.addedWorkspaces.length, 1);
 
 // Smoke-test zero-dep CLI (scripts/uac.mjs)
 const cliStats = execFileSync(process.execPath, [path.join(ROOT, "scripts", "uac.mjs"), "stats"], { encoding: "utf8" });
-assert.match(cliStats, /1034 commands/);
+assert.match(cliStats, /1060 commands/);
 const cliCompile = execFileSync(
   process.execPath,
   [path.join(ROOT, "scripts", "uac.mjs"), "compile", "--target", "midjourney", "--subject", "rainy street", "/photorealistic", "/16:9"],
@@ -300,8 +300,9 @@ const curlGemini = WB.generateApiCurl("gemini", "Hello world", "Be concise.");
 assert.match(curlGemini, /generativelanguage\.googleapis\.com/);
 
 const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, "package.json"), "utf8"));
-assert.equal(pkg.version, "1.7.0");
+assert.equal(pkg.version, "2.0.0");
 assert.equal(pkg.bin.uac, "./scripts/uac.mjs");
+assert.equal(pkg.bin["uac-mcp"], "./scripts/uac-mcp.mjs");
 
 const cliLint = execFileSync(
   process.execPath,
@@ -365,6 +366,51 @@ const cliFuzzy = execFileSync(
 );
 assert.match(cliFuzzy, /--ar|Midjourney/i);
 
+// 12. Unit-test v2.0 Live {{variables}}, 5-Target Matrix, Role Quick-Start, Domain 30 (>=102), Extension & Native MCP Server (stdio)
+const d30Count = DATA.commands.filter((c) => c.domain_id === "30").length;
+assert.ok(d30Count >= 102, `Expected >= 102 verified Domain 30 commands, got ${d30Count}`);
+assert.ok(DATA.commands.length >= 1060, `Expected >= 1060 total commands, got ${DATA.commands.length}`);
+
+const extractedVars = Array.from(WB.extractTemplateVars("Refactor {{module}} in {{stack}} for {{module}}"));
+assert.deepEqual(extractedVars, ["module", "stack"]);
+const applied = WB.applyTemplateVars("Refactor {{module}} in {{stack}}", { module: "auth", stack: "Node.js" });
+assert.equal(applied, "Refactor auth in Node.js");
+
+const matrix = WB.compileAllTargetsMatrix("A futuristic train station", [byCmd("/photorealistic"), byCmd("/16:9")]);
+assert.equal(matrix.length, 5, "5-Target Matrix should output all 5 platforms");
+assert.ok(matrix.some((m) => m.id === "midjourney" && m.text.includes("--ar 16:9")));
+assert.equal(Object.keys(WB.ROLE_QUICKSTARTS).length, 5);
+
+// Validate Manifest V3 Browser Extension files
+const extManifest = JSON.parse(fs.readFileSync(path.join(ROOT, "extension", "manifest.json"), "utf8"));
+assert.equal(extManifest.manifest_version, 3);
+assert.equal(extManifest.version, "2.0.0");
+const extMini = JSON.parse(fs.readFileSync(path.join(ROOT, "extension", "commands-mini.json"), "utf8"));
+assert.equal(extMini.items.length, DATA.commands.length);
+
+// Real JSON-RPC 2.0 stdio test against scripts/uac-mcp.mjs
+const mcpInput = [
+  JSON.stringify({ jsonrpc: "2.0", id: 1, method: "initialize", params: {} }),
+  JSON.stringify({ jsonrpc: "2.0", id: 2, method: "tools/list", params: {} }),
+  JSON.stringify({ jsonrpc: "2.0", id: 3, method: "tools/call", params: { name: "search_commands", arguments: { query: "midjurney", domain: "30", limit: 3 } } }),
+  JSON.stringify({ jsonrpc: "2.0", id: 4, method: "tools/call", params: { name: "optimize_prompt", arguments: { raw_prompt: "Fix auth refresh race condition in Node.js" } } }),
+  JSON.stringify({ jsonrpc: "2.0", id: 5, method: "prompts/get", params: { name: "security_audit", arguments: { target_code: "jwt.ts" } } }),
+  JSON.stringify({ jsonrpc: "2.0", id: 6, method: "resources/read", params: { uri: "uac://catalog/stats" } }),
+].join("\n") + "\n";
+
+const mcpOut = execFileSync(process.execPath, [path.join(ROOT, "scripts", "uac-mcp.mjs")], {
+  input: mcpInput,
+  encoding: "utf8",
+});
+const mcpLines = mcpOut.trim().split("\n").map((l) => JSON.parse(l));
+assert.equal(mcpLines.length, 6, "Expected 6 JSON-RPC responses from uac-mcp.mjs");
+assert.equal(mcpLines[0].result.serverInfo.version, "2.0.0");
+assert.equal(mcpLines[1].result.tools.length, 5);
+assert.ok(JSON.parse(mcpLines[2].result.content[0].text).count >= 1);
+assert.equal(JSON.parse(mcpLines[3].result.content[0].text).target, "llm");
+assert.match(mcpLines[4].result.messages[0].content.text, /jwt\.ts/);
+assert.equal(JSON.parse(mcpLines[5].result.contents[0].text).total_commands, DATA.commands.length);
+
 console.log(
-  `CORE TEST PASSED: ${DATA.commands.length} hydrated commands, ${DATA.domains.length} domains, ${categories.size} categories, ${jsIds.length} DOM IDs, ${WB.BUILTIN_WORKFLOWS.length} workflows, ${WB.BUILTIN_PROFILES.length} profiles, v1.7 SDK/MCP + Fuzzy + History + 8 AI Configs + CLI verified.`
+  `CORE TEST PASSED: ${DATA.commands.length} hydrated commands (${d30Count} D30 native), ${DATA.domains.length} domains, ${categories.size} categories, ${jsIds.length} DOM IDs, v2.0 MCP Server + MV3 Extension + {{vars}} + 5-Target Matrix + Role Quick-Start verified.`
 );

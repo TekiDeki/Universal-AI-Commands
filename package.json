@@ -1,7 +1,7 @@
 {
   "name": "universal-ai-commands",
-  "version": "1.7.0",
-  "description": "Zero-dependency CLI & offline prompt studio for 1,034 AI commands across 30 domains, 76 verified native flags, Prompt Optimizer, Live Linter, Fuzzy Search, SDK/MCP Code Export (cURL/Python/TS/MCP) & 8 AI Config formats.",
+  "version": "2.0.0",
+  "description": "Zero-dependency offline AI prompt studio, CLI, native MCP server (stdio), and Manifest V3 browser extension for 1,060 standardized AI commands across 30 domains and 102 verified native platform flags.",
   "type": "module",
   "license": "Apache-2.0",
   "homepage": "https://tekideki.github.io/Universal-AI-Commands/",
@@ -10,12 +10,30 @@
     "url": "https://github.com/TekiDeki/Universal-AI-Commands.git"
   },
   "bin": {
-    "uac": "./scripts/uac.mjs"
+    "uac": "./scripts/uac.mjs",
+    "uac-mcp": "./scripts/uac-mcp.mjs"
   },
+  "exports": {
+    ".": "./DATABASE/commands.json",
+    "./cli": "./scripts/uac.mjs",
+    "./mcp": "./scripts/uac-mcp.mjs"
+  },
+  "files": [
+    "DATABASE/commands.json",
+    "DATABASE/categories.json",
+    "DATABASE/platforms.json",
+    "scripts/uac.mjs",
+    "scripts/uac-mcp.mjs",
+    "extension/",
+    "index.html",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
-    "build": "python3 scripts/build_all.py",
+    "build": "python3 -W error::SyntaxWarning scripts/build_all.py",
     "test": "python3 tests/static_audit.py && node tests/core-test.cjs",
-    "uac": "node scripts/uac.mjs"
+    "uac": "node scripts/uac.mjs",
+    "mcp": "node scripts/uac-mcp.mjs"
   },
   "engines": {
     "node": ">=18.0.0"
@@ -23,10 +41,17 @@
   "keywords": [
     "ai-prompts",
     "prompt-engineering",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
     "midjourney",
     "claude-code",
+    "codex-cli",
+    "gemini-cli",
     "cursorrules",
+    "windsurfrules",
     "agents-md",
+    "browser-extension",
     "cli",
     "offline-pwa"
   ]

@@ -1,6 +1,6 @@
-# MASTER CATALOG – UNIVERSAL AI COMMANDS (v1.7.0)
+# MASTER CATALOG – UNIVERSAL AI COMMANDS (v2.0.0)
 
-> Enciclopedie universală auditată: **30 domenii**, **139 categorii**, **1034 comenzi unice** (RO / SR-Latn / SR-Cyrl / EN).  
+> Enciclopedie universală auditată: **30 domenii**, **142 categorii**, **1060 comenzi unice** (RO / SR-Latn / SR-Cyrl / EN).  
 > Data verificării: `2026-11-30` · Comenzile descriptive (01–29) sunt separate strict de sintaxa nativă verificată a platformelor (Domeniul 30).
 
 
@@ -1693,7 +1693,7 @@
 | `PRM-PDV-010` | `/tested` | Cu teste automate · Sa automatskim testovima · Tested | `CUSTOM ALIAS` | `/python /tested accompany every module with passing pytest assertions for edge cases` |
 | `PRM-PDV-011` | `/testcoverage` | Acoperire extinsă cu teste · Visoka pokrivenost testovima · High Test Coverage | `CUSTOM ALIAS` | `/unittest /testcoverage cover normal paths, empty inputs, malformed data, and boundary conditions` |
 
-## 30. Comenzi reale specifice platformelor / Stvarne komande specifične za platforme / Стварне команде специфичне за платформе / Verified Platform-Specific Commands (76)
+## 30. Comenzi reale specifice platformelor / Stvarne komande specifične za platforme / Стварне команде специфичне за платформе / Verified Platform-Specific Commands (102)
 
 > **⚠ Atenție:** Sintaxă reală de platformă - separată strict de comenzile descriptive. Verificați documentația oficială pentru versiunea curentă a platformei.
 
@@ -1828,3 +1828,44 @@
 | `PLT-VIS-002` | `--oref` | Midjourney Omni-Reference (--oref) · Midjourney Omni-Reference (--oref) · Midjourney Omni-Reference (--oref) | `MODEL PARAMETER` | `barista pouring latte art --oref https://example.com/character.png --ow 200` |
 | `PLT-VIS-003` | `guidance` | FLUX Distilled Guidance · FLUX destilovano vođenje (guidance) · FLUX Guidance Scale | `MODEL PARAMETER` | `guidance: 3.5, steps: 28, resolution: 1344x768` |
 | `PLT-VIS-004` | `controlnet_strength` | ControlNet Conditioning Strength · Jačina ControlNet uslovljavanja · ControlNet Strength | `MODEL PARAMETER` | `controlnet: canny_edge, controlnet_strength: 0.75, start_percent: 0.0, end_percent: 0.85` |
+
+### 30.12. OpenAI Codex CLI & Google Gemini CLI (2026) (OpenAI Codex CLI & Google Gemini CLI (2026))
+
+| ID | Comandă | Denumire (RO / SR / EN) | Clasă | Exemplu |
+|----|---------|-------------------------|-------|---------|
+| `PLT-CDX-001` | `--full-auto` | Codex CLI --full-auto · Codex CLI --full-auto · Codex CLI --full-auto | `PLATFORM COMMAND` | `codex --full-auto 'Fix failing unit tests in tests/auth.test.ts'` |
+| `PLT-CDX-002` | `--approval-mode` | Codex CLI --approval-mode · Codex CLI --approval-mode · Codex CLI --approval-mode | `MODEL PARAMETER` | `codex --approval-mode suggest 'Refactor database connection pool'` |
+| `PLT-CDX-003` | `--sandbox` | Codex CLI --sandbox · Codex CLI --sandbox · Codex CLI --sandbox | `MODEL PARAMETER` | `codex --sandbox read-only 'Audit authentication middleware for OWASP Top 10'` |
+| `PLT-CDX-004` | `AGENTS.md` | AGENTS.md Project Instructions · AGENTS.md uputstva projekta · AGENTS.md Project Instructions | `PLATFORM COMMAND` | `# AGENTS.md Run npm test before committing. Keep zero external dependencies.` |
+| `PLT-CDX-005` | `GEMINI.md` | GEMINI.md Context File · GEMINI.md fajl konteksta · GEMINI.md Context File | `PLATFORM COMMAND` | `# GEMINI.md Use TypeScript strict mode and preserve existing public APIs.` |
+| `PLT-CDX-006` | `/stats` | Gemini CLI /stats · Gemini CLI /stats · Gemini CLI /stats | `PLATFORM COMMAND` | `/stats` |
+| `PLT-CDX-007` | `/compress` | Gemini CLI /compress · Gemini CLI /compress · Gemini CLI /compress | `PLATFORM COMMAND` | `/compress` |
+| `PLT-CDX-008` | `/restore` | Gemini CLI /restore · Gemini CLI /restore · Gemini CLI /restore | `PLATFORM COMMAND` | `/restore checkpoint-2026-01` |
+| `PLT-CDX-009` | `/tools` | Gemini CLI /tools · Gemini CLI /tools · Gemini CLI /tools | `PLATFORM COMMAND` | `/tools` |
+| `PLT-CDX-010` | `/chat` | Gemini CLI /chat · Gemini CLI /chat · Gemini CLI /chat | `PLATFORM COMMAND` | `/chat save feature-auth` |
+
+### 30.13. Claude Code, Windsurf Cascade & Cline / Roo Code (Claude Code, Windsurf Cascade & Cline / Roo Code)
+
+| ID | Comandă | Denumire (RO / SR / EN) | Clasă | Exemplu |
+|----|---------|-------------------------|-------|---------|
+| `PLT-WSC-001` | `/agents` | Claude Code /agents · Claude Code /agents · Claude Code /agents | `PLATFORM COMMAND` | `/agents` |
+| `PLT-WSC-002` | `/permissions` | Claude Code /permissions · Claude Code /permissions · Claude Code /permissions | `PLATFORM COMMAND` | `/permissions` |
+| `PLT-WSC-003` | `/ide` | Claude Code /ide · Claude Code /ide · Claude Code /ide | `PLATFORM COMMAND` | `/ide` |
+| `PLT-WSC-004` | `/vim` | Claude Code /vim · Claude Code /vim · Claude Code /vim | `PLATFORM COMMAND` | `/vim` |
+| `PLT-WSC-005` | `--print` | Claude Code --print (-p) · Claude Code --print (-p) · Claude Code --print (-p) | `MODEL PARAMETER` | `claude --print --output-format json 'Summarize failing CI logs'` |
+| `PLT-WSC-006` | `.windsurfrules` | Windsurf .windsurfrules · Windsurf .windsurfrules · Windsurf .windsurfrules | `PLATFORM COMMAND` | `# .windsurfrules Prefer pure functions, strict types, and unit tests for every module.` |
+| `PLT-WSC-007` | `.clinerules` | Cline / Roo .clinerules · Cline / Roo .clinerules · Cline / Roo .clinerules | `PLATFORM COMMAND` | `# .clinerules Never commit secrets. Always run static audit before finishing.` |
+| `PLT-WSC-008` | `@terminal` | IDE @terminal Context Mention · IDE @terminal kontekst · IDE @terminal Context Mention | `PLATFORM COMMAND` | `@terminal Explain the root cause of the stack trace above and propose a minimal fix` |
+| `PLT-WSC-009` | `/newtask` | Cline /newtask · Cline /newtask · Cline /newtask | `PLATFORM COMMAND` | `/newtask` |
+| `PLT-WSC-010` | `/smol` | Cline /smol Context Compact · Cline /smol sažimanje · Cline /smol Context Compact | `PLATFORM COMMAND` | `/smol` |
+
+### 30.14. Midjourney v7 & Parametri Nativi AI Video (Veo / Sora / Kling / Runway) (Midjourney v7 & Native AI Video Parameters (Veo / Sora / Kling / Runway))
+
+| ID | Comandă | Denumire (RO / SR / EN) | Clasă | Exemplu |
+|----|---------|-------------------------|-------|---------|
+| `PLT-MJV-001` | `--ow` | Midjourney Omni Weight (--ow) · Midjourney omni težina (--ow) · Midjourney Omni Weight (--ow) | `MODEL PARAMETER` | `ceramic teapot on cedar table --oref https://example.com/pot.png --ow 300 --ar 16:9` |
+| `PLT-MJV-002` | `--exp` | Midjourney Experimental Aesthetics (--exp) · Midjourney eksperimentalna estetika (--exp) · Midjourney Experimental Aesthetics (--exp) | `MODEL PARAMETER` | `brutalist coastal library at dawn --exp 35 --ar 16:9` |
+| `PLT-MJV-003` | `--draft` | Midjourney Fast Draft Mode (--draft) · Midjourney brzi nacrt (--draft) · Midjourney Fast Draft Mode (--draft) | `PLATFORM COMMAND` | `minimalist electric bicycle concept in studio lighting --draft --ar 16:9` |
+| `PLT-MJV-004` | `camera_motion` | Video API camera_motion · Video API camera_motion · Video API camera_motion | `MODEL PARAMETER` | `camera_motion: { type: 'dolly_in', speed: 0.4 }` |
+| `PLT-MJV-005` | `duration_seconds` | Video API duration_seconds · Video API duration_seconds · Video API duration_seconds | `MODEL PARAMETER` | `duration_seconds: 8, aspect_ratio: '16:9'` |
+| `PLT-MJV-006` | `aspect_ratio` | Multimodal API aspect_ratio · Multimodalni API aspect_ratio · Multimodal API aspect_ratio | `MODEL PARAMETER` | `aspect_ratio: '16:9', duration_seconds: 5` |

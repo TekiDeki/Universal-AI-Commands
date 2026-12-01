@@ -1,6 +1,6 @@
 {
-  "version": "1.7.0",
-  "total_entries": 991,
+  "version": "2.0.0",
+  "total_entries": 1004,
   "synonyms": {
     "/photorealistic": {
       "id": "IMG-PHO-001",
@@ -7034,6 +7034,98 @@
       "domain_id": "30",
       "synonyms": [
         "/consistentcharacter"
+      ]
+    },
+    "--full-auto": {
+      "id": "PLT-CDX-001",
+      "domain_id": "30",
+      "synonyms": [
+        "/unittest"
+      ]
+    },
+    "--approval-mode": {
+      "id": "PLT-CDX-002",
+      "domain_id": "30",
+      "synonyms": [
+        "/securityreview"
+      ]
+    },
+    "--sandbox": {
+      "id": "PLT-CDX-003",
+      "domain_id": "30",
+      "synonyms": [
+        "/securityreview"
+      ]
+    },
+    "AGENTS.md": {
+      "id": "PLT-CDX-004",
+      "domain_id": "30",
+      "synonyms": [
+        "/cleanarchitecture"
+      ]
+    },
+    "GEMINI.md": {
+      "id": "PLT-CDX-005",
+      "domain_id": "30",
+      "synonyms": [
+        "/cleanarchitecture"
+      ]
+    },
+    "/compress": {
+      "id": "PLT-CDX-007",
+      "domain_id": "30",
+      "synonyms": [
+        "/compact"
+      ]
+    },
+    "/permissions": {
+      "id": "PLT-WSC-002",
+      "domain_id": "30",
+      "synonyms": [
+        "/securityreview"
+      ]
+    },
+    "--print": {
+      "id": "PLT-WSC-005",
+      "domain_id": "30",
+      "synonyms": [
+        "/jsonoutput"
+      ]
+    },
+    ".windsurfrules": {
+      "id": "PLT-WSC-006",
+      "domain_id": "30",
+      "synonyms": [
+        "/cleanarchitecture"
+      ]
+    },
+    ".clinerules": {
+      "id": "PLT-WSC-007",
+      "domain_id": "30",
+      "synonyms": [
+        "/noassumptions"
+      ]
+    },
+    "@terminal": {
+      "id": "PLT-WSC-008",
+      "domain_id": "30",
+      "synonyms": [
+        "/debugging"
+      ]
+    },
+    "camera_motion": {
+      "id": "PLT-MJV-004",
+      "domain_id": "30",
+      "synonyms": [
+        "/dollyin"
+      ]
+    },
+    "aspect_ratio": {
+      "id": "PLT-MJV-006",
+      "domain_id": "30",
+      "synonyms": [
+        "/16:9",
+        "/9:16"
       ]
     }
   }

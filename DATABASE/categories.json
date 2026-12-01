@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
+  "version": "2.0.0",
   "total_domains": 30,
-  "total_categories": 139,
+  "total_categories": 142,
   "domains": [
     {
       "num": "01",
@@ -6667,6 +6667,201 @@
         }
       ],
       "command_count": 4
+    },
+    {
+      "category_id": "30.12",
+      "domain_id": "30",
+      "name": {
+        "ro": "OpenAI Codex CLI & Google Gemini CLI (2026)",
+        "sr-Latn": "OpenAI Codex CLI i Google Gemini CLI (2026)",
+        "sr-Cyrl": "OpenAI Цодеx CLI и Google Gemini CLI (2026)",
+        "en": "OpenAI Codex CLI & Google Gemini CLI (2026)"
+      },
+      "subcategories": [
+        {
+          "ro": "Autonomie sandbox",
+          "sr-Latn": "Sandbox autonomija",
+          "sr-Cyrl": "Сандбоx аутономија",
+          "en": "Sandboxed Autonomy"
+        },
+        {
+          "ro": "Politică aprobare",
+          "sr-Latn": "Politika odobrenja",
+          "sr-Cyrl": "Политика одобрења",
+          "en": "Approval Policy"
+        },
+        {
+          "ro": "Izolare execuție",
+          "sr-Latn": "Izolacija izvršavanja",
+          "sr-Cyrl": "Изолација извршавања",
+          "en": "Execution Sandbox"
+        },
+        {
+          "ro": "Fișier instrucțiuni",
+          "sr-Latn": "Fajl sa uputstvima",
+          "sr-Cyrl": "Фајл са упутствима",
+          "en": "Agent Context File"
+        },
+        {
+          "ro": "Context Gemini CLI",
+          "sr-Latn": "Gemini CLI kontekst",
+          "sr-Cyrl": "Gemini CLI контекст",
+          "en": "Gemini Context File"
+        },
+        {
+          "ro": "Metrici sesiune",
+          "sr-Latn": "Metrika sesije",
+          "sr-Cyrl": "Метрика сесије",
+          "en": "Session Metrics"
+        },
+        {
+          "ro": "Compactare context",
+          "sr-Latn": "Kompresija konteksta",
+          "sr-Cyrl": "Компресија контекста",
+          "en": "Context Compaction"
+        },
+        {
+          "ro": "Revenire checkpoint",
+          "sr-Latn": "Vraćanje kontrolne tačke",
+          "sr-Cyrl": "Враћање контролне тачке",
+          "en": "Checkpoint Restore"
+        },
+        {
+          "ro": "Inspectare unelte",
+          "sr-Latn": "Pregled alata",
+          "sr-Cyrl": "Преглед алата",
+          "en": "Tool Inspection"
+        },
+        {
+          "ro": "Salvare sesiune",
+          "sr-Latn": "Čuvanje sesije",
+          "sr-Cyrl": "Чување сесије",
+          "en": "Session Management"
+        }
+      ],
+      "command_count": 10
+    },
+    {
+      "category_id": "30.13",
+      "domain_id": "30",
+      "name": {
+        "ro": "Claude Code, Windsurf Cascade & Cline / Roo Code",
+        "sr-Latn": "Claude Code, Windsurf Cascade i Cline / Roo Code",
+        "sr-Cyrl": "Claude Code, Wиндсурф Цасцаде и Цлине / Роо Цоде",
+        "en": "Claude Code, Windsurf Cascade & Cline / Roo Code"
+      },
+      "subcategories": [
+        {
+          "ro": "Sub-agenți specializați",
+          "sr-Latn": "Specijalizovani pod-agenti",
+          "sr-Cyrl": "Специјализовани под-агенти",
+          "en": "Sub-Agent Manager"
+        },
+        {
+          "ro": "Permisiuni unelte",
+          "sr-Latn": "Dozvole alata",
+          "sr-Cyrl": "Дозволе алата",
+          "en": "Tool Permissions"
+        },
+        {
+          "ro": "Conectare IDE",
+          "sr-Latn": "Povezivanje sa IDE",
+          "sr-Cyrl": "Повезивање са IDE",
+          "en": "IDE Integration"
+        },
+        {
+          "ro": "Mod editare Vim",
+          "sr-Latn": "Vim režim uređivanja",
+          "sr-Cyrl": "Вим режим уређивања",
+          "en": "Vim Keybindings"
+        },
+        {
+          "ro": "Mod non-interactiv",
+          "sr-Latn": "Neinteraktivni režim",
+          "sr-Cyrl": "Неинтерактивни режим",
+          "en": "Headless Print Mode"
+        },
+        {
+          "ro": "Reguli Windsurf",
+          "sr-Latn": "Windsurf pravila",
+          "sr-Cyrl": "Wиндсурф правила",
+          "en": "Windsurf Project Rules"
+        },
+        {
+          "ro": "Reguli Cline/Roo",
+          "sr-Latn": "Cline/Roo pravila",
+          "sr-Cyrl": "Цлине/Роо правила",
+          "en": "Cline Project Rules"
+        },
+        {
+          "ro": "Context terminal",
+          "sr-Latn": "Kontekst terminala",
+          "sr-Cyrl": "Контекст терминала",
+          "en": "Terminal Context"
+        },
+        {
+          "ro": "Sarcină nouă cu rezumat",
+          "sr-Latn": "Novi zadatak sa sažetkom",
+          "sr-Cyrl": "Нови задатак са сажетком",
+          "en": "Task Handoff"
+        },
+        {
+          "ro": "Compresie context",
+          "sr-Latn": "Sažimanje konteksta",
+          "sr-Cyrl": "Сажимање контекста",
+          "en": "Context Condense"
+        }
+      ],
+      "command_count": 10
+    },
+    {
+      "category_id": "30.14",
+      "domain_id": "30",
+      "name": {
+        "ro": "Midjourney v7 & Parametri Nativi AI Video (Veo / Sora / Kling / Runway)",
+        "sr-Latn": "Midjourney v7 i izvorni AI video parametri (Veo / Sora / Kling / Runway)",
+        "sr-Cyrl": "Midjourney в7 и изворни AI видео параметри (Вео / Sora / Kling / Runway)",
+        "en": "Midjourney v7 & Native AI Video Parameters (Veo / Sora / Kling / Runway)"
+      },
+      "subcategories": [
+        {
+          "ro": "Pondere omni-referință",
+          "sr-Latn": "Težina omni-reference",
+          "sr-Cyrl": "Тежина омни-референце",
+          "en": "Omni Weight"
+        },
+        {
+          "ro": "Intensitate estetică",
+          "sr-Latn": "Estetski intenzitet",
+          "sr-Cyrl": "Естетски интензитет",
+          "en": "Aesthetic Intensity"
+        },
+        {
+          "ro": "Iterație rapidă",
+          "sr-Latn": "Brza iteracija",
+          "sr-Cyrl": "Брза итерација",
+          "en": "Rapid Prototyping"
+        },
+        {
+          "ro": "Traiectorie cameră",
+          "sr-Latn": "Putanja kamere",
+          "sr-Cyrl": "Путања камере",
+          "en": "Camera Trajectory"
+        },
+        {
+          "ro": "Durată clip",
+          "sr-Latn": "Trajanje klipa",
+          "sr-Cyrl": "Трајање клипа",
+          "en": "Clip Duration"
+        },
+        {
+          "ro": "Raport de aspect",
+          "sr-Latn": "Odnos stranica",
+          "sr-Cyrl": "Однос страница",
+          "en": "Aspect Ratio"
+        }
+      ],
+      "command_count": 6
     }
   ]
 }

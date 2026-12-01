@@ -1,7 +1,7 @@
-# Changelog & Raport Audit - v1.0 → v1.7.0
+# Changelog & Raport Audit - v1.0 → v2.0.0
 
 **Data auditării:** `2026-11-30`  
-**Rezultat validare automată:** `1034` comenzi unice · `0` duplicate · `0` abateri de la Partea VI.
+**Rezultat validare automată:** `1060` comenzi unice · `0` duplicate · `0` abateri de la Partea VI.
 
 | Tip | Original (v1.0) | Actualizat (v1.1) | Domeniu | Regulă | Explicație (RO) |
 |-----|-----------------|-------------------|---------|--------|-----------------|
