@@ -1,7 +1,8 @@
-# Universal AI Commands
+# Universal AI Commands (`v1.3.0`)
 
 A self-contained single-file web application and structured JSON database cataloging **1,034 unique, standardized AI commands** across **30 domains** and **139 categories**, strictly separated from **76 verified real native platform commands and parameters** (Domain 30). Runs offline in a single HTML file with zero external dependencies, zero tracking, and four built-in languages (`EN`, `RO`, `SR` Ekavica Latin, `SR` Ekavica Cyrillic).
 
+- **Current version**: `v1.3.0`
 - **Live app**: https://tekideki.github.io/Universal-AI-Commands/
 - **Part of**: https://freehtml.dev/
 
@@ -50,6 +51,12 @@ python3 make_icons.py
 python3 tests/static_audit.py
 node tests/core-test.cjs
 ```
+
+## Release History
+
+- **`v1.3.0`**: Added **Multi-Step Workflow Chains** (14 curated real workflows across 5 categories with live `{{variable}}` interpolation, clickable command pills, `Send to Builder`, Markdown export, `#wf=...` shareable links, and custom local workflow creator) and expanded Domain 30 from 54 to **76 verified native commands** (+22 verified CLI/IDE agent commands, OpenAI/Anthropic/Gemini API controls, and Midjourney v7 / FLUX flags; total catalog **1,034 commands** across **139 categories**).
+- **`v1.2.0`**: Added **Multi-Platform Native Prompt Compiler** (Midjourney, Stable Diffusion/ComfyUI, ChatGPT/Claude/Gemini XML, Suno/Udio, Runway/Kling/Sora), **Conflict Detector & Synergy Engine**, **Executable AI Config Exporter** (`CLAUDE.md`, `.cursorrules`, ChatGPT Custom Instructions with 1,500-char meter, API JSON), **`Ctrl+K` Command Palette**, and zero-server shareable URL hashes (`#cmd=...`, `#build=...`).
+- **`v1.1.0`**: Initial public release with 1,012 unique commands across 30 domains and 136 categories, strict Domain 30 separation (54 native entries), 4-language UI (`EN`, `RO`, `SR-Latn`, `SR-Cyrl`), offline PWA, and automated validation suite.
 
 ## Disclaimers
 

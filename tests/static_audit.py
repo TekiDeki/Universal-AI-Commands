@@ -78,13 +78,22 @@ def main() -> None:
 
     # Validate JSON database counts
     db = json.loads((ROOT / "DATABASE/commands.json").read_text(encoding="utf-8"))
+    cats = json.loads((ROOT / "DATABASE/categories.json").read_text(encoding="utf-8"))
     cmds = db.get("commands", [])
+    version = db.get("version", "")
     check(len(cmds) == 1034, f"Expected 1034 commands, got {len(cmds)}")
     ids = [c["id"] for c in cmds]
     check(len(ids) == len(set(ids)), "Duplicate command IDs found")
     d30 = [c for c in cmds if c["domain_id"] == "30"]
     check(len(d30) == 76, f"Expected 76 Domain 30 commands, got {len(d30)}")
     check(all(c["verified"] is True for c in d30), "All Domain 30 entries must have verified=True")
+
+    # Verify README.md stays strictly synchronized with current release metadata
+    readme_txt = (ROOT / "README.md").read_text(encoding="utf-8")
+    check(f"v{version}" in readme_txt, f"README.md missing current version v{version}")
+    check(f"{len(cmds):,}" in readme_txt, f"README.md missing current command count {len(cmds):,}")
+    check(str(len(d30)) in readme_txt, f"README.md missing current Domain 30 count {len(d30)}")
+    check(str(cats.get("total_categories", "")) in readme_txt, "README.md missing current category count")
 
     if ERRORS:
         print("STATIC AUDIT FAILED:")
