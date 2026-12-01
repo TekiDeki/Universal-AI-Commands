@@ -355,6 +355,24 @@ def main() -> None:
     # Write DOCUMENTATION/
     build_documentation(commands, categories)
 
+    # Build userscript version sync & CSP-safe bookmarklet URL
+    us_dir = ROOT_DIR / "userscript"
+    bm_href = ""
+    if us_dir.exists():
+        us_file = us_dir / "universal-ai-commands.user.js"
+        if us_file.exists():
+            us_txt = us_file.read_text(encoding="utf-8")
+            us_txt = re.sub(r"(// @version\s+)[^\s]+", rf"\g<1>{CATALOG_VERSION}", us_txt, count=1)
+            write_text(us_file, us_txt)
+        bm_src = us_dir / "bookmarklet.js"
+        if bm_src.exists():
+            raw_bm = bm_src.read_text(encoding="utf-8")
+            # Strip leading /* ... */ block comments and collapse line breaks cleanly
+            cleaned = re.sub(r"/\*[\s\S]*?\*/", "", raw_bm)
+            compact = " ".join(line.strip() for line in cleaned.splitlines() if line.strip())
+            bm_href = "javascript:" + compact
+            write_text(us_dir / "bookmarklet.txt", bm_href + "\n")
+
     # Build standalone single-file HTML for freeHTML.dev
     payload = {
         "meta": {
@@ -362,6 +380,7 @@ def main() -> None:
             "verified_date": VERIFIED_DATE,
             "total_commands": len(commands),
             "total_domains": len(DOMAINS),
+            "bookmarklet_href": bm_href,
         },
         "domains": DOMAINS,
         "platforms": PLATFORMS,

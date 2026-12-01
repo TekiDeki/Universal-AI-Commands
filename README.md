@@ -102,6 +102,15 @@ node scripts/uac-mcp.mjs
 }
 ```
 
+## Zero-Cost Browser Install ($0): Userscript & Bookmarklet
+
+Use all **1,060 commands & 102 native flags** directly inside ChatGPT, Claude, Gemini, Perplexity, Suno, Midjourney, DeepSeek, Grok, and Copilot without paying extension store fees:
+
+- **1-Click Userscript (Full 1,060 Commands, Offline `Alt+K`)**: Install via free open-source [Violentmonkey](https://violentmonkey.github.io/) or Tampermonkey from [`userscript/universal-ai-commands.user.js`](https://tekideki.github.io/Universal-AI-Commands/userscript/universal-ai-commands.user.js) (caches `commands-mini.json` locally and bypasses strict page CSP). Also ready for [GreasyFork](https://greasyfork.org/).
+- **Drag & Drop Bookmarklet (Zero Extensions, Any Browser)**: Click **`Install ($0)`** in the live app and drag **`UAC Quick Palette`** to your Bookmarks Bar (or copy [`userscript/bookmarklet.txt`](userscript/bookmarklet.txt)). Works offline on Chrome, Edge, Firefox, Safari, and Brave with 42 inline core/native commands + 1-click full Studio popup (`#palette`).
+
+See [`userscript/README.md`](userscript/README.md) for full details.
+
 ## Release History
 
 - **`v2.0.0`**: Major ecosystem release adding the **Zero-Dependency Native MCP Server** (`scripts/uac-mcp.mjs` / `uac-mcp`), **Offline Manifest V3 Browser Extension** (`extension/` with `Alt+K` Shadow-DOM overlay for ChatGPT, Claude, Gemini, Perplexity, Suno & Midjourney), **+26 verified 2026 native commands in Domain 30** (`102` native / `1,060` total across `142` categories: Codex CLI, Gemini CLI, Claude Code, Windsurf, Cline, Midjourney v7, Veo/Sora/Kling), **Prompt Builder v2** (live `{{variables}}`, **5-Target Side-by-Side Matrix**, **5 Role Quick-Start presets**), **Real Headless Browser E2E CI** (`tests/e2e-browser.mjs`), and `npm`-ready `package.json` (`uac` + `uac-mcp`).

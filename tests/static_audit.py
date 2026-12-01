@@ -67,16 +67,29 @@ def main() -> None:
         "extension/popup.js",
         "extension/content.js",
         "extension/commands-mini.json",
+        "userscript/universal-ai-commands.user.js",
+        "userscript/bookmarklet.js",
+        "userscript/bookmarklet.txt",
+        "userscript/README.md",
         "tests/e2e-browser.mjs",
         ".github/workflows/release.yml",
     ]:
         check((ROOT / req).exists(), f"Missing required file: {req}")
+
+    # Verify Userscript metadata & Bookmarklet integrity
+    us_txt = (ROOT / "userscript/universal-ai-commands.user.js").read_text(encoding="utf-8")
+    check("// ==UserScript==" in us_txt and "// ==/UserScript==" in us_txt, "Missing ==UserScript== header")
+    check("GM_xmlhttpRequest" in us_txt, "Userscript must declare GM_xmlhttpRequest")
+    bm_txt = (ROOT / "userscript/bookmarklet.txt").read_text(encoding="utf-8").strip()
+    check(bm_txt.startswith("javascript:"), "bookmarklet.txt must start with javascript:")
+    check('id="btn-install-free"' in html and 'id="bm-drag-link"' in html, "Missing Install ($0) modal in index.html")
 
     # Zero U+2014 em-dash check on repo docs and HTML
     for p in [
         ROOT / "README.md",
         ROOT / "index.html",
         ROOT / "manifest.json",
+        ROOT / "userscript/README.md",
         ROOT / "DOCUMENTATION/README.md",
         ROOT / "DOCUMENTATION/NAMING-STANDARD.md",
         ROOT / "DOCUMENTATION/COMPATIBILITY.md",

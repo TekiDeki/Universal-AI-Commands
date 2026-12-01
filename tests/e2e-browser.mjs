@@ -73,6 +73,13 @@ async function run() {
   const optOut = await page.inputValue("#opt-out");
   assert.ok(optOut.includes("<task>"), "Prompt Optimizer should produce upgraded compiled output");
 
+  // 8. Test Zero-Cost Install ($0) Modal (Userscript + Bookmarklet)
+  await page.click("#btn-install-free");
+  assert.equal(await page.locator("#install-modal.open").count(), 1, "Install ($0) modal should open");
+  const bmHref = await page.locator("#bm-drag-link").getAttribute("href");
+  assert.ok(bmHref && bmHref.startsWith("javascript:"), "Bookmarklet link must contain javascript: payload");
+  await page.keyboard.press("Escape");
+
   await browser.close();
   assert.deepEqual(errors, [], `Browser E2E console/page errors detected: ${errors.join(" | ")}`);
   console.log(`E2E BROWSER TEST PASSED: ${totalText} commands, Fuzzy, 4-lang, Quick-Start, {{vars}}, 5-Target Matrix, History, Shortcuts, Optimizer & 0 errors.`);

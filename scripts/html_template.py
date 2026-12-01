@@ -5,6 +5,7 @@ Zero external dependencies - designed for freeHTML.dev and offline browsers.
 Supports 4 languages: RO, SR Ekavica Latin, SR Ekavica Cyrillic, EN.
 """
 
+import html as html_mod
 import json
 
 
@@ -68,6 +69,8 @@ def build_html(payload: dict) -> str:
     # Safely serialize JSON for embedding inside <script type="application/json">
     # Prevent accidental </script> termination
     json_blob = json.dumps(packed, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    bm_attr = html_mod.escape(payload["meta"].get("bookmarklet_href", ""), quote=True)
+    ver_str = html_mod.escape(payload["meta"]["version"], quote=True)
 
     return f'''<!doctype html>
 <html lang="en" data-theme="light">
@@ -733,6 +736,7 @@ code.inline {{
       </div>
       <button class="btn" id="btn-palette" title="Command Palette (Ctrl+K)"><span class="kbd">Ctrl+K</span></button>
       <button class="btn" id="btn-keys" title="Keyboard Shortcuts (?)"><span class="kbd">?</span></button>
+      <button class="btn" id="btn-install-free" title="Free Userscript &amp; Bookmarklet ($0)"><span id="ui-install-free">Install ($0)</span></button>
       <button class="btn" id="btn-aiconfig"><span id="ui-aiconfig">AI Config</span></button>
       <button class="btn" id="btn-add-cmd">+ <span id="ui-add-cmd">Add Command</span></button>
       <button class="btn" id="btn-audit"><span id="ui-audit">Validator</span></button>
@@ -1338,6 +1342,58 @@ code.inline {{
   </div>
 </div>
 
+<!-- FREE ZERO-COST INSTALL MODAL (Userscript + Bookmarklet + Unpacked/MCP) -->
+<div class="modal-backdrop" id="install-modal">
+  <div class="modal" style="max-width:740px;">
+    <div class="modal-header">
+      <strong id="im-title">Zero-Cost Browser Install ($0)</strong>
+      <button class="btn btn-sm btn-ghost" data-close="install-modal">✕</button>
+    </div>
+    <div class="modal-body">
+      <p id="im-desc" style="color:var(--text-muted);font-size:13px;margin-top:0;">Use all 1,060 AI commands &amp; 102 native flags inside ChatGPT, Claude, Gemini, Perplexity, Suno, Midjourney, DeepSeek, Grok, and Copilot with zero store fees and zero tracking.</p>
+      <div style="display:grid;gap:12px;">
+        <div style="border:1px solid var(--border);border-radius:10px;padding:12px;background:var(--surface-2);">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+            <strong>1. 1-Click Userscript (Full 1,060 Commands, Offline Alt+K)</strong>
+            <span class="ver-pill">Chrome · Edge · Firefox · Safari · Brave</span>
+          </div>
+          <p style="font-size:12.5px;color:var(--text-muted);margin:0 0 10px;">Works with free open-source <strong>Violentmonkey</strong> or <strong>Tampermonkey</strong>. Caches all 1,060 commands locally after first load and bypasses page CSP.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a class="btn btn-primary btn-sm" id="im-us-link" href="./userscript/universal-ai-commands.user.js" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">Install Userscript (.user.js)</a>
+            <button class="btn btn-sm" id="im-copy-us">Copy Userscript URL</button>
+            <a class="btn btn-sm" href="https://violentmonkey.github.io/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">Get Violentmonkey (Free) ↗</a>
+          </div>
+        </div>
+        <div style="border:1px solid var(--border);border-radius:10px;padding:12px;background:var(--surface-2);">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+            <strong>2. Drag &amp; Drop Bookmarklet (Zero Extensions, CSP-Safe)</strong>
+            <span class="ver-pill">Any Browser · $0</span>
+          </div>
+          <p style="font-size:12.5px;color:var(--text-muted);margin:0 0 10px;">Drag the button below onto your Bookmarks Bar. Click it on any AI chat page to open the built-in 42-command quick palette or launch all 1,060 commands in a floating window.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            <a class="btn btn-primary btn-sm" id="bm-drag-link" href="{bm_attr}" style="text-decoration:none;cursor:grab;">⚡ UAC Quick Palette</a>
+            <button class="btn btn-sm" id="im-copy-bm">Copy Bookmarklet URL</button>
+          </div>
+        </div>
+        <div style="border:1px solid var(--border);border-radius:10px;padding:12px;background:var(--surface-2);">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+            <strong>3. Offline Browser Extension (.zip) &amp; Native MCP Server</strong>
+            <span class="ver-pill">Developer Mode · $0</span>
+          </div>
+          <p style="font-size:12.5px;color:var(--text-muted);margin:0 0 10px;">Load unpacked in Chrome/Edge/Brave/Firefox or connect directly to Claude Desktop, Cursor &amp; Codex via <code>node scripts/uac-mcp.mjs</code>.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a class="btn btn-sm" href="https://github.com/TekiDeki/Universal-AI-Commands/releases/download/v{ver_str}/Universal-AI-Commands-v{ver_str}-extension.zip" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">Download Extension (.zip)</a>
+            <a class="btn btn-sm" href="https://github.com/TekiDeki/Universal-AI-Commands/tree/main/userscript" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">Userscript &amp; Bookmarklet Docs ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-primary" data-close="install-modal">OK</button>
+    </div>
+  </div>
+</div>
+
 <!-- CUSTOM WORKFLOW MODAL -->
 <div class="modal-backdrop" id="wf-modal">
   <div class="modal" style="max-width:680px;">
@@ -1455,7 +1511,7 @@ code.inline {{
       compareCount: n => `${{n}} comenzi selectate pentru comparație`,
       compareBtn: "Compară acum", compareTitle: "Comparație laterală comenzi",
       support: "Instrumentul este gratuit.", supportBtn: "❤️ Susține munca", footerLocal: "Fără încărcare · PWA offline",
-      aiConfigBtn: "AI Config", pbShare: "Link partajabil", pbAiConfig: "Export AI Config",
+      aiConfigBtn: "AI Config", installFreeBtn: "Instalare ($0)", imTitle: "Instalare Gratuită în Browser ($0)", imDesc: "Folosește toate cele 1.060 comenzi AI și 102 flaguri native direct în ChatGPT, Claude, Gemini, Perplexity, Suno, Midjourney, DeepSeek, Grok și Copilot fără taxe de magazin și fără tracking.", pbShare: "Link partajabil", pbAiConfig: "Export AI Config",
       compilerTitle: "3. Compilator Nativ Multi-Platformă", copyCompiled: "Copiază compilat",
       conflictHead: "Conflicte detectate între comenzile selectate:", keepBtn: "Păstrează",
       synergyHead: "Sinergii recomandate:", shareCopied: "Link partajabil copiat în clipboard!",
@@ -1545,7 +1601,7 @@ code.inline {{
       compareCount: n => `Izabrano ${{n}} komandi za poređenje`,
       compareBtn: "Uporedi sada", compareTitle: "Uporedni prikaz komandi",
       support: "Alat je besplatan.", supportBtn: "❤️ Podrži rad", footerLocal: "Bez slanja · Oflajn PWA",
-      aiConfigBtn: "AI Config", pbShare: "Deljivi link", pbAiConfig: "Izvoz AI Config",
+      aiConfigBtn: "AI Config", installFreeBtn: "Instalacija ($0)", imTitle: "Besplatna instalacija u pregledaču ($0)", imDesc: "Koristite svih 1.060 AI komandi i 102 izvorne zastavice direktno u ChatGPT, Claude, Gemini, Perplexity, Suno, Midjourney, DeepSeek, Grok i Copilot bez naknada prodavnica i bez praćenja.", pbShare: "Deljivi link", pbAiConfig: "Izvoz AI Config",
       compilerTitle: "3. Višeplatformski izvorni kompajler", copyCompiled: "Kopiraj kompajlirano",
       conflictHead: "Otkriveni sukobi između izabranih komandi:", keepBtn: "Zadrži",
       synergyHead: "Preporučene sinergije:", shareCopied: "Deljivi link je kopiran!",
@@ -1635,7 +1691,7 @@ code.inline {{
       compareCount: n => `Изабрано ${{n}} команди за поређење`,
       compareBtn: "Упореди сада", compareTitle: "Упоредни приказ команди",
       support: "Алат је бесплатан.", supportBtn: "❤️ Подржи рад", footerLocal: "Без слања · Офлајн PWA",
-      aiConfigBtn: "AI Config", pbShare: "Дељиви линк", pbAiConfig: "Извоз AI Config",
+      aiConfigBtn: "AI Config", installFreeBtn: "Инсталација ($0)", imTitle: "Бесплатна инсталација у прегледачу ($0)", imDesc: "Користите свих 1.060 AI команди и 102 изворне заставице директно у ChatGPT, Claude, Gemini, Perplexity, Suno, Midjourney, DeepSeek, Grok и Copilot без накнада продавница и без праћења.", pbShare: "Дељиви линк", pbAiConfig: "Извоз AI Config",
       compilerTitle: "3. Вишеплатформски изворни компајлер", copyCompiled: "Копирај компајлирано",
       conflictHead: "Откривени сукоби између изабраних команди:", keepBtn: "Задржи",
       synergyHead: "Препоручене синергије:", shareCopied: "Дељиви линк је копиран!",
@@ -1725,7 +1781,7 @@ code.inline {{
       compareCount: n => `${{n}} commands selected for comparison`,
       compareBtn: "Compare Now", compareTitle: "Side-by-Side Command Comparison",
       support: "The tool is free.", supportBtn: "❤️ Support the work", footerLocal: "No uploads · Offline PWA",
-      aiConfigBtn: "AI Config", pbShare: "Share Link", pbAiConfig: "Export AI Config",
+      aiConfigBtn: "AI Config", installFreeBtn: "Install ($0)", imTitle: "Zero-Cost Browser Install ($0)", imDesc: "Use all 1,060 AI commands & 102 native flags inside ChatGPT, Claude, Gemini, Perplexity, Suno, Midjourney, DeepSeek, Grok, and Copilot with zero store fees and zero tracking.", pbShare: "Share Link", pbAiConfig: "Export AI Config",
       compilerTitle: "3. Multi-Platform Native Compiler", copyCompiled: "Copy Compiled",
       conflictHead: "Conflicts detected between selected commands:", keepBtn: "Keep",
       synergyHead: "Recommended synergies:", shareCopied: "Shareable link copied to clipboard!",
@@ -1924,6 +1980,9 @@ code.inline {{
     $("ui-support-btn").textContent = t.supportBtn;
     $("ui-footer-local").textContent = t.footerLocal;
     $("ui-aiconfig").textContent = t.aiConfigBtn;
+    $("ui-install-free").textContent = t.installFreeBtn;
+    $("im-title").textContent = t.imTitle;
+    $("im-desc").textContent = t.imDesc;
     $("pb-share-lbl").textContent = t.pbShare;
     $("pb-aiconfig-lbl").textContent = t.pbAiConfig;
     $("pb-compiler-title").textContent = t.compilerTitle;
@@ -3757,6 +3816,10 @@ code.inline {{
         $("pk-paste").value = JSON.stringify(pack, null, 2);
         showToast("Team Pack loaded in Studio -> click Merge Pack to import!");
       }}
+    }} else if (h === "#palette") {{
+      openPalette();
+    }} else if (h === "#install") {{
+      openModal("install-modal");
     }}
   }}
 
@@ -4754,6 +4817,13 @@ code.inline {{
   $("btn-clear-compare").addEventListener("click", () => {{ state.compareIds = []; updateCompareBar(); renderCatalog(); }});
 
   // Modals & Buttons
+  $("btn-install-free").addEventListener("click", () => openModal("install-modal"));
+  $("bm-drag-link").addEventListener("click", e => {{
+    e.preventDefault();
+    showToast("Drag this button onto your Bookmarks Bar (or click Copy Bookmarklet URL)!");
+  }});
+  $("im-copy-bm").addEventListener("click", () => copyText(DATA.meta.bookmarklet_href || $("bm-drag-link").getAttribute("href") || "", "Bookmarklet URL copied!"));
+  $("im-copy-us").addEventListener("click", () => copyText("https://tekideki.github.io/Universal-AI-Commands/userscript/universal-ai-commands.user.js", "Userscript URL copied!"));
   $("btn-add-cmd").addEventListener("click", () => openModal("add-modal"));
   $("am-save").addEventListener("click", saveCustomCommand);
   $("btn-audit").addEventListener("click", openAudit);
