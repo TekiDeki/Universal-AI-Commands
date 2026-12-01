@@ -60,6 +60,7 @@ def main() -> None:
         "DATABASE/changelog.json",
         "DOCUMENTATION/MASTER-CATALOG.md",
         "scripts/uac.mjs",
+        "package.json",
     ]:
         check((ROOT / req).exists(), f"Missing required file: {req}")
 

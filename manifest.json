@@ -1,7 +1,7 @@
 {
   "name": "Universal AI Commands",
   "short_name": "AI Commands",
-  "description": "Universal AI prompt studio: 1,034 commands across 30 domains, 76 verified native flags, Live Prompt Linter (0-100), Project Workspaces, Multi-Platform Compiler, 14 Workflows, 12 System Profiles, Diff A/B, Team Packs & zero-dep CLI.",
+  "description": "Universal AI prompt studio & zero-dep CLI: 1,034 commands across 30 domains, 76 verified native flags, Prompt Optimizer, Live Linter (0-100), Workspaces, 5 Compilers + API cURL export, 14 Workflows, 12 Profiles, Diff A/B & Team Packs.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

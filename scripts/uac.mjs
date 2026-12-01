@@ -126,6 +126,97 @@ function buildConfig(format, cmds, version) {
   );
 }
 
+function lintPromptCli(target, subject, cmds) {
+  const subj = String(subject || "").trim();
+  const low = new Set(cmds.map((c) => c.command.toLowerCase()));
+  const tgt = target || "llm";
+  let score = 0;
+  const notes = [];
+
+  const subjPts = subj.length >= 35 ? 20 : subj.length >= 12 ? 12 : subj.length > 0 ? 5 : 0;
+  score += subjPts;
+  if (subjPts < 20) notes.push("Add more concrete subject context");
+
+  const n = cmds.length;
+  const dirPts = n >= 2 && n <= 6 ? 20 : n === 1 ? 12 : n > 6 && n <= 9 ? 14 : n > 9 ? 6 : 0;
+  score += dirPts;
+  if (n === 0) notes.push("Add 2-6 focused commands");
+
+  // Basic contradiction check
+  const conflictPairs = [["/brief", "/detailed"], ["/formal", "/casual"], ["/16:9", "/9:16"], ["/photorealistic", "/pixelart"]];
+  const hasConflict = conflictPairs.some(([a, b]) => low.has(a) && low.has(b));
+  score += hasConflict ? 0 : 20;
+  if (hasConflict) notes.push("Resolve contradictory command pairs");
+
+  const llmStruct = ["/table", "/jsonoutput", "/checklist", "/bulletpoints", "/structuredreport", "/executivesummary", "/markdownoutput", "/diff"];
+  const visStruct = ["/16:9", "/9:16", "/1:1", "/4:5", "--ar", "/24fps"];
+  const sunoStruct = ["[verse]", "[chorus]", "[bridge]", "[outro]", "[instrumental]"];
+  const hasStruct = tgt === "suno" ? sunoStruct.some((t) => low.has(t)) : tgt === "llm" ? llmStruct.some((t) => low.has(t)) : visStruct.some((t) => low.has(t));
+  score += hasStruct ? 15 : 0;
+  if (!hasStruct) notes.push(`Missing output structure/specs (try ${tgt === "suno" ? "[Chorus]" : tgt === "llm" ? "/structuredreport" : "/16:9"})`);
+
+  const llmGuard = ["/noassumptions", "/noinventedfacts", "/citesources", "/verify", "/factcheck", "/stepbystep", "/unittest", "/securityreview"];
+  const visGuard = ["/photorealistic", "/35mmfilm", "/highdetail", "/cinematicvideo", "--raw"];
+  const hasGuard = tgt === "llm" ? llmGuard.some((t) => low.has(t)) : visGuard.some((t) => low.has(t));
+  score += hasGuard ? 15 : 0;
+  if (!hasGuard) notes.push(`Add precision guardrail (try ${tgt === "llm" ? "/noassumptions" : "/photorealistic"})`);
+
+  const compiled = compileTarget(tgt, subj, cmds);
+  const est = estimateTokens(compiled);
+  const fitOk = tgt === "midjourney" ? est.words <= 60 : tgt === "suno" ? est.chars <= 600 : est.chars <= 4000;
+  score += fitOk ? 10 : 4;
+  const grade = score >= 85 ? "A" : score >= 70 ? "B" : score >= 50 ? "C" : "D";
+  return { score, grade, tokens: est.tokens, notes };
+}
+
+function optimizeRawPromptCli(rawText, db) {
+  const txt = String(rawText || "").trim();
+  const low = txt.toLowerCase();
+  const target = /--ar|--stylize|--raw|\/imagine|midjourney/.test(low)
+    ? "midjourney"
+    : /\(masterpiece|negative prompt|cfg|comfyui|stable diffusion|flux/.test(low)
+    ? "sd"
+    : /\[verse\]|\[chorus\]|\[bridge\]|suno|udio|\bbpm\b/.test(low)
+    ? "suno"
+    : /runway|kling|sora|camera pan|24fps|dolly/.test(low)
+    ? "video"
+    : "llm";
+
+  const byCmd = new Map(db.commands.map((c) => [c.command.toLowerCase(), c]));
+  const extracted = [];
+  const seen = new Set();
+  const tokenMatches = txt.match(/(\/[a-z0-9:_-]+|--[a-z]+|\[[A-Za-z]+\])/gi) || [];
+  for (const m of tokenMatches) {
+    const found = byCmd.get(m.toLowerCase());
+    if (found && !seen.has(found.id)) {
+      seen.add(found.id);
+      extracted.push(found);
+    }
+  }
+  const suggestTokens = [];
+  if (target === "midjourney" || target === "sd") {
+    suggestTokens.push("/photorealistic", "/35mmfilm", "/16:9", "/highdetail");
+  } else if (target === "suno") {
+    suggestTokens.push("/cinematicmusic", "[Verse]", "[Chorus]", "[Bridge]", "[Outro]");
+  } else if (target === "video") {
+    suggestTokens.push("/cinematicvideo", "/24fps", "/16:9", "/smoothmotion");
+  } else if (/bug|error|fix|debug|code|script|api|refactor|test|function|sql|python|js|typescript/.test(low)) {
+    suggestTokens.push("/noassumptions", "/stepbystep", "/cleanarchitecture", "/unittest", "/diff");
+  } else if (/security|auth|owasp|audit|vuln|csp|xss|injection/.test(low)) {
+    suggestTokens.push("/securityreview", "/threatmodeling", "/noassumptions", "/checklist");
+  } else if (/translat|localiz|romanian|serbian/.test(low)) {
+    suggestTokens.push("/translation", "/preserveformat", "/nativefluency", "/proofreading");
+  } else {
+    suggestTokens.push("/noassumptions", "/stepbystep", "/structuredreport", "/verify");
+  }
+  const upgrades = suggestTokens.map((t) => byCmd.get(t.toLowerCase())).filter((c) => c && !seen.has(c.id));
+  const merged = extracted.concat(upgrades).slice(0, 6);
+  const cleanedSubject = txt.replace(/(\/[a-z0-9:_-]+|--[a-z]+(\s+[^\s]+)?|\[[A-Za-z]+\])/gi, " ").replace(/\s+/g, " ").trim() || txt;
+  const compiled = compileTarget(target, cleanedSubject, merged);
+  const lint = lintPromptCli(target, cleanedSubject, merged);
+  return { target, extracted: extracted.map((c) => c.command), upgrades: upgrades.map((c) => c.command), score: lint.score, grade: lint.grade, compiled };
+}
+
 function main() {
   const [, , cmd, ...rest] = process.argv;
   if (!cmd || cmd === "--help" || cmd === "-h") {
@@ -137,6 +228,8 @@ function main() {
         "  search <query> [--domain 30] [--limit 10] [--json] Search commands across all domains",
         "  show </command> [--lang en|ro|sr-Latn|sr-Cyrl]     Show full details for one command",
         "  compile --target <midjourney|sd|llm|suno|video> --subject \"...\" /cmd1 /cmd2",
+        "  lint --target <midjourney|sd|llm|suno|video> --subject \"...\" /cmd1 /cmd2",
+        "  optimize \"<any raw prompt>\" [--json]               Auto-detect platform, audit & upgrade any prompt",
         "  export-config --format <agents|claude|cursor|copilot|chatgpt|api> [--out FILE] [/cmd1 ...]",
       ].join("\n")
     );
@@ -206,6 +299,33 @@ function main() {
     const est = estimateTokens(text);
     console.log(text);
     console.log(`\n# Target: ${target} | Matched commands: ${selected.length} | Est: ~${est.tokens} tokens (${est.chars} chars, ${est.words} words)`);
+    return;
+  }
+
+  if (cmd === "lint") {
+    const target = String(flags.target || "llm").toLowerCase();
+    const subject = String(flags.subject || "");
+    const byCmd = new Map(db.commands.map((c) => [c.command.toLowerCase(), c]));
+    const selected = pos.map((t) => byCmd.get(t.toLowerCase())).filter(Boolean);
+    const res = lintPromptCli(target, subject, selected);
+    console.log(flags.json ? JSON.stringify(res, null, 2) : `Score: ${res.score}/100 (Grade ${res.grade}) | Est: ~${res.tokens} tokens${res.notes.length ? "\nSuggestions:\n- " + res.notes.join("\n- ") : "\nAll checks passed!"}`);
+    return;
+  }
+
+  if (cmd === "optimize") {
+    const raw = pos.join(" ").trim();
+    if (!raw) {
+      console.error("Provide a prompt string to optimize.");
+      process.exit(1);
+    }
+    const res = optimizeRawPromptCli(raw, db);
+    if (flags.json) {
+      console.log(JSON.stringify(res, null, 2));
+    } else {
+      console.log(`Detected target: ${res.target} | Upgraded score: ${res.score}/100 (Grade ${res.grade})`);
+      console.log(`Extracted: ${res.extracted.join(", ") || "none"} | Suggested upgrades: ${res.upgrades.join(", ")}`);
+      console.log("\n--- Upgraded Prompt ---\n" + res.compiled);
+    }
     return;
   }
 

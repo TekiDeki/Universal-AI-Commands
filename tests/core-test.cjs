@@ -88,7 +88,7 @@ const wbSandbox = {
   atob: (s) => Buffer.from(s, "base64").toString("binary"),
 };
 vm.runInNewContext(
-  `${wbCode}\nthis.WB = { detectConflicts, suggestSynergies, compilePrompt, buildAiConfig, encodeBuildHash, decodeBuildHash, BUILTIN_WORKFLOWS, interpolateTemplate, encodeWorkflowHash, decodeWorkflowHash, BUILTIN_PROFILES, estimateTokensAndLimits, computeWordDiff, buildTeamPack, validateAndMergePack, encodePackHash, decodePackHash, BUILTIN_WORKSPACES, lintPrompt };`,
+  `${wbCode}\nthis.WB = { detectConflicts, suggestSynergies, compilePrompt, buildAiConfig, encodeBuildHash, decodeBuildHash, BUILTIN_WORKFLOWS, interpolateTemplate, encodeWorkflowHash, decodeWorkflowHash, BUILTIN_PROFILES, estimateTokensAndLimits, computeWordDiff, buildTeamPack, validateAndMergePack, encodePackHash, decodePackHash, BUILTIN_WORKSPACES, lintPrompt, analyzeAndOptimizePrompt, generateApiCurl };`,
   wbSandbox
 );
 const WB = wbSandbox.WB;
@@ -281,6 +281,43 @@ const cliAgents = execFileSync(
 );
 assert.match(cliAgents, /# AGENTS\.md/);
 
+// 10. Unit-test v1.6 Prompt Optimizer, API cURL Exporter, package.json & CLI lint/optimize
+const optDev = WB.analyzeAndOptimizePrompt("Fix my Node.js auth middleware bug where concurrent refresh tokens fail with 401");
+assert.equal(optDev.target, "llm");
+assert.ok(optDev.afterScore > optDev.beforeScore, "Optimizer should improve score on raw prompt");
+assert.ok(optDev.merged.length >= 4);
+
+const optMj = WB.analyzeAndOptimizePrompt("Cyberpunk noodle stall in Osaka rain --ar 16:9");
+assert.equal(optMj.target, "midjourney");
+assert.ok(optMj.extracted.some((c) => c.command === "--ar"));
+assert.match(optMj.compiled, /^\/imagine prompt:/);
+
+const curlOpenai = WB.generateApiCurl("openai", "Hello world", "Be concise.");
+assert.match(curlOpenai, /api\.openai\.com\/v1\/chat\/completions/);
+const curlAnthropic = WB.generateApiCurl("anthropic", "Hello world", "Be concise.");
+assert.match(curlAnthropic, /api\.anthropic\.com\/v1\/messages/);
+const curlGemini = WB.generateApiCurl("gemini", "Hello world", "Be concise.");
+assert.match(curlGemini, /generativelanguage\.googleapis\.com/);
+
+const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, "package.json"), "utf8"));
+assert.equal(pkg.version, "1.6.0");
+assert.equal(pkg.bin.uac, "./scripts/uac.mjs");
+
+const cliLint = execFileSync(
+  process.execPath,
+  [path.join(ROOT, "scripts", "uac.mjs"), "lint", "--target", "llm", "--subject", "Audit OAuth refresh flow for concurrency race conditions", "/securityreview", "/noassumptions", "/checklist"],
+  { encoding: "utf8" }
+);
+assert.match(cliLint, /Score: 100\/100 \(Grade A\)/);
+
+const cliOpt = execFileSync(
+  process.execPath,
+  [path.join(ROOT, "scripts", "uac.mjs"), "optimize", "Fix my python CSV parser bug on UTF-8 BOM files"],
+  { encoding: "utf8" }
+);
+assert.match(cliOpt, /Detected target: llm/);
+assert.match(cliOpt, /Upgraded Prompt/);
+
 console.log(
-  `CORE TEST PASSED: ${DATA.commands.length} hydrated commands, ${DATA.domains.length} domains, ${categories.size} categories, ${jsIds.length} DOM IDs, ${WB.BUILTIN_WORKFLOWS.length} workflows, ${WB.BUILTIN_PROFILES.length} profiles, Linter + Workspaces + CLI verified.`
+  `CORE TEST PASSED: ${DATA.commands.length} hydrated commands, ${DATA.domains.length} domains, ${categories.size} categories, ${jsIds.length} DOM IDs, ${WB.BUILTIN_WORKFLOWS.length} workflows, ${WB.BUILTIN_PROFILES.length} profiles, Optimizer + Linter + Workspaces + cURL + CLI verified.`
 );

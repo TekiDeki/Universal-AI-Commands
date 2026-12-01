@@ -1,0 +1,33 @@
+{
+  "name": "universal-ai-commands",
+  "version": "1.6.0",
+  "description": "Zero-dependency CLI & offline prompt studio for 1,034 standardized AI commands across 30 domains and 76 verified native platform flags.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "homepage": "https://tekideki.github.io/Universal-AI-Commands/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TekiDeki/Universal-AI-Commands.git"
+  },
+  "bin": {
+    "uac": "./scripts/uac.mjs"
+  },
+  "scripts": {
+    "build": "python3 scripts/build_all.py",
+    "test": "python3 tests/static_audit.py && node tests/core-test.cjs",
+    "uac": "node scripts/uac.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "ai-prompts",
+    "prompt-engineering",
+    "midjourney",
+    "claude-code",
+    "cursorrules",
+    "agents-md",
+    "cli",
+    "offline-pwa"
+  ]
+}

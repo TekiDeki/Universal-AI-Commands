@@ -1,4 +1,4 @@
-const CACHE = "uac-v1.5.0";
+const CACHE = "uac-v1.6.0";
 const ASSETS = [
   "./",
   "./index.html",

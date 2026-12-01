@@ -75,10 +75,10 @@ def build_html(payload: dict) -> str:
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Universal workbench of 1,034 standardized AI commands across 30 domains, 76 verified native flags, Multi-Platform Compiler, Live Prompt Quality Linter (0-100), Project Workspaces, 14 Workflow Chains, 12 System Profiles (AGENTS.md, CLAUDE.md, .cursorrules, Copilot), Prompt Diff A/B & Team Packs. Four languages, zero tracking.">
+<meta name="description" content="Universal AI prompt studio & zero-dep CLI: 1,034 commands across 30 domains, 76 verified native flags, Prompt Optimizer, Live Linter (0-100), Workspaces, 5 Compilers + cURL export, 14 Workflows, 12 Profiles, Diff A/B & Team Packs.">
 <meta name="theme-color" content="#f6f7fb">
 <meta property="og:title" content="Universal AI Commands - The Complete AI Prompt & Command Studio">
-<meta property="og:description" content="1,034 unique AI commands across 30 domains with Live Prompt Linter (0-100), Project Workspaces, Multi-Platform Compiler, 14 Workflows, 12 System Profiles, Prompt Diff A/B, Team Packs & zero-dep CLI.">
+<meta property="og:description" content="1,034 unique AI commands across 30 domains with Prompt Optimizer, Live Linter (0-100), Workspaces, Multi-Platform Compiler + API cURL export, 14 Workflows, 12 System Profiles, Diff A/B, Team Packs & zero-dep CLI.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://tekideki.github.io/Universal-AI-Commands/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -724,6 +724,7 @@ code.inline {{
         <button class="lang-btn" data-lang="sr-Cyrl">ЋИР</button>
       </div>
       <button class="btn" id="btn-palette" title="Command Palette (Ctrl+K)"><span class="kbd">Ctrl+K</span></button>
+      <button class="btn" id="btn-keys" title="Keyboard Shortcuts (?)"><span class="kbd">?</span></button>
       <button class="btn" id="btn-aiconfig"><span id="ui-aiconfig">AI Config</span></button>
       <button class="btn" id="btn-add-cmd">+ <span id="ui-add-cmd">Add Command</span></button>
       <button class="btn" id="btn-audit"><span id="ui-audit">Validator</span></button>
@@ -865,6 +866,12 @@ code.inline {{
           <span id="pb-token-meter" class="char-meter">0 tok · 0 chars</span>
           <button class="btn btn-sm" id="pb-cap-a" title="Send compiled output to Diff Slot A">Diff A</button>
           <button class="btn btn-sm" id="pb-cap-b" title="Send compiled output to Diff Slot B">Diff B</button>
+          <select id="pb-curl-provider" class="filter-select" style="width:auto;padding:4px 8px;font-size:12px;" title="API cURL Provider">
+            <option value="openai">cURL: OpenAI</option>
+            <option value="anthropic">cURL: Anthropic</option>
+            <option value="gemini">cURL: Gemini</option>
+          </select>
+          <button class="btn btn-sm" id="pb-copy-curl">Copy cURL</button>
           <button class="btn btn-sm btn-primary" id="pb-copy-compiled">Copy Compiled</button>
         </div>
       </div>
@@ -920,6 +927,7 @@ code.inline {{
 
     <div class="compiler-tabs" id="st-subtabs" style="margin-bottom:16px;">
       <button class="compiler-tab active" data-sttab="profiles" id="st-tab-profiles">System Profiles (12)</button>
+      <button class="compiler-tab" data-sttab="optimizer" id="st-tab-opt">Prompt Optimizer</button>
       <button class="compiler-tab" data-sttab="diff" id="st-tab-diff">Prompt Diff A/B &amp; Tokens</button>
       <button class="compiler-tab" data-sttab="packs" id="st-tab-packs">Team Packs (.uac.json)</button>
     </div>
@@ -927,6 +935,34 @@ code.inline {{
     <!-- SUB-VIEW 1: SYSTEM PROFILES -->
     <div id="st-pane-profiles">
       <div class="profile-grid" id="st-profiles-grid"></div>
+    </div>
+
+    <!-- SUB-VIEW 1B: PROMPT OPTIMIZER / REVERSE-ENGINEER (v1.6) -->
+    <div id="st-pane-optimizer" class="hidden">
+      <p id="opt-desc" style="font-size:13px;color:var(--text-muted);margin-top:0;">Paste any raw prompt (from ChatGPT, Claude, Midjourney, Stable Diffusion, Suno, or scratch). The Optimizer auto-detects the platform, extracts matching commands, scores quality before vs. after, and upgrades it in one click.</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+        <button class="btn btn-sm" data-opt-sample="dev">Sample: Bugfix Prompt</button>
+        <button class="btn btn-sm" data-opt-sample="mj">Sample: Midjourney Photo</button>
+        <button class="btn btn-sm" data-opt-sample="suno">Sample: Suno Track</button>
+      </div>
+      <div class="diff-grid">
+        <div>
+          <label for="opt-input" style="font-weight:700;font-size:13px;display:block;margin-bottom:4px;">Raw Input Prompt</label>
+          <textarea id="opt-input" class="prompt-output" style="min-height:170px;" placeholder="Paste any prompt here... e.g. 'Fix my node auth bug where refresh token fails on parallel requests'"></textarea>
+          <div id="opt-meta" class="limit-pills"></div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px;">
+            <label for="opt-out" style="font-weight:700;font-size:13px;">Upgraded Compiled Prompt</label>
+            <div style="display:flex;gap:6px;">
+              <button class="btn btn-sm btn-primary" id="opt-to-builder">Upgrade &amp; Open in Builder</button>
+              <button class="btn btn-sm" id="opt-copy">Copy</button>
+            </div>
+          </div>
+          <textarea id="opt-out" class="prompt-output" style="min-height:170px;" readonly></textarea>
+          <div id="opt-upgrades" class="limit-pills"></div>
+        </div>
+      </div>
     </div>
 
     <!-- SUB-VIEW 2: PROMPT DIFF A/B & TOKEN ESTIMATOR -->
@@ -1237,6 +1273,32 @@ code.inline {{
   </div>
 </div>
 
+<!-- KEYBOARD SHORTCUTS MODAL (v1.6) -->
+<div class="modal-backdrop" id="keys-modal">
+  <div class="modal" style="max-width:520px;">
+    <div class="modal-header">
+      <strong id="km-title">Keyboard Shortcuts</strong>
+      <button class="btn btn-sm btn-ghost" data-close="keys-modal">✕</button>
+    </div>
+    <div class="modal-body">
+      <table class="matrix-table">
+        <tbody>
+          <tr><td><span class="kbd">/</span></td><td>Focus instant catalog search</td></tr>
+          <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">K</span> / <span class="kbd">⌘K</span></td><td>Open Command Palette (1,034 commands)</td></tr>
+          <tr><td><span class="kbd">↑</span> / <span class="kbd">↓</span></td><td>Navigate Command Palette results</td></tr>
+          <tr><td><span class="kbd">Enter</span></td><td>Copy highlighted command in Palette</td></tr>
+          <tr><td><span class="kbd">Shift</span> + <span class="kbd">Enter</span></td><td>Add highlighted command to Prompt Builder</td></tr>
+          <tr><td><span class="kbd">?</span></td><td>Open this Keyboard Shortcuts cheatsheet</td></tr>
+          <tr><td><span class="kbd">Esc</span></td><td>Close any open modal or Palette</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-primary" data-close="keys-modal">OK</button>
+    </div>
+  </div>
+</div>
+
 <!-- CUSTOM WORKFLOW MODAL -->
 <div class="modal-backdrop" id="wf-modal">
   <div class="modal" style="max-width:680px;">
@@ -1375,6 +1437,7 @@ code.inline {{
       pkExportTitle: "Exportă Workspace / Pachet Echipă", pkImportTitle: "Importă & Fuzionează Pachet",
       pkMergeOk: "Fuziune reușită!", pkPackTooLarge: "Pachetul depășește limita URL; folosește Download .uac.json.",
       wsLabel: "Workspace:", wsSave: "+ Salvează Workspace", wsDelete: "Șterge", linterTitle: "Prompt Quality Linter",
+      stTabOpt: "Optimizator Prompt", kmTitle: "Scurtături Tastatură",
       pbTitle: "Generator Prompt Combinat (Prompt Builder)",
       pbDesc: "Combină comenzi descriptive, controale universale (D28), parametri (D29) și sintaxă reală de platformă (D30). Obții atât forma compactă cu /, cât și versiunea extinsă universală în limbaj natural.",
       pbAdd: "Adaugă", pbClear: "Golește", pbSubject: "Subiectul / Tema promptului tău",
@@ -1462,6 +1525,7 @@ code.inline {{
       pkExportTitle: "Izvoz radnog prostora / Timskog paketa", pkImportTitle: "Uvoz & pametno spajanje paketa",
       pkMergeOk: "Paket uspešno spojen!", pkPackTooLarge: "Paket je prevelik za URL; preuzmite .uac.json.",
       wsLabel: "Radni prostor:", wsSave: "+ Sačuvaj prostor", wsDelete: "Obriši", linterTitle: "Prompt Quality Linter",
+      stTabOpt: "Optimizator prompta", kmTitle: "Prečice na tastaturi",
       pbTitle: "Generator kombinovanog prompta (Prompt Builder)",
       pbDesc: "Spoji opisne komande, univerzalne kontrole (D28), parametre (D29) i stvarnu sintaksu platformi (D30). Dobijaš i sažet oblik sa / i prošireni univerzalni prompt na prirodnom jeziku.",
       pbAdd: "Dodaj", pbClear: "Očisti", pbSubject: "Tema / Predmet tvog prompta",
@@ -1549,6 +1613,7 @@ code.inline {{
       pkExportTitle: "Извоз радног простора / Тимског пакета", pkImportTitle: "Увоз & паметно спајање пакета",
       pkMergeOk: "Пакет успешно спојен!", pkPackTooLarge: "Пакет је превелик за URL; преузмите .uac.json.",
       wsLabel: "Радни простор:", wsSave: "+ Сачувај простор", wsDelete: "Обриши", linterTitle: "Prompt Quality Linter",
+      stTabOpt: "Оптимизатор промпта", kmTitle: "Пречице на тастатури",
       pbTitle: "Генератор комбинованог промпта (Prompt Builder)",
       pbDesc: "Споји описне команде, универзалне контроле (D28), параметре (D29) и стварну синтаксу платформи (D30). Добијаш и сажет облик са / и проширени универзални промпт на природном језику.",
       pbAdd: "Додај", pbClear: "Очисти", pbSubject: "Тема / Предмет твог промпта",
@@ -1636,6 +1701,7 @@ code.inline {{
       pkExportTitle: "Export Workspace / Team Pack", pkImportTitle: "Import & Smart Merge Pack",
       pkMergeOk: "Pack merged successfully!", pkPackTooLarge: "Pack is too large for URL hash; use Download .uac.json.",
       wsLabel: "Workspace:", wsSave: "+ Save Workspace", wsDelete: "Delete", linterTitle: "Prompt Quality Linter",
+      stTabOpt: "Prompt Optimizer", kmTitle: "Keyboard Shortcuts",
       pbTitle: "Combined Prompt Generator (Prompt Builder)",
       pbDesc: "Combine descriptive commands, universal controls (D28), modifiers (D29), and real platform syntax (D30). Produces both compact slash syntax and expanded natural-language prompts.",
       pbAdd: "Add", pbClear: "Clear", pbSubject: "Your Prompt Subject / Topic",
@@ -1839,6 +1905,8 @@ code.inline {{
     $("ws-label").textContent = t.wsLabel;
     $("ws-save").textContent = t.wsSave;
     $("ws-delete").textContent = t.wsDelete;
+    $("st-tab-opt").textContent = t.stTabOpt;
+    $("km-title").textContent = t.kmTitle;
   }}
 
   function getFiltered() {{
@@ -2938,6 +3006,101 @@ code.inline {{
     return {{ score, grade, checks, tokens: est.tokens }};
   }}
 
+  // === v1.6 PROMPT OPTIMIZER (REVERSE-ENGINEER) & API cURL GENERATOR ===
+  function analyzeAndOptimizePrompt(rawText) {{
+    const txt = String(rawText || "").trim();
+    const low = txt.toLowerCase();
+    const target = /--ar|--stylize|--raw|\\/imagine|midjourney/.test(low)
+      ? "midjourney"
+      : /\\(masterpiece|negative prompt|cfg|comfyui|stable diffusion|flux/.test(low)
+      ? "sd"
+      : /\\[verse\\]|\\[chorus\\]|\\[bridge\\]|suno|udio|\\bbpm\\b/.test(low)
+      ? "suno"
+      : /runway|kling|sora|camera pan|24fps|dolly/.test(low)
+      ? "video"
+      : "llm";
+
+    const byCmd = new Map(allCommands().map(c => [c.command.toLowerCase(), c]));
+    const extracted = [];
+    const seen = new Set();
+    const matches = txt.match(/(\\/[a-z0-9:_-]+|--[a-z]+|\\[[A-Za-z]+\\])/gi) || [];
+    matches.forEach(m => {{
+      const found = byCmd.get(m.toLowerCase());
+      if (found && !seen.has(found.id)) {{
+        seen.add(found.id);
+        extracted.push(found);
+      }}
+    }});
+
+    const cleanedSubject = txt.replace(/(\\/[a-z0-9:_-]+|--[a-z]+(\\s+[^\\s]+)?|\\[[A-Za-z]+\\])/gi, " ").replace(/\\s+/g, " ").trim() || txt;
+    const beforeLint = lintPrompt(cleanedSubject, extracted, target);
+
+    const suggestTokens = [];
+    if (target === "midjourney" || target === "sd") {{
+      suggestTokens.push("/photorealistic", "/35mmfilm", "/16:9", "/highdetail");
+    }} else if (target === "suno") {{
+      suggestTokens.push("/cinematicmusic", "[Verse]", "[Chorus]", "[Bridge]", "[Outro]");
+    }} else if (target === "video") {{
+      suggestTokens.push("/cinematicvideo", "/24fps", "/16:9", "/smoothmotion");
+    }} else if (/bug|error|fix|debug|code|script|api|refactor|test|function|sql|python|js|typescript/.test(low)) {{
+      suggestTokens.push("/noassumptions", "/stepbystep", "/cleanarchitecture", "/unittest", "/diff");
+    }} else if (/security|auth|owasp|audit|vuln|csp|xss|injection/.test(low)) {{
+      suggestTokens.push("/securityreview", "/threatmodeling", "/noassumptions", "/checklist");
+    }} else if (/translat|localiz|romanian|serbian/.test(low)) {{
+      suggestTokens.push("/translation", "/preserveformat", "/nativefluency", "/proofreading");
+    }} else if (/seo|landing|marketing|headline|copy|conversion/.test(low)) {{
+      suggestTokens.push("/copywriting", "/persuasive", "/abtesting", "/table");
+    }} else {{
+      suggestTokens.push("/noassumptions", "/stepbystep", "/structuredreport", "/verify");
+    }}
+
+    const upgrades = suggestTokens.map(t => byCmd.get(t.toLowerCase())).filter(c => c && !seen.has(c.id));
+    const merged = extracted.concat(upgrades).slice(0, 6);
+    const afterLint = lintPrompt(cleanedSubject, merged, target);
+    const compiled = compilePrompt(target, cleanedSubject, merged);
+    return {{
+      target,
+      cleanedSubject,
+      extracted,
+      upgrades,
+      merged,
+      beforeScore: beforeLint.score,
+      beforeGrade: beforeLint.grade,
+      afterScore: afterLint.score,
+      afterGrade: afterLint.grade,
+      compiled: compiled.text
+    }};
+  }}
+
+  function generateApiCurl(provider, promptText, systemText) {{
+    const userMsg = String(promptText || "").trim() || "Describe your task here.";
+    const sysMsg = String(systemText || "Follow all directives accurately without inventing facts.").trim();
+    if (provider === "anthropic") {{
+      const body = JSON.stringify({{
+        model: "claude-sonnet-4-5",
+        max_tokens: 2048,
+        system: sysMsg,
+        messages: [{{ role: "user", content: userMsg }}]
+      }}, null, 2);
+      return `curl https://api.anthropic.com/v1/messages \\\\\\n  -H "x-api-key: $ANTHROPIC_API_KEY" \\\\\\n  -H "anthropic-version: 2023-06-01" \\\\\\n  -H "content-type: application/json" \\\\\\n  -d '${{body.replace(/'/g, "'\\\\''")}}'`;
+    }}
+    if (provider === "gemini") {{
+      const body = JSON.stringify({{
+        system_instruction: {{ parts: [{{ text: sysMsg }}] }},
+        contents: [{{ role: "user", parts: [{{ text: userMsg }}] }}]
+      }}, null, 2);
+      return `curl "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=$GEMINI_API_KEY" \\\\\\n  -H "Content-Type: application/json" \\\\\\n  -d '${{body.replace(/'/g, "'\\\\''")}}'`;
+    }}
+    const body = JSON.stringify({{
+      model: "gpt-4.1",
+      messages: [
+        {{ role: "system", content: sysMsg }},
+        {{ role: "user", content: userMsg }}
+      ]
+    }}, null, 2);
+    return `curl https://api.openai.com/v1/chat/completions \\\\\\n  -H "Authorization: Bearer $OPENAI_API_KEY" \\\\\\n  -H "Content-Type: application/json" \\\\\\n  -d '${{body.replace(/'/g, "'\\\\''")}}'`;
+  }}
+
   function encodePackHash(pack) {{
     const payload = JSON.stringify(pack);
     const bytes = new TextEncoder().encode(payload);
@@ -3396,14 +3559,36 @@ code.inline {{
     `;
   }}
 
+  function renderOptimizer() {{
+    const raw = $("opt-input").value;
+    if (!raw.trim()) {{
+      $("opt-out").value = "";
+      $("opt-meta").innerHTML = `<span class="limit-pill">Paste any prompt or click a Sample button above</span>`;
+      $("opt-upgrades").innerHTML = "";
+      return;
+    }}
+    const res = analyzeAndOptimizePrompt(raw);
+    $("opt-out").value = res.compiled;
+    $("opt-meta").innerHTML = `
+      <span class="limit-pill ok">Target: ${{esc(res.target.toUpperCase())}}</span>
+      <span class="limit-pill">Before: ${{res.beforeScore}}/100 (${{res.beforeGrade}})</span>
+      <span class="limit-pill ok">After: ${{res.afterScore}}/100 (${{res.afterGrade}})</span>
+      <span class="limit-pill">Extracted: ${{res.extracted.length}}</span>
+    `;
+    $("opt-upgrades").innerHTML = res.merged.map(c =>
+      `<span class="limit-pill ok">${{esc(c.command)}}</span>`
+    ).join("");
+  }}
+
   function renderStudio() {{
     document.querySelectorAll("#st-subtabs .compiler-tab").forEach(b => {{
       b.classList.toggle("active", b.dataset.sttab === state.studioTab);
     }});
-    ["profiles", "diff", "packs"].forEach(k => {{
+    ["profiles", "optimizer", "diff", "packs"].forEach(k => {{
       $("st-pane-" + k).classList.toggle("hidden", k !== state.studioTab);
     }});
     if (state.studioTab === "profiles") renderStudioProfiles();
+    if (state.studioTab === "optimizer") renderOptimizer();
     if (state.studioTab === "diff") renderDiffStudio();
     if (state.studioTab === "packs") renderTeamPacks();
   }}
@@ -3820,6 +4005,42 @@ code.inline {{
   $("pb-copy-compact").addEventListener("click", () => copyText($("pb-out-compact").value));
   $("pb-copy-expanded").addEventListener("click", () => copyText($("pb-out-expanded").value));
   $("pb-copy-compiled").addEventListener("click", () => copyText($("pb-out-compiled").value));
+  $("pb-copy-curl").addEventListener("click", () => {{
+    const provider = $("pb-curl-provider").value;
+    const compiledText = $("pb-out-compiled").value || $("pb-subject").value;
+    const curlStr = generateApiCurl(provider, compiledText, "Follow every Universal AI Command directive strictly without inventing facts.");
+    copyText(curlStr);
+    showToast(`Copied ${{provider.toUpperCase()}} cURL!`);
+  }});
+
+  // v1.6 Prompt Optimizer & Keyboard Shortcuts listeners
+  $("btn-keys").addEventListener("click", () => openModal("keys-modal"));
+  $("opt-input").addEventListener("input", renderOptimizer);
+  $("opt-copy").addEventListener("click", () => copyText($("opt-out").value));
+  $("opt-to-builder").addEventListener("click", () => {{
+    const raw = $("opt-input").value.trim();
+    if (!raw) {{ showToast("Enter a prompt first"); return; }}
+    const res = analyzeAndOptimizePrompt(raw);
+    state.builderIds = res.merged.map(c => c.id);
+    state.compilerTarget = res.target;
+    $("pb-subject").value = res.cleanedSubject;
+    store.set("uac_builder", state.builderIds);
+    store.set("uac_target", state.compilerTarget);
+    renderStats();
+    switchView("builder");
+    showToast(`Upgraded (${{res.beforeScore}} -> ${{res.afterScore}}/100) & loaded in Builder!`);
+  }});
+  $("st-pane-optimizer").addEventListener("click", e => {{
+    const btn = e.target.closest("[data-opt-sample]");
+    if (!btn) return;
+    const samples = {{
+      dev: "Fix my Node.js Express authentication middleware bug where concurrent requests fail with 401 on refresh token rotation",
+      mj: "A cyberpunk noodle stall in Osaka during midnight rain --ar 16:9 with neon reflections on puddles",
+      suno: "Warm 108 BPM analog synthwave song about driving along the Adriatic coast at night [Verse] [Chorus]"
+    }};
+    $("opt-input").value = samples[btn.dataset.optSample] || "";
+    renderOptimizer();
+  }});
   $("pb-cap-a").addEventListener("click", () => {{
     $("diff-a").value = $("pb-out-compiled").value;
     state.studioTab = "diff";
@@ -4210,6 +4431,11 @@ code.inline {{
       return;
     }}
     if (e.key === "Escape") document.querySelectorAll(".modal-backdrop.open").forEach(m => m.classList.remove("open"));
+    if (e.key === "?" && !["INPUT","TEXTAREA","SELECT"].includes(document.activeElement.tagName)) {{
+      e.preventDefault();
+      openModal("keys-modal");
+      return;
+    }}
     if (e.key === "/" && !["INPUT","TEXTAREA","SELECT"].includes(document.activeElement.tagName)) {{
       e.preventDefault();
       if (state.view !== "catalog") switchView("catalog");
