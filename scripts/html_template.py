@@ -75,10 +75,10 @@ def build_html(payload: dict) -> str:
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Universal workbench of 1,034 standardized AI commands across 30 domains, 76 verified native platform flags, Multi-Platform Compiler, 14 Workflow Chains, 12 System Prompt Profiles (AGENTS.md, CLAUDE.md, .cursorrules, Copilot), Prompt Diff A/B & Team Packs. Four languages, zero tracking.">
+<meta name="description" content="Universal workbench of 1,034 standardized AI commands across 30 domains, 76 verified native flags, Multi-Platform Compiler, Live Prompt Quality Linter (0-100), Project Workspaces, 14 Workflow Chains, 12 System Profiles (AGENTS.md, CLAUDE.md, .cursorrules, Copilot), Prompt Diff A/B & Team Packs. Four languages, zero tracking.">
 <meta name="theme-color" content="#f6f7fb">
-<meta property="og:title" content="Universal AI Commands - The Complete AI Prompt & Command Workbench">
-<meta property="og:description" content="1,034 unique AI commands across 30 domains with Multi-Platform Compiler, 14 Workflow Chains, 12 System Profiles, Prompt Diff A/B + Token Estimator, Team Packs (.uac.json) and 4 languages.">
+<meta property="og:title" content="Universal AI Commands - The Complete AI Prompt & Command Studio">
+<meta property="og:description" content="1,034 unique AI commands across 30 domains with Live Prompt Linter (0-100), Project Workspaces, Multi-Platform Compiler, 14 Workflows, 12 System Profiles, Prompt Diff A/B, Team Packs & zero-dep CLI.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://tekideki.github.io/Universal-AI-Commands/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -665,6 +665,29 @@ code.inline {{
   background: var(--surface-2);
 }}
 
+/* v1.5 Prompt Quality Linter & Project Workspaces */
+.ws-bar {{
+  display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
+  padding: 10px 12px; border-radius: 10px; margin-bottom: 12px;
+  background: var(--surface-2); border: 1px solid var(--border);
+}}
+.linter-box {{
+  border: 1px solid var(--border); border-radius: 10px; padding: 12px;
+  margin-bottom: 12px; background: var(--surface-2);
+}}
+.linter-head {{
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 10px; flex-wrap: wrap; margin-bottom: 8px;
+}}
+.score-badge {{
+  font-family: var(--font-mono); font-size: 13px; font-weight: 800;
+  padding: 3px 10px; border-radius: 999px;
+}}
+.score-A {{ background: var(--emerald-soft); color: var(--emerald); }}
+.score-B {{ background: var(--accent-soft); color: var(--accent); }}
+.score-C {{ background: var(--amber-soft); color: var(--amber); }}
+.score-D {{ background: var(--rose-soft); color: var(--rose-text); }}
+
 .hidden {{ display: none !important; }}
 
 /* Print / PDF Export Stylesheet */
@@ -791,6 +814,15 @@ code.inline {{
     <h2 id="pb-title">Generator Prompt Combinat (Prompt Builder)</h2>
     <p id="pb-desc">Selectează comenzi din catalog (apăsând "+ Prompt" pe orice card) sau adaugă rapid modificatori de control și parametri, introdu subiectul tău și obține atât sintaxa compactă cât și promptul natural extins universal.</p>
 
+    <!-- v1.5 Project Workspaces Switcher -->
+    <div class="ws-bar" id="ws-bar">
+      <strong id="ws-label" style="font-size:12.5px;">Workspace:</strong>
+      <select id="ws-select" class="filter-select" style="width:auto;min-width:190px;"></select>
+      <input type="text" id="ws-name" class="search-input" style="max-width:190px;padding:6px 10px;font-size:12.5px;" placeholder="New workspace name...">
+      <button class="btn btn-sm btn-primary" id="ws-save">+ Save Workspace</button>
+      <button class="btn btn-sm" id="ws-delete" style="color:var(--rose);">Delete</button>
+    </div>
+
     <div style="margin-bottom:10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
       <select id="pb-quick-add" class="filter-select" style="max-width:340px;"></select>
       <button class="btn btn-primary btn-sm" id="pb-add-selected">+ <span id="pb-add-lbl">Add</span></button>
@@ -802,6 +834,7 @@ code.inline {{
     <div class="token-tray" id="pb-tray"></div>
     <div id="pb-conflicts" class="hidden"></div>
     <div id="pb-synergies" class="hidden"></div>
+    <div id="pb-linter" class="linter-box"></div>
 
     <div class="form-field full" style="margin-bottom:14px;">
       <label for="pb-subject" id="pb-subject-lbl">Subiectul / Tema promptului tău</label>
@@ -1341,6 +1374,7 @@ code.inline {{
       stLoadBuilder: "Încarcă în Builder", stExportLabel: "Export",
       pkExportTitle: "Exportă Workspace / Pachet Echipă", pkImportTitle: "Importă & Fuzionează Pachet",
       pkMergeOk: "Fuziune reușită!", pkPackTooLarge: "Pachetul depășește limita URL; folosește Download .uac.json.",
+      wsLabel: "Workspace:", wsSave: "+ Salvează Workspace", wsDelete: "Șterge", linterTitle: "Prompt Quality Linter",
       pbTitle: "Generator Prompt Combinat (Prompt Builder)",
       pbDesc: "Combină comenzi descriptive, controale universale (D28), parametri (D29) și sintaxă reală de platformă (D30). Obții atât forma compactă cu /, cât și versiunea extinsă universală în limbaj natural.",
       pbAdd: "Adaugă", pbClear: "Golește", pbSubject: "Subiectul / Tema promptului tău",
@@ -1427,6 +1461,7 @@ code.inline {{
       stLoadBuilder: "Učitaj u Builder", stExportLabel: "Izvoz",
       pkExportTitle: "Izvoz radnog prostora / Timskog paketa", pkImportTitle: "Uvoz & pametno spajanje paketa",
       pkMergeOk: "Paket uspešno spojen!", pkPackTooLarge: "Paket je prevelik za URL; preuzmite .uac.json.",
+      wsLabel: "Radni prostor:", wsSave: "+ Sačuvaj prostor", wsDelete: "Obriši", linterTitle: "Prompt Quality Linter",
       pbTitle: "Generator kombinovanog prompta (Prompt Builder)",
       pbDesc: "Spoji opisne komande, univerzalne kontrole (D28), parametre (D29) i stvarnu sintaksu platformi (D30). Dobijaš i sažet oblik sa / i prošireni univerzalni prompt na prirodnom jeziku.",
       pbAdd: "Dodaj", pbClear: "Očisti", pbSubject: "Tema / Predmet tvog prompta",
@@ -1513,6 +1548,7 @@ code.inline {{
       stLoadBuilder: "Учитај у Builder", stExportLabel: "Извоз",
       pkExportTitle: "Извоз радног простора / Тимског пакета", pkImportTitle: "Увоз & паметно спајање пакета",
       pkMergeOk: "Пакет успешно спојен!", pkPackTooLarge: "Пакет је превелик за URL; преузмите .uac.json.",
+      wsLabel: "Радни простор:", wsSave: "+ Сачувај простор", wsDelete: "Обриши", linterTitle: "Prompt Quality Linter",
       pbTitle: "Генератор комбинованог промпта (Prompt Builder)",
       pbDesc: "Споји описне команде, универзалне контроле (D28), параметре (D29) и стварну синтаксу платформи (D30). Добијаш и сажет облик са / и проширени универзални промпт на природном језику.",
       pbAdd: "Додај", pbClear: "Очисти", pbSubject: "Тема / Предмет твог промпта",
@@ -1599,6 +1635,7 @@ code.inline {{
       stLoadBuilder: "Load into Builder", stExportLabel: "Export",
       pkExportTitle: "Export Workspace / Team Pack", pkImportTitle: "Import & Smart Merge Pack",
       pkMergeOk: "Pack merged successfully!", pkPackTooLarge: "Pack is too large for URL hash; use Download .uac.json.",
+      wsLabel: "Workspace:", wsSave: "+ Save Workspace", wsDelete: "Delete", linterTitle: "Prompt Quality Linter",
       pbTitle: "Combined Prompt Generator (Prompt Builder)",
       pbDesc: "Combine descriptive commands, universal controls (D28), modifiers (D29), and real platform syntax (D30). Produces both compact slash syntax and expanded natural-language prompts.",
       pbAdd: "Add", pbClear: "Clear", pbSubject: "Your Prompt Subject / Topic",
@@ -1677,6 +1714,8 @@ code.inline {{
     studioTab: "profiles",
     snapshots: store.get("uac_snapshots", []),
     activeProfileId: null,
+    workspaces: store.get("uac_workspaces", []),
+    activeWorkspaceId: store.get("uac_active_ws", "ws-default"),
   }};
 
   const $ = id => document.getElementById(id);
@@ -1797,6 +1836,9 @@ code.inline {{
     $("st-tab-packs").textContent = t.stTabPacks;
     $("pk-export-title").textContent = t.pkExportTitle;
     $("pk-import-title").textContent = t.pkImportTitle;
+    $("ws-label").textContent = t.wsLabel;
+    $("ws-save").textContent = t.wsSave;
+    $("ws-delete").textContent = t.wsDelete;
   }}
 
   function getFiltered() {{
@@ -2726,7 +2768,7 @@ code.inline {{
     return {{ ops, added, removed }};
   }}
 
-  function buildTeamPack(customCommands, customWorkflows, favoriteIds, snapshots) {{
+  function buildTeamPack(customCommands, customWorkflows, favoriteIds, snapshots, workspaces) {{
     return {{
       schema: "uac-pack-v1",
       version: DATA.meta.version,
@@ -2734,7 +2776,8 @@ code.inline {{
       customCommands: Array.isArray(customCommands) ? customCommands : [],
       customWorkflows: Array.isArray(customWorkflows) ? customWorkflows : [],
       favorites: Array.isArray(favoriteIds) ? favoriteIds : [],
-      snapshots: Array.isArray(snapshots) ? snapshots : []
+      snapshots: Array.isArray(snapshots) ? snapshots : [],
+      workspaces: Array.isArray(workspaces) ? workspaces : []
     }};
   }}
 
@@ -2746,12 +2789,14 @@ code.inline {{
     const existingWfIds = new Set(BUILTIN_WORKFLOWS.concat(cur.customWorkflows || []).map(w => w.id));
     const existingFavs = new Set(cur.favorites || []);
     const existingSnaps = new Set((cur.snapshots || []).map(s => s.id));
+    const existingWsIds = new Set(BUILTIN_WORKSPACES.concat(cur.workspaces || []).map(w => w.id));
     const validCatalogIds = new Set(allCommands().map(c => c.id));
 
     const addedCommands = [];
     const addedWorkflows = [];
     const addedFavorites = [];
     const addedSnapshots = [];
+    const addedWorkspaces = [];
     let skipped = 0;
 
     (pack.customCommands || []).forEach(c => {{
@@ -2784,10 +2829,113 @@ code.inline {{
       addedSnapshots.push(Object.assign({{}}, s, {{ id: sid }}));
     }});
 
+    (pack.workspaces || []).forEach(ws => {{
+      if (!ws || typeof ws.name !== "string" || !ws.name.trim()) {{ skipped++; return; }}
+      const wsid = ws.id || ("ws-custom-" + Date.now() + "-" + addedWorkspaces.length);
+      if (existingWsIds.has(wsid)) {{ skipped++; return; }}
+      existingWsIds.add(wsid);
+      addedWorkspaces.push(Object.assign({{}}, ws, {{ id: wsid, custom: true }}));
+    }});
+
     return {{
       ok: true,
-      addedCommands, addedWorkflows, addedFavorites, addedSnapshots, skipped
+      addedCommands, addedWorkflows, addedFavorites, addedSnapshots, addedWorkspaces, skipped
     }};
+  }}
+
+  // === v1.5 PROMPT QUALITY LINTER & PROJECT WORKSPACES ===
+  const BUILTIN_WORKSPACES = [
+    {{
+      id: "ws-default", name: "Default Scratchpad", custom: false,
+      target: "llm", subject: "", cmds: []
+    }},
+    {{
+      id: "ws-dev", name: "Dev & Security Audit", custom: false,
+      target: "llm", subject: "Review authentication middleware for race conditions and missing input validation",
+      cmds: ["/securityreview", "/noassumptions", "/unittest", "/checklist"]
+    }},
+    {{
+      id: "ws-creative", name: "Creative Visual & Video", custom: false,
+      target: "midjourney", subject: "Rainy Tokyo side street at dusk with warm lantern reflections on wet asphalt",
+      cmds: ["/photorealistic", "/35mmfilm", "/16:9", "/highdetail"]
+    }}
+  ];
+
+  function lintPrompt(subject, selectedCmds, target) {{
+    const subj = String(subject || "").trim();
+    const list = Array.isArray(selectedCmds) ? selectedCmds : [];
+    const low = new Set(list.map(c => c.command.toLowerCase()));
+    const tgt = target || "llm";
+    const checks = [];
+
+    // 1. Subject clarity (20 pts)
+    const subjPts = subj.length >= 35 ? 20 : (subj.length >= 12 ? 12 : (subj.length > 0 ? 5 : 0));
+    checks.push({{
+      key: "subject", ok: subjPts >= 12, points: subjPts, max: 20,
+      label: subjPts >= 20 ? "Clear specific subject" : (subjPts > 0 ? "Subject is brief (add concrete context)" : "Add a concrete subject/task"),
+      fixCmd: null
+    }});
+
+    // 2. Active directives balance (20 pts)
+    const n = list.length;
+    const dirPts = (n >= 2 && n <= 6) ? 20 : (n === 1 ? 12 : (n > 6 && n <= 9 ? 14 : (n > 9 ? 6 : 0)));
+    checks.push({{
+      key: "directives", ok: dirPts >= 14, points: dirPts, max: 20,
+      label: n === 0 ? "Select 2-6 commands" : (n > 6 ? `${{n}} commands (risk of dilution)` : `${{n}} focused commands`),
+      fixCmd: n === 0 ? (tgt === "llm" ? "/stepbystep" : (tgt === "suno" ? "/cinematicmusic" : "/photorealistic")) : null
+    }});
+
+    // 3. Zero conflicts (20 pts)
+    const conflicts = detectConflicts(list);
+    const cfOk = conflicts.length === 0;
+    checks.push({{
+      key: "conflicts", ok: cfOk, points: cfOk ? 20 : 0, max: 20,
+      label: cfOk ? "Zero contradictions" : `${{conflicts.length}} conflict(s) detected`,
+      fixCmd: null
+    }});
+
+    // 4. Output structure / platform specs (15 pts)
+    const llmStruct = ["/table", "/jsonoutput", "/checklist", "/bulletpoints", "/structuredreport", "/executivesummary", "/markdownoutput", "/diff", "/comparison", "/quiz"];
+    const visStruct = ["/16:9", "/9:16", "/1:1", "/4:5", "--ar", "/24fps", "/5seconds", "/10seconds"];
+    const sunoStruct = ["[verse]", "[chorus]", "[bridge]", "[outro]", "[instrumental]"];
+    const hasStruct = tgt === "suno"
+      ? sunoStruct.some(t => low.has(t))
+      : (tgt === "llm" ? llmStruct.some(t => low.has(t)) : visStruct.some(t => low.has(t)));
+    checks.push({{
+      key: "structure", ok: hasStruct, points: hasStruct ? 15 : 0, max: 15,
+      label: hasStruct ? "Output format / specs defined" : "Missing output format or aspect/structure",
+      fixCmd: hasStruct ? null : (tgt === "suno" ? "[Chorus]" : (tgt === "llm" ? "/structuredreport" : "/16:9"))
+    }});
+
+    // 5. Precision & guardrails (15 pts)
+    const llmGuard = ["/noassumptions", "/noinventedfacts", "/citesources", "/verify", "/factcheck", "/stepbystep", "/unittest", "/securityreview", "/securecoding"];
+    const visGuard = ["/photorealistic", "/35mmfilm", "/highdetail", "/cinematicvideo", "--raw", "/smoothmotion"];
+    const sunoGuard = ["/cinematicmusic", "/creative", "/brief"];
+    const hasGuard = tgt === "suno"
+      ? sunoGuard.some(t => low.has(t))
+      : (tgt === "llm" ? llmGuard.some(t => low.has(t)) : visGuard.some(t => low.has(t)));
+    checks.push({{
+      key: "guardrails", ok: hasGuard, points: hasGuard ? 15 : 0, max: 15,
+      label: hasGuard ? "Quality guardrails active" : "Add anti-hallucination or style anchor",
+      fixCmd: hasGuard ? null : (tgt === "suno" ? "/cinematicmusic" : (tgt === "llm" ? "/noassumptions" : "/photorealistic"))
+    }});
+
+    // 6. Platform length / budget fit (10 pts)
+    const compiled = compilePrompt(tgt, subj, list);
+    const est = estimateTokensAndLimits(compiled.text);
+    let fitOk = true;
+    if (tgt === "midjourney" && est.words > 60) fitOk = false;
+    else if (tgt === "suno" && est.chars > 600) fitOk = false;
+    else if (est.chars > 4000) fitOk = false;
+    checks.push({{
+      key: "budget", ok: fitOk, points: fitOk ? 10 : 4, max: 10,
+      label: fitOk ? `Budget fit (~${{est.tokens}} tok)` : `Long for ${{tgt}} (~${{est.tokens}} tok)`,
+      fixCmd: null
+    }});
+
+    const score = checks.reduce((sum, c) => sum + c.points, 0);
+    const grade = score >= 85 ? "A" : (score >= 70 ? "B" : (score >= 50 ? "C" : "D"));
+    return {{ score, grade, checks, tokens: est.tokens }};
   }}
 
   function encodePackHash(pack) {{
@@ -2890,6 +3038,31 @@ code.inline {{
     $("pb-out-compiled").value = compiled.text;
     const est = estimateTokensAndLimits(compiled.text);
     $("pb-token-meter").textContent = `${{est.tokens}} tok · ${{est.chars}} chars · ${{est.words}}w`;
+
+    // v1.5 Workspace Switcher sync
+    const allWs = BUILTIN_WORKSPACES.concat(state.workspaces || []);
+    $("ws-select").innerHTML = allWs.map(w =>
+      `<option value="${{esc(w.id)}}" ${{w.id === state.activeWorkspaceId ? 'selected' : ''}}>${{esc(w.name)}}${{w.custom ? ' ★' : ''}}</option>`
+    ).join("");
+    const curWs = allWs.find(w => w.id === state.activeWorkspaceId);
+    $("ws-delete").disabled = !(curWs && curWs.custom);
+
+    // v1.5 Live Prompt Quality Linter (0-100 + 1-Click Fix)
+    const lint = lintPrompt(subj, selected, state.compilerTarget);
+    const pillsHtml = lint.checks.map(ch => {{
+      const cls = ch.ok ? "limit-pill ok" : "limit-pill warn";
+      const fixBtn = (!ch.ok && ch.fixCmd)
+        ? ` <button class="synergy-chip" data-linter-fix="${{esc(ch.fixCmd)}}" style="font-size:11px;padding:1px 7px;margin-left:3px;">+ ${{esc(ch.fixCmd)}}</button>`
+        : "";
+      return `<span class="${{cls}}">${{ch.ok ? '✓' : '!'}} ${{esc(ch.label)}} (${{ch.points}}/${{ch.max}})</span>${{fixBtn}}`;
+    }}).join("");
+    $("pb-linter").innerHTML = `
+      <div class="linter-head">
+        <strong style="font-size:13px;">${{esc(t.linterTitle)}}</strong>
+        <span class="score-badge score-${{lint.grade}}">${{lint.score}}/100 · Grade ${{lint.grade}}</span>
+      </div>
+      <div class="limit-pills">${{pillsHtml}}</div>
+    `;
   }}
 
   function renderAiConfig() {{
@@ -3219,6 +3392,7 @@ code.inline {{
       <span class="limit-pill ok">${{state.customWorkflows.length}} Custom Workflows</span>
       <span class="limit-pill ok">${{state.favorites.size}} Favorites</span>
       <span class="limit-pill ok">${{state.snapshots.length}} Snapshots</span>
+      <span class="limit-pill ok">${{(state.workspaces || []).length}} Custom Workspaces</span>
     `;
   }}
 
@@ -3238,7 +3412,8 @@ code.inline {{
     const res = validateAndMergePack(packObj, {{
       customWorkflows: state.customWorkflows,
       favorites: [...state.favorites],
-      snapshots: state.snapshots
+      snapshots: state.snapshots,
+      workspaces: state.workspaces
     }});
     if (!res.ok) {{
       $("pk-status").textContent = res.error;
@@ -3261,7 +3436,11 @@ code.inline {{
       state.snapshots = state.snapshots.concat(res.addedSnapshots);
       store.set("uac_snapshots", state.snapshots);
     }}
-    const msg = `+${{res.addedCommands.length}} cmds, +${{res.addedWorkflows.length}} workflows, +${{res.addedFavorites.length}} favs, +${{res.addedSnapshots.length}} snaps (${{res.skipped}} skipped)`;
+    if (res.addedWorkspaces && res.addedWorkspaces.length) {{
+      state.workspaces = (state.workspaces || []).concat(res.addedWorkspaces);
+      store.set("uac_workspaces", state.workspaces);
+    }}
+    const msg = `+${{res.addedCommands.length}} cmds, +${{res.addedWorkflows.length}} workflows, +${{res.addedFavorites.length}} favs, +${{res.addedSnapshots.length}} snaps, +${{(res.addedWorkspaces || []).length}} ws (${{res.skipped}} skipped)`;
     $("pk-status").textContent = msg;
     refreshAll();
     showToast(T().pkMergeOk + " " + msg);
@@ -3733,21 +3912,85 @@ code.inline {{
     if (del) {{ state.snapshots.splice(Number(del.dataset.snapDel), 1); store.set("uac_snapshots", state.snapshots); renderDiffStudio(); }}
   }});
   $("pk-download").addEventListener("click", () => {{
-    const pack = buildTeamPack(state.customCommands, state.customWorkflows, [...state.favorites], state.snapshots);
+    const pack = buildTeamPack(state.customCommands, state.customWorkflows, [...state.favorites], state.snapshots, state.workspaces);
     downloadFile("universal-ai-commands-pack.uac.json", JSON.stringify(pack, null, 2), "application/json;charset=utf-8");
     showToast("Downloaded .uac.json!");
   }});
   $("pk-copy-json").addEventListener("click", () => {{
-    const pack = buildTeamPack(state.customCommands, state.customWorkflows, [...state.favorites], state.snapshots);
+    const pack = buildTeamPack(state.customCommands, state.customWorkflows, [...state.favorites], state.snapshots, state.workspaces);
     copyText(JSON.stringify(pack, null, 2));
   }});
   $("pk-share-hash").addEventListener("click", () => {{
-    const pack = buildTeamPack(state.customCommands, state.customWorkflows, [...state.favorites], state.snapshots);
+    const pack = buildTeamPack(state.customCommands, state.customWorkflows, [...state.favorites], state.snapshots, state.workspaces);
     const hash = encodePackHash(pack);
     if (hash.length > 7500) {{ showToast(T().pkPackTooLarge); return; }}
     const url = location.href.split("#")[0] + hash;
     copyText(url);
     showToast(T().shareCopied);
+  }});
+
+  // v1.5 Project Workspaces & Linter 1-Click Fix interactions
+  $("ws-select").addEventListener("change", () => {{
+    const id = $("ws-select").value;
+    const allWs = BUILTIN_WORKSPACES.concat(state.workspaces || []);
+    const ws = allWs.find(w => w.id === id);
+    if (!ws) return;
+    state.activeWorkspaceId = ws.id;
+    store.set("uac_active_ws", ws.id);
+    const byCmd = new Map(allCommands().map(c => [c.command.toLowerCase(), c.id]));
+    state.builderIds = (ws.builderIds && ws.builderIds.length)
+      ? ws.builderIds.slice()
+      : (ws.cmds || []).map(tok => byCmd.get(tok.toLowerCase())).filter(Boolean);
+    state.compilerTarget = ws.target || "llm";
+    $("pb-subject").value = ws.subject || "";
+    store.set("uac_builder", state.builderIds);
+    store.set("uac_target", state.compilerTarget);
+    renderStats();
+    renderBuilder();
+    showToast(`Workspace: ${{ws.name}}`);
+  }});
+  $("ws-save").addEventListener("click", () => {{
+    const name = $("ws-name").value.trim();
+    if (!name) {{ showToast("Enter a workspace name"); return; }}
+    const ws = {{
+      id: "ws-custom-" + Date.now(),
+      name,
+      custom: true,
+      target: state.compilerTarget,
+      subject: $("pb-subject").value,
+      builderIds: state.builderIds.slice()
+    }};
+    state.workspaces = (state.workspaces || []).concat(ws);
+    state.activeWorkspaceId = ws.id;
+    store.set("uac_workspaces", state.workspaces);
+    store.set("uac_active_ws", ws.id);
+    $("ws-name").value = "";
+    renderBuilder();
+    showToast(`Saved workspace "${{name}}"!`);
+  }});
+  $("ws-delete").addEventListener("click", () => {{
+    const id = state.activeWorkspaceId;
+    if (!id || !id.startsWith("ws-custom-")) return;
+    state.workspaces = (state.workspaces || []).filter(w => w.id !== id);
+    state.activeWorkspaceId = "ws-default";
+    store.set("uac_workspaces", state.workspaces);
+    store.set("uac_active_ws", "ws-default");
+    renderBuilder();
+    showToast("Workspace deleted");
+  }});
+  $("pb-linter").addEventListener("click", e => {{
+    const btn = e.target.closest("[data-linter-fix]");
+    if (!btn) return;
+    const tok = btn.dataset.linterFix.toLowerCase();
+    const found = allCommands().find(c => c.command.toLowerCase() === tok);
+    if (!found) return;
+    if (!state.builderIds.includes(found.id)) {{
+      state.builderIds.push(found.id);
+      store.set("uac_builder", state.builderIds);
+      renderStats();
+      renderBuilder();
+      showToast(`Added ${{found.command}}`);
+    }}
   }});
   $("pk-file").addEventListener("change", e => {{
     const f = e.target.files && e.target.files[0];

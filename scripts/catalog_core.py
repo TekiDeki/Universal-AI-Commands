@@ -8,7 +8,7 @@ for UNIVERSAL AI COMMANDS v1.1.
 from sr_translit import to_serbian_cyrillic
 
 VERIFIED_DATE = "2026-11-30"
-CATALOG_VERSION = "1.4.0"
+CATALOG_VERSION = "1.5.0"
 
 def loc(ro: str, sr: str, en: str) -> dict:
     """Create a 4-language localized dictionary (RO, SR Ekavica Latin, SR Ekavica Cyrillic, EN)."""

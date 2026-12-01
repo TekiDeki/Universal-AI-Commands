@@ -1,4 +1,4 @@
-# MASTER CATALOG – UNIVERSAL AI COMMANDS (v1.4.0)
+# MASTER CATALOG – UNIVERSAL AI COMMANDS (v1.5.0)
 
 > Enciclopedie universală auditată: **30 domenii**, **139 categorii**, **1034 comenzi unice** (RO / SR-Latn / SR-Cyrl / EN).  
 > Data verificării: `2026-11-30` · Comenzile descriptive (01–29) sunt separate strict de sintaxa nativă verificată a platformelor (Domeniul 30).

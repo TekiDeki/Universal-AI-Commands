@@ -2,6 +2,7 @@
 "use strict";
 
 const assert = require("node:assert/strict");
+const { execFileSync } = require("node:child_process");
 const fs = require("node:fs");
 const path = require("node:path");
 const vm = require("node:vm");
@@ -87,7 +88,7 @@ const wbSandbox = {
   atob: (s) => Buffer.from(s, "base64").toString("binary"),
 };
 vm.runInNewContext(
-  `${wbCode}\nthis.WB = { detectConflicts, suggestSynergies, compilePrompt, buildAiConfig, encodeBuildHash, decodeBuildHash, BUILTIN_WORKFLOWS, interpolateTemplate, encodeWorkflowHash, decodeWorkflowHash, BUILTIN_PROFILES, estimateTokensAndLimits, computeWordDiff, buildTeamPack, validateAndMergePack, encodePackHash, decodePackHash };`,
+  `${wbCode}\nthis.WB = { detectConflicts, suggestSynergies, compilePrompt, buildAiConfig, encodeBuildHash, decodeBuildHash, BUILTIN_WORKFLOWS, interpolateTemplate, encodeWorkflowHash, decodeWorkflowHash, BUILTIN_PROFILES, estimateTokensAndLimits, computeWordDiff, buildTeamPack, validateAndMergePack, encodePackHash, decodePackHash, BUILTIN_WORKSPACES, lintPrompt };`,
   wbSandbox
 );
 const WB = wbSandbox.WB;
@@ -240,6 +241,46 @@ assert.equal(merge2.addedWorkflows.length, 0);
 assert.equal(merge2.addedFavorites.length, 0);
 assert.equal(merge2.addedSnapshots.length, 0);
 
+// 9. Unit-test v1.5 Prompt Quality Linter, Project Workspaces & Zero-Dep CLI
+assert.equal(WB.BUILTIN_WORKSPACES.length, 3, "Expected 3 built-in workspaces");
+for (const ws of WB.BUILTIN_WORKSPACES) {
+  for (const tok of ws.cmds || []) {
+    assert.ok(uniqueCommands.has(tok.toLowerCase()), `Workspace ${ws.id} references unknown command "${tok}"`);
+  }
+}
+
+const weakLint = WB.lintPrompt("", [], "llm");
+assert.ok(weakLint.score < 50 && weakLint.grade === "D", "Empty prompt should score low (Grade D)");
+assert.ok(weakLint.checks.some((c) => c.fixCmd === "/noassumptions"), "Weak LLM prompt should suggest /noassumptions fix");
+
+const strongLint = WB.lintPrompt(
+  "Audit the Node.js OAuth middleware for race conditions, CSRF gaps, and token leakage.",
+  [byCmd("/securityreview"), byCmd("/noassumptions"), byCmd("/checklist")],
+  "llm"
+);
+assert.ok(strongLint.score === 100 && strongLint.grade === "A", `Expected 100/A for strong LLM prompt, got ${strongLint.score}/${strongLint.grade}`);
+
+const packWithWs = WB.buildTeamPack([], [], [], [], [{ id: "ws-team-1", name: "QA Team", target: "llm", subject: "Verify release", builderIds: [] }]);
+const mergeWs = WB.validateAndMergePack(packWithWs, { customWorkflows: [], favorites: [], snapshots: [], workspaces: [] });
+assert.equal(mergeWs.ok, true);
+assert.equal(mergeWs.addedWorkspaces.length, 1);
+
+// Smoke-test zero-dep CLI (scripts/uac.mjs)
+const cliStats = execFileSync(process.execPath, [path.join(ROOT, "scripts", "uac.mjs"), "stats"], { encoding: "utf8" });
+assert.match(cliStats, /1034 commands/);
+const cliCompile = execFileSync(
+  process.execPath,
+  [path.join(ROOT, "scripts", "uac.mjs"), "compile", "--target", "midjourney", "--subject", "rainy street", "/photorealistic", "/16:9"],
+  { encoding: "utf8" }
+);
+assert.match(cliCompile, /--ar 16:9/);
+const cliAgents = execFileSync(
+  process.execPath,
+  [path.join(ROOT, "scripts", "uac.mjs"), "export-config", "--format", "agents", "/unittest"],
+  { encoding: "utf8" }
+);
+assert.match(cliAgents, /# AGENTS\.md/);
+
 console.log(
-  `CORE TEST PASSED: ${DATA.commands.length} hydrated commands, ${DATA.domains.length} domains, ${categories.size} categories, ${jsIds.length} DOM IDs, ${WB.BUILTIN_WORKFLOWS.length} workflows, ${WB.BUILTIN_PROFILES.length} profiles + v1.2/v1.3/v1.4 Engines verified.`
+  `CORE TEST PASSED: ${DATA.commands.length} hydrated commands, ${DATA.domains.length} domains, ${categories.size} categories, ${jsIds.length} DOM IDs, ${WB.BUILTIN_WORKFLOWS.length} workflows, ${WB.BUILTIN_PROFILES.length} profiles, Linter + Workspaces + CLI verified.`
 );
