@@ -3,18 +3,32 @@
   "version": "2.0.0",
   "description": "Zero-dependency offline AI prompt studio, CLI, native MCP server (stdio), and Manifest V3 browser extension for 1,060 standardized AI commands across 30 domains and 102 verified native platform flags.",
   "type": "module",
+  "author": "TekiDeki <tekideki.pro@gmail.com> (https://freehtml.dev)",
   "license": "Apache-2.0",
   "homepage": "https://tekideki.github.io/Universal-AI-Commands/",
   "repository": {
     "type": "git",
     "url": "https://github.com/TekiDeki/Universal-AI-Commands.git"
   },
+  "bugs": {
+    "url": "https://github.com/TekiDeki/Universal-AI-Commands/issues"
+  },
+  "funding": {
+    "type": "paypal",
+    "url": "https://paypal.me/TekiDeki"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "bin": {
+    "universal-ai-commands": "./scripts/uac.mjs",
     "uac": "./scripts/uac.mjs",
     "uac-mcp": "./scripts/uac-mcp.mjs"
   },
   "exports": {
     ".": "./DATABASE/commands.json",
+    "./categories": "./DATABASE/categories.json",
+    "./platforms": "./DATABASE/platforms.json",
     "./cli": "./scripts/uac.mjs",
     "./mcp": "./scripts/uac-mcp.mjs"
   },
@@ -26,12 +40,14 @@
     "scripts/uac-mcp.mjs",
     "extension/",
     "index.html",
+    "PRIVACY.md",
     "README.md",
     "LICENSE"
   ],
   "scripts": {
     "build": "python3 -W error::SyntaxWarning scripts/build_all.py",
     "test": "python3 tests/static_audit.py && node tests/core-test.cjs",
+    "prepublishOnly": "npm test",
     "uac": "node scripts/uac.mjs",
     "mcp": "node scripts/uac-mcp.mjs"
   },

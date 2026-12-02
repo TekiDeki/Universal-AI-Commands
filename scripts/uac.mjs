@@ -315,8 +315,19 @@ function generateSnippetCli(provider, lang, promptText, systemText) {
   return `curl https://api.openai.com/v1/chat/completions \\\n  -H "Authorization: Bearer $OPENAI_API_KEY" \\\n  -H "Content-Type: application/json" \\\n  -d '${body.replace(/'/g, "'\\''")}'`;
 }
 
-function main() {
+async function main() {
   const [, , cmd, ...rest] = process.argv;
+  if (cmd === "mcp" || cmd === "uac-mcp" || cmd === "--mcp") {
+    await import("./uac-mcp.mjs");
+    return;
+  }
+
+  if (cmd === "--version" || cmd === "-v" || cmd === "version") {
+    const db = loadDb();
+    console.log(`v${db.version}`);
+    return;
+  }
+
   if (!cmd || cmd === "--help" || cmd === "-h") {
     console.log(
       [
@@ -328,7 +339,10 @@ function main() {
         "  compile --target <midjourney|sd|llm|suno|video> --subject \"...\" /cmd1 /cmd2",
         "  lint --target <midjourney|sd|llm|suno|video> --subject \"...\" /cmd1 /cmd2",
         "  optimize \"<any raw prompt>\" [--json]               Auto-detect platform, audit & upgrade any prompt",
-        "  export-config --format <agents|claude|cursor|copilot|chatgpt|api> [--out FILE] [/cmd1 ...]",
+        "  snippet --provider <openai|anthropic|gemini> --lang <curl|python|ts|mcp> --subject \"...\" /cmd1",
+        "  export-config --format <agents|claude|cursor|copilot|gemini|windsurf|chatgpt|api> [--out FILE] [/cmd1 ...]",
+        "  mcp                                                Start the stdio JSON-RPC 2.0 MCP server",
+        "  --version, -v                                      Print catalog & CLI version",
       ].join("\n")
     );
     return;

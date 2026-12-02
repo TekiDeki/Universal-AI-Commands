@@ -301,8 +301,13 @@ assert.match(curlGemini, /generativelanguage\.googleapis\.com/);
 
 const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, "package.json"), "utf8"));
 assert.equal(pkg.version, "2.0.0");
+assert.equal(pkg.publishConfig && pkg.publishConfig.access, "public");
+assert.equal(pkg.bin["universal-ai-commands"], "./scripts/uac.mjs");
 assert.equal(pkg.bin.uac, "./scripts/uac.mjs");
 assert.equal(pkg.bin["uac-mcp"], "./scripts/uac-mcp.mjs");
+
+const cliVer = execFileSync(process.execPath, [path.join(ROOT, "scripts", "uac.mjs"), "--version"], { encoding: "utf8" }).trim();
+assert.equal(cliVer, "v2.0.0");
 
 const cliLint = execFileSync(
   process.execPath,
@@ -410,6 +415,13 @@ assert.ok(JSON.parse(mcpLines[2].result.content[0].text).count >= 1);
 assert.equal(JSON.parse(mcpLines[3].result.content[0].text).target, "llm");
 assert.match(mcpLines[4].result.messages[0].content.text, /jwt\.ts/);
 assert.equal(JSON.parse(mcpLines[5].result.contents[0].text).total_commands, DATA.commands.length);
+
+// Verify `uac mcp` subcommand routes cleanly to the same stdio MCP server
+const mcpSubOut = execFileSync(process.execPath, [path.join(ROOT, "scripts", "uac.mjs"), "mcp"], {
+  input: JSON.stringify({ jsonrpc: "2.0", id: 99, method: "initialize", params: {} }) + "\n",
+  encoding: "utf8",
+});
+assert.equal(JSON.parse(mcpSubOut.trim()).result.serverInfo.name, "universal-ai-commands");
 
 console.log(
   `CORE TEST PASSED: ${DATA.commands.length} hydrated commands (${d30Count} D30 native), ${DATA.domains.length} domains, ${categories.size} categories, ${jsIds.length} DOM IDs, v2.0 MCP Server + MV3 Extension + {{vars}} + 5-Target Matrix + Role Quick-Start verified.`
