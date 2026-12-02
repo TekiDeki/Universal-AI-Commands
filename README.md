@@ -1,17 +1,38 @@
 # Universal AI Commands (`v2.0.0`)
 
-A self-contained single-file offline web application, zero-dependency CLI (`uac`), native **Model Context Protocol (MCP) server** (`uac-mcp`), offline **Manifest V3 Browser Extension**, and structured JSON database cataloging **1,060 unique, standardized AI commands** across **30 domains** and **142 categories**, strictly separated from **102 verified real native platform commands and parameters** (Domain 30). Runs 100% offline with zero external runtime dependencies, zero tracking, and four built-in languages (`EN`, `RO`, `SR` Ekavica Latin, `SR` Ekavica Cyrillic).
+[![npm version](https://img.shields.io/npm/v/universal-ai-commands?color=4f46e5&label=npm)](https://www.npmjs.com/package/universal-ai-commands)
+[![npm downloads](https://img.shields.io/npm/dm/universal-ai-commands?color=10b981)](https://www.npmjs.com/package/universal-ai-commands)
+[![CI](https://github.com/TekiDeki/Universal-AI-Commands/actions/workflows/ci.yml/badge.svg)](https://github.com/TekiDeki/Universal-AI-Commands/actions/workflows/ci.yml)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
+[![Offline First](https://img.shields.io/badge/Offline-100%25%20Zero%20Tracking-10b981.svg)](PRIVACY.md)
+[![Live Studio](https://img.shields.io/badge/Live%20Studio-GitHub%20Pages-6366f1.svg)](https://tekideki.github.io/Universal-AI-Commands/)
+
+A self-contained single-file offline web application, zero-dependency CLI (`uac`), native **Model Context Protocol (MCP) server** (`uac-mcp`), offline **Manifest V3 Browser Extension** (Firefox & Edge/Chromium), and **Userscript / Bookmarklet** cataloging **1,060 unique, standardized AI commands** across **30 domains** and **142 categories**, strictly separated from **102 verified real native platform commands and parameters** (Domain 30). Runs 100% offline with zero external runtime dependencies, zero tracking, and four built-in languages (`EN`, `RO`, `SR` Ekavica Latin, `SR` Ekavica Cyrillic).
 
 - **Current version**: `v2.0.0`
-- **Live app**: https://tekideki.github.io/Universal-AI-Commands/
+- **Live web app (offline PWA)**: https://tekideki.github.io/Universal-AI-Commands/
+- **npm package (CLI + MCP server)**: https://www.npmjs.com/package/universal-ai-commands
+- **1-Click Userscript (`Alt+K`, `$0`)**: https://tekideki.github.io/Universal-AI-Commands/userscript/universal-ai-commands.user.js
+- **Privacy Policy (Zero Data Collection)**: https://tekideki.github.io/Universal-AI-Commands/privacy.html
 - **Releases & offline downloads**: https://github.com/TekiDeki/Universal-AI-Commands/releases
 - **Part of**: https://freehtml.dev/
+
+## Quick Start ($0, Zero Dependencies)
+
+```bash
+# Instant CLI (no global install needed)
+npx -y universal-ai-commands stats
+npx -y universal-ai-commands search midjourney --domain 30 --limit 5
+
+# Instant Native MCP Server (Claude Code 1-liner)
+claude mcp add universal-ai-commands -- npx -y universal-ai-commands mcp
+```
 
 ## Highlights
 
 - **1,060 unique commands** with 0 duplicates, strict naming compliance (`/[lowercase]`, no spaces, no typos), and 15 structured metadata fields per command.
-- **30 domains & 139 categories**: Image Generation (124), Video Generation (45), Audio & Music (56), Writing & Text (49), Coding & Dev (59), Data & Analytics (33), Design & UI/UX (32), 3D/AR/VR (24), Marketing (25), Business & Productivity (33), Education, Science, Finance, E-Commerce, Gaming, Social Media, Security, DevOps, Automation, Legal (with legal disclaimer), HR, Health (with medical disclaimer), Architecture, Travel, Culinary, Personal Productivity, Prompt Engineering, Universal Controls (50), Parameters & Modifiers (55), and Verified Platform-Specific Native Syntax (76).
-- **Strict separation of Domain 30 (76 verified native entries)**: Real native syntax for Midjourney v6/v7 (`--ar`, `--stylize`, `--chaos`, `--sref`, `--cref`, `--oref`, `--iw`, `/imagine`, `/blend`), Stable Diffusion / FLUX / ComfyUI (`(word:1.3)`, `CFG Scale`, `guidance`, `controlnet_strength`, `ControlNet`, `IP-Adapter`), Claude Code & Aider CLI (`/compact`, `/clear`, `/review`, `/init`, `/model`, `/mcp`, `/memory`, `/cost`, `/plan`, `/diff`, `/add`, `/architect`), Cursor (`@codebase`, `@docs`, `@web`, `.cursorrules`), GitHub Copilot (`/explain`, `/fix`, `/tests`), OpenAI / Anthropic / Gemini API controls (`response_format:json_schema`, `reasoning_effort`, `thinking.budget_tokens`, `cache_control:ephemeral`, `system_instruction`, `google_search`, `tool_choice`, `seed`), Suno (`[Verse]`, `[Chorus]`, `[Instrumental]`), Udio, ElevenLabs, Runway Gen-3/Gen-4, Sora, Kling, Luma, DALL-E, and Ideogram.
+- **30 domains & 142 categories**: Image Generation (124), Video Generation (45), Audio & Music (56), Writing & Text (49), Coding & Dev (59), Data & Analytics (33), Design & UI/UX (32), 3D/AR/VR (24), Marketing (25), Business & Productivity (33), Education, Science, Finance, E-Commerce, Gaming, Social Media, Security, DevOps, Automation, Legal (with legal disclaimer), HR, Health (with medical disclaimer), Architecture, Travel, Culinary, Personal Productivity, Prompt Engineering, Universal Controls (50), Parameters & Modifiers (55), and Verified Platform-Specific Native Syntax (102).
+- **Strict separation of Domain 30 (102 verified native entries)**: Real native syntax for Midjourney v6/v7 (`--ar`, `--stylize`, `--chaos`, `--sref`, `--cref`, `--oref`, `--iw`, `--ow`, `--exp`, `--draft`, `/imagine`, `/blend`), Stable Diffusion / FLUX / ComfyUI (`(word:1.3)`, `CFG Scale`, `guidance`, `controlnet_strength`, `ControlNet`, `IP-Adapter`), Claude Code & Aider CLI (`/compact`, `/clear`, `/review`, `/init`, `/model`, `/mcp`, `/memory`, `/cost`, `/plan`, `/agents`, `/permissions`, `/ide`, `/vim`, `/diff`, `/add`, `/architect`), OpenAI Codex CLI (`--full-auto`, `--approval-mode`, `--sandbox`, `AGENTS.md`), Google Gemini CLI (`GEMINI.md`, `/stats`, `/compress`, `/restore`, `/tools`), Cursor (`@codebase`, `@docs`, `@web`, `.cursorrules`), Windsurf & Cline (`.windsurfrules`, `.clinerules`, `@terminal`, `/newtask`), GitHub Copilot (`/explain`, `/fix`, `/tests`), OpenAI / Anthropic / Gemini API controls (`response_format:json_schema`, `reasoning_effort`, `thinking.budget_tokens`, `cache_control:ephemeral`, `system_instruction`, `google_search`, `tool_choice`, `seed`), Suno (`[Verse]`, `[Chorus]`, `[Instrumental]`), Udio, ElevenLabs, Runway Gen-3/Gen-4, Sora, Veo, Kling, Luma, DALL-E, and Ideogram.
 - **Multi-Step Workflow Chains (14 Curated + Custom Builder)**: Ready-to-run 3- and 4-step workflows across Dev/Security, Creative/Media, Business/Marketing, Research/Learning, and Legal/Wellness (with built-in disclaimers). Fill `{{variables}}` once to populate every step live, copy individual steps or full Markdown chains, share via `#wf=...` links, send any step directly into the Multi-Platform Compiler, or create and save custom chains locally.
 - **Interactive Prompt Builder & Multi-Platform Compiler**: Stack multiple commands, set subject and parameters, and compile one universal recipe directly into native syntax for **Midjourney** (`--ar`, `--style raw`, `--stylize`, `--no`), **Stable Diffusion / ComfyUI** (weighted positive + negative prompt + Steps/CFG/Resolution), **ChatGPT / Claude / Gemini** (structured XML tags), **Suno / Udio** (`Style of Music` + metatags), and **Runway / Kling / Sora** (scene-camera-motion).
 - **Conflict Detector & Synergy Engine**: Live detection of contradictory commands (`/brief` vs `/detailed`, `/formal` vs `/casual`, `/photorealistic` vs `/pixelart`, conflicting aspect ratios, modality mixes) with 1-click Keep A / Keep B resolution, plus conflict-free synergy recommendations.
@@ -33,14 +54,17 @@ A self-contained single-file offline web application, zero-dependency CLI (`uac`
 ```text
 Universal-AI-Commands/
 ├── index.html                  # Standalone single-file web app (zero external deps)
-├── manifest.json               # PWA web app manifest
-├── sw.js                       # Offline-first service worker
+├── privacy.html / PRIVACY.md   # Public zero-data-collection privacy policy
+├── manifest.json / sw.js       # Offline-first PWA manifest & service worker
 ├── icon.svg / icon-*.png       # App icons & Open Graph preview (og.png)
 ├── DATABASE/                   # Master JSON databases (commands, categories, platforms, synonyms, changelog)
 ├── DOCUMENTATION/              # Master Markdown catalog, naming standard, compatibility matrix, changelog
 ├── 01-IMAGE-GENERATION/ ...    # Per-domain JSON folders (01 through 30)
-├── scripts/                    # Python build, validation, transliteration & HTML generator pipeline
-├── tests/                      # Static audit (Python) and runtime hydration/integrity suite (Node.js)
+├── extension/                  # Offline MV3 extension (Firefox AMO & Microsoft Edge/Chromium ready)
+├── userscript/                 # Zero-cost Userscript (Alt+K offline) & CSP-safe Bookmarklet
+├── scripts/                    # Python build pipeline, zero-dep CLI (uac.mjs) & MCP server (uac-mcp.mjs)
+├── tests/                      # Static audit (Python), core tests (Node.js) & Playwright E2E
+├── package.json                # npm package (universal-ai-commands: uac + uac-mcp)
 ├── LICENSE                     # Apache License 2.0
 └── README.md
 ```
@@ -89,14 +113,36 @@ node scripts/uac.mjs export-config --format gemini --out GEMINI.md /cleanarchite
 node scripts/uac-mcp.mjs
 ```
 
-### MCP Configuration (Claude Desktop / Cursor / Windsurf / Claude Code)
+### MCP Configuration (Claude Desktop / Cursor / Windsurf / Claude Code / VS Code)
+
+**Claude Desktop / Cursor / Windsurf / Cline** (zero manual clone via `npx`):
 
 ```json
 {
   "mcpServers": {
     "universal-ai-commands": {
-      "command": "node",
-      "args": ["/path/to/Universal-AI-Commands/scripts/uac-mcp.mjs"]
+      "command": "npx",
+      "args": ["-y", "universal-ai-commands", "mcp"]
+    }
+  }
+}
+```
+
+**Claude Code CLI**:
+
+```bash
+claude mcp add universal-ai-commands -- npx -y universal-ai-commands mcp
+```
+
+**VS Code Copilot** (`.vscode/mcp.json`):
+
+```json
+{
+  "servers": {
+    "universal-ai-commands": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "universal-ai-commands", "mcp"]
     }
   }
 }
