@@ -6,12 +6,14 @@
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 [![Offline First](https://img.shields.io/badge/Offline-100%25%20Zero%20Tracking-10b981.svg)](PRIVACY.md)
 [![Live Studio](https://img.shields.io/badge/Live%20Studio-GitHub%20Pages-6366f1.svg)](https://tekideki.github.io/Universal-AI-Commands/)
+[![Glama MCP Server](https://glama.ai/mcp/servers/TekiDeki/Universal-AI-Commands/badges/score.svg)](https://glama.ai/mcp/servers/TekiDeki/Universal-AI-Commands)
 
 A self-contained single-file offline web application, zero-dependency CLI (`uac`), native **Model Context Protocol (MCP) server** (`uac-mcp`), offline **Manifest V3 Browser Extension** (Firefox & Edge/Chromium), and **Userscript / Bookmarklet** cataloging **1,060 unique, standardized AI commands** across **30 domains** and **142 categories**, strictly separated from **102 verified real native platform commands and parameters** (Domain 30). Runs 100% offline with zero external runtime dependencies, zero tracking, and four built-in languages (`EN`, `RO`, `SR` Ekavica Latin, `SR` Ekavica Cyrillic).
 
 - **Current version**: `v2.0.0`
 - **Live web app (offline PWA)**: https://tekideki.github.io/Universal-AI-Commands/
 - **npm package (CLI + MCP server)**: https://www.npmjs.com/package/universal-ai-commands
+- **Glama MCP Directory**: https://glama.ai/mcp/servers/TekiDeki/Universal-AI-Commands (browse tools, quality score, and test online with MCP Inspector)
 - **1-Click Userscript (`Alt+K`, `$0`)**: https://tekideki.github.io/Universal-AI-Commands/userscript/universal-ai-commands.user.js
 - **Privacy Policy (Zero Data Collection)**: https://tekideki.github.io/Universal-AI-Commands/privacy.html
 - **Releases & offline downloads**: https://github.com/TekiDeki/Universal-AI-Commands/releases
